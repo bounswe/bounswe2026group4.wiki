@@ -1,16 +1,16 @@
-## Elicitation Questions
+# Elicitation Questions
 
 ---
-# Vision & Scope Clarification
--[] What parts of the world should our product cover?
+## Vision & Scope Clarification
+- What parts of the world should our product cover?
 ---
-# User Profile Management
+## User Profile Management
 
 ---
-# Media Formats and Management
+## Media Formats and Management
 
 ---
-# Security & Privacy
+## Security & Privacy
 
 ---
-# Scalability & Performance
+## Scalability & Performance
