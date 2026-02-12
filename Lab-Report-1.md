@@ -40,6 +40,14 @@
 - Collaborated with group members to determine the project requirements and documented them on the relevant wiki page [#17](https://github.com/bounswe/bounswe2026group4/issues/17)
 - Prepared the initial draft of the Requirements Wiki Page and created the corresponding issue for tracking and further improvements [#17](https://github.com/bounswe/bounswe2026group4/issues/17)
 
+#### Mert Eren Kaplan
+- Introduced myself to the Group
+- I have created and published my personal wiki page. [#7](https://github.com/bounswe/bounswe2026group4/issues/7)
+
+- Organized and scheduled weekly meetings on Google meets
+- The elicitation questions are determined with group members and written in the respective wiki page. [#15](https://github.com/bounswe/bounswe2026group4/issues/15)
+- The requirements are determined with group members and written in the respective wiki page. [#17](https://github.com/bounswe/bounswe2026group4/issues/17)
+
 
 #### Aysu Keskin
 - Introduced myself to the Group
@@ -60,10 +68,3 @@ Lab Report Setup: opened an issue to create a lab report structure and then impl
 - The elicitation questions are determined with group members and written in the respective wiki page. #15
 - The requirements are determined with group members and written in the respective wiki page. #17
 
-#### Mert Eren Kaplan
-- Introduced myself to the Group
-- I have created and published my personal wiki page. [#7](https://github.com/bounswe/bounswe2026group4/issues/7)
-
-- Organized and scheduled weekly meetings on Google meets
-- The elicitation questions are determined with group members and written in the respective wiki page. [#15](https://github.com/bounswe/bounswe2026group4/issues/15)
-- The requirements are determined with group members and written in the respective wiki page. [#17](https://github.com/bounswe/bounswe2026group4/issues/17)
