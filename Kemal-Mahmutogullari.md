@@ -4,7 +4,7 @@
 
 ## About Me
 
-Hi, I'm **kemal Mahmutoğulları**.  
+Hi, I'm **Kemal Mahmutoğulları**.  
 I am a 3rd-year **Computer Engineering** student at **Boğaziçi University**.  
 
 I focus on DevOps, with a strong interest in building intelligent systems and efficient production enviroments. I enjoy working on real-world problems that makes an impact on the environment we work.
