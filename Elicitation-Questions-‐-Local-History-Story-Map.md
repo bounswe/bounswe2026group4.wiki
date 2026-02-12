@@ -19,6 +19,17 @@
 - Should there be a reward system to motivate users to contribute?
 
 ---
+## Post Browsing
+
+- What should users see first (map, timeline, latest posts, featured stories)?
+- How should posts be displayed (list, cards, map, timeline)?
+- Should users be able to switch between views?
+- Should there be a search option?
+- Should users filter by time, location, topic, contributor, or media type?
+- Can multiple filters be combined?
+- Can users bookmark or follow specific areas?
+
+---
 ## Media Formats and Management
 
 - What media types are supported? 
