@@ -62,9 +62,9 @@
 
 #### Aysu Keskin
 - Introduced myself to the Group
-- Implemented/generated the lab report and closed the issue by creating the lab report. (Link: [issues/16](https://github.com/bounswe/bounswe2026group4/issues/16))
-- Contributed to requirements elicitation by conducting a brainstorming session and producing a structured set of elicitation questions for the “Local History Story Map” concept, supporting clearer functional and non-functional requirements and stakeholder alignment. (Link: [#15](https://github.com/bounswe/bounswe2026group4/issues/15) )
-- Created my personal wiki page.(Link: [issues/8](https://github.com/bounswe/bounswe2026group4/issues/8))
+- Implemented/generated the lab report and closed the issue by creating the lab report. [#16](https://github.com/bounswe/bounswe2026group4/issues/16)
+- Contributed to requirements elicitation by conducting a brainstorming session and producing a structured set of elicitation questions for the “Local History Story Map” concept, supporting clearer functional and non-functional requirements and stakeholder alignment. [#15](https://github.com/bounswe/bounswe2026group4/issues/15)
+- Created my personal wiki page. [#8](https://github.com/bounswe/bounswe2026group4/issues/8)
 - The requirements are determined with group members and written in the respective wiki page. [#17](https://github.com/bounswe/bounswe2026group4/issues/17)
 
 #### Kemal Mahmutoğulları
