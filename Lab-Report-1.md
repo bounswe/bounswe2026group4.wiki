@@ -66,7 +66,7 @@
 - Introduced myself to the Group
 - Created GitHub issue to improve project workflow and documentation:
 Lab Report Setup: opened an issue to create a lab report structure and then implemented/generated the lab report accordingly and closed the issue by creating the lab report. (Link: [issues/16](https://github.com/bounswe/bounswe2026group4/issues/16))
-- Contributed to requirements elicitation by conducting a brainstorming session and producing a structured set of elicitation questions for the “Local History Story Map” concept, supporting clearer functional and non-functional requirements and stakeholder alignment. (Link: [elicitation-questions-wiki-page](https://github.com/bounswe/bounswe2026group4/wiki/Elicitation-Questions-%E2%80%90-Local-History-Story-Map) )
+- Contributed to requirements elicitation by conducting a brainstorming session and producing a structured set of elicitation questions for the “Local History Story Map” concept, supporting clearer functional and non-functional requirements and stakeholder alignment. (Link: [#17](https://github.com/bounswe/bounswe2026group4/issues/17 )
 - Created my personal wiki page.(Link: [issues/8](https://github.com/bounswe/bounswe2026group4/issues/8))
 
 #### Kemal Mahmutoğulları
