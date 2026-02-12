@@ -6,13 +6,15 @@
 
 ---
 ## User Profile Management
+
 - What information should be provided by users during registration (e.g name, e-mail, contact information etc.)?
 - Should there be any restriction on registration such as age?
-- What information should be displayed on a user’s profile page (e.g., name, location details, past activity, reviews)?
+- What information should be displayed on a user’s profile page and which information can be hidden (e.g., name, location details, past activity, reviews)?
 - Will there be a reward system?
 
 ---
 ## Media Formats and Management
+
 - What media types are supported? 
 - Are all media types transcribed?
 - Is there a review system for posted content?
@@ -24,9 +26,8 @@
 
 ---
 ## Ethics & Privacy
+
 - How to handle conflicting stories?
 - How to handle complaints and privacy issues? 
 - Should all posts be verified?
-
----
-## Scalability & Performance
+- How to handle privacy in videos or photos?
