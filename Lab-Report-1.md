@@ -62,9 +62,14 @@ Lab Report Setup: opened an issue to create a lab report structure and then impl
 
 
 #### Osman Yusuf Tosun
-- Custom sidebar is created for the wiki page. #13
-- Personal Page is created. #12
-- Template for personal wiki page. #3
-- The elicitation questions are determined with group members and written in the respective wiki page. #15
-- The requirements are determined with group members and written in the respective wiki page. #17
+- Custom sidebar is created for the wiki page. [#13](https://github.com/bounswe/bounswe2026group4/issues/13)
+- Personal Page is created. [#12](https://github.com/bounswe/bounswe2026group4/issues/12)
+- Template for personal wiki page. [#3](https://github.com/bounswe/bounswe2026group4/issues/3)
+- The elicitation questions are determined with group members and written in the respective wiki page. [#15](https://github.com/bounswe/bounswe2026group4/issues/15)
+- The requirements are determined with group members and written in the respective wiki page. [#17](https://github.com/bounswe/bounswe2026group4/issues/17)
+
+#### Ahmet Çağdaş Giritli
+- Personal Page is created. [#14](https://github.com/bounswe/bounswe2026group4/issues/14)
+- The elicitation questions are created and shared with the group. [#15](https://github.com/bounswe/bounswe2026group4/issues/15)
+- The requirements are determined and shared with group members to be written in its respective page. [#17](https://github.com/bounswe/bounswe2026group4/issues/17)
 
