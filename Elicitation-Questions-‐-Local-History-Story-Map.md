@@ -9,6 +9,7 @@
 - What information should be provided by users during registration (e.g name, e-mail, contact information etc.)?
 - Should there be any restriction on registration such as age?
 - What information should be displayed on a user’s profile page (e.g., name, location details, past activity, reviews)?
+- Will there be a reward system?
 
 ---
 ## Media Formats and Management
@@ -18,6 +19,8 @@
 - Can everyone post stories/audio/video about any place?
 - Will there be like/dislike/comment features?
 - Which features should content be filtered by (location, media type, topic etc?)
+- What information should be provided when posting a story (year, location, characters etc.)
+- Should we allow third party transcriptions?
 
 ---
 ## Ethics & Privacy
