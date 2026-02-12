@@ -3,13 +3,14 @@
 
 ### Individual Wiki Pages
 - **Oğuz Semih Arık:** https://github.com/bounswe/bounswe2026group4/wiki/Oguz-Semih-Arik
-- **[Ömer Faruk Çelik]:** https://github.com/bounswe/bounswe2026group4/wiki/Ömer-Faruk-Çelik
-- **[Sezin Doğan]:** https://github.com/bounswe/bounswe2026group4/wiki/Sezin-Doğan
-- **[Mert Eren Kaplan]:** https://github.com/bounswe/bounswe2026group4/wiki/Mert-Eren-Kaplan
+- **Ömer Faruk Çelik:** https://github.com/bounswe/bounswe2026group4/wiki/Ömer-Faruk-Çelik
+- **Sezin Doğan:** https://github.com/bounswe/bounswe2026group4/wiki/Sezin-Doğan
+- **Ahmet Çağdaş Girit:** https://github.com/bounswe/bounswe2026group4/wiki/Ahmet-Çağdaş-Girit
+- **Mert Eren Kaplan:** https://github.com/bounswe/bounswe2026group4/wiki/Mert-Eren-Kaplan
 - **Aysu Keskin:** https://github.com/bounswe/bounswe2026group4/wiki/Aysu-Keskin
-- **[Kemal Mahmutoğulları]:** https://github.com/bounswe/bounswe2026group4/wiki/Kemal-Mahmutogullari
-- **[Osman Yusuf Tosun]:** https://github.com/bounswe/bounswe2026group4/wiki/OSMAN-YUSUF-TOSUN
-- **[Ahmet Çağdaş Girit]:** https://github.com/bounswe/bounswe2026group4/wiki/Ahmet-Çağdaş-Girit
+- **Kemal Mahmutoğulları:** https://github.com/bounswe/bounswe2026group4/wiki/Kemal-Mahmutogullari
+- **Osman Yusuf Tosun:** https://github.com/bounswe/bounswe2026group4/wiki/OSMAN-YUSUF-TOSUN
+
 
 ### Weekly Meeting Date
 - Monday, 20.00
@@ -40,10 +41,22 @@
 - Collaborated with group members to determine the project requirements and documented them on the relevant wiki page [#17](https://github.com/bounswe/bounswe2026group4/issues/17)
 - Prepared the initial draft of the Requirements Wiki Page and created the corresponding issue for tracking and further improvements [#17](https://github.com/bounswe/bounswe2026group4/issues/17)
 
+#### Sezin Doğan
+- Created personal wiki page [#6] (https://github.com/bounswe/bounswe2026group4/issues/6)
+- Brainstormed for Requirement Elicitation Questions.  [#15] (https://github.com/bounswe/bounswe2026group4/issues/15)
+- The elicitation questions are determined with group members and written in the respective wiki page. [#15](https://github.com/bounswe/bounswe2026group4/issues/15)
+- The requirements are determined with group members and written in the respective wiki page. [#17](https://github.com/bounswe/bounswe2026group4/issues/17)
+
+
+#### Ahmet Çağdaş Giritli
+- Personal Page is created. [#14](https://github.com/bounswe/bounswe2026group4/issues/14)
+- The elicitation questions are created and shared with the group. [#15](https://github.com/bounswe/bounswe2026group4/issues/15)
+- The requirements are determined and shared with group members to be written in its respective page. [#17](https://github.com/bounswe/bounswe2026group4/issues/17)
+
+
 #### Mert Eren Kaplan
 - Introduced myself to the Group
 - I have created and published my personal wiki page. [#7](https://github.com/bounswe/bounswe2026group4/issues/7)
-
 - Organized and scheduled weekly meetings on Google meets
 - The elicitation questions are determined with group members and written in the respective wiki page. [#15](https://github.com/bounswe/bounswe2026group4/issues/15)
 - The requirements are determined with group members and written in the respective wiki page. [#17](https://github.com/bounswe/bounswe2026group4/issues/17)
@@ -67,9 +80,3 @@ Lab Report Setup: opened an issue to create a lab report structure and then impl
 - Template for personal wiki page. [#3](https://github.com/bounswe/bounswe2026group4/issues/3)
 - The elicitation questions are determined with group members and written in the respective wiki page. [#15](https://github.com/bounswe/bounswe2026group4/issues/15)
 - The requirements are determined with group members and written in the respective wiki page. [#17](https://github.com/bounswe/bounswe2026group4/issues/17)
-
-#### Ahmet Çağdaş Giritli
-- Personal Page is created. [#14](https://github.com/bounswe/bounswe2026group4/issues/14)
-- The elicitation questions are created and shared with the group. [#15](https://github.com/bounswe/bounswe2026group4/issues/15)
-- The requirements are determined and shared with group members to be written in its respective page. [#17](https://github.com/bounswe/bounswe2026group4/issues/17)
-
