@@ -17,6 +17,7 @@
 - Should there be any restriction on registration such as age?
 - What information should be displayed on a user’s profile page and which information can be hidden (e.g., name, location details, past activity, reviews)?
 - Should there be a reward system to motivate users to contribute?
+- What user roles exist: viewer, contributor, student, moderator, archivist, admin?
 
 ---
 ## Post Browsing
@@ -28,6 +29,8 @@
 - Should users filter by time, location, topic, contributor, or media type?
 - Can multiple filters be combined?
 - Can users bookmark or follow specific areas?
+- Who can create a post: anyone or only verified users?
+- Should places have their own pages (a Place profile) aggregating all stories/photos?
 
 ---
 ## Media Formats and Management
