@@ -23,14 +23,9 @@
 #### Oğuz Semih Arık
 
 - Introduced myself to group members.
-
-- Personal Page is created. #11
-
-- Determining elicitation questions issue created. #15
-
-- The elicitation questions are determined with group members and written in the respective wiki page. #15
-
-- The requirements are determined with group members and written in the respective wiki page. #17
+- Personal Page is created. [#11](https://github.com/bounswe/bounswe2026group4/issues/11)
+- The elicitation questions are created and shared with the group. [#15](https://github.com/bounswe/bounswe2026group4/issues/15)
+- The requirements are determined and shared with group members to be written in its respective page. [#17](https://github.com/bounswe/bounswe2026group4/issues/17)
 
 
 #### Ömer Faruk Çelik
@@ -42,8 +37,9 @@
 - Prepared the initial draft of the Requirements Wiki Page and created the corresponding issue for tracking and further improvements [#17](https://github.com/bounswe/bounswe2026group4/issues/17)
 
 #### Sezin Doğan
-- Created personal wiki page [#6](https://github.com/bounswe/bounswe2026group4/issues/6)
+- Created personal wiki page. [#6](https://github.com/bounswe/bounswe2026group4/issues/6)
 - The elicitation questions are created and shared with the group. [#15](https://github.com/bounswe/bounswe2026group4/issues/15)
+- The elicitation question wiki page is created and the discussed questions are recorded. [#15](https://github.com/bounswe/bounswe2026group4/issues/15)
 - The requirements are determined and shared with group members to be written in its respective page. [#17](https://github.com/bounswe/bounswe2026group4/issues/17)
 
 
