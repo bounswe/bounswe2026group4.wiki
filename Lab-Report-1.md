@@ -15,9 +15,19 @@
 - Monday, 20.00
 
 ### Link to Requirements Wiki Page
-- 
+- [Requirements](https://github.com/bounswe/bounswe2026group4/wiki/Requirements)
 
 ### Individual Contributions
+
+
+#### Ömer Faruk Çelik
+
+- Created the Personal Wiki Page [#10](https://github.com/bounswe/bounswe2026group4/issues/10)
+- Created the Wiki Home Page [#4](https://github.com/bounswe/bounswe2026group4/issues/4)
+- Collaborated with group members to determine the elicitation questions and documented them on the relevant wiki page [#15](https://github.com/bounswe/bounswe2026group4/issues/15)
+- Collaborated with group members to determine the project requirements and documented them on the relevant wiki page [#17](https://github.com/bounswe/bounswe2026group4/issues/17)
+- Prepared the initial draft of the Requirements Wiki Page and created the corresponding issue for tracking and further improvements [#17](https://github.com/bounswe/bounswe2026group4/issues/17)
+
 
 #### Aysu Keskin
 - Introduced myself to the Group
