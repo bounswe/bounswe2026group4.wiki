@@ -33,5 +33,5 @@
 ## Ethics & Privacy
 
 - How to handle conflicting stories? 
-- How to handle complaints and privacy issues in videos or pictures? 
+- How to handle complaints, privacy issues, and explicit content in videos or pictures? 
 - Should all posts be verified? If yes, by who? Should there be a review system for posted content?
