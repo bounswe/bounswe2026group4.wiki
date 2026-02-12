@@ -3,14 +3,14 @@
 <details>
 <summary>👥 Team Members</summary>
 
-- [OĞUZ SEMİH ARIK](OGUZ-SEMİH-ARIK)
-- [ÖMER FARUK ÇELİK](ÖMER-FARUK-ÇELİK)
-- [SEZİN DOĞAN](SEZİN-DOĞAN)
-- [MERT EREN KAPLAN](MERT-EREN-KAPLAN)
-- [AYSU KESKİN](AYSU-KESKİN)
-- [KEMAL MAHMUTOĞULLARI](KEMAL-MAHMUTOĞULLARI)
+- [OĞUZ SEMİH ARIK](https://github.com/bounswe/bounswe2026group4/wiki/Oguz-Semih-Arik)
+- [ÖMER FARUK ÇELİK](https://github.com/bounswe/bounswe2026group4/wiki/%C3%96mer-Faruk-%C3%87elik)
+- [SEZİN DOĞAN](https://github.com/bounswe/bounswe2026group4/wiki/Sezin-Do%C4%9Fan)
+- [MERT EREN KAPLAN](https://github.com/bounswe/bounswe2026group4/wiki/Mert-Eren-Kaplan)
+- [AYSU KESKİN](https://github.com/bounswe/bounswe2026group4/wiki/Aysu-Keskin)
+- [KEMAL MAHMUTOĞULLARI](https://github.com/bounswe/bounswe2026group4/wiki/Kemal-Mahmutogullari)
 - [OSMAN YUSUF TOSUN](OSMAN-YUSUF-TOSUN)
-- [AHMET ÇAĞDAŞ GİRİTLİ](AHMET-ÇAĞDAŞ-GİRİTLİ)
+- [AHMET ÇAĞDAŞ GİRİTLİ](https://github.com/bounswe/bounswe2026group4/wiki/Ahmet-%C3%87a%C4%9Fda%C5%9F-Girit)
 </details>
 
 ---
