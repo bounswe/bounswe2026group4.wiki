@@ -1,24 +1,23 @@
-# Your Name
+# Mert Eren Kaplan
 
 
 ---
 
 ## About Me
 
-Hi, I'm **Your Name**.  
-I am a [your year, e.g., junior] [your major] student at [University Name].  
-Briefly describe your academic interests, career goals, or areas of focus in 2–3 sentences.
+Hi, I'm Mert Eren Kaplan.  
+I am a  junior Computer Engineering student at Boğaziçi University.
+I am currently in my sixth semester of study and have a strong interest in working in the fields of hardware and embedded systems. In addition to these areas, I am also engaged in the field of technological applications in education.
+
 
 
 ---
 
 ## Skills
 
-- Skill 1
-- Skill 2
-- Skill 3
-- Skill 4 (optional)
-
+- python
+- c#
+- java 
 
 ---
 
@@ -26,9 +25,9 @@ Briefly describe your academic interests, career goals, or areas of focus in 2�
 
 Feel free to reach out to me via:
 
-- **Email:** your.email@example.com  
-- **LinkedIn:** https://linkedin.com/in/yourprofile  
-- **GitHub:** https://github.com/yourusername  
+- **Email:** mertkaplan338@gmail.com 
+- **LinkedIn:** https://www.linkedin.com/in/mert-eren-kaplan-106b24245/  
+- **GitHub:** https://github.com/MertErenKaplan
 
 ---
 
