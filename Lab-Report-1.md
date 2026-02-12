@@ -20,11 +20,10 @@
 ### Individual Contributions
 
 #### Aysu Keskin
-Created two GitHub issues to improve project workflow and documentation:
-Issue Template: defined and opened an issue to add a standardized issue template for consistent reporting and tracking. (Link: https://github.com/bounswe/bounswe2026group4/issues/2)
-Lab Report Setup: opened an issue to create a lab report structure and then implemented/generated the lab report accordingly and closed the issue by creating the lab report. (Link: https://github.com/bounswe/bounswe2026group4/issues/16)
-Contributed to requirements elicitation by conducting a brainstorming session and producing a structured set of elicitation questions for the “Local History Story Map” concept, supporting clearer functional and non-functional requirements and stakeholder alignment. (Link: https://github.com/bounswe/bounswe2026group4/wiki/Elicitation-Questions-%E2%80%90-Local-History-Story-Map )
-Created my personal wiki page.(https://github.com/bounswe/bounswe2026group4/wiki/Aysu-Keskin)
+- Created GitHub issue to improve project workflow and documentation:
+Lab Report Setup: opened an issue to create a lab report structure and then implemented/generated the lab report accordingly and closed the issue by creating the lab report. (Link: [issues/16](https://github.com/bounswe/bounswe2026group4/issues/16))
+- Contributed to requirements elicitation by conducting a brainstorming session and producing a structured set of elicitation questions for the “Local History Story Map” concept, supporting clearer functional and non-functional requirements and stakeholder alignment. (Link: [elicitation-questions-wiki-page](https://github.com/bounswe/bounswe2026group4/wiki/Elicitation-Questions-%E2%80%90-Local-History-Story-Map) )
+- Created my personal wiki page.(Link: [issues/8](https://github.com/bounswe/bounswe2026group4/issues/8))
 
 #### Osman Yusuf Tosun
 - Custom sidebar is created for the wiki page. #13
