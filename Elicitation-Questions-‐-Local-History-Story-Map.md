@@ -2,7 +2,13 @@
 
 ---
 ## Vision & Scope Clarification
-- What parts of the world should our product cover?
+
+- What is the primary goal of the platform: preservation, education, community engagement, or all equally?
+- Who is the main target user group?
+- Should the platform prioritize storytelling experience or archival accuracy?
+- Is this intended as a long-term archival system or a community storytelling tool?
+- What defines success for this project?
+- What parts of the world should our product cover, is it local for Türkiye?
 
 ---
 ## User Profile Management
@@ -10,16 +16,15 @@
 - What information should be provided by users during registration (e.g name, e-mail, contact information etc.)?
 - Should there be any restriction on registration such as age?
 - What information should be displayed on a user’s profile page and which information can be hidden (e.g., name, location details, past activity, reviews)?
-- Will there be a reward system?
+- Should there be a reward system to motivate users to contribute?
 
 ---
 ## Media Formats and Management
 
 - What media types are supported? 
 - Are all media types transcribed?
-- Is there a review system for posted content?
 - Can everyone post stories/audio/video about any place?
-- Will there be like/dislike/comment features?
+- Should there be like/dislike/comment features?
 - Which features should content be filtered by (location, media type, topic etc?)
 - What information should be provided when posting a story (year, location, characters etc.)
 - Should we allow third party transcriptions?
@@ -27,7 +32,6 @@
 ---
 ## Ethics & Privacy
 
-- How to handle conflicting stories?
-- How to handle complaints and privacy issues? 
-- Should all posts be verified?
-- How to handle privacy in videos or photos?
+- How to handle conflicting stories? 
+- How to handle complaints and privacy issues in videos or pictures? 
+- Should all posts be verified? If yes, by who? Should there be a review system for posted content?
