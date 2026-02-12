@@ -7,7 +7,7 @@
 - **[Student Name 3]:** https://github.com/bounswe/bounswe2026group4/wiki/Sezin-Doğan
 - **[Student Name 1]:** https://github.com/bounswe/bounswe2026group4/wiki/Mert-Eren-Kaplan
 - **Aysu Keskin:** https://github.com/bounswe/bounswe2026group4/wiki/Aysu-Keskin
-- **[Student Name 3]:** https://github.com/bounswe/bounswe2026group4/wiki/Kemal-Mahmutogullari
+- **[Kemal Mahmutoğulları]:** https://github.com/bounswe/bounswe2026group4/wiki/Kemal-Mahmutogullari
 - **[Student Name 3]:** https://github.com/bounswe/bounswe2026group4/wiki/OSMAN-YUSUF-TOSUN
 - **[Student Name 3]:** https://github.com/bounswe/bounswe2026group4/wiki/Ahmet-Çağdaş-Girit
 
