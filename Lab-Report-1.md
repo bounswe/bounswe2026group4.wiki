@@ -26,8 +26,12 @@ Lab Report Setup: opened an issue to create a lab report structure and then impl
 Contributed to requirements elicitation by conducting a brainstorming session and producing a structured set of elicitation questions for the “Local History Story Map” concept, supporting clearer functional and non-functional requirements and stakeholder alignment. (Link: https://github.com/bounswe/bounswe2026group4/wiki/Elicitation-Questions-%E2%80%90-Local-History-Story-Map )
 Created my personal wiki page.(https://github.com/bounswe/bounswe2026group4/wiki/Aysu-Keskin)
 
-#### [Student Name 2]
-- ...
+#### [Osman Yusuf Tosun]
+- Custom sidebar is created for the wiki page. #13
+- Personal Page is created. #12
+- Template for personal wiki page. #3
+- The elicitation questions are determined with group members and written in the respective wiki page. #15
+- The requirements are determined with group members and written in the respective wiki page. #17
 
 #### [Student Name 3]
 - ...
