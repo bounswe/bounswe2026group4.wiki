@@ -42,7 +42,7 @@
 - Prepared the initial draft of the Requirements Wiki Page and created the corresponding issue for tracking and further improvements [#17](https://github.com/bounswe/bounswe2026group4/issues/17)
 
 #### Sezin Doğan
-- Created personal wiki page [#6] (https://github.com/bounswe/bounswe2026group4/issues/6)
+- Created personal wiki page [#6](https://github.com/bounswe/bounswe2026group4/issues/6)
 - The elicitation questions are created and shared with the group. [#15](https://github.com/bounswe/bounswe2026group4/issues/15)
 - The requirements are determined and shared with group members to be written in its respective page. [#17](https://github.com/bounswe/bounswe2026group4/issues/17)
 
