@@ -32,5 +32,10 @@ Lab Report Setup: opened an issue to create a lab report structure and then impl
 - The elicitation questions are determined with group members and written in the respective wiki page. #15
 - The requirements are determined with group members and written in the respective wiki page. #17
 
-#### [Student Name 3]
-- ...
+#### Mert Eren Kaplan
+- Introduced myself to the Group
+- I have created and published my personal wiki page. [#7](https://github.com/bounswe/bounswe2026group4/issues/7)
+
+- Organized and scheduled weekly meetings on Google meets
+- The elicitation questions are determined with group members and written in the respective wiki page. [#15](https://github.com/bounswe/bounswe2026group4/issues/15)
+- The requirements are determined with group members and written in the respective wiki page. [#17](https://github.com/bounswe/bounswe2026group4/issues/17)
