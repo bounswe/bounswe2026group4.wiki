@@ -86,29 +86,6 @@ Our system addresses several complex engineering challenges:
 
 ---
 
-## 📂 Wiki Navigation
-
-- 📋 [Requirements](Requirements.md)
-- 🏗️ [System Architecture](Architecture.md)
-- 🧩 [Design Decisions](Design.md)
-- 🔄 [Development Process](Process.md)
-- 🧪 [Testing Strategy](Testing.md)
-- 🗄️ [Data Model](DataModel.md)
-- 🚀 [Deployment Guide](Deployment.md)
-
----
-
-## 📅 Project Status
-
-| Phase | Description | Status |
-|-------|------------|--------|
-| 1 | Requirements Analysis | ⏳ In Progress |
-| 2 | System Design | ⬜ Not Started |
-| 3 | Implementation | ⬜ Not Started |
-| 4 | Testing | ⬜ Not Started |
-| 5 | Deployment | ⬜ Not Started |
-
----
 
 ## 📜 Contribution Guidelines
 
