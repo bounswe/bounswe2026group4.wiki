@@ -15,24 +15,18 @@
 
 ---
 
-<details>
-<summary>📅 Weekly Meetings</summary>
 
-- [Week 1](Weekly-Meeting-1)
+### 📅 Weekly Meetings
 
-</details>
+- [Weekly Meeting (16.02.2026)](Weekly-Meeting-1)
 
 ---
 
 
 
-<details>
-<summary>🧪 Lab Reports</summary>
+### 🧪 Lab Reports
 
-- [Lab Report 1](Lab-Report-1)
-
-
-</details>
+- [Lab 1  Report (12.02.2026)](Lab-Report-1)
 
 ---
 
