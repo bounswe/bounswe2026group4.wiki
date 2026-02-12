@@ -3,7 +3,7 @@
 <details>
 <summary>👥 Team Members</summary>
 
-- [OĞUZ SEMİH ARIK](OGUZ-SEMİH-ARİK)
+- [OĞUZ SEMİH ARIK](OGUZ-SEMİH-ARIK)
 - [ÖMER FARUK ÇELİK](ÖMER-FARUK-ÇELİK)
 - [SEZİN DOĞAN](SEZİN-DOĞAN)
 - [MERT EREN KAPLAN](MERT-EREN-KAPLAN)
