@@ -19,6 +19,18 @@
 
 ### Individual Contributions
 
+#### Oğuz Semih Arık
+
+- Introduced myself to group members.
+
+- Personal Page is created. #11
+
+- Determining elicitation questions issue created. #15
+
+- The elicitation questions are determined with group members and written in the respective wiki page. #15
+
+- The requirements are determined with group members and written in the respective wiki page. #17
+
 
 #### Ömer Faruk Çelik
 
