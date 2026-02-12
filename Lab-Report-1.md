@@ -18,6 +18,9 @@
 ### Link to Requirements Wiki Page
 - [Requirements](https://github.com/bounswe/bounswe2026group4/wiki/Requirements)
 
+### Link to Elicitation Questions Wiki Page
+- [Elicitation Questions](https://github.com/bounswe/bounswe2026group4/wiki/Elicitation-Questions-%E2%80%90-Local-History-Story-Map)
+
 ### Individual Contributions
 
 #### Oğuz Semih Arık
