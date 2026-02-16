@@ -13,7 +13,7 @@
 
 ## 👥 Attendees
 
-- [ ] OĞUZ SEMİH ARIK
+- [x] OĞUZ SEMİH ARIK
 - [ ] ÖMER FARUK ÇELİK
 - [ ] SEZİN DOĞAN
 - [ ] MERT EREN KAPLAN
