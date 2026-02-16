@@ -30,7 +30,7 @@
 - LAB 1 feedback was reviewed and discussed 
 - The elicitation questions were revised and new questions were added 
 - The priority of the questions for the customer meeting was determined among the updated elicitation questions
-- The requirements were reviewed in detail
+- The present primitive requirements were reviewed
 - Task distribution was discussed and tentatively assigned
 
 ---
