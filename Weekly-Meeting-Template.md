@@ -45,12 +45,12 @@
 
 ## Action Items
 
-| # | ## | Details | Assignee(s) | Deadline |
-|---|----|---------|-------------|----------|
-| 1 | 1 | Task description | Name | DD.MM.YYYY |
-|   | 2 | Task description | Name | DD.MM.YYYY |
-|   | 3 | Task description | Name | DD.MM.YYYY |
-|   | 4 | Task description | Name | DD.MM.YYYY |
-|   | 5 | Task description | Name | DD.MM.YYYY |
+| # | Details | Assignee(s) | Deadline |
+|----|---------|-------------|----------|
+| 1 | Task description | Name | DD.MM.YYYY |
+| 2 | Task description | Name | DD.MM.YYYY |
+| 3 | Task description | Name | DD.MM.YYYY |
+| 4 | Task description | Name | DD.MM.YYYY |
+| 5 | Task description | Name | DD.MM.YYYY |
 
 ---
