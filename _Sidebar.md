@@ -45,7 +45,7 @@
 <summary>📝 Templates</summary>
 
 - [Personal Page Template](Personal-Page-Template)
-- [Weekly Meeting Template](Weekly-Meeting-Template)
+- [Meeting Notes Template](https://github.com/bounswe/bounswe2026group4/wiki/Meeting-Notes-Template)
 - [Lab Report Template](Lab-Report-Template)
 
 </details>
