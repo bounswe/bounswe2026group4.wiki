@@ -1,5 +1,3 @@
-# Elicitation Questions
-
 ---
 ## Vision & Scope Clarification
 
@@ -33,8 +31,8 @@
 
 - What media types are supported (video, voice recording, written text)? (h)
 - Which media types should be transcribed? (m)
-- Can entitled post stories/audio/video about any place? (l)
-- Should there be like/dislike/comment features? (h)
+- Can authorised users post stories/audio/video about any place? (l)
+- Should there be like/dislike/comment/save features? (h)
 - What information should be provided when posting a story (year, location, characters etc.)? (h)
 - Should we allow third party transcriptions? (l)
 - Should there be a notification system, if yes for what? (h)
@@ -46,4 +44,4 @@
 - How to handle complaints, privacy issues, and explicit content in videos or pictures? (h)
 - Should all posts be verified? If yes, by who? Should there be a review system for posted content? (h)
 
-Note: (h/m/l) denote high/medium/low priorities.
+Note: (h/m/l) denote high/medium/low priorities. High priority questions must be asked during the customer interview, the medium ones are nice to have and low ones are just bonus questions to be asked if time allows. 
