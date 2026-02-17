@@ -24,7 +24,15 @@
 
 ---
 
+## Agenda
 
+- Review and refactor Elicitation Questions.
+- Assign priorities for Elicitation Questions, so important questions are not missed during the meeting.
+- Requirements discussion
+- Customer meeting planning (agenda + roles + scheduling)
+- FE/BE/Mobile task distribution
+
+---
 ## Discussion Items
 
 - LAB 1 feedback was reviewed and discussed 
