@@ -34,6 +34,8 @@
 - Can authorised users post stories/audio/video about any place? (l)
 - Should there be like/dislike/comment/save features? (h)
 - What information should be provided when posting a story (year, location, characters etc.)? (h)
+- Can a story have multiple locations (m)
+- How specific does the location of the story need to be? (e.g. is it enough to say Istanbul or does it have to say Hisarüstü or Boğaziçi University)? (m)
 - Should we allow third party transcriptions? (l)
 - Should there be a notification system, if yes for what? (h)
 
