@@ -18,7 +18,7 @@
 ---
 ## Post Browsing
 
-- What should users see first when they open the app (map, timeline, latest posts, featured stories)? (h)
+- What should users see first on the main page when they open the app (map, timeline, latest posts, featured stories)? (h)
 - In what ways should posts be displayed (list, cards, map, timeline)? (h)
 - Should there be a search option, if yes what should it be based on? (h)
 - Should there be a user/post filtering feature, if yes what they should be filter by (time, location, topic, contributor, or media type)? (h)
@@ -35,7 +35,7 @@
 - Should there be like/dislike/comment/save features? (h)
 - What information should be provided when posting a story (year, location, characters etc.)? (h)
 - Can a story have multiple locations (m)
-- How specific does the location of the story need to be? (e.g. is it enough to say Istanbul or does it have to say Hisarüstü or Boğaziçi University)? (m)
+- How specific does the location of the story need to be? (e.g. is it enough to say Istanbul or does it have to say Hisarüstü or Boğaziçi University)? (l)
 - Should we allow third party transcriptions? (l)
 - Should there be a notification system, if yes for what? (h)
 
