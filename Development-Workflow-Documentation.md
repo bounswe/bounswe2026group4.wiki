@@ -47,7 +47,7 @@ Example:
 * Improve traceability
 * Make changes clear and understandable
 ### 📌 Format
-** type : short description**
+**type : short description**
 ### ✅ Allowed Types
 * feat → New feature
 * fix → Bug fix
