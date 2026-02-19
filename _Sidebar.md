@@ -6,11 +6,11 @@
 - [OĞUZ SEMİH ARIK](https://github.com/bounswe/bounswe2026group4/wiki/Oguz-Semih-Arik)
 - [ÖMER FARUK ÇELİK](https://github.com/bounswe/bounswe2026group4/wiki/%C3%96mer-Faruk-%C3%87elik)
 - [SEZİN DOĞAN](https://github.com/bounswe/bounswe2026group4/wiki/Sezin-Do%C4%9Fan)
+- [AHMET ÇAĞDAŞ GİRİT](https://github.com/bounswe/bounswe2026group4/wiki/Ahmet-%C3%87a%C4%9Fda%C5%9F-Girit)
 - [MERT EREN KAPLAN](https://github.com/bounswe/bounswe2026group4/wiki/Mert-Eren-Kaplan)
 - [AYSU KESKİN](https://github.com/bounswe/bounswe2026group4/wiki/Aysu-Keskin)
 - [KEMAL MAHMUTOĞULLARI](https://github.com/bounswe/bounswe2026group4/wiki/Kemal-Mahmutogullari)
 - [OSMAN YUSUF TOSUN](OSMAN-YUSUF-TOSUN)
-- [AHMET ÇAĞDAŞ GİRİTLİ](https://github.com/bounswe/bounswe2026group4/wiki/Ahmet-%C3%87a%C4%9Fda%C5%9F-Girit)
 </details>
 
 ---
@@ -36,24 +36,11 @@
 
 ---
 
-<details>
-  <summary><strong>Project Specifications</strong></summary>
+### 🚀 Project Requirements
 
 - [Elicitation Questions](https://github.com/bounswe/bounswe2026group4/wiki/Elicitation-Questions-%E2%80%90-Local-History-Story-Map)
 - [Project Requirements](https://github.com/bounswe/bounswe2026group4/wiki/Requirements)
-
-- <details>
-    <summary><strong>Scenarios</strong></summary>
-
-  - [Scenario 1](https://github.com/bounswe/bounswe2026group4/wiki/Scenario:-Guest-User-Browsing-Boğaziçi-History-and-Registering-to-Comment)
-  - [Scenario 2](https://github.com/bounswe/bounswe2026group4/wiki/Scenario:-Unregistered-User-Web)
-  - [Scenario 3](https://github.com/bounswe/bounswe2026group4/wiki/Scenario:-Preserving-the-Memory-of-Eski-%C3%87%C4%B1nar-Park%C4%B1-%E2%80%93-Ceyhan,-Adana)
-  - [Scenario 4](https://github.com/bounswe/bounswe2026group4/wiki/Cultural-Heritance-Preservation-From-Grandfather-to-Granddaughter)
-
-  </details>
-
-</details>
-
+- [Scenarios](https://github.com/bounswe/bounswe2026group4/wiki/Scenarios)
 
 ---
 
@@ -62,7 +49,6 @@
 
 - [Personal Page Template](Personal-Page-Template)
 - [Meeting Notes Template](https://github.com/bounswe/bounswe2026group4/wiki/Meeting-Notes-Template)
-- [Lab Report Template](Lab-Report-Template)
 
 </details>
 
