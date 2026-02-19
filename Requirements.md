@@ -21,9 +21,33 @@ This page presents the initial draft of the functional and non-functional requir
 
 ### 1.1. User-Facing Functional Requirements
 
-- **UFR-1:** The platform shall allow users to register and log in.
-- **UFR-2:** The platform shall allow users to view and update their profile information.
-- **UFR-3:** The platform shall allow users to use the core functionality of the platform.
+- **Registration Fields**
+
+The system shall require the following fields during registration:
+
+* Email address 
+* Password
+* Display name 
+
+The system shall not require location or birth date during registration.
+
+- **Optional Profile Fields**
+
+The system shall allow users to optionally provide and update:
+* Location 
+* Birth year 
+* Bio
+* Profile photo
+The system shall allow authenticated users to log in and log out securely.
+
+- **Public Profile Display**
+
+The system shall display the following on a user’s public profile page:
+* Display name
+* Bio (if provided)
+* Contribution count (number of approved stories)
+* Location (if provided)
+* Age group derived from birth year (if provided)
 
 ### 1.2. System Functional Requirements
 
