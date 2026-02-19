@@ -34,7 +34,10 @@
 
 
 #### Mert Eren Kaplan
-
+* As a pair, we prepared a comprehensive scenario based on the given Scenario Template and published it on a dedicated wiki page that is accessible through the wiki homepage.
+* We created a visual mock-up aligned with the proposed scenario and added the related design visuals to the scenario’s wiki page.
+* We examined the scenario and mock-up developed by another pair in our group and shared constructive suggestions aimed at enhancing their work.
+* As a complete team, we collectively analyzed and refined the requirements gathered from the newly developed scenarios and the mock-ups produced during the laboratory session.
 
 
 #### Aysu Keskin
