@@ -21,6 +21,18 @@ This page presents the initial draft of the functional and non-functional requir
 
 ### 1.1. User-Facing Functional Requirements
 
+### 1.1.1 Unregistered Users  
+
+1.1.1.1 Unregistered users shall be able to view stories on the map interface.  
+1.1.1.2 Unregistered users shall be able to view stories in feed format.  
+1.1.1.3 Unregistered users shall be able to open and read full story details.  
+1.1.1.4 Unregistered users shall be able to view story metadata (location, time period, contributor name if public).  
+1.1.1.5 Unregistered users shall be able to search stories.  
+1.1.1.6 Unregistered users shall be able to filter stories.
+1.1.1.7 Unregistered users shall be able to register an account using an email address and password.  
+1.1.1.8 The platform shall require a unique and valid email address during registration.  
+1.1.1.9 The platform shall require password confirmation during registration.   
+
 - **Registration Fields**
 
 The system shall require the following fields during registration:
