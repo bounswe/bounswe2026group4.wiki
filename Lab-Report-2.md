@@ -15,7 +15,10 @@
 ### Individual Contributions
 
 #### Oğuz Semih Arık
-
+* As a pair, we created one detailed scenario using the provided Scenario Template and published it as a dedicated wiki page accessible from the wiki home page. 
+* We designed and created a corresponding mock-up for the proposed scenario, and included the visuals in the scenario wiki page.
+* We reviewed the scenario and mock-up created by another pair within our group and provided constructive feedback for improvement.
+* As a whole team, we discussed and consolidated the requirements derived from: the newly created scenarios and the mock-ups designed during the lab session.
 
 
 #### Ömer Faruk Çelik
@@ -49,7 +52,10 @@
 
 
 #### Kemal Mahmutoğulları
-
+* As a pair, we created one detailed scenario using the provided Scenario Template and published it as a dedicated wiki page accessible from the wiki home page. 
+* We designed and created a corresponding mock-up for the proposed scenario, and included the visuals in the scenario wiki page.
+* We reviewed the scenario and mock-up created by another pair within our group and provided constructive feedback for improvement.
+* As a whole team, we discussed and consolidated the requirements derived from: the newly created scenarios and the mock-ups designed during the lab session.
 
 
 #### Osman Yusuf Tosun
