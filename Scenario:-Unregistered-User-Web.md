@@ -125,9 +125,9 @@ Elif is a 10th-grade student taking a history course. She prefers interactive an
 
 <img width="700" height="700" alt="feed_search_stories_kırmızı_daire" src="https://github.com/user-attachments/assets/a107aebe-7921-48df-a871-f64c0648c68e" />
 
-<img width="700" height="700" alt="feed_gölcük_secilmis" src="https://github.com/user-attachments/assets/4488466e-1719-48c9-980c-b00b3e387c5d" />
-
 <img width="700" height="700" alt="Screenshot 2026-02-19 at 14 20 59" src="https://github.com/user-attachments/assets/d03583f8-3089-427a-8f4a-1f183e717533" />
+
+<img width="700" height="700" alt="feed_gölcük_secilmis" src="https://github.com/user-attachments/assets/4488466e-1719-48c9-980c-b00b3e387c5d" />
 
 <img width="700" height="700" alt="Screenshot 2026-02-19 at 14 21 03" src="https://github.com/user-attachments/assets/a54b427f-cd37-4555-842e-0a25ff830c13" />
 
