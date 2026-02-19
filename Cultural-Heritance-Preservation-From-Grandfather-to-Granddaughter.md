@@ -29,23 +29,25 @@
 
 1. Opens the app and click the sign-up button.
 2. Signs up using her mail, and verifies her account.
-3. Types her village's name in the searchbar. 
+3. Types her village's name in the search bar. 
 4. In the list of results, click on her village's name and click on "Add New Story" button.
 5. In the new tab which consists of a form page that have fields such as the required title, optional text where the story is told, optional video/photo upload. The system says that at least one of the text or video/photo is mandatory for adding a new story.
 6. User fills the fields uploading a video of her grandfather talking about the village's condition in 1965. 
 7. User clicks on the save story page at the bottom of the page. 
+8. Create a new account for her mother and sign-in on her mother's account.
+9. Types her village's name in the search bar. 
+10. In the list of results, click on her village's name and clicks on the correct location in the received results.
+11. Searches in the stories of the village location by the storyteller's name i.e. her grandfather, Hasan Dede.
 
-### Acceptance Criteria
 
-- User can sign up
-- Graphs are visible
-- Workspace can be created
-- Collaboration is possible
-- Publishing works
-- Node can be added to graph
+### Criteria
+
+- Contributors shall be able to create new stories
+- E-mail addresses shall be unique.
+- E-mail addresses shall be confirmed.
+- The platform shall allow users to search for locations.
+- The platform should allow users to see stories of a specific location.
+- 
 
 ### Risks / Edge Cases
 
-- No available collaborators
-- Insufficient data for graphs
-- Publishing rejected by reviewers
