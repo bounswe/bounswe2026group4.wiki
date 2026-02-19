@@ -1,53 +1,75 @@
-## Persona
+## User Profile
 
 **Role:** Sociologist  
 **Gender:** Female  
 **Workplace:** University / Institute  
 **Field:** Sociology  
-**Motivation:** She wants to do preserve their grandfather's cultural stories about her village.
+**Motivation:** She wants to preserve her grandfather’s cultural stories about her village and make them accessible for future generations.
 
 ---
 
 ## Goals
 
-- Searches for her village in the map of the app.
-- Add her grandfather's story to the location of the village.
-- Preserving the social cultural history of the region for later generations.
-- Making the cultural history of her village publicly accessible and protecting the verbal history from corruption.
+- Find her village using the application map.
+- Add her grandfather’s story to the village location.
+- Preserve the socio-cultural history of the region.
+- Make cultural heritage publicly accessible.
+- Prevent loss or corruption of oral history.
 
 ---
 
 ## Pre-Conditions
 
-- Some people are already using the app, so the story reach others
+- The application already contains locations (villages) in the map.
+- Some users are already using the platform.
+- The system allows users to add stories to locations.
+- The user has access to media content (video/photo/text) of the story.
 
 ---
 
-## Scenario
+## Main Flow
 
-### Main Flow (Steps)
+1. User opens the application and clicks the **Sign Up** button.
+2. User registers with her e-mail and verifies the account.
+3. User searches for her village using the search bar.
+4. System displays matching locations.
+5. User selects the correct village.
+6. User clicks **Add New Story**.
+7. System opens a story creation form including:
+   - Title (required)
+   - Text (optional)
+   - Media upload (photo/video optional)
+   - Validation rule: at least text OR media must be provided.
+8. User uploads a video of her grandfather telling the story.
+9. User fills the title and optional description.
+10. User clicks **Save Story**.
+11. System saves the story and associates it with the selected location.
+12. Later, another user (e.g., her mother) logs in.
+13. The second user searches for the same village.
+14. The second user browses stories and searches by storyteller name (e.g., Hasan Dede).
+15. System displays the saved story.
 
-1. Opens the app and click the sign-up button.
-2. Signs up using her mail, and verifies her account.
-3. Types her village's name in the search bar. 
-4. In the list of results, click on her village's name and click on "Add New Story" button.
-5. In the new tab which consists of a form page that have fields such as the required title, optional text where the story is told, optional video/photo upload. The system says that at least one of the text or video/photo is mandatory for adding a new story.
-6. User fills the fields uploading a video of her grandfather talking about the village's condition in 1965. 
-7. User clicks on the save story page at the bottom of the page. 
-8. Create a new account for her mother and sign-in on her mother's account.
-9. Types her village's name in the search bar. 
-10. In the list of results, click on her village's name and clicks on the correct location in the received results.
-11. Searches in the stories of the village location by the storyteller's name i.e. her grandfather, Hasan Dede.
+---
 
+## Criteria (Related Requirements)
 
-### Criteria
-
-- Contributors shall be able to create new stories
+- Contributors shall be able to create new stories.
+- Stories shall be associated with a location.
+- The platform shall allow users to search for locations.
+- Users shall be able to upload media (photo/video).
+- The system shall enforce story validation rules (text or media required).
 - E-mail addresses shall be unique.
 - E-mail addresses shall be confirmed.
-- The platform shall allow users to search for locations.
-- The platform should allow users to see stories of a specific location.
+- Users shall be able to browse stories of a specific location.
+- Users shall be able to search stories by storyteller name.
 
+---
 
-### Risks / Edge Cases
+## Risks / Edge Cases
 
+- Village is not found in the system.
+- Duplicate stories are uploaded.
+- Media upload fails.
+- User provides incomplete story data.
+- Incorrect location selection.
+- Story moderation may reject content.
