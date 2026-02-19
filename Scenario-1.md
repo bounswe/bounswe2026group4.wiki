@@ -1,14 +1,11 @@
 # Scenario 1
-
+---
 ## User Profile
 
-**Name:** Ali Yilmaz
-
-**Age:** 18 years old
-
-**Role:** University student
-
-**Location:** Originally from Konya, just moved to Istanbul.
+**Name:** Ali Yilmaz 
+**Age:** 18 years old 
+**Role:** University student  
+**Location:** Originally from Konya, just moved to Istanbul.   
 
 **Background:**
 Ali just enrolled in Bogazici University and he is interested in history. He wants to get to know his new home.
