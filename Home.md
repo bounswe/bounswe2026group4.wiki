@@ -2,17 +2,27 @@
 
 Welcome to the official wiki of the **Local History Story Map** project.
 
-An interactive platform for collecting, mapping, and sharing neighborhood oral histories and historical photographs — preserving disappearing community stories through technology.
+An interactive platform for collecting, mapping, and sharing neighborhood histories and historical photographs — preserving disappearing community stories through technology.
+
+---
+## 👥 Who Are We?
+
+We are a group of Computer Engineering students studying at Boğaziçi University. We are developing a platform for sharing local histories for our course CmpE 354 - Software Engineering.
+
+| Name | Email |
+|------|-------|
+| [Oğuz Semih Arık](https://github.com/bounswe/bounswe2026group4/wiki/Oguz-Semih-Arik) | oguz.arik@std.bogazici.edu.tr |
+| [Ömer Faruk Çelik](https://github.com/bounswe/bounswe2026group4/wiki/Ömer-Faruk-Çelik) | omerfarukcelik0011@gmail.com |
+| [Sezin Doğan](https://github.com/bounswe/bounswe2026group4/wiki/Sezin-Doğan) | sezin.dogan@std.bogazici.edu.tr |
+| [Ahmet Çağdaş Girit](https://github.com/bounswe/bounswe2026group4/wiki/Ahmet-Çağdaş-Girit) | ahmetcagdasgirit@gmail.com |
+| [Mert Eren Kaplan](https://github.com/bounswe/bounswe2026group4/wiki/Mert-Eren-Kaplan) | mertkaplan338@gmail.com |
+| [Aysu Keskin](https://github.com/bounswe/bounswe2026group4/wiki/Aysu-Keskin) | aysukeskin00@gmail.com |
+| [Kemal Mahmutoğulları](https://github.com/bounswe/bounswe2026group4/wiki/Kemal-Mahmutogullari) | kemal.mahmutogullari@gmail.com |
+| [Osman Yusuf Tosun](https://github.com/bounswe/bounswe2026group4/wiki/OSMAN-YUSUF-TOSUN) | osyustos14@gmail.com |
 
 ---
 
-## 📌 Project Overview
-
-**Domain:** Cultural Preservation & Community Engagement  
-**Course:** Software Engineering  
-**Project Type:** Interactive Web Platform  
-
-### 📖 Description
+### 📖  Project Description
 
 Local History Story Map is a digital storytelling platform designed to preserve community memory.  
 It enables users to collect, upload, map, and explore:
@@ -26,77 +36,50 @@ The platform connects places with memories, ensuring that valuable neighborhood 
 
 ---
 
-## 🌉 Bridging Effect
-
-This project creates an intergenerational bridge:
-
-- 👵 Older residents → Knowledge holders & storytellers  
-- 🎓 Students → Documentarians & digital archivists  
-
-By combining place-based storytelling with modern web technologies, we connect past and present through interactive historical exploration.
-
----
-
-## 🎯 Project Goals
-
-- Preserve disappearing community histories
-- Provide an intuitive geospatial storytelling interface
-- Support multimedia archival (audio, video, images)
-- Enable timeline-based historical exploration
-- Maintain archival metadata standards
-- Encourage community participation
-
----
-
-## 🛠️ Technical Challenges
-
-Our system addresses several complex engineering challenges:
-
-- 🎧 Audio/video transcription and processing  
-- 🗺️ Geospatial-temporal data modeling and queries  
-- 🕰️ Timeline visualization with complex data relationships  
-- 📚 Archival metadata standards compliance  
-- 💾 Large media file storage and management  
-- 🔎 Efficient search and filtering mechanisms  
-
----
-
 ## 🧱 Core Features (Planned)
 
 - Interactive map-based story browsing  
 - Timeline visualization of historical events  
 - Media upload and management system  
 - Tagging and metadata support  
-- Search by location, date, or theme  
-- User roles (contributors, moderators, administrators)  
+- Search by location, date, or theme 
+
+---
+## 🚀 Planning
+
+Here you can find everything we documented during the initial phases of our project: Requirement Elicitation and Design
+
+- [Elicitation Questions](https://github.com/bounswe/bounswe2026group4/wiki/Elicitation-Questions-%E2%80%90-Local-History-Story-Map)
+- [Requirements](https://github.com/bounswe/bounswe2026group4/wiki/Requirements)\
+
+### Customer Meetings
+- [Customer Meeting with Kutay Eroğlu](https://github.com/bounswe/bounswe2026group4/wiki/Customer-Meeting-1)
+
+### Scenarios
+
+- [Scenario 1](https://github.com/bounswe/bounswe2026group4/wiki/Scenario:-Guest-User-Browsing-Boğaziçi-History-and-Registering-to-Comment)
+- [Scenario 2](https://github.com/bounswe/bounswe2026group4/wiki/Scenario:-Preserving-the-Memory-of-Eski-%C3%87%C4%B1nar-Park%C4%B1-%E2%80%93-Ceyhan,-Adana)
+- [Scenario 3](https://github.com/bounswe/bounswe2026group4/wiki/Scenario:-Unregistered-User-Web)
+- [Scenario 4](https://github.com/bounswe/bounswe2026group4/wiki/Scenario:-Cultural-Heritance-Preservation-From-Grandfather-to-Granddaughter)
+---
+
+## 📅 Weekly Meetings
+- [Weekly Meeting 1 (16.02.2026)](https://github.com/bounswe/bounswe2026group4/wiki/Weekly-Meeting-1)
+- [Weekly Meeting 1 (23.02.2026)](https://github.com/bounswe/bounswe2026group4/wiki/Weekly-Meeting-2)
+
+---
+## 💻 Lab Reports
+-[Lab Report 1 (12.02.2026)](https://github.com/bounswe/bounswe2026group4/wiki/Lab-Report-1)
+-[Lab Report 2 (19.02.2026)](https://github.com/bounswe/bounswe2026group4/wiki/Lab-Report-2)
 
 ---
 
-## 👥 Team Members
-
-| Name | Email |
-|------|-------|
-| **OĞUZ SEMİH ARIK** | oguz.arik@std.bogazici.edu.tr |
-| **ÖMER FARUK ÇELİK** | omerfarukcelik0011@gmail.com |
-| **SEZİN DOĞAN** | sezin.dogan@std.bogazici.edu.tr |
-| **MERT EREN KAPLAN** | mertkaplan338@gmail.com |
-| **AYSU KESKİN** | aysukeskin00@gmail.com |
-| **KEMAL MAHMUTOĞULLARI** | kemal.mahmutogullari@gmail.com |
-| **OSMAN YUSUF TOSUN** | osyustos14@gmail.com |
-| **AHMET ÇAĞDAŞ GİRİT** | ahmetcagdasgirit@gmail.com |
----
-
-
-## 📜 Contribution Guidelines
-
-- Use feature branches for development
-- Follow clean code principles
-- Write meaningful commit messages
-- Create pull requests for review
-- Keep documentation updated
+## Templates
+Here we have some templates to make our contributions to the project easier
+- [Personal Page Template](https://github.com/bounswe/bounswe2026group4/wiki/Personal-Page-Template)
+- [Weekly Meeting Template](https://github.com/bounswe/bounswe2026group4/wiki/Meeting-Notes-Template)
 
 ---
-
 ## 🌍 Vision Statement
 
 > "Every neighborhood has stories. We make sure they are not forgotten."
