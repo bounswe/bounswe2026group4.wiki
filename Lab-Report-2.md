@@ -2,10 +2,10 @@
 
 ## Scenarios & Mock-ups
 
-- **Scenario 1:** [Insert Link]  
-- **Scenario 2:** [Insert Link]  
-- **Scenario 3:** [Insert Link]  
-- ...
+- **Scenario 1:** [Guest user browses stories and registers to comment](https://github.com/bounswe/bounswe2026group4/wiki/Scenario-1) 
+- **Scenario 2:** [Preserving the Memory of Eski Çınar Parkı – Ceyhan, Adana](https://github.com/bounswe/bounswe2026group4/wiki/Scenario:-Preserving-the-Memory-of-Eski-Çınar-Parkı-–-Ceyhan,-Adana) 
+- **Scenario 3:** [Web user](https://github.com/bounswe/bounswe2026group4/wiki/Scenario:-Unregistered-User-Web) 
+- **Scenario 4:** [Cultural Heritance Preservation From Grandfather to Granddaughter](https://github.com/bounswe/bounswe2026group4/wiki/Cultural-Heritance-Preservation-From-Grandfather-to-Granddaughter)
 
 ## Requirements
 - [Requirements](https://github.com/bounswe/bounswe2026group4/wiki/Requirements)
