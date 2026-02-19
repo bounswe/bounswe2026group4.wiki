@@ -92,3 +92,9 @@ Her motivation is not only nostalgia, but the preservation of cultural continuit
 *  The system shall show story details in the story view and play the video inline.
 *  The system shall allow discovering and opening other stories at the same location.
 *  The system shall allow authenticated users to post comments; comments shall display author and timestamp and persist after refresh.
+
+## Mock-up
+<img width="1536" height="1024" alt="ChatGPT Image 19 Şub 2026 14_17_18" src="https://github.com/user-attachments/assets/742355bc-2af3-4b1d-ad67-4078d13e6638" />
+
+
+![alt](url)
