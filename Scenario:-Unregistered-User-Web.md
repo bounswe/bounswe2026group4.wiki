@@ -41,7 +41,6 @@ Elif is a 10th-grade student taking a history course. She prefers interactive an
 
 4. The system displays the main interface containing:  
    - An interactive map view  
-   - A story feed section showing recent or featured posts  
 
 5. Elif types "Marmara Earthquake" into the search bar.  
 
