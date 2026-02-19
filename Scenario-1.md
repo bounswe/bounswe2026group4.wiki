@@ -3,8 +3,11 @@
 ## User Profile
 
 **Name:** Ali Yilmaz
+
 **Age:** 18 years old
+
 **Role:** University student
+
 **Location:** Originally from Konya, just moved to Istanbul.
 
 **Background:**
