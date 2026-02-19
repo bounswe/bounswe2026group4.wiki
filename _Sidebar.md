@@ -45,7 +45,7 @@
 - <details>
     <summary><strong>Scenarios</strong></summary>
 
-  - [Scenario 1](https://github.com/bounswe/bounswe2026group4/wiki/Scenario-1)
+  - [Scenario 1](https://github.com/bounswe/bounswe2026group4/wiki/Scenario:-Guest-User-Browsing-Boğaziçi-History-and-Registering-to-Comment)
   - [Scenario 2](https://github.com/bounswe/bounswe2026group4/wiki/Scenario:-Unregistered-User-Web)
   - [Scenario 3](https://github.com/bounswe/bounswe2026group4/wiki/Scenario:-Preserving-the-Memory-of-Eski-%C3%87%C4%B1nar-Park%C4%B1-%E2%80%93-Ceyhan,-Adana)
   - [Scenario 4](https://github.com/bounswe/bounswe2026group4/wiki/Cultural-Heritance-Preservation-From-Grandfather-to-Granddaughter)
