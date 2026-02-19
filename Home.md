@@ -2,12 +2,12 @@
 
 Welcome to the official wiki of the **Local History Story Map** project.
 
-An interactive platform for collecting, mapping, and sharing neighborhood histories and historical photographs — preserving disappearing community stories through technology.
+An interactive platform for collecting, mapping, and sharing neighborhood histories and historical photographs - preserving disappearing community stories through technology.
 
 ---
 ## 👥 Who Are We?
 
-We are a group of Computer Engineering students studying at Boğaziçi University. We are developing a platform for sharing local histories for our course CmpE 354 - Software Engineering.
+We are a group of Computer Engineering students at Boğaziçi University. We are developing a platform for sharing local histories for our course CmpE 354 - Software Engineering.
 
 | Name | Email |
 |------|-------|
@@ -34,9 +34,7 @@ It enables users to collect, upload, map, and explore:
 
 The platform connects places with memories, ensuring that valuable neighborhood stories are not lost over time.
 
----
-
-## 🧱 Core Features (Planned)
+### Core Features (Planned)
 
 - Interactive map-based story browsing  
 - Timeline visualization of historical events  
@@ -50,7 +48,7 @@ The platform connects places with memories, ensuring that valuable neighborhood 
 Here you can find everything we documented during the initial phases of our project: Requirement Elicitation and Design
 
 - [Elicitation Questions](https://github.com/bounswe/bounswe2026group4/wiki/Elicitation-Questions-%E2%80%90-Local-History-Story-Map)
-- [Requirements](https://github.com/bounswe/bounswe2026group4/wiki/Requirements)\
+- [Requirements](https://github.com/bounswe/bounswe2026group4/wiki/Requirements)
 
 ### Customer Meetings
 - [Customer Meeting with Kutay Eroğlu](https://github.com/bounswe/bounswe2026group4/wiki/Customer-Meeting-1)
@@ -61,16 +59,17 @@ Here you can find everything we documented during the initial phases of our proj
 - [Scenario 2](https://github.com/bounswe/bounswe2026group4/wiki/Scenario:-Preserving-the-Memory-of-Eski-%C3%87%C4%B1nar-Park%C4%B1-%E2%80%93-Ceyhan,-Adana)
 - [Scenario 3](https://github.com/bounswe/bounswe2026group4/wiki/Scenario:-Unregistered-User-Web)
 - [Scenario 4](https://github.com/bounswe/bounswe2026group4/wiki/Scenario:-Cultural-Heritance-Preservation-From-Grandfather-to-Granddaughter)
+
 ---
 
 ## 📅 Weekly Meetings
 - [Weekly Meeting 1 (16.02.2026)](https://github.com/bounswe/bounswe2026group4/wiki/Weekly-Meeting-1)
-- [Weekly Meeting 1 (23.02.2026)](https://github.com/bounswe/bounswe2026group4/wiki/Weekly-Meeting-2)
+- [Weekly Meeting 2 (23.02.2026)](https://github.com/bounswe/bounswe2026group4/wiki/Weekly-Meeting-2)
 
 ---
 ## 💻 Lab Reports
--[Lab Report 1 (12.02.2026)](https://github.com/bounswe/bounswe2026group4/wiki/Lab-Report-1)
--[Lab Report 2 (19.02.2026)](https://github.com/bounswe/bounswe2026group4/wiki/Lab-Report-2)
+- [Lab Report 1 (12.02.2026)](https://github.com/bounswe/bounswe2026group4/wiki/Lab-Report-1)
+- [Lab Report 2 (19.02.2026)](https://github.com/bounswe/bounswe2026group4/wiki/Lab-Report-2)
 
 ---
 
@@ -86,4 +85,4 @@ Here we have some templates to make our contributions to the project easier
 
 ---
 
-_Last updated: [12.02.2026]_
+_Last updated: [19.02.2026]_
