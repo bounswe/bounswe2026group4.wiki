@@ -1,0 +1,94 @@
+## User Profile
+
+**Name:** Ayşe Demir
+
+**Age Group:** 35–44
+
+**Location:** Ceyhan, Adana – İstasyon Mahallesi
+
+### Background:
+
+Ayşe Demir is a 35-year-old woman who grew up in İstasyon Neighborhood in Ceyhan, Adana. The neighborhood culture was deeply rooted in close relationships. Neighbors knew each other well, families frequently gathered together, and children grew up collectively in shared public spaces. Community bonds were strong, and daily life was intertwined across households.
+
+**Eski Çınar Parkı** was one of the most important shared spaces in the neighborhood. It was where families met in the evenings, wedding convoys passed through, Ramadan events were organized, and children played hide-and-seek until sunset. The park was not only a physical location but also a symbol of togetherness and collective memory.
+
+In recent years, the park was demolished and replaced by a multi-story residential building. For Ayşe, this change represented more than the disappearance of a physical space, it created a fear that the shared history of the neighborhood would gradually fade. She wants to document her own memories, but she is also deeply motivated by the idea that other residents and their families might contribute photographs from personal albums and share their stories. Ayşe believes that seeing and reading those shared memories would affect her emotionally and help rebuild a sense of belonging by transforming a lost physical place into a preserved collective archive.
+
+Ayşe is comfortable using web platforms and social media, though she is not technically advanced. She values community ties, cultural continuity, and intergenerational connection.
+
+---
+
+## Goals
+
+Ayşe uses the system to:
+
+* Preserve her childhood memories.
+* Digitally share old family photographs.
+* Document cultural activities that took place in the park.
+* Discover stories from other residents who grew up in the same neighborhood.
+* Pass the neighborhood’s history to her children and younger generations.
+
+Her motivation is not only nostalgia, but the preservation of cultural continuity.
+
+---
+
+## Pre-Conditions
+
+* Ayşe is registered and her account is verified.
+* She has:
+
+  * Scanned historical photographs taken in the park.
+  * A short recorded video where she narrates her memories (filmed on her phone).
+* The system has:
+
+  * Active map functionality.
+  * Story creation capability.
+  * Commenting functionality for posts.
+
+---
+
+## Main Flow
+
+1. Ayşe logs into the platform.
+2. The system displays the map on the home page.
+3. Ayşe types “Eski Çınar Parkı” into the search bar.
+4. The system zooms into İstasyon Neighborhood.
+5. Ayşe marks the former park location on the map.
+6. She clicks “Add New Story.”
+7. The system opens the story submission form.
+8. Ayşe:
+
+   * Enters the title: *“Growing Up in Eski Çınar Parkı”*
+   * Selects the time range (1970–2005)
+   * Writes a description of at least 200 chracters
+   * Uploads 3 historical photographs (JPEG)
+   * Uploads 1 video recording (MP4) where she narrates the story
+9. The system:
+
+   * Validates required fields
+   * Verifies file sizes
+   * Displays upload progress
+10. The story becomes publicly visible.
+11. The story appears as a pin on the map.
+12. Ayşe opens her story:
+
+* Views the photographs
+* Watches the video
+
+13. She notices another resident’s story at the same location.
+14. Ayşe leaves a comment expressing appreciation.
+15. The system displays her comment with a timestamp.
+
+##Criterias
+
+* The system shall allow authenticated login with a verified account.
+*  The system shall display an interactive map on the home page.
+*  The system shall center/zoom the map when “Eski Çınar Parkı” is searched.
+*  The system shall allow selecting a location pin and store its coordinates as the story location.
+*  The system shall provide an Add New Story form with required fields: Title, Time range, Description (≥200 chars), Location.
+*  The system shall validate file types and sizes, show upload progress, and reject invalid files with clear error messages.
+*  The system shall create the story only after validations and uploads succeed.
+*  The system shall publish the story and display it as a map pin at the selected coordinates.
+*  The system shall show story details in the story view and play the video inline.
+*  The system shall allow discovering and opening other stories at the same location.
+*  The system shall allow authenticated users to post comments; comments shall display author and timestamp and persist after refresh.
