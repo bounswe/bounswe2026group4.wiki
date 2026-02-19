@@ -47,7 +47,7 @@
 - E-mail addresses shall be confirmed.
 - The platform shall allow users to search for locations.
 - The platform should allow users to see stories of a specific location.
-- 
+
 
 ### Risks / Edge Cases
 
