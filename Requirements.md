@@ -34,7 +34,7 @@ This page presents the initial draft of the functional and non-functional requir
 1.1.1.9 The platform shall require a user name during registration.   
 1.1.1.10 The platform shall require password confirmation during registration. 
 
-### 1.1.2 Unregistered Users    
+### 1.1.2 Registered Users    
 
 ### 1.1.3 Moderators  
 
