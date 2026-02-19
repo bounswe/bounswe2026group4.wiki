@@ -1,4 +1,4 @@
-# Scenario 1
+# Scenario 1: Guest User Browsing Boğaziçi History and Registering to Comment
 ---
 ## User Profile
 
