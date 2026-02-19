@@ -30,18 +30,11 @@ This page presents the initial draft of the functional and non-functional requir
 1.1.1.5 Unregistered users shall be able to search stories.  
 1.1.1.6 Unregistered users shall be able to filter stories.
 1.1.1.7 Unregistered users shall be able to register an account using an email address and password.  
-1.1.1.8 The platform shall require a unique and valid email address during registration.  
-1.1.1.9 The platform shall require password confirmation during registration.   
+1.1.1.8 The platform shall require a unique and valid email address during registration.
+1.1.1.9 The platform shall require a user name during registration.   
+1.1.1.10 The platform shall require password confirmation during registration.   
 
-- **Registration Fields**
 
-The system shall require the following fields during registration:
-
-* Email address 
-* Password
-* Display name 
-
-The system shall not require location or birth date during registration.
 
 - **Optional Profile Fields**
 
