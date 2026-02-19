@@ -98,6 +98,7 @@ The system shall display the following on a user’s public profile page:
 
 1.2.2.7 The feed shall support continuous scrolling or pagination.  
 1.2.2.8 The system shall show story details in the story view and play the video inline.
+
 ---
 
 ### 1.2.3 Story Page  
