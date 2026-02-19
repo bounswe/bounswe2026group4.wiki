@@ -29,7 +29,7 @@ State the assumptions required before this scenario starts.
 
 ## Main Flow
 
-1. User searches “Boğaziçi Hisarüstü History” on a search engine.
+1. User searches “Boğaziçi Hisarüstü History” on a search engine. 
 2. The website appears in search results.
 3. User clicks the link and lands on the homepage.
 4. The homepage displays:
@@ -40,7 +40,7 @@ State the assumptions required before this scenario starts.
 7. User clicks the pin.
 8. The system redirects the user to the Boğaziçi University feed page.
 9. User reads historical stories shared by other users.
-10. User reads a story about the old library building and wants to ask a question.
+10. User reads a story about the old library building and wants to ask a question. (1.1.1.1)
 11. User clicks the comment section.
 12. Since the user is not logged in, the system redirects to the Login/Register page.
 13. User registers using:
