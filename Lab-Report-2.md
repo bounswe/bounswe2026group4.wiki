@@ -29,11 +29,14 @@
 * As a whole team, we discussed and consolidated the requirements derived from: the newly created scenarios and the mock-ups designed during the lab session.
 
 #### Sezin Doğan
-
+* Edited the page and wrote down the final version of use case senario
+* Determined the requirements with the teammate
 
 
 #### Ahmet Çağdaş Girit
-
+* Drew the mockup 
+* Made a use case senaro
+* Determined the requirements with the teammate
 
 
 #### Mert Eren Kaplan
