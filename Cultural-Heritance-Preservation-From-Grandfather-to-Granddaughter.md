@@ -29,25 +29,25 @@
 
 ## Main Flow
 
-1. User opens the application and clicks the **Sign Up** button.
-2. User registers with her e-mail and verifies the account.
-3. User searches for her village using the search bar.
-4. System displays matching locations.
-5. User selects the correct village.
-6. User clicks **Add New Story**.
-7. System opens a story creation form including:
-   - Title (required)
-   - Text (optional)
-   - Media upload (photo/video optional)
-   - Validation rule: at least text OR media must be provided.
-8. User uploads a video of her grandfather telling the story.
-9. User fills the title and optional description.
-10. User clicks **Save Story**.
-11. System saves the story and associates it with the selected location.
-12. Later, another user (e.g., her mother) logs in.
-13. The second user searches for the same village.
-14. The second user browses stories and searches by storyteller name (e.g., Hasan Dede).
-15. System displays the saved story.
+- User opens the application and clicks the **Sign Up** button.
+- User registers with her e-mail and verifies the account.
+- User searches for her village using the search bar.
+- System displays matching locations.
+- User selects the correct village.
+- User clicks **Add New Story**.
+- System opens a story creation form including:
+  - Title (required)
+  - Text (optional)
+  - Media upload (photo/video optional)
+  - Validation rule: at least text OR media must be provided.
+- User uploads a video of her grandfather telling the story.
+- User fills the title and optional description.
+- User clicks **Save Story**.
+- System saves the story and associates it with the selected location.
+- Later, another user (e.g., her mother) logs in.
+- The second user searches for the same village.
+- The second user browses stories and searches by storyteller name (e.g., Hasan Dede).
+- System displays the saved story.
 
 ---
 
