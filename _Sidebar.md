@@ -1,4 +1,4 @@
-## 📚 Navigation
+## 📚 Welcome to our Wiki
 
 <details>
 <summary>👥 Team Members</summary>
