@@ -73,3 +73,7 @@
 - User provides incomplete story data.
 - Incorrect location selection.
 - Story moderation may reject content.
+
+## Mock-UP
+
+![User Landing](<img width="1024" height="559" alt="image" src="https://github.com/user-attachments/assets/42fe6d24-d68b-4062-82d9-e46eebdf12c7" />)
