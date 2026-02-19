@@ -93,4 +93,5 @@ Her motivation is not only nostalgia, but the preservation of cultural continuit
 *  1.2.3.6 The system shall allow authenticated users to post comments; comments shall display author and timestamp and persist after refresh.
 
 ## Mock-up
-<img width="1920" height="1000" alt="ChatGPT Image 19 Şub 2026 14_17_18" src="https://github.com/user-attachments/assets/742355bc-2af3-4b1d-ad67-4078d13e6638" />
+![Mockup](https://github.com/user-attachments/assets/4947008d-c77d-496e-9248-8ff098a6cf16)
+
