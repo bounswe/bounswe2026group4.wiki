@@ -2,7 +2,7 @@
 
 ## Scenarios & Mock-ups
 
-- **Scenario 1:** [Guest user browses stories and registers to comment](https://github.com/bounswe/bounswe2026group4/wiki/Scenario-1) 
+- **Scenario 1:** [Guest User Browsing Boğaziçi History and Registering to Comment](https://github.com/bounswe/bounswe2026group4/wiki/Scenario-1) 
 - **Scenario 2:** [Preserving the Memory of Eski Çınar Parkı – Ceyhan, Adana](https://github.com/bounswe/bounswe2026group4/wiki/Scenario:-Preserving-the-Memory-of-Eski-Çınar-Parkı-–-Ceyhan,-Adana) 
 - **Scenario 3:** [Guest Student Exploring Earthquake Stories](https://github.com/bounswe/bounswe2026group4/wiki/Scenario:-Unregistered-User-Web) 
 - **Scenario 4:** [Cultural Heritance Preservation From Grandfather to Granddaughter](https://github.com/bounswe/bounswe2026group4/wiki/Cultural-Heritance-Preservation-From-Grandfather-to-Granddaughter)
