@@ -1,11 +1,14 @@
 # Scenario 1
 
 ## User Profile
-Name: Ali Yilmaz
-Age: 18 years old
-Role: University student
-Location: Originally from Konya, just moved to Istanbul.
-Background: Ali just enrolled in Bogazici University and he is interested in history. He wants to get to know his new home.
+
+**Name:** Ali Yilmaz
+**Age:** 18 years old
+**Role:** University student
+**Location:** Originally from Konya, just moved to Istanbul.
+
+**Background:**
+Ali just enrolled in Bogazici University and he is interested in history. He wants to get to know his new home.
 
 ---
 ## Goals
@@ -26,28 +29,28 @@ State the assumptions required before this scenario starts.
 
 ## Main Flow
 
-1.User searches “Boğaziçi Hisarüstü History” on a search engine.
-2.The website appears in search results.
-3.User clicks the link and lands on the homepage.
-4.The homepage displays:
+1. User searches “Boğaziçi Hisarüstü History” on a search engine.
+2. The website appears in search results.
+3. User clicks the link and lands on the homepage.
+4. The homepage displays:
     - An interactive map
     - A map-based search bar
-5.User types “Boğaziçi University” in the search bar.
-6.The map zooms into the university location and displays a pin.
-7.User clicks the pin.
-8.The system redirects the user to the Boğaziçi University feed page.
-9.User reads historical stories shared by other users.
-10.User reads a story about the old library building and wants to ask a question.
-11.User clicks the comment section.
-12.Since the user is not logged in, the system redirects to the Login/Register page.
-13.User registers using:
+5. User types “Boğaziçi University” in the search bar.
+6. The map zooms into the university location and displays a pin.
+7. User clicks the pin.
+8. The system redirects the user to the Boğaziçi University feed page.
+9. User reads historical stories shared by other users.
+10. User reads a story about the old library building and wants to ask a question.
+11. User clicks the comment section.
+12. Since the user is not logged in, the system redirects to the Login/Register page.
+13. User registers using:
     - Email
     - Username
     - Password
-14.User receives a verification code in their e-mail.
-15.User types the code and registers successfully.
-16.After registration, the system redirects the user back to the previous story page.
-15.User posts a comment asking about the construction of a new library.
+14. User receives a verification code in their e-mail.
+15. User types the code and registers successfully.
+16. After registration, the system redirects the user back to the previous story page.
+17. User posts a comment asking about the construction of a new library.
 
 ---
 
