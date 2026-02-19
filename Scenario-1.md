@@ -55,17 +55,33 @@ State the assumptions required before this scenario starts.
 ---
 
 ## Criteria
-- The website must be indexed by search engines.
-- The main page must display a map and a map based search bar.
-- The map must show searched locations by zooming in.
-- The map must indicate the searched location using a pin.
-- Clicking the pin must direct the user to the location's feed. 
-- Only registered users must be able to comment on the post.
-- All users shall be able to read stories and view visuals.
-- A user shall be able to register using e-mail, username and password.
-- Username and e-mails must be unique.
-- The password must meet the specified requirements regarding length and characters.
-- The website must send a verification code to given e-mail address during registering. 
+- 1.1.1.1 Unregistered users shall be able to view stories on the map interface.
+- 1.1.1.3 Unregistered users shall be able to open and read full story details.
+- 1.1.1.4 Unregistered users shall be able to view story metadata (location, time period, contributor name if public).
+- 1.1.1.5 Unregistered users shall be able to search stories.
+- 1.1.1.7 Unregistered users shall be able to register an account using an email address and password.
+- 1.1.1.8 The platform shall require a unique and valid email address during registration.
+- 1.1.1.9 The platform shall require a user name during registration.
+- 1.1.1.10 The platform shall require password confirmation during registration.
+- 1.2.1.1 The platform shall display stories on an interactive map.
+- 1.2.1.2 Each story shall be represented by a location marker.
+- 1.2.1.3 Clicking on a marker shall display a short story preview.
+- 1.2.1.4 The map shall support zooming and panning.
+- 1.2.1.5 The map shall update dynamically according to active search and filter criteria.
+- 1.2.2.1 The platform shall provide a feed view displaying stories in card format.
+- 1.2.2.2 Each story card in the feed shall include: Title, Location, Year or time period, Short preview text, Media indicators (icons for photo, audio, video if available).
+- 1.2.2.5 The feed shall preserve applied filters and search criteria when a user returns from a story page.
+- 1.2.2.6 The feed shall allow sorting by: Most recent, Most popular (based on number of likes).
+- 1.2.2.7 The feed shall support continuous scrolling or pagination.
+- 1.2.2.8 The system shall show story details in the story view and play the video inline.
+- 1.2.3.1 Selecting a story from the feed or map shall open a dedicated story page.
+- 1.2.3.2 The story page shall display the full written narrative.
+- 1.2.3.3 The story page shall display story metadata including: Location, Year or approximate time period, Contributor name (if public), Submission date.
+- 1.2.3.4 The story page shall display embedded multimedia content (images, audio, video) if available.
+- 1.2.3.5 Multimedia content shall be viewable or playable directly on the story page.
+- 1.2.3.6 The story page shall allow registered users to: Like the story, Comment on the story, Save/bookmark the story.
+- 1.2.3.7 If an unregistered user attempts a restricted action (like, comment, save), the system shall prompt the user to register or log in.
+- 1.2.4.1 The platform shall allow searching stories by keyword.
 ---
 
 
