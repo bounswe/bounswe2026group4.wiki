@@ -82,16 +82,15 @@ Her motivation is not only nostalgia, but the preservation of cultural continuit
 ## Criteria
 
 * The system shall allow authenticated login with a verified account.
-*  The system shall display an interactive map on the home page.
-*  The system shall center/zoom the map when “Eski Çınar Parkı” is searched.
-*  The system shall allow selecting a location pin and store its coordinates as the story location.
-*  The system shall provide an Add New Story form with required fields: Title, Time range, Description (≥200 chars), Location.
-*  The system shall validate file types and sizes, show upload progress, and reject invalid files with clear error messages.
-*  The system shall create the story only after validations and uploads succeed.
-*  The system shall publish the story and display it as a map pin at the selected coordinates.
-*  The system shall show story details in the story view and play the video inline.
-*  The system shall allow discovering and opening other stories at the same location.
-*  The system shall allow authenticated users to post comments; comments shall display author and timestamp and persist after refresh.
+*  1.2.1.1 The system shall display an interactive map on the home page. 
+*  1.2.1.4 The system shall center/zoom the map when a place is searched.
+*  1.2.1.3 The system shall allow selecting a location pin and store its coordinates as the story location.
+*  1.2.3.3 The system shall provide an Add New Story form with required fields: Title, Time range, Description (≥200 chars), Location.
+*  1.2.3.4 The system shall validate file types and sizes, show upload progress, and reject invalid files with clear error messages.
+*  1.2.1.1 The system shall publish the story and display it as a map pin at the selected coordinates.
+*  1.2.2.8 The system shall show story details in the story view and play the video inline.
+*  1.2.1.2 The system shall allow discovering and opening other stories at the same location.
+*  1.2.3.6 The system shall allow authenticated users to post comments; comments shall display author and timestamp and persist after refresh.
 
 ## Mock-up
 <img width="1536" height="1024" alt="ChatGPT Image 19 Şub 2026 14_17_18" src="https://github.com/user-attachments/assets/742355bc-2af3-4b1d-ad67-4078d13e6638" />
