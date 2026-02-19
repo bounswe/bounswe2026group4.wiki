@@ -76,4 +76,5 @@
 
 ## Mock-UP
 
-![User Landing](<img width="1024" height="559" alt="image" src="https://github.com/user-attachments/assets/42fe6d24-d68b-4062-82d9-e46eebdf12c7" />)
+![unnamed](https://github.com/user-attachments/assets/8d659479-1855-4003-a36c-8bb1bd133efb)
+
