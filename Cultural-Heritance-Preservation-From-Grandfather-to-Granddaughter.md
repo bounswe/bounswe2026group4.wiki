@@ -76,5 +76,7 @@
 
 ## Mock-UP
 
-![unnamed](https://github.com/user-attachments/assets/8d659479-1855-4003-a36c-8bb1bd133efb)
+![User Onboarding & Landing Page](https://github.com/user-attachments/assets/8d659479-1855-4003-a36c-8bb1bd133efb)
+![Searching for Location & Adding Story Flow](https://github.com/user-attachments/assets/b5ef3709-bf86-4ad2-b442-87d3fa2e5dc9)
 
+![Story Discovery Flow](https://github.com/user-attachments/assets/4924da9e-311f-4e05-9b6a-a6247c14d8e7)
