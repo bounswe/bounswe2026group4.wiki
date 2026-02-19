@@ -115,11 +115,21 @@ Elif is a 10th-grade student taking a history course. She prefers interactive an
 1.2.3.4 The story page shall display embedded multimedia content (images, audio, video) if available.  
 1.2.3.5 Multimedia content shall be viewable or playable directly on the story page.    
 
-<img width="678" height="346" alt="Screenshot 2026-02-19 at 14 20 45" src="https://github.com/user-attachments/assets/9ebf476f-c666-48f3-9685-09b9f9634934" />
-<img width="1356" height="692" alt="feed_kırmızı_daire" src="https://github.com/user-attachments/assets/79e0acca-5c96-47c7-8aab-af86ee753e8f" />
-<img width="677" height="359" alt="Screenshot 2026-02-19 at 14 20 50" src="https://github.com/user-attachments/assets/6c3c1f24-752e-4bac-bf52-bad042699f72" />
-<img width="1354" height="718" alt="feed_search_stories_kırmızı_daire" src="https://github.com/user-attachments/assets/a107aebe-7921-48df-a871-f64c0648c68e" />
-<img width="1364" height="712" alt="feed_gölcük_secilmis" src="https://github.com/user-attachments/assets/4488466e-1719-48c9-980c-b00b3e387c5d" />
-<img width="682" height="356" alt="Screenshot 2026-02-19 at 14 20 59" src="https://github.com/user-attachments/assets/d03583f8-3089-427a-8f4a-1f183e717533" />
-<img width="678" height="361" alt="Screenshot 2026-02-19 at 14 21 03" src="https://github.com/user-attachments/assets/a54b427f-cd37-4555-842e-0a25ff830c13" />
-<img width="680" height="359" alt="Screenshot 2026-02-19 at 14 21 06" src="https://github.com/user-attachments/assets/34b0f133-3bf9-4b7e-8c61-45ad69000367" />
+
+
+<img width="700" height="700" alt="Screenshot 2026-02-19 at 14 20 45" src="https://github.com/user-attachments/assets/9ebf476f-c666-48f3-9685-09b9f9634934" />
+
+<img width="700" height="700" alt="feed_kırmızı_daire" src="https://github.com/user-attachments/assets/79e0acca-5c96-47c7-8aab-af86ee753e8f" />
+
+<img width="700" height="700" alt="Screenshot 2026-02-19 at 14 20 50" src="https://github.com/user-attachments/assets/6c3c1f24-752e-4bac-bf52-bad042699f72" />
+
+<img width="700" height="700" alt="feed_search_stories_kırmızı_daire" src="https://github.com/user-attachments/assets/a107aebe-7921-48df-a871-f64c0648c68e" />
+
+<img width="700" height="700" alt="feed_gölcük_secilmis" src="https://github.com/user-attachments/assets/4488466e-1719-48c9-980c-b00b3e387c5d" />
+
+<img width="700" height="700" alt="Screenshot 2026-02-19 at 14 20 59" src="https://github.com/user-attachments/assets/d03583f8-3089-427a-8f4a-1f183e717533" />
+
+<img width="700" height="700" alt="Screenshot 2026-02-19 at 14 21 03" src="https://github.com/user-attachments/assets/a54b427f-cd37-4555-842e-0a25ff830c13" />
+
+<img width="700" height="700" alt="Screenshot 2026-02-19 at 14 21 06" src="https://github.com/user-attachments/assets/34b0f133-3bf9-4b7e-8c61-45ad69000367" />
+
