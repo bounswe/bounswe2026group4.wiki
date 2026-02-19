@@ -15,10 +15,10 @@
 ### Individual Contributions
 
 #### Oğuz Semih Arık
-* As a pair, we created one detailed scenario using the provided Scenario Template and published it as a dedicated wiki page accessible from the wiki home page. #35
-* We designed and created a corresponding mock-up for the proposed scenario, and included the visuals in the scenario wiki page. #35
-* We reviewed the scenario and mock-up created by another pair within our group and provided constructive feedback for improvement. #33
-* As a whole team, we discussed and consolidated the requirements derived from: the newly created scenarios and the mock-ups designed during the lab session. #31
+* As a pair, we created one detailed scenario using the provided Scenario Template and published it as a dedicated wiki page accessible from the wiki home page. [#35](https://github.com/bounswe/bounswe2026group4/issues/35)
+* We designed and created a corresponding mock-up for the proposed scenario, and included the visuals in the scenario wiki page. [#35](https://github.com/bounswe/bounswe2026group4/issues/35)
+* We reviewed the scenario and mock-up created by another pair within our group and provided constructive feedback for improvement. [#33](https://github.com/bounswe/bounswe2026group4/issues/33)
+* As a whole team, we discussed and consolidated the requirements derived from: the newly created scenarios and the mock-ups designed during the lab session. [#31](https://github.com/bounswe/bounswe2026group4/issues/31)
 
 
 #### Ömer Faruk Çelik
@@ -59,10 +59,10 @@
 
 
 #### Kemal Mahmutoğulları
-* As a pair, we created one detailed scenario using the provided Scenario Template and published it as a dedicated wiki page accessible from the wiki home page. #35
-* We designed and created a corresponding mock-up for the proposed scenario, and included the visuals in the scenario wiki page. #35
-* We reviewed the scenario and mock-up created by another pair within our group and provided constructive feedback for improvement. #33
-* As a whole team, we discussed and consolidated the requirements derived from: the newly created scenarios and the mock-ups designed during the lab session. #31
+* As a pair, we created one detailed scenario using the provided Scenario Template and published it as a dedicated wiki page accessible from the wiki home page. [#35](https://github.com/bounswe/bounswe2026group4/issues/35)
+* We designed and created a corresponding mock-up for the proposed scenario, and included the visuals in the scenario wiki page. [#35](https://github.com/bounswe/bounswe2026group4/issues/35)
+* We reviewed the scenario and mock-up created by another pair within our group and provided constructive feedback for improvement. [#33](https://github.com/bounswe/bounswe2026group4/issues/33)
+* As a whole team, we discussed and consolidated the requirements derived from: the newly created scenarios and the mock-ups designed during the lab session. [#31](https://github.com/bounswe/bounswe2026group4/issues/31)
 
 
 #### Osman Yusuf Tosun
