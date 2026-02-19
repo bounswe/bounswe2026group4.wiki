@@ -79,7 +79,7 @@ Her motivation is not only nostalgia, but the preservation of cultural continuit
 14. Ayşe leaves a comment expressing appreciation.
 15. The system displays her comment with a timestamp.
 
-##Criterias
+## Criteria
 
 * The system shall allow authenticated login with a verified account.
 *  The system shall display an interactive map on the home page.
