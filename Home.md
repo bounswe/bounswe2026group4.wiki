@@ -83,7 +83,7 @@ Our system addresses several complex engineering challenges:
 | **AYSU KESKİN** | aysukeskin00@gmail.com |
 | **KEMAL MAHMUTOĞULLARI** | kemal.mahmutogullari@gmail.com |
 | **OSMAN YUSUF TOSUN** | osyustos14@gmail.com |
-
+| **AHMET ÇAĞDAŞ GİRİT** | ahmetcagdasgirit@gmail.com |
 ---
 
 
