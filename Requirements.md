@@ -150,7 +150,7 @@ By offering these features, the platform aims to preserve local memory, connect 
 
 ### 1.3.1 Map Interface (Customer Priority: Must-Have)
 
-1.3.1.1 The platform shall display stories on an interactive map.
+1.3.1.1 The platform shall display stories on a feed.
 1.3.1.2 Each story shall be represented by a location marker.
 1.3.1.3 Clicking on a marker shall display a short story preview.
 1.3.1.4 The map shall support zooming and panning.
