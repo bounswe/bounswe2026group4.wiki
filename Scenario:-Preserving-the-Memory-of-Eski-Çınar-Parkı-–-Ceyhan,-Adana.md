@@ -89,7 +89,7 @@ Her motivation is not only nostalgia, but the preservation of cultural continuit
 *  1.3.5.1 The platform shall allow searching stories by keyword.
 *  1.3.1.5 The map shall update dynamically according to active search and filter criteria.
 *  1.4.1.1 The system shall allow registered users to create a new story submission.
-*  4.1.3 The minimum required story fields shall include:
+*  1.4.1.3 The minimum required story fields shall include:
    * Title
    * Written narrative text
    * Story location
