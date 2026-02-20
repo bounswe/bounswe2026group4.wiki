@@ -1,7 +1,7 @@
 ## 📚 Welcome to our Wiki
 
 <details>
-<summary>👥 Team Members</summary>
+<summary>Team Members</summary>
 
 - [OĞUZ SEMİH ARIK](https://github.com/bounswe/bounswe2026group4/wiki/Oguz-Semih-Arik)
 - [ÖMER FARUK ÇELİK](https://github.com/bounswe/bounswe2026group4/wiki/%C3%96mer-Faruk-%C3%87elik)
@@ -16,7 +16,7 @@
 ---
 
 
-### 📅 Weekly Meetings
+### Weekly Meetings
 
 - [Weekly Meeting (16.02.2026)](Weekly-Meeting-1)
 - [Weekly Meeting (23.02.2026)](Weekly-Meeting-2)
@@ -26,20 +26,20 @@
 
 - [Development-Workflow-Documentation](https://github.com/bounswe/bounswe2026group4/wiki/Development-Workflow-Documentation)
 
-### 👤 Customer Meetings
+### Customer Meetings
 
 - [Customer Meeting 1](https://github.com/bounswe/bounswe2026group4/wiki/Customer-Meeting-1)
 
 ---
 
-### 🧪 Lab Reports
+### Lab Reports
 
 - [Lab 1  Report (12.02.2026)](Lab-Report-1)
 - [Lab 2  Report (19.02.2026)](Lab-Report-2)
 
 ---
 
-### 🚀 Project Requirements
+### Project Requirements
 
 - [Elicitation Questions](https://github.com/bounswe/bounswe2026group4/wiki/Elicitation-Questions-%E2%80%90-Local-History-Story-Map)
 - [Project Requirements](https://github.com/bounswe/bounswe2026group4/wiki/Requirements)
@@ -48,7 +48,7 @@
 ---
 
 <details>
-<summary>📝 Templates</summary>
+<summary> Templates</summary>
 
 - [Personal Page Template](Personal-Page-Template)
 - [Meeting Notes Template](https://github.com/bounswe/bounswe2026group4/wiki/Meeting-Notes-Template)
