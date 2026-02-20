@@ -248,7 +248,7 @@ By offering these features, the platform aims to preserve local memory, connect 
 * Title
 * Written narrative text
 * Story location
-* Time information (at least a year, year range, or approximate time period)
+* Time information
 
 1.4.1.4 The system shall support flexible time resolution for stories (e.g., exact year, approximate year, decade, or year range).
 1.4.1.5 The system shall allow users to attach metadata tags (e.g., theme/topic) to stories.
