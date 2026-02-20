@@ -81,16 +81,22 @@ Her motivation is not only nostalgia, but the preservation of cultural continuit
 
 ## Criteria
 
-* The system shall allow authenticated login with a verified account.
-*  1.2.1.1 The system shall display an interactive map on the home page. 
+*  1.2.1.1 The system shall authenticate users using email and password.
+*  1.1.2.1 Registered users shall be able to log in and log out securely.
+*  1.3.1.1 The platform shall display stories on an interactive map. 
 *  1.2.1.4 The system shall center/zoom the map when a place is searched.
-*  1.2.1.3 The system shall allow selecting a location pin and store its coordinates as the story location.
-*  1.2.3.3 The system shall provide an Add New Story form with required fields: Title, Time range, Description (≥200 chars), Location.
-*  1.2.3.4 The system shall validate file types and sizes, show upload progress, and reject invalid files with clear error messages.
-*  1.2.1.1 The system shall publish the story and display it as a map pin at the selected coordinates.
-*  1.2.2.8 The system shall show story details in the story view and play the video inline.
-*  1.2.1.2 The system shall allow discovering and opening other stories at the same location.
-*  1.2.3.6 The system shall allow authenticated users to post comments; comments shall display author and timestamp and persist after refresh.
+*  1.3.1.4 The map shall support zooming and panning.
+*  1.3.5.1 The platform shall allow searching stories by keyword.
+*  1.3.1.5 The map shall update dynamically according to active search and filter criteria.
+*  1.3.1.2 Each story shall be represented by a location marker.
+*  1.4.1.3 The minimum required story fields shall include:
+   * Story location
+*  1.4.1.1 The system shall allow registered users to create a new story submission.
+*  1.4.2.5 The system shall validate media file type and file size during upload.
+*  1.3.1.1 The platform shall display stories on a feed.
+*  1.3.1.2 Each story shall be represented by a location marker.
+*  1.3.2.8 The system shall show story details in the story view and play video/audio inline where applicable.
+*  1.5.1.2 Registered users shall be able to comment on stories.
 
 ## Mock-up
 ![Mockup](https://github.com/user-attachments/assets/4947008d-c77d-496e-9248-8ff098a6cf16)
