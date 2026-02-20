@@ -22,6 +22,9 @@
 - [Weekly Meeting (23.02.2026)](Weekly-Meeting-2)
 
 ---
+### Conventions
+
+- [Development-Workflow-Documentation](https://github.com/bounswe/bounswe2026group4/wiki/Development-Workflow-Documentation)
 
 ### 👤 Customer Meetings
 
