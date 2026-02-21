@@ -1,19 +1,19 @@
-# Weekly Meeting — Week X
+# Weekly Meeting — Week 2
 
 ---
 
 ## Details
 
 📅 **Date:** 23 / 02 / 2026  
-📍 **Location:** Zoom / Room Name  
-🕒 **Duration:** HH:MM – HH:MM  
+📍 **Location:** Google Meets 
+🕒 **Duration:** 20:00 – 21:00  
 📝 **Note Taker:** Name  
 
 ---
 
 ## 👥 Attendees
 
-- [x] OĞUZ SEMİH ARIK
+- [ ] OĞUZ SEMİH ARIK
 - [ ] ÖMER FARUK ÇELİK
 - [ ] SEZİN DOĞAN
 - [ ] MERT EREN KAPLAN
@@ -26,9 +26,9 @@
 
 ## Agenda
 
-1. Topic 1  
-2. Topic 2  
-3. Topic 3  
+1. Discuss the current requirements and make any necessary changes, thus finalising them for now.  
+2. Go over [Customer Meeting 1](https://github.com/bounswe/bounswe2026group4/wiki/Customer-Meeting-1) Notes.
+3. Decide on a name for our application.
 4. Topic 4  
 
 ---
