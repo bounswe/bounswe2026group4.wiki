@@ -57,51 +57,51 @@ By offering these features, the platform aims to preserve local memory, connect 
 
 ### 1.1.1 Unregistered Users (Guests)
 
-1.1.1.1 Unregistered users shall be able to view stories on the map interface.
-1.1.1.2 Unregistered users shall be able to view stories in feed format.
-1.1.1.3 Unregistered users shall be able to open and read full story details.
-1.1.1.4 Unregistered users shall be able to view story metadata (location, time period, contributor name if public).
-1.1.1.5 Unregistered users shall be able to search locations on the map interface.
-1.1.1.6 Unregistered users shall be able to filter stories.
-1.1.1.7 Unregistered users shall be able to register an account using an email address and password.
-1.1.1.8 The platform shall require a unique and valid email address during registration.
-1.1.1.9 The platform shall require a user name during registration.
-1.1.1.10 The platform shall require password confirmation during registration.
-1.1.1.11 Unregistered users shall have read-only access and shall not be able to perform restricted actions such as like, comment, save, submit stories.
+1.1.1.1 Unregistered users shall be able to view stories on the map interface.  
+1.1.1.2 Unregistered users shall be able to view stories in feed format.  
+1.1.1.3 Unregistered users shall be able to open and read full story details.  
+1.1.1.4 Unregistered users shall be able to view story metadata (location, time period, contributor name if public).  
+1.1.1.5 Unregistered users shall be able to search locations on the map interface.  
+1.1.1.6 Unregistered users shall be able to filter stories.  
+1.1.1.7 Unregistered users shall be able to register an account using an email address and password.  
+1.1.1.8 The platform shall require a unique and valid email address during registration.  
+1.1.1.9 The platform shall require a user name during registration.  
+1.1.1.10 The platform shall require password confirmation during registration.  
+1.1.1.11 Unregistered users shall have read-only access and shall not be able to perform restricted actions such as like, comment, save, submit stories.  
 
 ---
 
 ### 1.1.2 Registered Users
 
-1.1.2.1 Registered users shall be able to log in and log out securely.
-1.1.2.2 Registered users shall be able to create and submit stories.
-1.1.2.3 Registered users shall be able to edit their own stories.
-1.1.2.5 Registered users shall be able to like stories.
-1.1.2.6 Registered users shall be able to comment on stories.
-1.1.2.7 Registered users shall be able to save stories.
-1.1.2.8 Registered users shall be able to report stories and comments.
-1.1.2.9 Registered users shall be able to manage their profile information and visibility settings.
-1.1.2.10 Registered users shall be able to submit stories for locations other than their current residence/location.
+1.1.2.1 Registered users shall be able to log in and log out securely.  
+1.1.2.2 Registered users shall be able to create and submit stories.  
+1.1.2.3 Registered users shall be able to edit their own stories.  
+1.1.2.5 Registered users shall be able to like stories.  
+1.1.2.6 Registered users shall be able to comment on stories.  
+1.1.2.7 Registered users shall be able to save stories.  
+1.1.2.8 Registered users shall be able to report stories and comments.  
+1.1.2.9 Registered users shall be able to manage their profile information and visibility settings.  
+1.1.2.10 Registered users shall be able to submit stories for locations other than their current residence/location.  
 
 ---
 
 ### 1.1.3 Moderators
 
-1.1.3.1 Moderators shall be able to review reported stories.
-1.1.3.2 Moderators shall be able to hide or remove stories that violate platform rules.
-1.1.3.3 Moderators shall be able to hide or remove inappropriate comments.
-1.1.3.4 Moderators shall be able to temporarily restrict users who violate policies.
-1.1.3.5 Moderators shall be able to view reports about stories and comments submitted by users.
-1.1.3.8 Moderators shall be able to mark reports with a resolution outcome (e.g., no action, content removed, user restricted).
+1.1.3.1 Moderators shall be able to review reported stories.  
+1.1.3.2 Moderators shall be able to hide or remove stories that violate platform rules.  
+1.1.3.3 Moderators shall be able to hide or remove inappropriate comments.  
+1.1.3.4 Moderators shall be able to temporarily restrict users who violate policies.  
+1.1.3.5 Moderators shall be able to view reports about stories and comments submitted by users.  
+1.1.3.8 Moderators shall be able to mark reports with a resolution outcome (e.g., no action, content removed, user restricted).  
 
 ---
 
 ### 1.1.4 Admins
 
-1.1.4.1 Admins shall be able to manage user roles and permissions (e.g., assign/remove moderator role).
-1.1.4.2 Admins shall be able to manage platform-wide moderation rules and policies.
-1.1.4.3 Admins shall be able to view platform-level moderation and usage statistics.
-1.1.4.4 Admins shall be able to manage configurable settings related to story categories, report reasons, and profile visibility rules.
+1.1.4.1 Admins shall be able to manage user roles and permissions (e.g., assign/remove moderator role).  
+1.1.4.2 Admins shall be able to manage platform-wide moderation rules and policies.  
+1.1.4.3 Admins shall be able to view platform-level moderation and usage statistics.  
+1.1.4.4 Admins shall be able to manage configurable settings related to story categories, report reasons, and profile visibility rules.  
 
 ---
 
@@ -109,10 +109,10 @@ By offering these features, the platform aims to preserve local memory, connect 
 
 ### 1.2.1 Authentication
 
-1.2.1.1 The system shall authenticate users using email and password.
-1.2.1.2 The system shall maintain a secure authenticated session after login.
-1.2.1.3 The system shall enforce authorization checks for restricted actions based on user role.
-1.2.1.4 The system shall provide meaningful error messages for failed login attempts without exposing sensitive information.
+1.2.1.1 The system shall authenticate users using email and password.  
+1.2.1.2 The system shall maintain a secure authenticated session after login.  
+1.2.1.3 The system shall enforce authorization checks for restricted actions based on user role.  
+1.2.1.4 The system shall provide meaningful error messages for failed login attempts without exposing sensitive information.  
 
 ---
 
@@ -120,14 +120,14 @@ By offering these features, the platform aims to preserve local memory, connect 
 
 1.2.2.1 The system shall allow users to optionally provide and update:
 
-* Location
-* Birth year
-* Bio
-* Profile photo
+* Location. 
+* Birth year. 
+* Bio. 
+* Profile photo. 
 
-1.2.2.2 The system shall allow users to choose whether their contributor name is publicly visible on stories.
-1.2.2.3 The system shall allow users to edit their display name.
-1.2.2.4 The system shall validate profile photo uploads (supported formats and size limits).
+1.2.2.2 The system shall allow users to choose whether their contributor name is publicly visible on stories.  
+1.2.2.3 The system shall allow users to edit their display name.  
+1.2.2.4 The system shall validate profile photo uploads (supported formats and size limits).  
 
 ---
 
