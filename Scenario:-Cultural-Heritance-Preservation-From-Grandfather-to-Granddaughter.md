@@ -53,15 +53,15 @@
 
 ## Criteria (Related Requirements)
 
-- Contributors shall be able to create new stories.
-- Stories shall be associated with a location.
-- The platform shall allow users to search for locations.
-- Users shall be able to upload media (photo/video).
-- The system shall enforce story validation rules (text or media required).
-- E-mail addresses shall be unique.
-- E-mail addresses shall be confirmed.
-- Users shall be able to browse stories of a specific location.
-- Users shall be able to search stories by storyteller name.
+- 1.1.2.2 Contributors shall be able to create new stories.
+- 1.4.1.3 Stories shall be associated with a location.
+- 1.3.5.1 The platform shall allow users to search for locations.
+- 1.4.2.1 Users shall be able to upload media (photo/video).
+- 1.4.1.2 The system shall enforce story validation rules (text or media required).
+- 1.1.1.8 E-mail addresses shall be unique.
+- 1.2.1.1 E-mail addresses shall be confirmed.
+- 1.3.1.7 Users shall be able to browse stories of a specific location.
+- 1.3.5.1 Users shall be able to search stories by storyteller name.
 
 ---
 
