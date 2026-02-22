@@ -169,7 +169,7 @@ By offering these features, the platform aims to preserve local memory, connect 
 
 ## 1.3 Story Discovery and Interface Requirements
 
-### 1.3.1 Map Interface (Customer Priority: Must-Have)
+### 1.3.1 Map Interface
 
 - 1.3.1.1 The platform shall display stories on a feed.  
 - 1.3.1.2 Each story shall be represented by a location marker.  
@@ -188,7 +188,7 @@ By offering these features, the platform aims to preserve local memory, connect 
 
     * Title
     * Location
-    * Year or time period
+    * Date or time period
     * Short preview text
     * Media indicators (icons for photo, audio, video if available)
 
@@ -214,7 +214,7 @@ By offering these features, the platform aims to preserve local memory, connect 
 
     * Location
     * Year or approximate time period
-    * Contributor name (if public)
+    * Contributor name (If visible)
     * Submission date
 
 - 1.3.3.4 The story page shall display embedded multimedia content (images, audio, video) if available.  
@@ -230,13 +230,12 @@ By offering these features, the platform aims to preserve local memory, connect 
 
 ---
 
-### 1.3.4 Timeline Interface (Planned Core Feature)
+### 1.3.4 Timeline Interface 
 
 - 1.3.4.1 The platform shall provide a timeline-based interface for exploring stories by time period.  
 - 1.3.4.2 The timeline interface shall allow users to view stories associated with a selected year, year range, or approximate period (e.g., “1980s”, “childhood”).  
 - 1.3.4.3 The timeline interface shall be linked to story location context (e.g., timeline for a selected place or region, where applicable).  
 - 1.3.4.4 Selecting an item from the timeline shall open the related story page or story preview.  
-- 1.3.4.5 The timeline shall reflect active search and filter criteria when used together with map/feed browsing.  
 
 ---
 
@@ -285,11 +284,10 @@ By offering these features, the platform aims to preserve local memory, connect 
     * Audio recordings
     * Video
 
-- 1.4.2.2 The system shall support stories that combine multiple media types in a single post.  
-- 1.4.2.3 The system shall not limit stories to text-only submissions from a platform capability perspective (i.e., mixed-media storytelling shall be supported).  
-- 1.4.2.4 The system shall display media indicators in feed previews when media is attached.  
-- 1.4.2.5 The system shall validate media file type and file size during upload.  
-- 1.4.2.6 The system shall associate uploaded media with the story record and preserve media metadata needed for rendering.  
+- 1.4.2.2 The system shall support stories that combine multiple media types in a single post.
+- 1.4.2.3 The system shall display media indicators in feed previews when media is attached.  
+- 1.4.2.4 The system shall validate media file type and file size during upload.  
+- 1.4.2.5 The system shall associate uploaded media with the story record and preserve media metadata needed for rendering.  
 
 ---
 
@@ -298,14 +296,12 @@ By offering these features, the platform aims to preserve local memory, connect 
 - 1.4.3.1 The system shall maintain a story status lifecycle, including at minimum:
 
     * Draft
-    * Pending review (optional workflow)
     * Published
-    * Hidden
     * Removed
 
 - 1.4.3.2 The system shall display story status to the story owner for their own submissions.  
 - 1.4.3.3 The system shall allow moderators to change story visibility/status when moderation action is required.  
-- 1.4.3.4 The system shall preserve moderation reason information when a story is hidden or removed.  
+- 1.4.3.4 The system shall preserve moderation reason information when a story is removed.  
 
 ---
 
