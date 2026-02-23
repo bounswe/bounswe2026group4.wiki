@@ -88,7 +88,13 @@ State the assumptions required before this scenario starts.
 
 
 
-![WhatsApp Image 2026-02-19 at 14 26 54](https://github.com/user-attachments/assets/e42ca3aa-bdec-4d7c-83fd-81eb5cff5778)
-![WhatsApp Image 2026-02-19 at 14 27 07](https://github.com/user-attachments/assets/a9152f19-a864-49e0-aeee-161e19cb8303)
-![WhatsApp Image 2026-02-19 at 14 27 35](https://github.com/user-attachments/assets/2798056a-7185-4549-809f-e31dfdcb9f97)
-![WhatsApp Image 2026-02-19 at 14 33 24](https://github.com/user-attachments/assets/72f0ddc0-9c60-4cc1-8e55-69174b0903f8)
+<img width="1500" height="773" alt="1" src="https://github.com/user-attachments/assets/7363da8c-ae2f-4e55-a387-9d28fcde4234" />
+<img width="1497" height="746" alt="2" src="https://github.com/user-attachments/assets/1ccf9860-2bc1-49ee-ab22-ac576388b192" />
+<img width="1466" height="775" alt="3" src="https://github.com/user-attachments/assets/b83f63e9-dddd-446b-b0c4-bf20011b0518" />
+<img width="1482" height="785" alt="4" src="https://github.com/user-attachments/assets/7995c489-661b-4a75-99d4-02888ea60645" />
+<img width="1482" height="785" alt="5-comment-kırmızı" src="https://github.com/user-attachments/assets/ce366cdf-c443-4a51-b74d-b3d57c1721ef" />
+<img width="1474" height="782" alt="6" src="https://github.com/user-attachments/assets/a64cb59f-ac76-429c-a211-ecfa3024c3e9" />
+<img width="1476" height="781" alt="7-register-daire" src="https://github.com/user-attachments/assets/29f5dbb4-ff6c-4a3a-9170-5abb24d4450c" />
+<img width="1494" height="775" alt="8-email-verification-code" src="https://github.com/user-attachments/assets/09d18ef6-933c-4dfb-9edf-3e6baeb5a27c" />
+<img width="1492" height="770" alt="9" src="https://github.com/user-attachments/assets/6cfcde16-b616-4448-9eda-e9e782b9659a" />
+<img width="1485" height="775" alt="10" src="https://github.com/user-attachments/assets/39b596cb-9069-4a22-b258-f3a8ec04b66a" />
