@@ -24,7 +24,7 @@ We are a group of Computer Engineering students at Boğaziçi University. We are
 
 ## 📖  Project Description
 
-Local History Story Map is a digital storytelling platform designed to preserve community memory.  
+StoryMap is a digital storytelling platform designed to preserve community memory.  
 It enables users to collect, upload, map, and explore:
 
 - 🎙️ Oral histories from local residents  
