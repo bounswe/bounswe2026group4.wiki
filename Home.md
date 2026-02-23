@@ -1,4 +1,4 @@
-# 🗺️ Local History Story Map
+# 🗺️ StoryMap
 
 Welcome to the official wiki of the **Local History Story Map** project.
 
