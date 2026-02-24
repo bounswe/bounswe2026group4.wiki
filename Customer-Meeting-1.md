@@ -5,92 +5,143 @@
 ## Details
 
 📅 **Date:** 18 / 02 / 2026  
-📍 **Location:** Google Meet / https://meet.google.com/sce-esnr-mio  
-🕒 **Duration:** 17:45 – 18:15    
+📍 **Location:** Google Meet — https://meet.google.com/sce-esnr-mio  
+🕒 **Duration:** 17:45 – 18:15  
 👥 **Customer:** Kutay Eroğlu
 
 ---
 
 ## 👥 Participants
 
-- [ ] OĞUZ SEMİH ARIK
-- [ ] ÖMER FARUK ÇELİK
-- [ ] SEZİN DOĞAN
-- [ ] MERT EREN KAPLAN
-- [ ] AYSU KESKİN
-- [ ] KEMAL MAHMUTOĞULLARI
-- [ ] OSMAN YUSUF TOSUN
-- [ ] AHMET ÇAĞDAŞ GİRİTLİ
+- OĞUZ SEMİH ARIK  
+- ÖMER FARUK ÇELİK  
+- SEZİN DOĞAN  
+- MERT EREN KAPLAN  
+- AYSU KESKİN  
+- KEMAL MAHMUTOĞULLARI  
+- OSMAN YUSUF TOSUN  
+- AHMET ÇAĞDAŞ GİRİTLİ
 
 ---
 
 ## Purpose of the Meeting
-Asking the customer (Kutay Eroğlu) our predetermined requirement elicitation questions and structure our project requirements based on the direct answers, attitude and guidance of the customer. 
 
+Asking the customer (Kutay Eroğlu) our predetermined requirement elicitation questions and structuring our project requirements based on the direct answers, attitude, and guidance of the customer.
 
 ---
 
 ## Meeting Results
-- What parts of the world should our product cover, is it local for Türkiye? (h)
-    - A map is the best tool when looking for a place. For interface. Map is MUST.
-    - The whole map. A user should be able to consume stroires from other locations. Inclusiveness. Hisarğstğ data/stories are sufficient when populating the database.
 
-- What user roles exist: viewer, contributor, student, moderator, archivist, admin? (h)
-    - Guest ve rol. What should an unregistered user see in the app? Answer: Should be able to see stories/read-only.
-    - Yalan hikaye, Güvenlik açığı, spamın önüne geçmek için lazım.
-    - Incorect stories, security, spamming. Need registered users.
-    - Should there be roles? Contributer ve documentarian. Description states elderly and youth connection. But not just not that.
-    - If they have a story to tell why not?
+### Scope of the product (Local vs Global)
 
-- What information should be displayed on a user’s profile page and which information can be hidden (e.g., name, location details, past activity, reviews)? (h)
-    - Kırşehir'de aile var ama İstanbul'dasın. Dede hikaye anlattı onu paylaşabilmeli. Girtmediği yer hakkında kötü bir şey paylaşmak!
-    - User shpuld be able to post stories of an another place. Kırşehir İstanbul story.
-    - Think of the well-meaning scenarios.
+- A map is the best tool when looking for a place. For interface. Map is MUST.  
+- The whole map. A user should be able to consume stories from other locations. Inclusiveness.  
+- Hisarüstü data/stories are sufficient when populating the database.
 
-- Should there be a reward system to motivate users to contribute, if yes how? (h)
-    - Can put a requirement for reward system.
+---
 
-- What should users see first on the main page when they open the app (map, timeline, latest posts, featured stories)? (h)
-    - Seeing a spesific location's stories, fast.
+### User roles
 
-- In what ways should posts be displayed (list, cards, map, timeline)? (h)
-    - Domain spesific -> not just a feed.
+- Guest and role concept discussed.  
+- What should an unregistered user see in the app? → Should be able to see stories (read-only).  
+- Incorrect stories, security issues, and spam → need registered users.  
+- Should there be roles? Contributor and documentarian mentioned. Description states elderly and youth connection, but not limited to that.  
+- If they have a story to tell, why not?
 
-- Should there be a search option, if yes what should it be based on? (h)
-- Should there be a user/post filtering feature, if yes what they should be filter by (time, location, topic, contributor, or media type)? (h)
-    - Nelere göre olmalı cevabını veremem dedi. Neye ihtiyaç var. Absolute must filtreleme ve arama.
-    - Customer said that he cannot say for what type pf things the filtering should be on.
-    - Absolute must. Filtering and searching
+---
 
-- Who can create a post: anyone or only verified users? (h)
-    - For possible misuse and exploitation, measures should be taken when seen.
-    - Don't restrict what you can post (in terms of location) but do need some kind of moderation.
+### Profile page visibility & posting location flexibility
 
-- What media types are supported (video, voice recording, written text)? (h)
-    - Good to have. Not absolute must. NO ONLY TEXT. Should be able to combine
+- Example scenario: Family in Kırşehir but user lives in İstanbul → should be able to share that story.  
+- User should be able to post stories of another place (Kırşehir–İstanbul story).  
+- Think of well-meaning scenarios.
 
-- Should there be like/dislike/comment/save features? (h)
-    - Yes
+---
 
-- What information should be provided when posting a story (year, location, characters etc.)? (h)
-    - Must ahve fieldlar keisnlikle olmalı ama biz düşünecekmişiz. Bir hikaye okumak istediğinde biri, bunu gerçek lduğunu kavramak için ne bilmesi lazım
-    - There should be must have fields. We should figure it out. When someone reads a story, what information do they need to know it is real.
-    - Time resoluiton may vary. Can be really spesific or not. "In my childhood..."
-    - Need the year, as a starting point.
-    - 2010- 2020 . Feel free.
-    - 80's can be seen in the timeline of a location
+### Reward system
 
-- Should there be a notification system, if yes for what? (h)
-    - In the future, might be enforced. But not a consideration now.
+- Can put a requirement for reward system.
 
-- How to handle complaints, privacy issues, and explicit content in videos or pictures? (h)
-    - An edge case. Especially the privacy issues.
+---
 
-- Should all posts be verified? If yes, by who? Should there be a review system for posted content? (h)
-    - Vague. Don't restrict but report. Hard to automate verification MODERATOR.
-    - Look at hpw Google Maps handles it
+### Main page experience
 
-Extra:
-- A page for a larger location, say Istanbul, can be implemented. Custmer wasn't a huge fan about this but a good addition.
+- Seeing a specific location's stories fast.
+
+---
+
+### Post display formats
+
+- Domain specific → not just a feed.
+
+---
+
+### Search & filtering
+
+- Customer cannot specify exact filtering dimensions.  
+- Focus should be on needs.  
+- Absolute must → filtering and searching.
+
+---
+
+### Who can create posts
+
+- Measures should be taken against misuse and exploitation.  
+- Do not restrict posting by location, but moderation is required.
+
+---
+
+### Supported media types
+
+- Good to have (not absolute must).  
+- Not only text.  
+- Should be able to combine media types.
+
+---
+
+### Social interaction features
+
+- Like / dislike / comment / save → Yes.
+
+---
+
+### Story metadata (posting fields)
+
+- Must-have fields should exist, but the team should determine them.  
+- When someone reads a story, what information is required to understand it is real?  
+- Time resolution may vary (e.g., “in my childhood…”).  
+- Year is needed as a starting point.  
+- Flexible ranges (2010–2020, 80’s, etc.).  
+- Timeline of a location can show decades.
+
+---
+
+### Notifications
+
+- Might be enforced in the future.  
+- Not a consideration now.
+
+---
+
+### Complaints & privacy
+
+- Edge case.  
+- Especially privacy issues.
+
+---
+
+### Verification & moderation
+
+- Verification is vague.  
+- Do not restrict but allow reporting.  
+- Hard to automate verification → moderator needed.  
+- Look at how Google Maps handles it.
+
+---
+
+## Extra Notes
+
+- A page for a larger location (e.g., Istanbul) can be implemented.  
+- Customer was not a huge fan but it can be a good addition.
 
 ---
