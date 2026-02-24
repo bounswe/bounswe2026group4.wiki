@@ -150,7 +150,6 @@ Asking the customer (Kutay Eroğlu) our predetermined requirement elicitation qu
 
 - Customer strongly emphasized that **map is the core interface element** and should be central to the experience.
 - Inclusiveness is important → users should be able to explore stories from different locations, not only their own.
-- Customer showed sensitivity about **misuse, incorrect stories, spam and privacy**, highlighting the importance of moderation.
 - Customer prefers **not restricting storytelling too much**, but enabling reporting and moderation instead.
 - Flexibility in storytelling is important (location mismatch scenarios, approximate time ranges).
 - Filtering and searching are considered **absolute must features**, even though exact criteria are not defined yet.
