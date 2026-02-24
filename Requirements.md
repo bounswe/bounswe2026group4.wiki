@@ -98,11 +98,12 @@ By offering these features, the platform aims to preserve local memory, connect 
 - 1.1.2.3 Registered users shall be able to edit their own stories.  
 - 1.1.2.4 Registered users shall be able to like stories.  
 - 1.1.2.5 Registered users shall be able to comment on stories.  
-- 1.1.2.6 Registered users shall be able to save stories.  
-- 1.1.2.7 Registered users shall be able to report stories and comments.  
-- 1.1.2.8 Registered users shall be able to manage their profile information and visibility settings. Refer to sections **1.2.2** and **1.2.3** for details.
-- 1.1.2.9 Registered users shall be able to do everything the unregistered users can do. Check section 1.1.1 for details.
-- 1.1.2.10 Registered users shall be able to delete their accounts. This action shall anonymize their stories, unless the stories are also specifically deleted. 
+- 1.1.2.6 Registered users shall be able to save stories.
+- 1.1.2.7 Registered users shall be able to remove their like, comment and bookmark.  
+- 1.1.2.8 Registered users shall be able to report stories and comments.  
+- 1.1.2.9 Registered users shall be able to manage their profile information and visibility settings. Refer to sections **1.2.2** and **1.2.3** for details.
+- 1.1.2.10 Registered users shall be able to do everything the unregistered users can do. Check section 1.1.1 for details.
+- 1.1.2.11 Registered users shall be able to delete their accounts. This action shall anonymize their stories, unless the stories are also specifically deleted. 
 
 ---
 
@@ -215,14 +216,7 @@ By offering these features, the platform aims to preserve local memory, connect 
 
 - 1.3.3.4 The story page shall display embedded multimedia content (images, audio, video) if available.  
 - 1.3.3.5 Multimedia content shall be viewable or playable directly on the story page.  
-- 1.3.3.6 The story page shall allow registered users to:  
-
-    * Like the story
-    * Comment on the story
-    * Save/bookmark the story
-    * Remove their like, comment and bookmark
-
-- 1.3.3.7 The story page shall display a reporting option for users to report inappropriate or problematic stories or comments.  
+- 1.3.3.6 The story page shall display a reporting option for users to report inappropriate or problematic stories or comments.  
 
 ---
 
