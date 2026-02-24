@@ -1,6 +1,3 @@
-# Customer Meeting 1
-
----
 
 ## Details
 
