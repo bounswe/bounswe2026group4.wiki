@@ -6,8 +6,8 @@
 
 📅 **Date:** 23 / 02 / 2026  
 📍 **Location:** Google Meets    
-🕒 **Duration:** 20:00 – 21:00  
-📝 **Note Taker:** Name  
+🕒 **Duration:** 30 minutes 
+📝 **Note Taker:** Kemal Mahmutoğulları  
 
 ---
 
