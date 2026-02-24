@@ -229,11 +229,11 @@ By offering these features, the platform aims to preserve local memory, connect 
 
 ---
 
-### 1.3.4 Timeline Interface 
+### 1.3.4 Timeline Feature 
 
-- 1.3.4.1 The platform shall provide a timeline-based interface for exploring stories by time period.  
-- 1.3.4.2 The timeline interface shall allow users to view stories associated with a selected year, year range, or approximate period (e.g., “1980s”, “childhood”).  
-- 1.3.4.3 The timeline interface shall be linked to story location context (e.g., timeline for a selected place or region, where applicable).  
+- 1.3.4.1 The platform shall provide a timeline-based feature for exploring stories by time period.  
+- 1.3.4.2 The timeline feature shall allow users to view stories associated with a selected year, year range, or approximate period (e.g., “1980s”, “childhood”).  
+- 1.3.4.3 The timeline feature shall be linked to story location context (e.g., timeline for a selected place or region, where applicable).  
 - 1.3.4.4 Selecting an item from the timeline shall open the related story page or story preview.  
 
 ---
