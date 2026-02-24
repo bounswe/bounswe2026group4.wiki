@@ -145,3 +145,43 @@ Asking the customer (Kutay Eroğlu) our predetermined requirement elicitation qu
 - Customer was not a huge fan but it can be a good addition.
 
 ---
+
+## Stakeholder Insights
+
+- Customer strongly emphasized that **map is the core interface element** and should be central to the experience.
+- Inclusiveness is important → users should be able to explore stories from different locations, not only their own.
+- Customer showed sensitivity about **misuse, incorrect stories, spam and privacy**, highlighting the importance of moderation.
+- Customer prefers **not restricting storytelling too much**, but enabling reporting and moderation instead.
+- Flexibility in storytelling is important (location mismatch scenarios, approximate time ranges).
+- Filtering and searching are considered **absolute must features**, even though exact criteria are not defined yet.
+- Media richness is desirable → stories should support combined media (not text only), but it is not a strict requirement.
+- Customer tends to favor **guidance over strict rules** (fields exist, but team defines them).
+
+---
+
+## Decisions (Implicit / Directional)
+
+- Map-based interface is mandatory.
+- Guests can read stories (read-only).
+- Registered users are required to reduce spam and incorrect content.
+- Moderation is required, but strict verification is not.
+- Posting should not be restricted by location.
+- Search and filtering are mandatory.
+- Social interaction features (like / comment / save) will exist.
+- Story posts must contain some required metadata (fields to be defined by team).
+- Timeline concept based on year/period is supported.
+- Notifications are not in scope for now.
+
+---
+
+## Open Questions
+
+- Exact user roles definition (contributor, documentarian, others?).
+- Exact filtering dimensions (time, location, topic, etc.).
+- Definition of required story fields.
+- Reward system design and scope.
+- Verification workflow details.
+- Complaint and privacy handling workflow.
+- Large location pages (e.g., Istanbul) → optional feature, unclear priority.
+- Media requirements → which combinations must be supported at MVP level.
+- Moderation workflow design (manual vs hybrid).
