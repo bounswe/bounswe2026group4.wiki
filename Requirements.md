@@ -4,11 +4,13 @@
 - [Product Scope](#product-scope)
 - [Glossary](#glossary)
 - [1. Functional Requirements](#1-functional-requirements)
-  - [1.1 User Roles and Access Model](#11-user-roles-and-access-model)
-  - [1.2 Authentication and User Profile](#12-authentication-and-user-profile-requirements)
-  - [1.3 Story Discovery and Interface](#13-story-discovery-and-interface-requirements)
-  - [1.4 Story Submission and Content Management](#14-story-submission-and-content-management-requirements)
-  - [1.5 Community Interaction and Moderation](#15-community-interaction-and-moderation-requirements)
+  - [1.1 User Roles](#11-user-roles)
+  - [1.2 Authentication and Profile Management](#12-authentication-and-profile-management)
+  - [1.3 Story Display Features](#13-story-display-features)
+  - [1.4 Story Submission and Content Management](#14-story-submission-and-content-management)
+  - [1.5 Reporting and Moderation](#15-reporting-and-moderation)
+  - [1.6 Notifications](#16-notifications)
+  - [1.7 Reward and Gamification System](#17-reward-and-gamification-system)
 - [2. Non-Functional Requirements](#2-non-functional-requirements)
   - [2.1 Performance & Scalability](#21-performance--scalability)
   - [2.2 Usability & Accessibility](#22-usability--accessibility)
@@ -109,14 +111,15 @@ By offering these features, the platform aims to preserve local memory, connect 
 - 1.1.3.1 Admins shall be able to review reported stories.  
 - 1.1.3.2 Admins shall be able to remove stories that violate platform rules.  
 - 1.1.3.3 Admins shall be able to remove inappropriate comments.  
-- 1.1.3.4 Admins shall be able to ban users who violate policies.  
-- 1.1.3.5 Admins shall be able to view reports and complaints about stories and comments submitted by users.  
-- 1.1.3.6 Admins shall be able to mark reports with a resolution outcome (e.g., no action, content removed, user banned).   
-- 1.1.3.7 Admins shall be able to manage platform-wide moderation rules and policies. 
+- 1.1.3.4 Admins shall be able to ban users who violate policies. 
+- 1.1.3.5 Admins shall be able to review and remove inappropriate tags. 
+- 1.1.3.6 Admins shall be able to view reports and complaints about stories and comments submitted by users.  
+- 1.1.3.7 Admins shall be able to mark reports with a resolution outcome (e.g., no action, content removed, user banned).   
+- 1.1.3.8 Admins shall be able to manage platform-wide moderation rules and policies. 
 
 ---
 
-## 1.2 Authentication and User Profile
+## 1.2 Authentication and Profile Management
 
 ### 1.2.1 Login/Registration
 
@@ -157,11 +160,13 @@ By offering these features, the platform aims to preserve local memory, connect 
     * Contribution count (number of published stories)
     * Bio (if provided)
     * Birth year (if provided)
+    * Total points (refer to section 1.7.1 for details.)
+    * Earned badges (refer to section 1.7.2 for details.)
 - 1.2.3.2 The system shall display contributor identity on stories according to the user’s visibility preference (refer to 1.2.2.3).  
 
 ---
 
-## 1.3 Story Discovery and Interface Requirements
+## 1.3 Story Display Features
 
 ### 1.3.1 Map View
 
@@ -246,6 +251,16 @@ By offering these features, the platform aims to preserve local memory, connect 
 
 ---
 
+### 1.3.6 Tags
+
+- 1.3.6.1 The system shall allow the user to select from predefined tags or to create new tags
+- 1.3.6.2 The system shall allow maximum 3 tags per story.
+- 1.3.6.3 The system shall prevent duplicate tags on a single story.
+- 1.3.6.4 The system shall enforce tag formatting to be lower case and dashes between words (example-tag).
+- 1.3.6.5 The system should allow users to click on a tag to view related stories in feed view.
+
+---
+
 ## 1.4 Story Submission and Content Management
 
 ### 1.4.1 Story Submission
@@ -279,7 +294,6 @@ By offering these features, the platform aims to preserve local memory, connect 
 ### 1.4.3 Story Lifecycle and Visibility
 
 - 1.4.3.1 The system shall maintain a story status, including at minimum:
-    * Draft
     * Published
     * Removed
 
@@ -290,7 +304,7 @@ By offering these features, the platform aims to preserve local memory, connect 
 
 ## 1.5 Reporting and Moderation
 
-### 1.5.1 Reporting and Complaints
+### 1.5.1 Reporting and Moderation
 
 - 1.5.1.1 The system shall require users to select or provide a reason for reporting stories or comments.  
 - 1.5.1.2 Report reasons shall support moderation use cases including, but not limited to: 
@@ -303,6 +317,56 @@ By offering these features, the platform aims to preserve local memory, connect 
     * Other
 
 - 1.5.1.3 The system shall store reports for admin review.   
+---
+
+## 1.6 Notifications
+
+### 1.6.1 Notification Events
+- 1.6.1.1 The system shall notify users when their story receives a new comment.
+- 1.6.1.2 The system shall notify users when their story receives a new like.
+- 1.6.1.3 The system shall notify users when their account/story is subject to moderation action.
+- 1.6.1.4 The system shall notify users when one of their stories is removed by moderation.
+- 1.6.1.5 The system shall notify users when a report they submitted has been resolved.
+- 1.6.1.6 The system should notify users when they earn a new badge.
+
+---
+ 
+### 1.6.2 Notification Delivery
+
+- 1.6.2.1 The system shall provide in-platform notifications accessible via a notification panel.
+- 1.6.2.2 The system shall visually indicate unread notifications.
+- 1.6.2.3 The system shall allow users to configure notification preferences: 
+    * Enable/disable specific notification types.
+    * Stop receiving notifications.
+
+---
+
+### 1.6.3 Notification Management
+
+- 1.6.3.1 The system shall store notifications associated with a user account.
+- 1.6.3.2 The system shall display notifications in reverse chronological order.
+
+---
+## 1.7 Reward and Gamification System
+
+### 1.7.1 Points System
+
+- 1.7.1.1 The system should award 50 points to users for publishing a story.
+- 1.7.1.2 The system should award points when a story receives engagement:
+    * 2 points for each like.
+    * 4 points for each comment.
+    * 3 points for each save. 
+- 1.7.1.3 The system should deduct the given points if a like/comment/save gets rescinded or the story is removed.  
+- 1.7.1.4 The system should maintain a cumulative point total per user.
+
+---
+
+### 1.7.2 Badges and Achievements
+
+- 1.7.2.1 The system should award a badge for registering.
+- 1.7.2.2 The system shall award a badge for 1, 3, 5, 10, 50 stories published.
+- 1.7.2.3 The system shall award a badge for 50, 100, 200, 500, 1000 points. 
+
 ---
 
 ## 2. Non-Functional Requirements
