@@ -61,15 +61,18 @@ State the assumptions required before this scenario starts.
 - 1.1.1.3 Unregistered users shall be able to open and read full story details.
 - 1.1.1.5 Unregistered users shall be able to search locations on the map interface.
 - 1.1.1.7 Unregistered users shall be able to register an account using an email address and password.
-- 1.1.1.8 The platform shall require a unique and valid email address during registration.
-- 1.1.1.9 The platform shall require a user name during registration.
-- 1.1.1.10 The platform shall require password confirmation during registration.
-- 1.1.1.11 Unregistered users shall have read-only access and shall not be able to perform restricted actions such as like, comment, save, submit stories.
-- 1.1.2.6 Registered users shall be able to comment on stories.
-- 1.3.1.1 The platform shall display stories on an interactive map.
-- 1.3.1.2 Each location with story shall be represented by a location marker.
-- 1.3.1.3 Clicking on a marker shall display a short story preview.
-- 1.3.1.4 The map shall support zooming and panning.
+- 1.1.1.8 Unregistered users shall have read-only access and shall not be able to perform restricted actions.
+- 1.2.1.1 The system shall require a unique email address during registration.
+- 1.2.1.2 The system shall validate the e-mail via a 6 digit validation code during registration.
+- 1.2.1.3 The system shall require a unique user name during registration.
+- 1.2.1.4 The system shall require a password that meets the following criteria during registration:
+    * At least 8 characters.
+    * At least 1 number, 1 capital letter and 1 small letter.
+- 1.2.1.5 The system shall require password confirmation during registration.
+- 1.1.2.5 Registered users shall be able to comment on stories.
+- 1.3.1.1 The platform shall display stories on a map, each represented by a pin.
+- 1.3.1.2 Clicking on a pin shall display a short story preview.
+- 1.3.1.4 The map shall allow users to open the full story page by clicking on the preview.
 - 1.3.1.5 The map shall update dynamically according to active search and filter criteria.
 - 1.3.2.1 The platform shall provide a feed view displaying stories in card format.
 - 1.3.2.2 Each story card in the feed shall include: Title, Location, Year or time period, Short preview text, Media indicators (icons for photo, audio, video if available).
