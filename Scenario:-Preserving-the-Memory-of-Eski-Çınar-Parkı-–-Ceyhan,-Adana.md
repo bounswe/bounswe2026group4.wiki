@@ -103,4 +103,14 @@ Her motivation is not only nostalgia, but the preservation of cultural continuit
 
 ## Mock-up
 ![Mockup](https://github.com/user-attachments/assets/4947008d-c77d-496e-9248-8ff098a6cf16)
+<img src="https://github.com/user-attachments/assets/064dc8ca-846c-4c03-bcd6-bfac6daf0229" width="320" alt="Mockup" />
+<img src="https://github.com/user-attachments/assets/f61049f9-f715-49de-bb1c-c2fc37cef0e4" width="320" alt="Mockup" />
+<img src="https://github.com/user-attachments/assets/863dbf61-4a20-4624-9d73-28b9d2ac07aa" width="320" alt="Mockup" />
+<img src="https://github.com/user-attachments/assets/d3a08fc6-06fe-4f8c-8716-73016d582182" width="320" alt="Mockup" />
+<img src="https://github.com/user-attachments/assets/03992f3e-63f0-421e-9b9e-59850c0c4712" width="320" alt="Mockup" />
+<img src="https://github.com/user-attachments/assets/b72c83c4-1e14-495c-89d0-05d30e15d876" width="320" alt="Mockup" />
+
+<img width="320" alt="Screenshot 2026-02-25 at 15 14 08" src="https://github.com/user-attachments/assets/2cbe7b91-a6bc-4026-9afb-c62bd68f6c49" />
+
+
 
