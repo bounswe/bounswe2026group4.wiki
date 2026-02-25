@@ -10,14 +10,14 @@
 
 ## 👥 Participants
 
-- [] OĞUZ SEMİH ARIK  
-- [] ÖMER FARUK ÇELİK  
-- [] SEZİN DOĞAN  
-- [] MERT EREN KAPLAN  
-- [] AYSU KESKİN  
-- [] KEMAL MAHMUTOĞULLARI  
-- [] OSMAN YUSUF TOSUN  
-- [] AHMET ÇAĞDAŞ GİRİTLİ
+- [ ] OĞUZ SEMİH ARIK  
+- [x] ÖMER FARUK ÇELİK  
+- [x] SEZİN DOĞAN  
+- [ ] MERT EREN KAPLAN  
+- [x] AYSU KESKİN  
+- [x] KEMAL MAHMUTOĞULLARI  
+- [x] OSMAN YUSUF TOSUN  
+- [x] AHMET ÇAĞDAŞ GİRİTLİ
 
 ---
 
