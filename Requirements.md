@@ -316,20 +316,20 @@ By offering these features, the platform aims to preserve local memory, connect 
 ## 1.6 Notifications
 
 ### 1.6.1 Notification Events
-- 1.6.1.1 The system shall notify users when their story receives a new comment.
-- 1.6.1.2 The system shall notify users when their story receives a new like.
-- 1.6.1.3 The system shall notify users when their account/story is subject to moderation action.
-- 1.6.1.4 The system shall notify users when one of their stories is removed by moderation.
-- 1.6.1.5 The system shall notify users when a report they submitted has been resolved.
+- 1.6.1.1 The system should notify users when their story receives a new comment.
+- 1.6.1.2 The system should notify users when their story receives a new like.
+- 1.6.1.3 The system should notify users when their account/story is subject to moderation action.
+- 1.6.1.4 The system should notify users when one of their stories is removed by moderation.
+- 1.6.1.5 The system should notify users when a report they submitted has been resolved.
 - 1.6.1.6 The system should notify users when they earn a new badge.
 
 ---
  
 ### 1.6.2 Notification Delivery
 
-- 1.6.2.1 The system shall provide in-platform notifications accessible via a notification panel.
-- 1.6.2.2 The system shall visually indicate unread notifications.
-- 1.6.2.3 The system shall allow users to configure notification preferences: 
+- 1.6.2.1 The system should provide in-platform notifications accessible via a notification panel.
+- 1.6.2.2 The system should visually indicate unread notifications.
+- 1.6.2.3 The system should allow users to configure notification preferences: 
     * Enable/disable specific notification types.
     * Stop receiving notifications.
 
@@ -337,8 +337,8 @@ By offering these features, the platform aims to preserve local memory, connect 
 
 ### 1.6.3 Notification Management
 
-- 1.6.3.1 The system shall store notifications associated with a user account.
-- 1.6.3.2 The system shall display notifications in reverse chronological order.
+- 1.6.3.1 The system should store notifications associated with a user account.
+- 1.6.3.2 The system should display notifications in reverse chronological order.
 
 ---
 ## 1.7 Reward and Gamification System
@@ -358,8 +358,8 @@ By offering these features, the platform aims to preserve local memory, connect 
 ### 1.7.2 Badges and Achievements
 
 - 1.7.2.1 The system should award a badge for registering.
-- 1.7.2.2 The system shall award a badge for 1, 3, 5, 10, 50 stories published.
-- 1.7.2.3 The system shall award a badge for 50, 100, 200, 500, 1000 points. 
+- 1.7.2.2 The system should award a badge for 1, 3, 5, 10, 50 stories published.
+- 1.7.2.3 The system should award a badge for 50, 100, 200, 500, 1000 points. 
 
 ---
 
