@@ -102,7 +102,9 @@ Her motivation is not only nostalgia, but the preservation of cultural continuit
 *  1.5.1.2 Registered users shall be able to comment on stories.
 
 ## Mock-up
+### Mock-up 1
 ![Mockup](https://github.com/user-attachments/assets/4947008d-c77d-496e-9248-8ff098a6cf16)
+### Mock-up 2
 <img src="https://github.com/user-attachments/assets/064dc8ca-846c-4c03-bcd6-bfac6daf0229" width="320" alt="Mockup" />
 <img src="https://github.com/user-attachments/assets/f61049f9-f715-49de-bb1c-c2fc37cef0e4" width="320" alt="Mockup" />
 <img src="https://github.com/user-attachments/assets/863dbf61-4a20-4624-9d73-28b9d2ac07aa" width="320" alt="Mockup" />
