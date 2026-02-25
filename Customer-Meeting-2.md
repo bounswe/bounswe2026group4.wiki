@@ -3,7 +3,7 @@
 
 📅 **Date:** 25 / 02 / 2026  
 📍 **Location:** Google Meet - meet.google.com/sjv-innd-eks  
-🕒 **Duration:** 18:30 – 19.00 
+🕒 **Duration:** 18:30 – 19.00   
 👥 **Customer:** Utkan Gezer
 
 ---
