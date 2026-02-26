@@ -37,7 +37,7 @@
 
 - [Lab 1  Report (12.02.2026)](Lab-Report-1)
 - [Lab 2  Report (19.02.2026)](Lab-Report-2)
-- [Lab 2  Report (19.02.2026)](Lab-Report-3)
+- [Lab 3  Report (19.02.2026)](https://github.com/bounswe/bounswe2026group4/wiki/Lab-Report-3)
 
 ---
 
