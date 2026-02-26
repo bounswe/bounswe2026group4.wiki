@@ -53,7 +53,7 @@
 - [Use Case For Scenario 1]()
 - [Use Case For Scenario 2]()
 - [Use Case For Scenario 3](https://github.com/bounswe/bounswe2026group4/wiki/Scenario-3-Use-Case-Diagram)
-- [Use Case For Scenario 3]()
+- [Use Case For Scenario 4](https://github.com/bounswe/bounswe2026group4/wiki/Use-Case-Diagram-4)
 ---
 <details>
 <summary> Templates</summary>
