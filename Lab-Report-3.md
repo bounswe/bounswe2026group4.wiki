@@ -2,7 +2,7 @@
 
 - **Diagram 1:** 
 - **Diagram 2:** 
-- **Diagram 3:** 
+- **Diagram 3:** https://github.com/bounswe/bounswe2026group4/wiki/Scenario-3-Use-Case-Diagram
 - **Diagram 4:** 
 ---
 
