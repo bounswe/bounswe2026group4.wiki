@@ -51,7 +51,7 @@
 <details>
 <summary>Use Cases</summary>
 
-- [Use Case For Scenario 1](https://github.com/bounswe/bounswe2026group4/wiki/Use-Case-Scenario-Diagram-1-(Guest-User-Browsing-Bo%C4%9Fazi%C3%A7i-History-and-Registering-to-Comment):)
+- [Use Case For Scenario 1](https://github.com/bounswe/bounswe2026group4/wiki/Use-Case-Diagram-(Initial)-%E2%80%90-%5BSub-Group-2%5D:):)
 - [Use Case For Scenario 2](https://github.com/bounswe/bounswe2026group4/wiki/Use-Case-Diagram-(2)-%E2%80%90-4)
 - [Use Case For Scenario 3](https://github.com/bounswe/bounswe2026group4/wiki/Scenario-3-Use-Case-Diagram)
 - [Use Case For Scenario 4](https://github.com/bounswe/bounswe2026group4/wiki/Use-Case-Diagram-4)
