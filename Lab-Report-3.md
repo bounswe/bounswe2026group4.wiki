@@ -1,7 +1,7 @@
 ### Wiki Pages for Use Case Diagrams
 
 - **Diagram 1:** 
-- **Diagram 2:** 
+- **Diagram 2:** [Use Case Diagram 2](https://github.com/bounswe/bounswe2026group4/wiki/Use-Case-Diagram-(2)-%E2%80%90-4)
 - **Diagram 3:** [Use case diagram 3](https://github.com/bounswe/bounswe2026group4/wiki/Use-Case-Diagram-(inital)-%E2%80%93-3)
 - **Diagram 4:** [Use Case Diagram 4]()
 ---
