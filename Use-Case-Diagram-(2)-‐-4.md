@@ -1,3 +1,8 @@
+This is the Use Case Diagram for [Scenario 2: Cultural Heritance Preservation From Grandfather to Granddaughter](https://github.com/bounswe/bounswe2026group4/wiki/Scenario:-Cultural-Heritance-Preservation-From-Grandfather-to-Granddaughter).  
+
+It is prepared by sub-group 1, @sezindogan and @AHMET-CAGDAS-GIRIT.  
+
+We assumed that the second reader that was only browsing was a guest user.
 <img width="1541" height="696" alt="image" src="https://github.com/user-attachments/assets/5392d441-2e54-4c3f-b074-453652ee89fd" />
 
 **Ambiguity:**  
