@@ -2,7 +2,7 @@
 
 - **Diagram 1:** [Use Case Diagram 1](https://github.com/bounswe/bounswe2026group4/wiki/Use-Case-Diagram-(Initial)-%E2%80%90-%5BScenario-1%5D:)
 - **Diagram 2:** [Use Case Diagram 2](https://github.com/bounswe/bounswe2026group4/wiki/Use-Case-Diagram-(2)-%E2%80%90-4)
-- **Diagram 3:** [Use Case Diagram 3](https://github.com/bounswe/bounswe2026group4/wiki/Use-Case-Diagram-(inital)-%E2%80%93-3)
+- **Diagram 3:** [Use Case Diagram 3](https://github.com/bounswe/bounswe2026group4/wiki/Use-Case-Diagram-(initial)-%E2%80%93-3)
 - **Diagram 4:** [Use Case Diagram 4](https://github.com/bounswe/bounswe2026group4/wiki/Use-Case-Diagram-4)
 ---
 
