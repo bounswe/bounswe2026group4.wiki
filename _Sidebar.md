@@ -52,9 +52,9 @@
 <summary>Use Cases</summary>
 
 - [Use Case Diagram](https://github.com/bounswe/bounswe2026group4/wiki/Use-Case-Diagram)
-- [Use Case For Scenario 1](https://github.com/bounswe/bounswe2026group4/wiki/Use-Case-Diagram-(Initial)-%E2%80%90-%5BSub-Group-2%5D:)
+- [Use Case For Scenario 1](https://github.com/bounswe/bounswe2026group4/wiki/Use-Case-Diagram-(Initial)-%E2%80%90-%5BScenario-1%5D:)
 - [Use Case For Scenario 2](https://github.com/bounswe/bounswe2026group4/wiki/Use-Case-Diagram-(2)-%E2%80%90-4)
-- [Use Case For Scenario 3](https://github.com/bounswe/bounswe2026group4/wiki/Use-Case-Diagram-(inital)-–-3)
+- [Use Case For Scenario 3](https://github.com/bounswe/bounswe2026group4/wiki/Use-Case-Diagram-(initial)-%E2%80%93-3)
 - [Use Case For Scenario 4](https://github.com/bounswe/bounswe2026group4/wiki/Use-Case-Diagram-4)
 
 </details>
