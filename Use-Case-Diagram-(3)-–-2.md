@@ -3,10 +3,8 @@
 
 ## Note on Assumptions and Ambiguities
 
-First, it was assumed that unregistered users can browse publicly available stories through both the map view and the feed view, and can also search and filter stories without logging in. 
+While preparing this use case diagram, it was assumed that an unregistered user can freely access public stories through both the map view and the feed view without needing to log in. It was also assumed that when a user opens a full story, the related metadata and multimedia content are presented as part of the same story page; therefore, these were modeled as included use cases.
 
-Second, it was assumed that actions such as submitting a story or reporting content require authentication, so these use cases were linked to login and not included in this specific scenario. Third, story metadata and multimedia content were modeled as included parts of opening a full story, since they are typically accessed within the story page rather than as completely separate user goals.
-
-Some ambiguities were also encountered. In particular, the distinction between searching and filtering was not always fully clear, since these functions may overlap in the user interface. Similarly, the exact boundary between guest and registered user permissions was not explicitly specified for every feature, so access rights were inferred based on typical platform behavior. In addition, administrative functions were represented at a general level, as the requirements did not provide detailed moderation workflows or sub-actions.
+One ambiguity encountered was the relationship between searching stories and viewing stories in feed form. In the scenario, search results appear in the feed view, so Search Stories was modeled as including View Stories in Feed. Another minor ambiguity was whether viewing stories on the map is a core action in this specific scenario or simply part of the platform’s general interface, since the scenario mainly focuses on searching and reading stories through the feed.
 
 **Note:** Prepared by Aysu Keskin and Mert Eren Kaplan
