@@ -34,12 +34,9 @@
 * Participated in group discussions to resolve ambiguities, identify inconsistencies, and determine how to effectively merge the diagrams into a single coherent and consistent model. [#48](https://github.com/bounswe/bounswe2026group4/issues/48)
 
 #### Mert Eren Kaplan
-* As a pair, we prepared a comprehensive scenario based on the given Scenario Template and published it on a dedicated wiki page that is accessible through the wiki homepage.  [#36](https://github.com/bounswe/bounswe2026group4/issues/36)
-* We created a visual mock-up aligned with the proposed scenario and added the related design visuals to the scenario’s wiki page.  [#36](https://github.com/bounswe/bounswe2026group4/issues/36)
-* We examined the scenario and mock-up developed by another pair in our group and shared constructive suggestions aimed at enhancing their work. [#34](https://github.com/bounswe/bounswe2026group4/issues/34)
-* As a complete team, we collectively analyzed and refined the requirements gathered from the newly developed scenarios and the mock-ups produced during the laboratory session. [#31](https://github.com/bounswe/bounswe2026group4/issues/31)
-
-
+* The Lab 3 Use Case Wiki page has been created. [#50](https://github.com/bounswe/bounswe2026group4/issues/50)
+* The Lab 3 use cases were completed and uploaded to the Wiki page.[#48](https://github.com/bounswe/bounswe2026group4/issues/48) 
+* A Use Cases section was also added to the sidebar to organize all use cases from the reports.[#48](https://github.com/bounswe/bounswe2026group4/issues/48) 
 #### Aysu Keskin
 
 * Designed and created a Use Case UML diagram for the project scenario and integrated it into the project Wiki page [#52](https://github.com/bounswe/bounswe2026group4/issues/52).
