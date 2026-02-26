@@ -132,4 +132,8 @@ Elif is a 10th-grade student taking a history course. She prefers interactive an
 <img width="700" height="700" alt="Screenshot 2026-02-19 at 14 21 03" src="https://github.com/user-attachments/assets/a54b427f-cd37-4555-842e-0a25ff830c13" />
 
 <img width="700" height="700" alt="Screenshot 2026-02-19 at 14 21 06" src="https://github.com/user-attachments/assets/34b0f133-3bf9-4b7e-8c61-45ad69000367" />
+ 
+## Use Case Diagram
 
+<img width="696" height="304" alt="image" src="https://github.com/user-attachments/assets/cb61f83d-86b6-4eee-a63a-df75fc65e019" />
+ 
