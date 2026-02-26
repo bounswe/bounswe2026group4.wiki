@@ -1,13 +1,15 @@
-This diagram is for : [Scenario 1](https://github.com/bounswe/bounswe2026group4/wiki/Scenario:-Guest-User-Browsing-Bo%C4%9Fazi%C3%A7i-History-and-Registering-to-Comment)
+## Use Case Scenario Diagram 1
 
-For Use Case Scenario Diagram 1 (Guest User Browsing Boğaziçi History and Registering to Comment): 
+This use case diagram has been prepared based on **[Scenario 1](https://github.com/bounswe/bounswe2026group4/wiki/Scenario:-Guest-User-Browsing-Bo%C4%9Fazi%C3%A7i-History-and-Registering-to-Comment)**
+
 
 <img width="1602" height="508" alt="image" src="https://github.com/user-attachments/assets/7dbc41b6-9132-4c12-8280-8486bb276e49" />
 
-and the code for this scenario diagram is:
+The following code was used to generate **Use Case Scenario Diagram 1 (Guest User Browsing Boğaziçi History and Registering to Comment)**:
+
 <details>
 
-<summary>code</summary>
+<summary>Code</summary>
 
 @startuml
 skinparam backgroundColor white
