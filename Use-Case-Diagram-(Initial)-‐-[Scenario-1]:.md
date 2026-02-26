@@ -2,6 +2,7 @@
 
 This use case diagram has been prepared based on **[Scenario 1](https://github.com/bounswe/bounswe2026group4/wiki/Scenario:-Guest-User-Browsing-Bo%C4%9Fazi%C3%A7i-History-and-Registering-to-Comment)**
 
+It is prepared by sub-group 3, @omarreis01 and @OsmanYusufTosun.
 
 <img width="1602" height="508" alt="image" src="https://github.com/user-attachments/assets/7dbc41b6-9132-4c12-8280-8486bb276e49" />
 
