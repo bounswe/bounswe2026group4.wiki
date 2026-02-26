@@ -11,6 +11,8 @@ The following code was used to generate **Use Case Scenario Diagram 1 (Guest Use
 
 <summary>Code</summary>
 
+```
+
 @startuml
 skinparam backgroundColor white
 skinparam actorStyle awesome
@@ -88,4 +90,6 @@ UC2 <.. UC3 : <<extend>>
 UC1 ..> UC2 : <<include>>
 
 @enduml
+
+```
 </details>
