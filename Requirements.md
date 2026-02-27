@@ -12,11 +12,11 @@
   - [1.6 Notifications](#16-notifications)
   - [1.7 Reward and Gamification System](#17-reward-and-gamification-system)
 - [2. Non-Functional Requirements](#2-non-functional-requirements)
-  - [2.1 Performance & Scalability](#21-performance--scalability)
-  - [2.2 Usability & Accessibility](#22-usability--accessibility)
-  - [2.3 Reliability & Availability](#23-reliability--availability)
+  - [2.1 Performance](#21-performance)
+  - [2.2 Usability](#22-usability)
+  - [2.3 Reliability](#23-reliability)
   - [2.4 Security & Privacy](#24-security--privacy)
-  - [2.5 Compliance & Regulations](#25-compliance--regulations)
+  - [2.5 Compatibility](#25-compatibility)
 - [3. Open Decisions / To Be Finalized](#3-open-decisions--to-be-finalized)
 - [4. Notes from Customer Meeting 1 (Captured Intent)](#4-notes-from-customer-meeting-1-captured-intent)
 ---
@@ -363,57 +363,59 @@ By offering these features, the platform aims to preserve local memory, connect 
 
 ---
 
-## 2. Non-Functional Requirements
+# 2. Non-Functional Requirements  
 
 ---
 
-## 2.1 Performance & Scalability
+## 2.1 Performance  
 
-* **NFR-PS-1:** The system shall respond to user actions within acceptable time under normal load.  
-* **NFR-PS-2:** The system shall be maintainable and scalable to support increasing numbers of users and content.  
-* **NFR-PS-3:** The system should return read operations (story list, story detail, profile) with low latency under typical usage (target values to be finalized during implementation/testing).  
-* **NFR-PS-4:** The system shall support scalable architecture patterns so that map/feed/story browsing can scale independently from media storage/streaming.  
-* **NFR-PS-5:** Search/filter/map updates shall remain responsive enough for interactive browsing.  
+**2.1.1** The system shall respond to common user actions (opening feed, map interaction, opening a story page, submitting a comment, liking a story) within **2 seconds under normal usage conditions**.  
 
----
+**2.1.2** Search and filtering operations shall return results within **2 seconds** for typical data sizes.  
 
-## 2.2 Usability & Accessibility
-
-* **NFR-UA-1:** The system shall provide a user-friendly interface.  
-* **NFR-UA-2:** The system shall be accessible through modern web browsers.  
-* **NFR-UA-3:** The platform shall provide a consistent user experience across map, feed, timeline, and story pages.  
-* **NFR-UA-4:** The platform should support responsive layouts for common desktop and mobile screen sizes.  
-* **NFR-UA-5:** The platform should support basic accessibility best practices (e.g., keyboard navigation support, readable contrast, alt text for images where applicable).  
+**2.1.3** The system shall support at least 100 concurrent active users while maintaining the response time requirements defined in Section 2.1.1.
 
 ---
 
-## 2.3 Reliability & Availability
+## 2.2 Usability  
 
-* **NFR-RA-1:** The system shall be available and function reliably during expected usage periods.  
-* **NFR-RA-2:** The system shall handle failures gracefully (e.g., meaningful error messages, safe retries where applicable).  
-* **NFR-RA-3:** The system shall prevent data corruption for story content and media associations during upload/submission.  
-* **NFR-RA-4:** The system should provide backup and recovery mechanisms for stories, user profiles, and moderation data.  
-* **NFR-RA-5:** The system shall log application errors and moderation-relevant events for debugging and operational monitoring.  
+**2.2.1** The platform shall provide a consistent interface across map, feed, timeline, and story pages.  
 
----
+**2.2.2** All forms shall provide clear validation messages for incorrect or missing inputs.  
 
-## 2.4 Security & Privacy
-
-* **NFR-SP-1:** The system shall ensure data security and user privacy.  
-* **NFR-SP-2:** The system shall protect sensitive data in storage and transit using appropriate security measures.  
-* **NFR-SP-3:** The system shall enforce role-based authorization for guest, registered user, moderator, and admin capabilities.  
-* **NFR-SP-4:** The system shall securely store authentication credentials (e.g., password hashing and secure session handling).  
-* **NFR-SP-5:** The system shall validate and sanitize user inputs to reduce risks such as injection or malicious content submission.  
-* **NFR-SP-6:** The system should include abuse-prevention measures (e.g., rate limiting, spam prevention, report abuse handling).  
+**2.2.3** The system shall require confirmation before irreversible actions such as account deletion or story deletion.  
 
 ---
 
-## 2.5 Compliance & Regulations
+## 2.3 Reliability  
 
-* **NFR-CR-1:** The system shall comply with applicable data protection and privacy regulations relevant to the project context.  
-* **NFR-CR-2:** The system shall support necessary policies and controls required by institutional or platform rules (if applicable).  
-* **NFR-CR-3:** The system shall provide privacy-respecting handling of personal data and user-generated content (including profile visibility choices).  
-* **NFR-CR-4:** The system shall support moderation processes for privacy complaints and explicit-content complaints.  
+**2.3.1** The system shall prevent data loss during story submission.  
+
+**2.3.2** If an operation fails, the system shall display a meaningful error message without exposing sensitive system details.  
+
+**2.3.3** The system shall maintain consistency between stories and their associated media files.  
+
+---
+
+## 2.4 Security & Privacy  
+
+**2.4.1** All communication between client and server shall use HTTPS.  
+
+**2.4.2** User passwords shall be stored securely using hashing mechanisms.  
+
+**2.4.3** The system shall enforce role-based authorization for guest, registered user, and admin actions.  
+
+**2.4.4** The system shall collect only the minimum required personal data for registration.  
+
+**2.4.5** The system shall respect user privacy preferences for profile visibility and contributor identity.  
+
+---
+
+## 2.5 Compatibility  
+
+**2.5.1** The platform shall function correctly on modern web browsers (Chrome, Firefox, Edge).  
+
+**2.5.2** The platform shall support responsive layouts for desktop and mobile screen sizes.  
 
 ---
 
