@@ -1,4 +1,4 @@
-## Table of Contents
+[## Table of Contents
 
 - [Project Overview](#project-overview)
 - [Product Scope](#product-scope)
@@ -444,4 +444,4 @@ The following items were identified during Customer Meeting 1 and require later 
 
 ---
 
-This document represents the refined initial draft and may be updated as the project evolves.
+This document represents the refined initial draft and may be updated as the project evolves.](https://drive.google.com/file/d/1pFMWQSJCMzuB7c7xuuR56-e1w4-kouhR/view?usp=sharing)
