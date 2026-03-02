@@ -29,6 +29,7 @@
 1. Check the "To Be Finalized" section in the requirements wiki to see if any of them can be written off.
 2. Talk about the tech stack that will be used in the project.
 3. Assign putting the neat Customer Meeting 2 Notes to the appropriate wiki. 
+4. Osman and Kemal share their insights on the non-functional requirements.
 
 ---
 
