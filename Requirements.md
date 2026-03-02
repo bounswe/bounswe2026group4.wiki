@@ -231,17 +231,19 @@ By offering these features, the platform aims to preserve local memory, connect 
 
 ### 1.3.5 Search and Filtering
 
-- 1.3.5.1 The platform shall allow searching stories by keywords or tags.  
+- 1.3.5.1 The platform shall allow users to search stories by:
+   * Story title
+  * Story narrative text
+  * Tags
+  * Location name   
 - 1.3.5.2 The system shall support filtering based on:
-    * Time period
-    * Location
-    * Topic/theme/tag
-    * Contributor
-    * Media type
-
-- 1.3.5.3 The system shall allow combining search and filter criteria.  
-- 1.3.5.4 The system shall update map, feed, and timeline results consistently based on active search and filter criteria.  
-- 1.3.5.5 The system shall provide a clear way to reset/remove applied filters.  
+    * Time information (exact year, year range, decade, approximate period)
+    * Location (neighborhood, district, city, or region where available)
+    * Tag / topic / theme
+- 1.3.5.3 The system shall allow users to filter stories by one or more tags.
+- 1.3.5.4 The system shall allow combining search and filter criteria.
+- 1.3.5.5 The system shall update map, feed, and timeline results consistently based on active search and filter criteria.  
+- 1.3.5.6 The system shall provide a clear way to remove individual filters or reset all active filters. 
 
 ---
 
