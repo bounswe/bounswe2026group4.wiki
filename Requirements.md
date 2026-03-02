@@ -425,12 +425,12 @@ By offering these features, the platform aims to preserve local memory, connect 
 
 The following items were identified during Customer Meeting 1 and require later refinement:
 
-* [ ] Final filter categories (customer confirmed filtering is required, but exact filters were left to the team)
-* [ ] Detailed story metadata schema (beyond minimum required fields)
-* [ ] Whether there will be a “verified contributor / documentarian” role in addition to standard registered users
-* [ ] Reward system design (if included in MVP or later)
-* [ ] Notification triggers and channels (future phase)
-* [ ] Verification workflow details (report-based only vs optional pre-review for some content)
+* [X] Final filter categories (customer confirmed filtering is required, but exact filters were left to the team)
+* [X] Detailed story metadata schema (beyond minimum required fields)
+* [X] Whether there will be a “verified contributor / documentarian” role in addition to standard registered users
+* [X] Reward system design (if included in MVP or later)
+* [X] Notification triggers and channels (future phase)
+* [X] Verification workflow details (report-based only vs optional pre-review for some content)
 
 ---
 
