@@ -27,19 +27,19 @@
 ## Agenda
 
 1. Check the "To Be Finalized" section in the requirements wiki to see if any of them can be written off.
-2. Assign putting the neat Customer Meeting 2 Notes to the appropriate wiki. 
+2. Assign responsibility for uploading the finalized Customer Meeting 2 Notes to the Wiki.
 3. Discuss non-functional requirements.
 
 ---
 
 ## Discussion Items
 
-- Osman talked about the changes he made in non-functional requirements.
-- Discussed the standards that we need to meet (W3C, WCAG 2.1 AA, and OWASP compliance)
-- Sezin talked about notification and search requirements.
-- Worked on some edge case requirements, e.g. what to do with closed or moved places, how to specify a location that no longer exists (geolocation!).
-- Discussed the finalised use case diagram
-- Decided to update the Criteria section in scenarios to reference the correct requirements, as they are finalised.
+- Osman presented updates made to the non-functional requirements.
+- The team discussed required standards (W3C, WCAG 2.1 AA, OWASP compliance).
+- Sezin suggested updates on notification and search requirements.
+- The team discussed edge cases that came up during the Customer Meeting (e.g., closed or moved places, handling non-existing locations using geolocation).
+- Reviewed the finalized the Use Case Diagram.
+- Decided to update the "Criteria" section in scenarios to reference finalized requirements.
 
 ---
 
