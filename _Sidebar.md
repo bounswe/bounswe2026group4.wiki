@@ -20,7 +20,7 @@
 
 - [Weekly Meeting (16.02.2026)](Weekly-Meeting-1)
 - [Weekly Meeting (23.02.2026)](Weekly-Meeting-2)
-
+- [Weekly Meeting (02.03.2026)](Weekly-Meeting-3)
 ---
 ### Conventions
 
