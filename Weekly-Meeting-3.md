@@ -5,9 +5,9 @@
 ## Details
 
 📅 **Date:** 02 / 03 / 2026  
-📍 **Location:** Zoom / Room Name  
-🕒 **Duration:** HH:MM – HH:MM  
-📝 **Note Taker:** Name  
+📍 **Location:** Google Meet 
+🕒 **Duration:** 20:00-HH:MM 
+📝 **Note Taker:**   
 
 ---
 
@@ -26,10 +26,8 @@
 
 ## Agenda
 
-1. Topic 1  
-2. Topic 2  
-3. Topic 3  
-4. Topic 4  
+1. Check the "To Be Finalized" section in the requirements wiki to see if any of them can be written off.
+2. Talk about the tech stack that will be used in the project.   
 
 ---
 
