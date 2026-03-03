@@ -171,14 +171,6 @@ By offering these features, the platform aims to preserve local memory, connect 
 
 ### 1.3.1 Map View
 
-- 1.3.1.1 The platform shall display stories on a map, each represented by a pin.  
-- 1.3.1.2 Clicking on a pin shall display a short story preview.  
-- 1.3.1.3 The map shall support zooming and panning.  
-- 1.3.1.4 The map shall allow users to open the full story page by clicking on the preview.  
-- 1.3.1.5 The map shall zoom in on a location and display stories based on search queries and filters. Refer to Section 1.3.5 for details. 
-
-### 1.3.1 Map View
-
 - 1.3.1.1 The platform shall allow users to select a specific geographic location on the map when creating a story.
 
 - 1.3.1.2 The system shall require users to provide a place name (venue/building/location name) in addition to selecting the geographic location.
@@ -286,8 +278,13 @@ By offering these features, the platform aims to preserve local memory, connect 
 
 - 1.4.1.1 The system shall require a minimum set of fields for story submission to support authenticity and discoverability:
     * Title
+
     * Written narrative text
-    * Story location
+
+    * Geographic location (map selection)
+
+    * Place name (venue/building name)
+
     * Time information 
 
 - 1.4.1.2 The system shall support flexible time resolution for stories (e.g., exact year, approximate year, decade, or year range).  
