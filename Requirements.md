@@ -177,6 +177,29 @@ By offering these features, the platform aims to preserve local memory, connect 
 - 1.3.1.4 The map shall allow users to open the full story page by clicking on the preview.  
 - 1.3.1.5 The map shall zoom in on a location and display stories based on search queries and filters. Refer to Section 1.3.5 for details. 
 
+### 1.3.1 Map View
+
+- 1.3.1.1 The platform shall allow users to select a specific geographic location on the map when creating a story.
+
+- 1.3.1.2 The system shall require users to provide a place name (venue/building/location name) in addition to selecting the geographic location.
+
+- 1.3.1.3 The platform shall display stories on the map, each represented by a pin associated with a specific geographic coordinate.
+
+- 1.3.1.4 If multiple stories exist at the same geographic coordinate, the system shall distinguish them based on place name and time information.
+
+- 1.3.1.5 Clicking on a pin shall display a short story preview including:
+
+    * Place name
+
+    * Time information
+
+    * Story title
+
+- 1.3.1.6 The map shall support zooming and panning.
+
+- 1.3.1.7 The map shall allow users to open the full story page by clicking on the preview.
+
+- 1.3.1.8 The map shall update displayed stories based on active search queries and filters (refer to Section 1.3.5).
 ---
 
 ### 1.3.2 Feed View
