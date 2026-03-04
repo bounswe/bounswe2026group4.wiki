@@ -46,7 +46,7 @@
 - [Elicitation Questions](https://github.com/bounswe/bounswe2026group4/wiki/Elicitation-Questions-%E2%80%90-Local-History-Story-Map)
 - [Project Requirements](https://github.com/bounswe/bounswe2026group4/wiki/Requirements)
 - [Scenarios](https://github.com/bounswe/bounswe2026group4/wiki/Scenarios)
-- [Class Diagram](https://github.com/bounswe/bounswe2026group4/wiki/Scenarios)
+- [Class Diagram](https://github.com/bounswe/bounswe2026group4/wiki/Class-Diagram)
 
 
 ---
