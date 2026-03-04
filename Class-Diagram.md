@@ -209,18 +209,18 @@ User "1" o-- "0..*" Story : submits
 ' Story structure
 Story *-- "1" StoryLocation : located at
 Story *-- "1" TimePeriod : covers
-Story "1" *-- "0..3" Tag : tagged with
+Story "1" *-- "0..6" Tag : tagged with
 Story "1" *-- "0..*" MediaFile : contains
 
 ' Interactions
-User "1" -- "0..*" Comment : writes
+User "writes 1" -- "0..*" Comment
 Story "1" *-- "0..*" Comment : has
 
 User "1" -- "0..*" Like : gives
 Story "1" -- "0..*" Like : receives
 
 User "1" -- "0..*" SavedStory : creates
-Story "1" -- "0..*" SavedStory : saved via
+Story "1" -- "                        0..*" SavedStory : saved via
 
 ' Reporting
 User "1" -- "0..*" Report : submits
@@ -242,5 +242,6 @@ Report -- ReportStatus
 Notification -- NotificationType
 
 @enduml
+
 
 '''
