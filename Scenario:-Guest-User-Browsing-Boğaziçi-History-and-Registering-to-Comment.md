@@ -57,39 +57,33 @@ State the assumptions required before this scenario starts.
 ---
 
 ## Criteria
-- 1.1.1.1 Unregistered users shall be able to view stories on the map interface.
-- 1.1.1.3 Unregistered users shall be able to open and read full story details.
-- 1.1.1.5 Unregistered users shall be able to search locations on the map interface.
-- 1.1.1.7 Unregistered users shall be able to register an account using an email address and password.
-- 1.1.1.8 Unregistered users shall have read-only access and shall not be able to perform restricted actions.
-- 1.2.1.1 The system shall require a unique email address during registration.
-- 1.2.1.2 The system shall validate the e-mail via a 6 digit validation code during registration.
-- 1.2.1.3 The system shall require a unique user name during registration.
-- 1.2.1.4 The system shall require a password that meets the following criteria during registration:
-    * At least 8 characters.
-    * At least 1 number, 1 capital letter and 1 small letter.
-- 1.2.1.5 The system shall require password confirmation during registration.
-- 1.1.2.5 Registered users shall be able to comment on stories.
-- 1.3.1.1 The platform shall display stories on a map, each represented by a pin.
-- 1.3.1.2 Clicking on a pin shall display a short story preview.
-- 1.3.1.4 The map shall allow users to open the full story page by clicking on the preview.
-- 1.3.1.5 The map shall update dynamically according to active search and filter criteria.
-- 1.3.2.1 The platform shall provide a feed view displaying stories in card format.
-- 1.3.2.2 Each story card in the feed shall include: Title, Location, Year or time period, Short preview text, Media indicators (icons for photo, audio, video if available).
-- 1.3.2.5 The feed shall preserve applied filters and search criteria when a user returns from a story page.
-- 1.3.2.7 The feed shall support continuous scrolling or pagination.
-- 1.3.2.8 The system shall show story details in the story view and play the video inline.
-- 1.3.3.1 Selecting a story from the feed or map shall open a dedicated story page.
-- 1.3.3.2 The story page shall display the full written narrative.
-- 1.3.3.3 The story page shall display story metadata including: Location, Year or approximate time period, Contributor name (if public), Submission date.
-- 1.3.3.4 The story page shall display embedded multimedia content (images, audio, video) if available.
-- 1.3.3.5 Multimedia content shall be viewable or playable directly on the story page.
-- 1.3.3.6 The story page shall allow registered users to: Like the story, Comment on the story, Save/bookmark the story.
-- 1.3.3.7 If an unregistered user attempts a restricted action (like, comment, save), the system shall prompt the user to register or log in.
-- 1.3.5.1 The platform shall allow searching stories by keyword.
+- 1.1.1.1 Unregistered users shall be able to view stories on the map interface.  
+- 1.1.1.3 Unregistered users shall be able to open and read full story details.  
+- 1.1.1.5 Unregistered users shall be able to search locations on the map interface.  
+- 1.1.1.7 Unregistered users shall be able to register/create an account.  
+- 1.1.1.8 Unregistered users shall have read-only access and shall not be able to perform restricted actions.  
+- 1.1.2.5 Registered users shall be able to comment on stories.  
+- 1.2.1.1 The system shall require a unique email address during registration.  
+- 1.2.1.2 The system shall validate the e-mail via a 6 digit validation code during registration.  
+- 1.2.1.3 The system shall require a unique user name during registration.  
+- 1.2.1.4 The system shall require a password that meets the defined criteria during registration.  
+- 1.2.1.5 The system shall require password confirmation during registration.  
+- 1.3.1.3 The platform shall display stories on the map, each represented by a pin.  
+- 1.3.1.5 Clicking on a pin shall display a short story preview.  
+- 1.3.1.7 The map shall allow users to open the full story page by clicking on the preview.  
+- 1.3.1.8 The map shall update displayed stories based on active search queries and filters.  
+- 1.3.2.1 The platform shall provide a feed view displaying stories in card format.  
+- 1.3.2.2 Each story card in the feed shall include title, location, date/time period, preview text, and media indicators.  
+- 1.3.2.3 The feed shall preserve applied filters and search criteria when returning from a story page.  
+- 1.3.2.5 The feed shall support continuous scrolling or pagination.  
+- 1.3.3.1 Selecting a story from the feed or map shall open a dedicated story page.  
+- 1.3.3.2 The story page shall display the full written narrative.  
+- 1.3.3.3 The story page shall display story metadata including location, time information, contributor name (if visible), and submission date.  
+- 1.3.3.4 The story page shall display embedded multimedia content if available.  
+- 1.3.3.5 Multimedia content shall be viewable or playable directly on the story page.  
+- 1.3.5.1 The platform shall allow users to search stories.  
+
 ---
-
-
 
 <img width="1500" height="773" alt="1" src="https://github.com/user-attachments/assets/7363da8c-ae2f-4e55-a387-9d28fcde4234" />
 <img width="1497" height="746" alt="2" src="https://github.com/user-attachments/assets/1ccf9860-2bc1-49ee-ab22-ac576388b192" />
