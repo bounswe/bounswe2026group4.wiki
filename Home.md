@@ -52,6 +52,7 @@ Here you can find everything we documented during the initial phases of our proj
 
 ### Customer Meetings
 - [Customer Meeting with Kutay Eroğlu](https://github.com/bounswe/bounswe2026group4/wiki/Customer-Meeting-1)
+- [Customer Meeting with Utkan Gezer](https://github.com/bounswe/bounswe2026group4/wiki/Customer-Meeting-2)
 
 ### Scenarios
 
