@@ -1,6 +1,6 @@
 ![Mockup](https://github.com/user-attachments/assets/1ae18cf9-67ac-436f-b6cc-ef12d4dd2a4a)
 
-Not: Diagram rendered using PlantUML via the PlantUML Integration plugin in IntelliJ IDEA.
+Note: Diagram rendered using PlantUML via the PlantUML Integration plugin in IntelliJ IDEA.
 <details>
 <summary> code </summary>
 
