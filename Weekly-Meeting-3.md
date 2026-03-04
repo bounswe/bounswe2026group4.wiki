@@ -6,7 +6,7 @@
 
 📅 **Date:** 02 / 03 / 2026    
 📍 **Location:** Google Meet   
-🕒 **Duration:** 20:00-HH:MM   
+🕒 **Duration:** 30 minutes  
 📝 **Note Taker:** Sezin Doğan   
 
 ---
