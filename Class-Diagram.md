@@ -1,4 +1,4 @@
-![Mockup](https://github.com/user-attachments/assets/f9160a8b-825e-4625-9304-029db012621f)
+![Mockup](https://github.com/user-attachments/assets/1ae18cf9-67ac-436f-b6cc-ef12d4dd2a4a)
 
 <details>
 <summary> code </summary>
