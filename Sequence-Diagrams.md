@@ -8,7 +8,7 @@
 
 [Sequence Diagram 5](url)
 
-[Sequence Diagram 6](url)
+[Sequence Diagram Aysu Keskin](https://github.com/bounswe/bounswe2026group4/wiki/Aysu-Keskin-Sequence-Diagram)
 
 [Sequence Diagram 7](url)
 
