@@ -29,9 +29,8 @@ The sequence diagram pages have not been created yet and they will be populated 
 
 
 #### Ahmet Çağdaş Girit
-* Designed and created a Use Case UML diagram for scenario 4 and integrated it into the project Wiki page [#52](https://github.com/bounswe/bounswe2026group4/issues/52).
-* Reviewed and analyzed a Use Case diagram prepared by another group, evaluating the consistency. [#53](https://github.com/bounswe/bounswe2026group4/issues/53)
-* Participated in group discussions to resolve ambiguities, identify inconsistencies, and determine how to effectively merge the diagrams into a single coherent and consistent model. [#48](https://github.com/bounswe/bounswe2026group4/issues/48)
+* Discussed the class diagram decisions. [#58](https://github.com/bounswe/bounswe2026group4/issues/58)
+* Created sub-issue for a sequence diagram for a single use case [#63](https://github.com/bounswe/bounswe2026group4/issues/63)
 
 #### Mert Eren Kaplan
 * The Lab 3 Use Case Wiki page has been created. [#50](https://github.com/bounswe/bounswe2026group4/issues/50)
