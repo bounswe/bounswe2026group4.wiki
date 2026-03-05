@@ -1,7 +1,5 @@
 
-<img src="https://github.com/user-attachments/assets/e9ccf43d-14f1-4b4b-bbd9-8f81a2ae55d6" width="900">
-
-
+![alt](https://github.com/user-attachments/assets/5b99f309-578e-4a6d-ac4e-4e5819d6b732)
 
 Note: Diagram rendered using PlantUML via the PlantUML Integration plugin in IntelliJ IDEA.
 <details>
@@ -39,6 +37,7 @@ class User {
   +resetPassword(email: String): void
   +addPoints(points: int): void
   +deductPoints(points: int): void
+  +getContributionCount(): int
   +deleteAccount(): void
 }
 
@@ -52,6 +51,7 @@ class UserProfile {
   -isPhotoPublic: Boolean
   +updateProfile(): void
   +getPublicProfile(): UserProfile
+  +validatePhoto(): boolean
 }
 
 class Admin {
@@ -59,6 +59,9 @@ class Admin {
   +removeContent(contentId: String, reason: String): void
   +banUser(userId: String): void
   +resolveReport(reportId: String, outcome: String): void
+  +removeTag(tagId: String): void
+  +reviewTags(): Tag[]
+  +updateModerationPolicy(policy: String): void
 }
 
 ' ─────────────────────────────────────────
@@ -73,6 +76,7 @@ class Story {
   -status: StoryStatus
   -likeCount: int
   -saveCount: int
+  -removalReason: String
   +publish(): void
   +remove(reason: String): void
   +delete(): void
@@ -106,11 +110,12 @@ class TimePeriod {
 class Tag {
   -tagId: String {id}
   -name: String
+  -isPredefined: Boolean
   +validate(): boolean
 }
 
 ' ─────────────────────────────────────────
-' MAP
+' MAP / FEED / TIMELINE
 ' ─────────────────────────────────────────
 
 interface MapHandler {
@@ -128,6 +133,12 @@ interface FeedHandler {
   +getDefaultFeed(userLocation: String): Story[]
   +sortByRecent(): Story[]
   +sortByPopular(): Story[]
+}
+
+interface TimelineHandler {
+  +loadTimeline(region: String): TimePeriod[]
+  +getStoriesForPeriod(timePeriodId: String): Story[]
+  +filterByLocation(location: String): void
 }
 
 class EmailService {
@@ -184,10 +195,12 @@ class Comment {
 class Like {
   -likeId: String {id}
   -createdAt: Date
+  +remove(): void
 }
 
 class SavedStory {
   -savedAt: Date
+  +remove(): void
 }
 
 class Report {
@@ -275,14 +288,14 @@ Story "0..*" -- "0..3" Tag : tagged with
 Story "1" *-- "0..*" MediaFile : contains
 
 ' Interactions
-User "1" -- "0..*" Comment : writes
+User "1" *-down- "0..*" Comment : writes
 Story "1" *-- "0..*" Comment : has
 
 User "1" -- "0..*" Like : gives
-Story "1" -- "0..*" Like : receives
+Story "1" *-- "0..*" Like : receives
 
-User "1" -- "0..*" SavedStory : creates
-Story "1" -- "0..*" SavedStory : saved via
+User "1" *-down- "0..*" SavedStory :has
+Story "1" *-- "0..*" SavedStory : saved via
 
 ' Reporting
 User "1" -- "0..*" Report : submits
@@ -290,12 +303,13 @@ Story "1" -- "0..*" Report : reported by
 Comment "1" -- "0..*" Report : reported by
 
 ' Admin
-Admin "1" -- "0..*" Report : reviews
+Admin "1" *-up- "0..*" Report : "reviews"
+Admin ..> Tag
 
 ' Gamification (UserBadge as association class)
 User "1" -- "0..*" UserBadge : earns
-Badge "1" -- "0..*" UserBadge : awarded as
-User "1" -- "0..*" Notification : receives
+Badge "1" -- UserBadge : awarded as
+User "1" *-- "0..*" Notification : receives
 User "1" *-- "0..*" NotificationPreference : configures
 
 ' Map
@@ -306,6 +320,11 @@ User ..> EmailService : uses
 ' Feed
 FeedHandler ..> FilterCriteria : filters with
 FeedHandler ..> Story : returns
+
+' Timeline
+TimelineHandler ..> TimePeriod : navigates
+TimelineHandler ..> Story : returns
+TimelineHandler ..> FilterCriteria : filters with
 
 ' Filter
 FilterCriteria "0..*" -- "0..*" Tag : filters by
