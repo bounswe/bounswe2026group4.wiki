@@ -1,6 +1,6 @@
-[Sequence Diagram 1](url)
+[Sequence Diagram 1]()
 
-[Sequence Diagram 2](url)
+[Sequence Diagram Ömer Faruk Çelik](https://github.com/bounswe/bounswe2026group4/wiki/Sequence-Diagram-(%C3%96mer-Faruk-%C3%87elik))
 
 [Sequence Diagram 3](url)
 
@@ -12,4 +12,4 @@
 
 [Sequence Diagram 7](url)
 
-[Sequence Diagram 8](url)
+[Sequence Diagram Osman Yusuf Tosun](https://github.com/bounswe/bounswe2026group4/wiki/Sequence-Diagram-(Osman-Yusuf-Tosun))
