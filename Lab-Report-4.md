@@ -10,9 +10,9 @@ The individual sequence diagram pages have not been created yet and they will be
 ### Individual Contributions
 
 #### Oğuz Semih Arık
-* Designed and created a Use Case UML diagram for the project scenario and integrated it into the project Wiki page [#51](https://github.com/bounswe/bounswe2026group4/issues/51).
-* Reviewed and analyzed a Use Case diagram prepared by another group, evaluating the consistency. [#52](https://github.com/bounswe/bounswe2026group4/issues/52)
-* Participated in group discussions to resolve ambiguities, identify inconsistencies, and determine how to effectively merge the diagrams into a single coherent and consistent model. [#48](https://github.com/bounswe/bounswe2026group4/issues/48)
+* Discussed the class diagram decisions. [#58](https://github.com/bounswe/bounswe2026group4/issues/58)
+* I created a issue where we will keep all the sequence diagrams. [#61](https://github.com/bounswe/bounswe2026group4/issues/61)
+* I decided to add the edit own story sequence diagrams there. [#70](https://github.com/bounswe/bounswe2026group4/issues/70)
 
 
 #### Ömer Faruk Çelik
