@@ -338,5 +338,4 @@ Notification ..> NotificationType
 
 @enduml
 
-
 '''
