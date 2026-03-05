@@ -2,8 +2,8 @@
 [Class Diagram](https://github.com/bounswe/bounswe2026group4/wiki/Class-Diagram)
 
 ### Sequence Diagram Wiki Page
-[Sequence Diagram](https://github.com/bounswe/bounswe2026group4/wiki/Sequence-Diagrams)
-The sequence diagram pages have not been created yet and they will be populated until the deadline.
+[Sequence Diagram](https://github.com/bounswe/bounswe2026group4/wiki/Sequence-Diagrams)   
+The individual sequence diagram pages have not been created yet and they will be populated until the deadline.
 
 ---
 
