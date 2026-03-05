@@ -34,7 +34,7 @@ The sequence diagram pages have not been created yet and they will be populated 
 
 #### Mert Eren Kaplan
 
-* We discussed and revised the class diagram.
+* Discussed the class diagram decisions. [#58](https://github.com/bounswe/bounswe2026group4/issues/58)
 * I created a wiki page where we will keep all the sequence diagrams. [#61](https://github.com/bounswe/bounswe2026group4/issues/61)
 * I decided to add the login and logout sequence diagrams there. [#66](https://github.com/bounswe/bounswe2026group4/issues/66)
 
