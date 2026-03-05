@@ -12,7 +12,10 @@ There was initial uncertainty about how the **Log in** use case should be relate
 - The user has the required media (photos and video) ready before starting the story submission process.  
 - Core system capabilities (map display, story creation, and commenting) are available and functioning.
 
-**Code:** 
+<details>
+<summary>Code</summary>
+
+```
 @startuml
 left to right direction
 skinparam actorStyle stickman
@@ -101,3 +104,5 @@ UC_Comment ..> UC_Timestamp : <<include>>
 UC_OpenStory <.. UC_Notice  : <<extend>>
 
 @enduml
+
+```
