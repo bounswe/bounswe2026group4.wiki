@@ -33,9 +33,12 @@ The sequence diagram pages have not been created yet and they will be populated 
 * Created sub-issue for a sequence diagram for a single use case [#63](https://github.com/bounswe/bounswe2026group4/issues/63)
 
 #### Mert Eren Kaplan
-* The Lab 3 Use Case Wiki page has been created. [#50](https://github.com/bounswe/bounswe2026group4/issues/50)
-* Reviewed and analyzed a Use Case diagram created by another group, evaluating its consistency and overall correctness[#53](https://github.com/bounswe/bounswe2026group4/issues/53) 
-* A Use Cases section was also added to the sidebar to organize all use cases from the reports.[#48](https://github.com/bounswe/bounswe2026group4/issues/48) 
+
+* We discussed and revised the class diagram.
+* I created a wiki page where we will keep all the sequence diagrams. [#61](https://github.com/bounswe/bounswe2026group4/issues/61)
+* I decided to add the login and logout sequence diagrams there. [#66](https://github.com/bounswe/bounswe2026group4/issues/66)
+
+ 
 #### Aysu Keskin
 
 * Designed and created a Use Case UML diagram for the project scenario and integrated it into the project Wiki page  [#50](https://github.com/bounswe/bounswe2026group4/issues/50)
