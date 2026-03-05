@@ -1,4 +1,4 @@
-[Sequence Diagram 1]()
+[Sequence Diagram Oğuz Semih Arık](https://github.com/bounswe/bounswe2026group4/wiki/Sequence-Diagram-(O%C4%9Fuz-Semih-Ar%C4%B1k))
 
 [Sequence Diagram Ömer Faruk Çelik](https://github.com/bounswe/bounswe2026group4/wiki/Sequence-Diagram-(%C3%96mer-Faruk-%C3%87elik))
 
