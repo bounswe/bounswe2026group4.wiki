@@ -276,14 +276,14 @@ enum "<<enumeration>>\nNotificationType" as NotificationType {
 Admin --|> User
 
 ' User - Profile (composition: profile deleted with user)
-User *-- "1" UserProfile : has
+User "1"*-- "1" UserProfile : has
 
 ' User submits stories (aggregation: stories anonymized, not deleted)
 User "1" o-- "0..*" Story : submits
 
 ' Story structure
-Story *-- "1" StoryLocation : located at
-Story *-- "1" TimePeriod : covers
+Story "1"*-- "1" StoryLocation : located at
+Story "1"*-- "1" TimePeriod : covers
 Story "0..*" -- "0..3" Tag : tagged with
 Story "1" *-- "0..*" MediaFile : contains
 
