@@ -13,6 +13,8 @@ The individual sequence diagram pages have not been created yet and they will be
 * Discussed the class diagram decisions. [#58](https://github.com/bounswe/bounswe2026group4/issues/58)
 * I created a issue where we will keep all the sequence diagrams. [#61](https://github.com/bounswe/bounswe2026group4/issues/61)
 * I decided to add the edit own story sequence diagrams there. [#70](https://github.com/bounswe/bounswe2026group4/issues/70)
+* I created lab 4 wiki page. [#61](https://github.com/bounswe/bounswe2026group4/wiki/Lab-Report-4)
+
 
 
 #### Ömer Faruk Çelik
