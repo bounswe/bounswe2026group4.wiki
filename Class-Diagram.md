@@ -1,5 +1,5 @@
 
-![alt](https://github.com/user-attachments/assets/5b99f309-578e-4a6d-ac4e-4e5819d6b732)
+![alt](https://github.com/user-attachments/assets/7acc4d0e-cc0b-4d96-8552-2c8a310cac72)
 
 Note: Diagram rendered using PlantUML via the PlantUML Integration plugin in IntelliJ IDEA.
 <details>
