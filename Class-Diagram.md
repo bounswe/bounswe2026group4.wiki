@@ -1,11 +1,13 @@
-![Mockup](https://github.com/user-attachments/assets/1ae18cf9-67ac-436f-b6cc-ef12d4dd2a4a)
+
+<img src="https://github.com/user-attachments/assets/e9ccf43d-14f1-4b4b-bbd9-8f81a2ae55d6" width="900">
+
+
 
 Note: Diagram rendered using PlantUML via the PlantUML Integration plugin in IntelliJ IDEA.
 <details>
 <summary> code </summary>
 
 ```code
-
 @startuml
 skinparam style strictuml
 skinparam classAttributeIconSize 0
@@ -33,6 +35,10 @@ class User {
   +login(email: String, password: String): boolean
   +logout(): void
   +register(email: String, username: String, password: String): void
+  +changePassword(oldPassword: String, newPassword: String): void
+  +resetPassword(email: String): void
+  +addPoints(points: int): void
+  +deductPoints(points: int): void
   +deleteAccount(): void
 }
 
@@ -49,7 +55,6 @@ class UserProfile {
 }
 
 class Admin {
-  -adminId: String {id}
   +reviewReport(reportId: String): void
   +removeContent(contentId: String, reason: String): void
   +banUser(userId: String): void
@@ -70,11 +75,13 @@ class Story {
   -saveCount: int
   +publish(): void
   +remove(reason: String): void
-  +edit(): void
+  +delete(): void
+  +edit(title: String, narrativeText: String): void
   +getLikeCount(): int
 }
 
-enum StoryStatus {
+enum "<<enumeration>>\nStoryStatus" as StoryStatus {
+  DRAFT
   PUBLISHED
   REMOVED
 }
@@ -103,6 +110,46 @@ class Tag {
 }
 
 ' ─────────────────────────────────────────
+' MAP
+' ─────────────────────────────────────────
+
+interface MapHandler {
+  +displayStoryPins(criteria: FilterCriteria): void
+  +selectLocation(): StoryLocation
+  +searchLocation(query: String): StoryLocation[]
+  +getPreview(storyId: String): Story
+  +zoomToRegion(region: String): void
+  +geocodeAddress(address: String): StoryLocation
+}
+
+interface FeedHandler {
+  +loadFeed(criteria: FilterCriteria): Story[]
+  +loadNextPage(): Story[]
+  +getDefaultFeed(userLocation: String): Story[]
+  +sortByRecent(): Story[]
+  +sortByPopular(): Story[]
+}
+
+class EmailService {
+  +sendVerificationCode(email: String): void
+  +sendPasswordResetLink(email: String): void
+}
+
+' ─────────────────────────────────────────
+' FILTER
+' ─────────────────────────────────────────
+
+class FilterCriteria {
+  -keyword: String
+  -locationFilter: String
+  -startYear: int
+  -endYear: int
+  +addTagFilter(tag: Tag): void
+  +clearFilters(): void
+  +hasActiveFilters(): boolean
+}
+
+' ─────────────────────────────────────────
 ' MEDIA
 ' ─────────────────────────────────────────
 
@@ -116,7 +163,7 @@ class MediaFile {
   +getMetadata(): String
 }
 
-enum MediaType {
+enum "<<enumeration>>\nMediaType" as MediaType {
   IMAGE
   AUDIO
   VIDEO
@@ -154,7 +201,7 @@ class Report {
   +resolve(outcome: String): void
 }
 
-enum ReportReason {
+enum "<<enumeration>>\nReportReason" as ReportReason {
   SPAM
   FALSE_CONTENT
   HARASSMENT
@@ -163,7 +210,7 @@ enum ReportReason {
   OTHER
 }
 
-enum ReportStatus {
+enum "<<enumeration>>\nReportStatus" as ReportStatus {
   PENDING
   RESOLVED
 }
@@ -176,7 +223,18 @@ class Badge {
   -badgeId: String {id}
   -name: String
   -description: String
+  -criteria: String
+}
+
+class UserBadge {
   -awardedAt: Date
+}
+
+class NotificationPreference {
+  -preferenceId: String {id}
+  -type: NotificationType
+  -isEnabled: Boolean
+  +toggle(): void
 }
 
 class Notification {
@@ -188,7 +246,7 @@ class Notification {
   +markAsRead(): void
 }
 
-enum NotificationType {
+enum "<<enumeration>>\nNotificationType" as NotificationType {
   NEW_COMMENT
   NEW_LIKE
   MODERATION_ACTION
@@ -201,7 +259,10 @@ enum NotificationType {
 ' RELATIONSHIPS
 ' ─────────────────────────────────────────
 
-' User ─ Profile (composition: profile deleted with user)
+' 1. Admin inherits from User
+Admin --|> User
+
+' User - Profile (composition: profile deleted with user)
 User *-- "1" UserProfile : has
 
 ' User submits stories (aggregation: stories anonymized, not deleted)
@@ -210,18 +271,18 @@ User "1" o-- "0..*" Story : submits
 ' Story structure
 Story *-- "1" StoryLocation : located at
 Story *-- "1" TimePeriod : covers
-Story "1" *-- "0..6" Tag : tagged with
+Story "0..*" -- "0..3" Tag : tagged with
 Story "1" *-- "0..*" MediaFile : contains
 
 ' Interactions
-User "writes 1" -- "0..*" Comment
+User "1" -- "0..*" Comment : writes
 Story "1" *-- "0..*" Comment : has
 
 User "1" -- "0..*" Like : gives
 Story "1" -- "0..*" Like : receives
 
 User "1" -- "0..*" SavedStory : creates
-Story "1" -- "                        0..*" SavedStory : saved via
+Story "1" -- "0..*" SavedStory : saved via
 
 ' Reporting
 User "1" -- "0..*" Report : submits
@@ -231,16 +292,30 @@ Comment "1" -- "0..*" Report : reported by
 ' Admin
 Admin "1" -- "0..*" Report : reviews
 
-' Gamification
-User "1" -- "0..*" Badge : earns
+' Gamification (UserBadge as association class)
+User "1" -- "0..*" UserBadge : earns
+Badge "1" -- "0..*" UserBadge : awarded as
 User "1" -- "0..*" Notification : receives
+User "1" *-- "0..*" NotificationPreference : configures
 
-' Enums
-Story -- StoryStatus
-MediaFile -- MediaType
-Report -- ReportReason
-Report -- ReportStatus
-Notification -- NotificationType
+' Map
+MapHandler ..> Story : displays
+MapHandler ..> StoryLocation : reads/creates
+User ..> EmailService : uses
+
+' Feed
+FeedHandler ..> FilterCriteria : filters with
+FeedHandler ..> Story : returns
+
+' Filter
+FilterCriteria "0..*" -- "0..*" Tag : filters by
+
+' Enums (dependency)
+Story ..> StoryStatus
+MediaFile ..> MediaType
+Report ..> ReportReason
+Report ..> ReportStatus
+Notification ..> NotificationType
 
 @enduml
 
