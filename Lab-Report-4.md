@@ -23,10 +23,9 @@ The sequence diagram pages have not been created yet and they will be populated 
 * I selected View Story on Timeline as my use case and started planning the sequence diagram by identifying main participants and the expected message flow (including basic alternative/error paths). [#68](https://github.com/bounswe/bounswe2026group4/issues/68)
 
 #### Sezin Doğan
-* Designed and created a Use Case UML diagram for scenario 4 and integrated it into the project Wiki page [#52](https://github.com/bounswe/bounswe2026group4/issues/52).
-* Reviewed and analyzed a Use Case diagram prepared by another group, evaluating the consistency. [#53](https://github.com/bounswe/bounswe2026group4/issues/53)
-* Participated in group discussions to resolve ambiguities, identify inconsistencies, and determine how to effectively merge the diagrams into a single coherent and consistent model. [#48](https://github.com/bounswe/bounswe2026group4/issues/48)
-
+* Reviewed current class diagram during the team discussion and contributed to updating/refining it to better match the project requirements. [#58](https://github.com/bounswe/bounswe2026group4/issues/58)
+* Noted remaining class/use case design adjustments needed to keep the design coherent with multiple use cases. [#58](https://github.com/bounswe/bounswe2026group4/issues/58)
+* Selected Comment/delete Comment as my use case and started planning the sequence diagram by identifying main participants and the expected flow (including basic alternative/error paths). [#69](https://github.com/bounswe/bounswe2026group4/issues/69)
 
 #### Ahmet Çağdaş Girit
 * Discussed the class diagram decisions. [#58](https://github.com/bounswe/bounswe2026group4/issues/58)
