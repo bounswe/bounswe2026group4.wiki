@@ -2,7 +2,7 @@ This is the Use Case Diagram for [Scenario 2: Preserving the Memory of Eski Çı
 
 It is prepared by sub-group 4, @OguzSemih and @KmalM.  
 
-<img width="1541" height="696" alt="image" src="https://github.com/user-attachments/assets/5392d441-2e54-4c3f-b074-453652ee89fd" />
+<img width="1549" height="704" alt="image" src="https://github.com/user-attachments/assets/968b75dd-b78f-4ea6-8b08-5a8b11860725" />
 
 **Ambiguity:**  
 There was initial uncertainty about how the **Log in** use case should be related to the user and whether it should be modeled as a direct association or as a prerequisite for other actions. After discussion, we decided to model login as a required step for actions such as story submission and commenting.
@@ -73,8 +73,8 @@ User --> UC_Notice
 UC_AddStory ..> UC_Login : <<include>>
 UC_Comment ..> UC_Login : <<include>>
 
-' Search includes zoom
-UC_Search ..> UC_Zoom : <<include>>
+' Search extended by zoom
+ UC_Search <.. UC_Zoom  : <<extend>>
 
 ' Add story includes opening form and submitting
 UC_AddStory ..> UC_OpenForm : <<include>>
@@ -84,18 +84,18 @@ UC_AddStory ..> UC_Submit : <<include>>
 UC_Submit ..> UC_Title : <<include>>
 UC_Submit ..> UC_Time : <<include>>
 UC_Submit ..> UC_Desc : <<include>>
-UC_Submit ..> UC_Photos : <<include>>
-UC_Submit ..> UC_Video : <<include>>
+UC_Submit <.. UC_Photos : <<extend>>
+UC_Submit <.. UC_Video : <<extend>>
 
 UC_Submit ..> UC_Validate : <<include>>
 UC_Submit ..> UC_FileSize : <<include>>
 UC_Submit ..> UC_Progress : <<include>>
-UC_Submit ..> UC_Publish : <<include>>
+UC_Submit <.. UC_Publish : <<extend>>
 UC_Publish ..> UC_Pin : <<include>>
 
 ' Open story includes viewing media
-UC_OpenStory ..> UC_ViewPhotos : <<include>>
-UC_OpenStory ..> UC_WatchVideo : <<include>>
+UC_OpenStory <.. UC_ViewPhotos : <<extend>>
+UC_OpenStory <.. UC_WatchVideo : <<extend>>
 
 ' Comment includes timestamp display
 UC_Comment ..> UC_Timestamp : <<include>>
