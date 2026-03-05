@@ -1,13 +1,10 @@
-### Wiki Pages for Use Sequence Diagrams
+### Class Diagram Wiki Page
+[Class Diagram](https://github.com/bounswe/bounswe2026group4/wiki/Class-Diagram)
 
-- **Diagram 1:** [Use Sequence Diagram 1](https://github.com/bounswe/bounswe2026group4/wiki/Use-Case-Diagram-(Initial)-%E2%80%90-%5BScenario-1%5D:)
-- **Diagram 2:** [Use Sequence Diagram 2](https://github.com/bounswe/bounswe2026group4/wiki/Use-Case-Diagram-(2)-%E2%80%90-4)
-- **Diagram 3:** [Use Sequence Diagram 3](https://github.com/bounswe/bounswe2026group4/wiki/Use-Case-Diagram-(initial)-–-3)
-- **Diagram 4:** [Use Sequence Diagram 4](https://github.com/bounswe/bounswe2026group4/wiki/Use-Case-Diagram-4)
-- **Diagram 5:** [Use Sequence Diagram 1](https://github.com/bounswe/bounswe2026group4/wiki/Use-Case-Diagram-(Initial)-%E2%80%90-%5BScenario-1%5D:)
-- **Diagram 6:** [Use Sequence Diagram 2](https://github.com/bounswe/bounswe2026group4/wiki/Use-Case-Diagram-(2)-%E2%80%90-4)
-- **Diagram 7:** [Use Sequence Diagram 3](https://github.com/bounswe/bounswe2026group4/wiki/Use-Case-Diagram-(initial)-–-3)
-- **Diagram 8:** [Use Sequence Diagram 4](https://github.com/bounswe/bounswe2026group4/wiki/Use-Case-Diagram-4)
+### Sequence Diagram Wiki Page
+[Sequence Diagram](https://github.com/bounswe/bounswe2026group4/wiki/Sequence-Diagrams)
+The sequence diagram pages have not been created yet and they will be populated until the deadline.
+
 ---
 
 ### Individual Contributions
