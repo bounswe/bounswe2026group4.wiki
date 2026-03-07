@@ -6,7 +6,7 @@
 
 [Sequence Diagram Kemal Mahmutoğulları](https://github.com/bounswe/bounswe2026group4/wiki/Sequence-Diagram-Kemal-Mahmuto%C4%9Fullar%C4%B1)
 
-[Sequence Diagram 5](url)
+[Sequence Diagram Mert Eren Kaplan](https://github.com/bounswe/bounswe2026group4/wiki/Sequence-Diagram-(Mert-Eren-Kaplan))
 
 [Sequence Diagram Aysu Keskin](https://github.com/bounswe/bounswe2026group4/wiki/Sequence-Diagram-(Aysu-Keskin))
 
