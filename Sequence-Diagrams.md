@@ -4,7 +4,7 @@
 
 [Sequence Diagram Sezin Doğan](url)
 
-[Sequence Diagram Ahmet Çağdaş Girit](https://github.com/bounswe/bounswe2026group4/wiki/Sequence-Diagram-(AHMET-%C3%87A%C4%9EDA%C5%9E-G%C4%B0R%C4%B0T))
+[Sequence Diagram Ahmet Çağdaş Girit](https://github.com/bounswe/bounswe2026group4/wiki/Sequence-Diagram-(Ahmet-%C3%87a%C4%9Fda%C5%9F-Girit))
 
 [Sequence Diagram Kemal Mahmutoğulları](https://github.com/bounswe/bounswe2026group4/wiki/Sequence-Diagram-Kemal-Mahmuto%C4%9Fullar%C4%B1)
 
