@@ -12,8 +12,6 @@
 
 [Sequence Diagram Aysu Keskin](https://github.com/bounswe/bounswe2026group4/wiki/Sequence-Diagram-(Aysu-Keskin))
 
-[Sequence Diagram 7](url)
-
 [Sequence Diagram Osman Yusuf Tosun](https://github.com/bounswe/bounswe2026group4/wiki/Sequence-Diagram-(Osman-Yusuf-Tosun))
 
 
