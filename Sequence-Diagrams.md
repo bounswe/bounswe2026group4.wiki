@@ -13,3 +13,6 @@
 [Sequence Diagram 7](url)
 
 [Sequence Diagram Osman Yusuf Tosun](https://github.com/bounswe/bounswe2026group4/wiki/Sequence-Diagram-(Osman-Yusuf-Tosun))
+
+
+##  Sequence Diagram for Register / Create Account use case including Verify Email
