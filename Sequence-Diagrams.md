@@ -27,3 +27,4 @@
 <img width="819" height="1344" alt="image" src="https://github.com/user-attachments/assets/953f1942-744c-480c-a45a-b754633a5a93" />
 
 
+## Sequence Diagram: View Stories on Timeline
