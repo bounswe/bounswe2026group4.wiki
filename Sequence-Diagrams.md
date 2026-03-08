@@ -28,3 +28,4 @@
 
 
 ## Sequence Diagram: View Stories on Timeline
+<img width="960" height="1270" alt="image" src="https://github.com/user-attachments/assets/62257c52-4158-428d-8db5-c8cfc251c656" />
