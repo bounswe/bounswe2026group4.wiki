@@ -23,3 +23,5 @@
 ## Sequence Diagram for Comment on Story/Remove Own Comment
 ![image](https://github.com/user-attachments/assets/ea8fa04f-880c-4858-8dfa-24ec8e5b5afc)
 
+## Upload / Manage Story Media - Sequence Diagram
+
