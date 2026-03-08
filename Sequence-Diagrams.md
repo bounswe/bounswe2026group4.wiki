@@ -34,3 +34,4 @@
 <img width="533" height="589" alt="image" src="https://github.com/user-attachments/assets/67a0e28c-1fb6-4c6a-8d82-24b46e352930" />
 
 ## Sequence Diagram for Submit Story
+<img width="1444" height="1496" alt="image" src="https://github.com/user-attachments/assets/aaba5e52-8d0d-41a3-b842-7f50a2906650" />
