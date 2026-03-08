@@ -4,8 +4,7 @@ This use case diagram has been prepared based on **[Scenario 1](https://github.c
 
 It is prepared by sub-group 3, @omarreis01 and @OsmanYusufTosun.
 
-<img width="1602" height="508" alt="image" src="https://github.com/user-attachments/assets/7dbc41b6-9132-4c12-8280-8486bb276e49" />
-
+<img width="1592" height="435" alt="image" src="https://github.com/user-attachments/assets/9d59d1b7-9981-420d-8298-fd78f5b8adac" />
 The following code was used to generate **Use Case Scenario Diagram 1 (Guest User Browsing Boğaziçi History and Registering to Comment)**:
 
 <details>
@@ -13,7 +12,6 @@ The following code was used to generate **Use Case Scenario Diagram 1 (Guest Use
 <summary>Code</summary>
 
 ```
-
 @startuml
 skinparam backgroundColor white
 skinparam actorStyle awesome
@@ -45,9 +43,6 @@ rectangle "StoryMap Platform" {
     usecase "Register Account" as UC12
     usecase "Enter Email &\nCredentials" as UC13
     usecase "Verify Email\n(6-digit code)" as UC14
-    usecase "Validate Password\nCriteria" as UC15
-    usecase "Validate Unique\nEmail" as UC16
-    usecase "Validate Unique\nUsername" as UC17
 
     usecase "Comment on\nStory" as UC18
     usecase "Like Story" as UC19
@@ -75,14 +70,11 @@ UC4 <.. UC5 : <<extend>>
 UC6 <.. UC4 : <<extend>>
 UC5 ..> UC7 : <<include>>
 UC5 ..> UC8 : <<include>>
-UC5 ..> UC9 : <<include>>
-UC6 ..> UC11 : <<include>>
+UC5 <.. UC9 : <<extend>>
+UC6 <.. UC11 : <<extend>>
 
 UC12 ..> UC13 : <<include>>
 UC12 ..> UC14 : <<include>>
-UC12 ..> UC15 : <<include>>
-UC12 ..> UC16 : <<include>>
-UC12 ..> UC17 : <<include>>
 
 ' Click Pin is part of View Interactive Map
 UC2 <.. UC3 : <<extend>>
@@ -91,6 +83,7 @@ UC2 <.. UC3 : <<extend>>
 UC1 ..> UC2 : <<include>>
 
 @enduml
+
 
 ```
 </details>
