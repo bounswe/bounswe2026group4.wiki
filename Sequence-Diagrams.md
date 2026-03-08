@@ -33,3 +33,4 @@
 ## Sequence Diagrom for Login / Logout
 <img width="533" height="589" alt="image" src="https://github.com/user-attachments/assets/67a0e28c-1fb6-4c6a-8d82-24b46e352930" />
 
+## Sequence Diagram for Submit Story
