@@ -19,3 +19,5 @@
 
 ##  Sequence Diagram for Register / Create Account use case including Verify Email
 ![alt](https://github.com/user-attachments/assets/43e836ca-ff82-4e64-80d4-a17f7855a188)
+##  Sequence Diagram for Remove Comment and Ban User for use case including Admin Moderation
+<img width="860" height="909" alt="image" src="https://github.com/user-attachments/assets/caf1566a-6dc3-4e57-bc36-bf6c66ab86a1" />
