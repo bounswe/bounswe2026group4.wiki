@@ -2,7 +2,7 @@
 
 [Sequence Diagram Ömer Faruk Çelik](https://github.com/bounswe/bounswe2026group4/wiki/Sequence-Diagram-(%C3%96mer-Faruk-%C3%87elik))
 
-[Sequence Diagram Sezin Doğan](url)
+[Sequence Diagram Sezin Doğan](https://github.com/bounswe/bounswe2026group4/wiki/Sequence-Diagram-3)
 
 [Sequence Diagram Ahmet Çağdaş Girit](https://github.com/bounswe/bounswe2026group4/wiki/Sequence-Diagram-(Ahmet-%C3%87a%C4%9Fda%C5%9F-Girit))
 
