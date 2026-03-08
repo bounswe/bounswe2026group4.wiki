@@ -16,3 +16,4 @@
 
 
 ##  Sequence Diagram for Register / Create Account use case including Verify Email
+![alt](https://github.com/user-attachments/assets/43e836ca-ff82-4e64-80d4-a17f7855a188)
