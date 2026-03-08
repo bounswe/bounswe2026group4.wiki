@@ -24,4 +24,6 @@
 ![image](https://github.com/user-attachments/assets/ea8fa04f-880c-4858-8dfa-24ec8e5b5afc)
 
 ## Upload / Manage Story Media - Sequence Diagram
+<img width="819" height="1344" alt="image" src="https://github.com/user-attachments/assets/953f1942-744c-480c-a45a-b754633a5a93" />
+
 
