@@ -1,5 +1,5 @@
 ## Use case diagram for [Unregistered User Web](https://github.com/bounswe/bounswe2026group4/wiki/Scenario:-Unregistered-User-Web)  Scenario
-<img width="566" height="247" alt="image" src="https://github.com/user-attachments/assets/1d95f264-cea1-4fea-9cba-91bde86221dc" />
+<img width="704" height="385" alt="image" src="https://github.com/user-attachments/assets/fe7858fe-e9a8-49c8-8455-943ce251b34d" />
 
 ## Note on Assumptions and Ambiguities
 
