@@ -4,13 +4,13 @@ It is prepared by sub-group 1, @sezindogan and @AHMET-CAGDAS-GIRIT.
 
 We assumed that the second reader that was only browsing was a guest user.   
 
-<img width="1308" height="767" alt="image" src="https://github.com/user-attachments/assets/2fa78310-7129-4555-b6b2-270b54cde948" />
+<img width="1269" height="743" alt="use_case" src="https://github.com/user-attachments/assets/7f7663f9-b44e-49a1-80c3-62fe2f8886bf" />
+
 
 <details>
 <summary>Code</summary>
 
 ```
-UML Code:
 @startuml
 left to right direction
 
@@ -34,7 +34,7 @@ rectangle "Local History Story Map System" {
   (Add New Story) as UC8
   (Upload Media) as UC9
   (Upload Text) as UC10
-  (Associate Story with Location) as UC11
+  (Associate Story with Location and Time) as UC11
   (View stories) as UC12
   (Save story) as UC13
   (Add title) as UC14
@@ -46,8 +46,9 @@ Guest --> UC4
 Guest --> UC6
 Guest --> UC7
 Guest --> UC1
-UC4 --> UC5 : <<include>>
-UC5 --> UC12 : <<include>>
+UC4 <-- UC5 : <<extend>>
+UC5 <-- UC12 : <<extend>>
+UC7 <-- UC6 : <<extend>>
 
 ' Registered user additional capabilities
 
@@ -56,12 +57,12 @@ Registered --> UC8
 
 
 UC1 --> UC2 : <<include>>
-UC6 --> UC12 : <<include>>
-UC8 --> UC9 : <<include>>
+UC6 <-- UC12 : <<extend>>
+UC8 <-- UC9 : <<extend>>
 UC8 --> UC10 : <<include>>
 UC8 --> UC11 : <<include>>
 UC8 --> UC13 : <<include>>
 UC8 --> UC14 : <<include>>
-UC8 --> UC15 : <<include>>
+UC8 <-- UC15 : <<extend>>
 @enduml
 ```
