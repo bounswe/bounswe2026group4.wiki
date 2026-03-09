@@ -6,6 +6,10 @@ We assumed that the second reader that was only browsing was a guest user.
 
 <img width="1308" height="767" alt="image" src="https://github.com/user-attachments/assets/2fa78310-7129-4555-b6b2-270b54cde948" />
 
+<details>
+<summary>Code</summary>
+
+```
 UML Code:
 @startuml
 left to right direction
@@ -60,3 +64,4 @@ UC8 --> UC13 : <<include>>
 UC8 --> UC14 : <<include>>
 UC8 --> UC15 : <<include>>
 @enduml
+```
