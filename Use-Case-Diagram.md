@@ -1,5 +1,5 @@
 
-<img width="1269" height="2740" alt="image" src="https://github.com/user-attachments/assets/49a1df8a-4207-4cfd-a4d4-a62cdba3a512" />
+<img width="1269" height="2752" alt="image" src="https://github.com/user-attachments/assets/bb2edbf7-3ce7-4004-b905-c4a428772db5" />
 
 
 <details>
@@ -7,6 +7,7 @@
 
 ```code
 
+@startuml
 @startuml
 left to right direction
 skinparam packageStyle rectangle
@@ -30,18 +31,22 @@ rectangle "Local History Story Map" {
   usecase "View Public\nProfile" as UC9
   usecase "View Stories\nby Tag" as UC10
   usecase "Register /\nCreate Account" as UC11
+  usecase "Add Story Metedata" as UC42
+  usecase "Change Story Metedata" as UC43
+  
 
   ' =========================
   ' Authentication & Profile
   ' =========================
   usecase "Login" as UC12
   usecase "Logout" as UC13
-  usecase "Verify Email" as UC14
+  usecase "Verify Email\nvia Code" as UC14
   usecase "Reset Password" as UC15
   usecase "Change Password" as UC16
   usecase "Manage Profile\n& Privacy Settings" as UC17
   usecase "Delete Account" as UC18
   usecase "View Saved Stories" as UC19
+  usecase "Authenticate\nUser" as UC44
 
   ' =========================
   ' Story Contribution
@@ -100,13 +105,15 @@ rectangle "Local History Story Map" {
 
   ' Registration/authentication flows
   UC11 ..> UC14 : <<include>>
-
+  UC12 ..> UC44 : <<include>>
 
   ' Story submission details
-  UC20 ..> UC22 : <<include>>
-  UC20 ..> UC23 : <<include>>
-  UC21 ..> UC22 : <<include>>
-  UC21 ..> UC23 : <<include>>
+  UC20 <.. UC22 : <<extend>>
+  UC20 <.. UC23 : <<extend>>
+  UC21 <.. UC22 : <<extend>>
+  UC21 <.. UC23 : <<extend>>
+  UC20 ..> UC42 : <<include>>
+  UC21 <.. UC43 : <<extend>>
 
   ' Moderation flow
   UC35 <.. UC36 : <<extend>>
