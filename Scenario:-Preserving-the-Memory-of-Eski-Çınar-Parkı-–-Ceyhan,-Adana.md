@@ -83,26 +83,26 @@ Her motivation is not only nostalgia, but the preservation of cultural continuit
 
 This scenario is supported by the following requirements.
 
----
 
-## Authentication and Access
+
+### Authentication and Access
 
 - **1.1.2.1** Registered users shall be able to log in and log out securely.  
 - **1.2.1.6** The system shall authenticate users via email and password during log-in.  
 - **1.1.2.10** Registered users shall be able to do everything the unregistered users can do.  
 
----
 
-## Map Interaction and Location Selection
+
+### Map Interaction and Location Selection
 
 - **1.3.1.1** The platform shall allow users to select a specific geographic location on the map when creating a story.  
 - **1.3.1.2** The system shall require users to provide a place name (venue/building/location name) in addition to selecting the geographic location.  
 - **1.3.1.6** The map shall support zooming and panning.  
 - **1.3.1.8** The map shall update displayed stories based on active search queries and filters.  
 
----
 
-## Search and Filtering
+
+### Search and Filtering
 
 - **1.3.5.1** The platform shall allow users to search stories by:
   - Story title  
@@ -110,9 +110,9 @@ This scenario is supported by the following requirements.
   - Tags  
   - Location name  
 
----
 
-## Story Submission
+
+### Story Submission
 
 - **1.1.2.2** Registered users shall be able to create and submit stories.  
 
@@ -127,9 +127,9 @@ This scenario is supported by the following requirements.
 
 - **1.4.1.4** The system shall allow users to submit stories associated with locations different from their profile location.  
 
----
 
-## Media Upload and Management
+
+### Media Upload and Management
 
 - **1.4.2.1** The system shall support story media uploads including:
   - Images  
@@ -142,9 +142,9 @@ This scenario is supported by the following requirements.
 
 - **1.4.2.4** The system shall associate uploaded media with the story record and preserve media metadata needed for rendering.  
 
----
 
-## Story Visibility and Display
+
+### Story Visibility and Display
 
 - **1.4.3.1** The system shall maintain a story status, including at minimum:
   - Published  
@@ -181,21 +181,11 @@ This scenario is supported by the following requirements.
 
 - **1.3.3.5** Multimedia content shall be viewable or playable directly on the story page.  
 
----
 
-## User Interaction
+
+### User Interaction
 
 - **1.1.2.5** Registered users shall be able to comment on stories.  
-
----
-
-## Usability and Validation
-
-- **2.2.2** All forms shall provide clear validation messages for incorrect or missing inputs.  
-
-- **2.3.1** The system shall prevent data loss during story submission.  
-
-- **2.3.2** If an operation fails, the system shall display a meaningful error message without exposing sensitive system details.  
 ## Mock-up
 ### Mock-up 1
 ![Mockup](https://github.com/user-attachments/assets/4947008d-c77d-496e-9248-8ff098a6cf16)
