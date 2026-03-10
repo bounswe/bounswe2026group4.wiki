@@ -79,12 +79,14 @@ Here you can find everything we documented during the initial phases of our proj
 - [Weekly Meeting 1 (16.02.2026)](https://github.com/bounswe/bounswe2026group4/wiki/Weekly-Meeting-1)
 - [Weekly Meeting 2 (23.02.2026)](https://github.com/bounswe/bounswe2026group4/wiki/Weekly-Meeting-2)
 - [Weekly Meeting 3 (02.03.2026)](https://github.com/bounswe/bounswe2026group4/wiki/Weekly-Meeting-3)
+- [Weekly meeting 4 (10.03.2026)](https://github.com/bounswe/bounswe2026group4/wiki/Weekly-Meeting-4)
 
 ---
 ## 💻 Lab Reports
 - [Lab Report 1 (12.02.2026)](https://github.com/bounswe/bounswe2026group4/wiki/Lab-Report-1)
 - [Lab Report 2 (19.02.2026)](https://github.com/bounswe/bounswe2026group4/wiki/Lab-Report-2)
 - [Lab Report 3 (26.02.2026)](https://github.com/bounswe/bounswe2026group4/wiki/Lab-Report-3)
+- [Lab Report 4 (05.03.2026)](https://github.com/bounswe/bounswe2026group4/wiki/Lab-Report-4)
 
 ---
 
@@ -100,4 +102,4 @@ Here we have some templates to make our contributions to the project easier
 
 ---
 
-_Last updated: [19.02.2026]_
+_Last updated: [10.03.2026]_
