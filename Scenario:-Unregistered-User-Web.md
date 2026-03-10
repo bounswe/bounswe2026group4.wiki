@@ -92,29 +92,33 @@ Elif is a 10th-grade student taking a history course. She prefers interactive an
 - She gains a deeper and more emotional understanding of the event through text, videos, audio testimonies, and photographs.  
 - The platform supports educational use by combining map-based exploration with a multimedia story feed.  
 
-## Criteria
+## Criteria (Updated)
 
 1.1.1.1 Unregistered users shall be able to view stories on the map interface.  
 1.1.1.2 Unregistered users shall be able to view stories in feed format.  
 1.1.1.3 Unregistered users shall be able to open and read full story details.  
 1.1.1.4 Unregistered users shall be able to view story metadata (location, time period, contributor name if public).  
-1.1.1.5 Unregistered users shall be able to search stories.  
+1.1.1.5 Unregistered users shall be able to search locations on the map interface.  
+1.1.1.6 Unregistered users shall be able to filter stories based on metadata.  
 
-1.2.2.1 The platform shall provide a feed view displaying stories in card format.  
-1.2.2.2 Each story card in the feed shall include:  
+1.3.2.1 The platform shall provide a feed view displaying stories in card format.  
+
+1.3.2.2 Each story card in the feed shall include:  
 - Title  
 - Location  
-- Year or time period  
-- Short preview text  
+- Date or time period  
+- Short preview text (first 20 words)  
 - Media indicators (icons for photo, audio, video if available)  
 
-1.2.2.3 The feed shall update dynamically based on search queries.  
+1.3.2.3 The feed shall preserve applied filters and search criteria when a user clicks on a story and returns from the story page.  
 
-1.2.3.1 Selecting a story from the feed or map shall open a dedicated story page.  
-1.2.3.2 The story page shall display the full written narrative.  
-1.2.3.4 The story page shall display embedded multimedia content (images, audio, video) if available.  
-1.2.3.5 Multimedia content shall be viewable or playable directly on the story page.    
+1.3.3.1 Selecting a story from the feed or map shall open a dedicated story page.  
 
+1.3.3.2 The story page shall display the full written narrative.  
+
+1.3.3.4 The story page shall display embedded multimedia content (images, audio, video) if available.  
+
+1.3.3.5 Multimedia content shall be viewable or playable directly on the story page.
 
 
 <img width="700" height="700" alt="Screenshot 2026-02-19 at 14 20 45" src="https://github.com/user-attachments/assets/9ebf476f-c666-48f3-9685-09b9f9634934" />
