@@ -28,7 +28,7 @@
 
 
 ## Sequence Diagram: View Stories on Timeline
-<img width="960" height="1270" alt="image" src="https://github.com/user-attachments/assets/62257c52-4158-428d-8db5-c8cfc251c656" />
+<img width="1011" height="1689" alt="image" src="https://github.com/user-attachments/assets/1e78f339-4bb0-40e1-bdf1-7b53419c91b2" />
 
 ## Sequence Diagrom for Login / Logout
 <img width="533" height="589" alt="image" src="https://github.com/user-attachments/assets/67a0e28c-1fb6-4c6a-8d82-24b46e352930" />
