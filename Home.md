@@ -58,7 +58,7 @@ Here you can find everything we documented during the initial phases of our proj
 
 - [Scenario 1](https://github.com/bounswe/bounswe2026group4/wiki/Scenario:-Guest-User-Browsing-Boğaziçi-History-and-Registering-to-Comment)
 - [Scenario 2](https://github.com/bounswe/bounswe2026group4/wiki/Scenario:-Preserving-the-Memory-of-Eski-%C3%87%C4%B1nar-Park%C4%B1-%E2%80%93-Ceyhan,-Adana)
-- [Scenario 3](https://github.com/bounswe/bounswe2026group4/wiki/Scenario:-Unregistered-User-Web)
+- [Scenario 3](https://github.com/bounswe/bounswe2026group4/wiki/Scenario:-Guest-Student-Exploring-Earthquake-Stories)
 - [Scenario 4](https://github.com/bounswe/bounswe2026group4/wiki/Scenario:-Cultural-Heritance-Preservation-From-Grandfather-to-Granddaughter)
 
 ### Use-Case Diagrams
@@ -72,6 +72,10 @@ Here you can find everything we documented during the initial phases of our proj
 ### Class Diagram
 
 - [Class Diagram](https://github.com/bounswe/bounswe2026group4/wiki/Class-Diagram)
+
+### Sequence Diagrams
+
+- [Sequence Diagram](https://github.com/bounswe/bounswe2026group4/wiki/Sequence-Diagrams)
 
 ---
 
