@@ -81,25 +81,56 @@ Her motivation is not only nostalgia, but the preservation of cultural continuit
 
 ## Criteria
 
-*  1.2.1.1 The system shall authenticate users using email and password.
-*  1.1.2.1 Registered users shall be able to log in and log out securely.
-*  1.3.1.1 The platform shall display stories on an interactive map. 
-*  1.2.1.4 The system shall center/zoom the map when a place is searched.
-*  1.3.1.4 The map shall support zooming and panning.
-*  1.3.5.1 The platform shall allow searching stories by keyword.
-*  1.3.1.5 The map shall update dynamically according to active search and filter criteria.
-*  1.4.1.1 The system shall allow registered users to create a new story submission.
-*  1.4.1.3 The minimum required story fields shall include:
-   * Title
-   * Written narrative text
-   * Story location
-   * Time information
-*  1.4.1.1 The system shall allow registered users to create a new story submission.
-*  1.4.2.5 The system shall validate media file type and file size during upload.
-*  1.3.1.1 The platform shall display stories on a feed.
-*  1.3.1.2 Each story shall be represented by a location marker.
-*  1.3.2.8 The system shall show story details in the story view and play video/audio inline where applicable.
-*  1.5.1.2 Registered users shall be able to comment on stories.
+This scenario is supported by the following requirements:
+
+### Authentication and Access
+* **1.1.2.1** Registered users shall be able to log in and log out securely.
+* **1.2.1.6** The system shall authenticate users via email and password during log-in.
+* **1.1.2.10** Registered users shall be able to do everything the unregistered users can do.
+
+### Map, Search, and Location Selection
+* **1.3.5.1** The platform shall allow users to search stories by story title, story narrative text, tags, and location name.
+* **1.3.1.6** The map shall support zooming and panning.
+* **1.3.1.8** The map shall update displayed stories based on active search queries and filters.
+* **1.3.1.1** The platform shall allow users to select a specific geographic location on the map when creating a story.
+* **1.3.1.2** The system shall require users to provide a place name in addition to selecting the geographic location.
+
+### Story Submission
+* **1.1.2.2** Registered users shall be able to create and submit stories.
+* **1.4.1.1** The system shall require a minimum set of fields for story submission:
+  * Title
+  * Written narrative text
+  * Geographic location (map selection)
+  * Place name
+  * Time information
+* **1.4.1.2** The system shall support flexible time resolution for stories (e.g., exact year, approximate year, decade, or year range).
+* **1.4.1.4** The system shall allow users to submit stories associated with locations different from their profile location.
+
+### Media Upload
+* **1.4.2.1** The system shall support story media uploads including images, audio recordings, and video.
+* **1.4.2.2** The system shall support stories that combine multiple media types in a single post.
+* **1.4.2.3** The system shall validate media file type and file size during upload.
+* **1.4.2.4** The system shall associate uploaded media with the story record and preserve media metadata needed for rendering.
+
+### Story Visibility and Display
+* **1.4.3.1** The system shall maintain a story status, including at minimum: Published and Removed.
+* **1.3.1.3** The platform shall display stories on the map, each represented by a pin associated with a specific geographic coordinate.
+* **1.3.1.4** If multiple stories exist at the same geographic coordinate, the system shall distinguish them based on place name and time information.
+* **1.3.1.5** Clicking on a pin shall display a short story preview including place name, time information, and story title.
+* **1.3.1.7** The map shall allow users to open the full story page by clicking on the preview.
+* **1.3.3.1** Selecting a story from the feed or map shall open a dedicated story page.
+* **1.3.3.2** The story page shall display the full written narrative.
+* **1.3.3.3** The story page shall display story metadata including location, year or approximate time period, contributor name (if visible), submission date, number of likes, and comments.
+* **1.3.3.4** The story page shall display embedded multimedia content (images, audio, video) if available.
+* **1.3.3.5** Multimedia content shall be viewable or playable directly on the story page.
+
+### Interaction
+* **1.1.2.5** Registered users shall be able to comment on stories.
+
+### Usability and Validation
+* **2.2.2** All forms shall provide clear validation messages for incorrect or missing inputs.
+* **2.3.1** The system shall prevent data loss during story submission.
+* **2.3.2** If an operation fails, the system shall display a meaningful error message without exposing sensitive system details.
 
 ## Mock-up
 ### Mock-up 1
