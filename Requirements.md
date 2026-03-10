@@ -93,7 +93,7 @@ By offering these features, the platform aims to preserve local memory, connect 
 
 ### 1.1.2 Registered Users
 
-- 1.1.2.1 Registered users shall be able to log in and log out securely by providing email and password.  
+- 1.1.2.1 Registered users shall be able to log in by providing email and password and log out securely.  
 - 1.1.2.2 Registered users shall be able to create and submit stories.  
 - 1.1.2.3 Registered users shall be able to edit their own stories.  
 - 1.1.2.4 Registered users shall be able to like stories.  
