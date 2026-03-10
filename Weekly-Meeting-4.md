@@ -7,7 +7,7 @@
 📅 **Date:** 10 / 03 / 2026    
 📍 **Location:** Google Meets  
 🕒 **Duration:** 20:00 – 21:00  
-📝 **Note Taker:** Name  
+📝 **Note Taker:** Ömer Faruk Çelik
 
 ---
 
