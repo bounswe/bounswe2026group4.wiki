@@ -64,10 +64,10 @@ Here you can find everything we documented during the initial phases of our proj
 ### Use-Case Diagrams
 
 - [Use Case Diagram](https://github.com/bounswe/bounswe2026group4/wiki/Use-Case-Diagram)
-- [Use Case Diagram for Scenario 1](https://github.com/bounswe/bounswe2026group4/wiki/Use-Case-Diagram-(Initial)-%E2%80%90-%5BScenario-1%5D:)
-- [Use Case Diagram for Scenario 2](https://github.com/bounswe/bounswe2026group4/wiki/Use-Case-Diagram-(2)-%E2%80%90-4)
-- [Use Case Diagram for Scenario 3](https://github.com/bounswe/bounswe2026group4/wiki/Use-Case-Diagram-(initial)-–-3)
-- [Use Case Diagram for Scenario 4](https://github.com/bounswe/bounswe2026group4/wiki/Use-Case-Diagram-4)
+- [Use Case For Scenario 1](https://github.com/bounswe/bounswe2026group4/wiki/Use-Case-Diagram-for-Scenario-1)
+- [Use Case For Scenario 2](https://github.com/bounswe/bounswe2026group4/wiki/Use-Case-Diagram-for-Scenario-2)
+- [Use Case For Scenario 3](https://github.com/bounswe/bounswe2026group4/wiki/Use-Case-Diagram-for-Scenario-3)
+- [Use Case For Scenario 4](https://github.com/bounswe/bounswe2026group4/wiki/Use-Case-Diagram-for-Scenario-4)
 
 ### Class Diagram
 
