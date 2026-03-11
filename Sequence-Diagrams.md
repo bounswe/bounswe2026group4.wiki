@@ -17,15 +17,16 @@
 
 ##  Sequence Diagram for Register / Create Account use case including Verify Email
 ![alt](https://github.com/user-attachments/assets/43e836ca-ff82-4e64-80d4-a17f7855a188)
+
 ##  Sequence Diagram for Remove Comment and Ban User for use case including Admin Moderation
 <img width="860" height="909" alt="image" src="https://github.com/user-attachments/assets/caf1566a-6dc3-4e57-bc36-bf6c66ab86a1" />
 
 ## Sequence Diagram for Comment on Story/Remove Own Comment
-![image](https://github.com/user-attachments/assets/ea8fa04f-880c-4858-8dfa-24ec8e5b5afc)
+<img width="983" height="1336" alt="sequence" src="https://github.com/user-attachments/assets/d77b52a9-eee4-4b68-a5f4-a1f07e2fefb4" />
+
 
 ## Upload / Manage Story Media - Sequence Diagram
 <img width="819" height="1344" alt="image" src="https://github.com/user-attachments/assets/953f1942-744c-480c-a45a-b754633a5a93" />
-
 
 ## Sequence Diagram: View Stories on Timeline
 <img width="1011" height="1689" alt="image" src="https://github.com/user-attachments/assets/1e78f339-4bb0-40e1-bdf1-7b53419c91b2" />
