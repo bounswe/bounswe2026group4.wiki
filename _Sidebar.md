@@ -1,4 +1,4 @@
-## StoryMap Wiki
+## 🗺️ StoryMap
 
 <details>
 <summary>Team Members</summary>
