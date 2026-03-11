@@ -1,6 +1,4 @@
-This is the Use Case Diagram for [Scenario 2: Preserving the Memory of Eski Çınar Parkı - Ceyhan, Adana](https://github.com/bounswe/bounswe2026group4/wiki/Scenario:-Preserving-the-Memory-of-Eski-%C3%87%C4%B1nar-Park%C4%B1-%E2%80%93-Ceyhan,-Adana).  
-
-It is prepared by sub-group 4, @OguzSemih and @KmalM.  
+This is the Use Case Diagram for [Scenario 2: Preserving the Memory of Eski Çınar Parkı - Ceyhan, Adana](https://github.com/bounswe/bounswe2026group4/wiki/Scenario:-Preserving-the-Memory-of-Eski-%C3%87%C4%B1nar-Park%C4%B1-%E2%80%93-Ceyhan,-Adana). It is prepared by sub-group 4, @OguzSemih and @KmalM.  
 
 <img width="1549" height="704" alt="image" src="https://github.com/user-attachments/assets/968b75dd-b78f-4ea6-8b08-5a8b11860725" />
 
