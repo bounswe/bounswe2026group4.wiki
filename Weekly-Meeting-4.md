@@ -58,8 +58,8 @@
 
 | # | Details | Assignee(s) | Deadline |
 |----|---------|-------------|----------|
-| 1 | Add the Alt Box component to the design | Ömer Faruk Çekik | 12.03.2026 |
-| 2 | Update the sequence diagram and make naming and links consistent across documents | Sezin | 12.03.2026 |
+| 1 | Add the Alt Box component to the design | Ömer Faruk Çelik | 12.03.2026 |
+| 2 | Update the sequence diagram and make naming and links consistent across documents | Sezin Doğan | 12.03.2026 |
 | 3 | Update the related GitHub content | Ahmet Çağdaş Girit | 12.03.2026 |
 
 ---
