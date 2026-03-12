@@ -81,15 +81,39 @@ Direct push to main is not permitted
 * Request review
 * Address feedback
 * Merge after approval
+
 ### 👀 Review Rules
-- At least 1 reviewer approval is required
-- Self-approval is not preferred
-- All review comments must be resolved before merging
-- Code correctness
-- Edge cases
-- Readability
-- Naming consistency
-- Impact on existing functionality
+
+* At least 1 reviewer approval is required
+* Self-approval is not preferred
+* All review comments must be resolved before merging
+
+Reviewers should check:
+
+* Code correctness
+* Edge cases
+* Readability
+* Naming consistency
+* Impact on existing functionality
+* Compliance with project conventions
+* Consistency with repository structure
+
+### ✅ Merge Requirements
+
+A Pull Request can be merged only if:
+
+* All relevant unit tests are added or updated
+* Existing functionality is covered by appropriate tests when necessary
+* All tests pass successfully
+* CI/CD checks pass successfully
+* The branch does not contain major merge conflicts
+* The code is readable and maintainable
+* The code follows the agreed repository structure
+* The implementation follows the defined branching, commit, and PR conventions
+* The PR is focused and does not include unrelated changes
+* Required review approval has been received
+
+
 ### 🔁 Workflow Summary
 Issue → Branch → Commit → PR → Review → Merge 
 ### 🧠 Best Practices
