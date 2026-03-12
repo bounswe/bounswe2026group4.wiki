@@ -37,9 +37,11 @@ Implementation Plan (MVP + Final Milestone): [Insert Link]
 * I selected View Story on Timeline as my use case and started planning the sequence diagram by identifying main participants and the expected message flow (including basic alternative/error paths). [#68](https://github.com/bounswe/bounswe2026group4/issues/68)
 
 #### Sezin Doğan
-* Reviewed current class diagram during the team discussion and contributed to updating/refining it to better match the project requirements. [#58](https://github.com/bounswe/bounswe2026group4/issues/58)
-* Noted remaining class/use case design adjustments needed to keep the design coherent with multiple use cases. [#58](https://github.com/bounswe/bounswe2026group4/issues/58)
-* Selected Comment/delete Comment as my use case and started planning the sequence diagram by identifying main participants and the expected flow (including basic alternative/error paths). [#69](https://github.com/bounswe/bounswe2026group4/issues/69)
+* Discussed our already decided [Git conventions](https://github.com/bounswe/bounswe2026group4/wiki/Development-Workflow-Documentation) with the team to ensure everyone follows the same workflow and branching strategy.
+* Contributed to the **stub-app setup**, including copying the base structure and assisting with the **Dockerfile creation**.  
+  Related issue: [#78](https://github.com/bounswe/bounswe2026group4/issues/78)
+* Created my own branch and implemented **Button 5 functionality** to fetch and display **Istanbul weather** using a public weather API.     [#83](https://github.com/bounswe/bounswe2026group4/issues/83)
+* Participated in discussions about the **team structure and implementation plans** for the upcoming development phase. These discussions are ongoing and will continue in the next meetings.
 
 #### Ahmet Çağdaş Girit
 * Created a branch and implemented button 6 in it. [#79](https://github.com/bounswe/bounswe2026group4/issues/79)
