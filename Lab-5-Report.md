@@ -1,22 +1,17 @@
-Stub App Completion
+## Stub App Completion
+The collaborative setup of the stub application and all individual button implementations have been completed. The corresponding pull requests have been opened and will be reviewed and merged after the review process. Every issue is linked in the individual  contributions.
 
-[Whether each team member managed to finish their parts (button, Dockerfile, merge to feature/stub-app)]
+## Planning Situation
+At this stage, the team has completed the initial stub application setup and individual feature implementations. We are now transitioning from the preparation phase to the implementation phase of the project. Current efforts are focused on organizing the development workflow, clarifying team responsibilities, and planning the implementation schedule for the upcoming weeks.
 
-Planning Situation
+## Conventions
+Our development [conventions](https://github.com/bounswe/bounswe2026group4/wiki/Development-Workflow-Documentation) were discussed in previous meetings and have been documented on the wiki. These conventions define our branching strategy, commit practices, and general development workflow to ensure consistency across the team.
 
-[Brief description of your planning situation for the term]
+## Team Structure and Roles
+Option A has been selected as the team structure. The specific role assignments will be finalized during a team meeting before Sunday.
 
-Conventions
-
-The conventions we decided on are in the page: [Git conventions](https://github.com/bounswe/bounswe2026group4/wiki/Development-Workflow-Documentation)
-
-Team Structure and Roles
-
-[Team structure chosen (Option A or B) and roles assigned to each member]
-
-Implementation Plan
-
-Implementation Plan (MVP + Final Milestone): [Insert Link]
+## Implementation Plan
+An issue has been opened to organize and finalize the implementation plan for the project. The plan will be discussed and decided before Sunday. [#98](https://github.com/bounswe/bounswe2026group4/issues/98)
 
 
 ### Individual Contributions
