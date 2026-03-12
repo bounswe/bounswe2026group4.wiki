@@ -42,8 +42,8 @@ Implementation Plan (MVP + Final Milestone): [Insert Link]
 * Selected Comment/delete Comment as my use case and started planning the sequence diagram by identifying main participants and the expected flow (including basic alternative/error paths). [#69](https://github.com/bounswe/bounswe2026group4/issues/69)
 
 #### Ahmet Çağdaş Girit
-* Discussed the class diagram decisions. [#58](https://github.com/bounswe/bounswe2026group4/issues/58)
-* Created sub-issue for a sequence diagram for a single use case [#63](https://github.com/bounswe/bounswe2026group4/issues/63)
+* Created a branch and implemented button 6 in it. [#79](https://github.com/bounswe/bounswe2026group4/issues/79)
+* Created a pull request for the branch I made. [#79](https://github.com/bounswe/bounswe2026group4/issues/79)
 
 #### Mert Eren Kaplan
 
