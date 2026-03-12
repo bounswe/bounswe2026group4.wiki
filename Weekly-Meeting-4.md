@@ -49,7 +49,7 @@
 - **Design Discussion**  
   Initial discussions about the system design were started. As part of this, the team reviewed the **wiki pages created by other groups** for reference.
 
-- **UI Component Discussion**  
+- **Sequence Diagram Updates**  
   The need to add the **Alt Box** component to the design was identified.
 
 ---
