@@ -17,10 +17,10 @@ An issue has been opened to organize and finalize the implementation plan for th
 ### Individual Contributions
 
 #### Oğuz Semih Arık
-* Discussed the class diagram decisions. [#58](https://github.com/bounswe/bounswe2026group4/issues/58)
-* I created a issue where we will keep all the sequence diagrams. [#61](https://github.com/bounswe/bounswe2026group4/issues/61)
-* I decided to add the edit own story sequence diagrams there. [#70](https://github.com/bounswe/bounswe2026group4/issues/70)
-* I created lab 4 wiki page. [#61](https://github.com/bounswe/bounswe2026group4/wiki/Lab-Report-4)
+* Discussed our already decided [Git conventions](https://github.com/bounswe/bounswe2026group4/wiki/Development-Workflow-Documentation) with the team to ensure everyone follows the same workflow and branching strategy.
+* Created my own branch and implemented **Button 7 functionality** to fetch and display **Random Joke** using a random joke API.     [#84](https://github.com/bounswe/bounswe2026group4/issues/84)
+* Participated in discussions about the **team structure and implementation plans** for the upcoming development phase. These discussions are ongoing and will continue in the next meetings.
+* I created an issue about discussing implemetation plan at meeting
 
 
 
