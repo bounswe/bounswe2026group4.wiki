@@ -35,7 +35,7 @@ Implementation Plan (MVP + Final Milestone): [Insert Link]
 * Discussed our already decided [Git conventions](https://github.com/bounswe/bounswe2026group4/wiki/Development-Workflow-Documentation) with the team to ensure everyone follows the same workflow and branching strategy.
 * Contributed to the **stub-app setup**, including copying the base structure and assisting with the **Dockerfile creation**.  
   Related issue: [#78](https://github.com/bounswe/bounswe2026group4/issues/78)
-* Created my own branch and implemented **Button 8 functionality** to fetch and display **Istanbul weather** using dog photo api.     [#80](https://github.com/bounswe/bounswe2026group4/issues/80)
+* Created my own branch and implemented **Button 8 functionality** to fetch and display **Dog Photo Generator** using dog photo api.     [#80](https://github.com/bounswe/bounswe2026group4/issues/80)
 * Participated in discussions about the **team structure and implementation plans** for the upcoming development phase. These discussions are ongoing and will continue in the next meetings.
 
 #### Sezin Doğan
