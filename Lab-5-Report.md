@@ -8,7 +8,7 @@ Our conventions have already been decided. The detailed planning for the impleme
 Our development [conventions](https://github.com/bounswe/bounswe2026group4/wiki/Development-Workflow-Documentation) were discussed in previous meetings and have been documented on the wiki. These conventions define our branching strategy, commit practices, and general development workflow to ensure consistency across the team.
 
 ## Team Structure and Roles
-Option A has been selected as the team structure. The specific role assignments will be finalized during a team meeting before Sunday.
+Option A has been selected as the team structure. The specific role assignments will be finalized during a team meeting before Sunday. [#99](https://github.com/bounswe/bounswe2026group4/issues/99)
 
 ## Implementation Plan
 An issue has been opened to organize and finalize the implementation plan for the project. The plan will be discussed and decided before Sunday. [#98](https://github.com/bounswe/bounswe2026group4/issues/98)
@@ -35,9 +35,8 @@ An issue has been opened to organize and finalize the implementation plan for th
 
 #### Sezin Doğan
 * Discussed our already decided [Git conventions](https://github.com/bounswe/bounswe2026group4/wiki/Development-Workflow-Documentation) with the team to ensure everyone follows the same workflow and branching strategy.
-* Contributed to the **stub-app setup**, including copying the base structure and assisting with the **Dockerfile creation**.  
-  Related issue: [#78](https://github.com/bounswe/bounswe2026group4/issues/78)
-* Created my own branch and implemented **Button 5 functionality** to fetch and display **Istanbul weather** using a public weather API.     [#83](https://github.com/bounswe/bounswe2026group4/issues/83)
+* Contributed to the **stub-app setup**, including copying the base structure and assisting with the **Dockerfile creation**[#78](https://github.com/bounswe/bounswe2026group4/issues/78)
+* Created my own branch and implemented **Button 5 functionality** to fetch and display **Istanbul weather** using a public weather API     [#83](https://github.com/bounswe/bounswe2026group4/issues/83)
 * Participated in discussions about the **team structure and implementation plans** for the upcoming development phase. These discussions are ongoing and will continue in the next meetings. [#98](https://github.com/bounswe/bounswe2026group4/issues/98)
 
 #### Ahmet Çağdaş Girit
