@@ -49,10 +49,16 @@ Implementation Plan (MVP + Final Milestone): [Insert Link]
 
 #### Mert Eren Kaplan
 
-* Discussed the class diagram decisions. [#58](https://github.com/bounswe/bounswe2026group4/issues/58)
-* I created a wiki page where we will keep all the sequence diagrams. [#61](https://github.com/bounswe/bounswe2026group4/issues/61)
-* I decided to add the login and logout sequence diagrams there. [#66](https://github.com/bounswe/bounswe2026group4/issues/66)
+* Discussed our previously established Git conventions with the team to ensure that everyone follows the same workflow and branching strategy.  
+  Documentation: https://github.com/bounswe/bounswe2026group4/wiki/Development-Workflow-Documentation
 
+* Contributed to the **stub application setup**, including replicating the base project structure and assisting with the creation of the **Dockerfile**.  
+  Related issue: [#78](https://github.com/bounswe/bounswe2026group4/issues/78)
+
+* Created my personal feature branch and implemented **Button 2 functionality**, which fetches and displays **random cat images** from a public API (The Cat API).  
+  Related issue: [#95](https://github.com/bounswe/bounswe2026group4/issues/95)
+
+* Participated in team discussions regarding the **project structure, task distribution, and implementation plans** for the upcoming development phase. These discussions are ongoing and will continue in future meetings.
  
 #### Aysu Keskin
 
