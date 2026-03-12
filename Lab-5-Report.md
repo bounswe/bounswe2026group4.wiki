@@ -8,7 +8,7 @@ Planning Situation
 
 Conventions
 
-[Note down the conventions you decided on: commit naming, branching, merge policy, etc.]
+The conventions we decided on are in the page: [Git conventions](https://github.com/bounswe/bounswe2026group4/wiki/Development-Workflow-Documentation)
 
 Team Structure and Roles
 
