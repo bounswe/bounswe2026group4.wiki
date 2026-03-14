@@ -23,14 +23,27 @@
 - [Weekly Meeting (02.03.2026)](Weekly-Meeting-3)
 - [Weekly Meeting (10.03.2026)](Weekly-Meeting-4)
 ---
+
+
+
+### Project Specifications
+
+- [Elicitation Questions](https://github.com/bounswe/bounswe2026group4/wiki/Elicitation-Questions-%E2%80%90-Local-History-Story-Map)
+- [Project Requirements](https://github.com/bounswe/bounswe2026group4/wiki/Requirements)
+- [Scenarios](https://github.com/bounswe/bounswe2026group4/wiki/Scenarios)
+
+---
+
 ### Conventions
 
 - [Development-Workflow-Documentation](https://github.com/bounswe/bounswe2026group4/wiki/Development-Workflow-Documentation)
 
-### Customer Meetings
+--- 
 
-- [Customer Meeting 1](https://github.com/bounswe/bounswe2026group4/wiki/Customer-Meeting-1)
-- [Customer Meeting 2](https://github.com/bounswe/bounswe2026group4/wiki/Customer-Meeting-2)
+### Stakeholder Meetings
+
+- [Customer Meeting](https://github.com/bounswe/bounswe2026group4/wiki/Customer-Meeting-1)
+- [Stakeholder Meeting](https://github.com/bounswe/bounswe2026group4/wiki/Customer-Meeting-2)
 
 ---
 
@@ -41,13 +54,7 @@
 - [Lab 3  Report (26.02.2026)](https://github.com/bounswe/bounswe2026group4/wiki/Lab-Report-3)
 - [Lab 4  Report (05.03.2026)](https://github.com/bounswe/bounswe2026group4/wiki/Lab-Report-4)
 - [Lab 5  Report (12.03.2026)](https://github.com/bounswe/bounswe2026group4/wiki/Lab-5-Report)
----
 
-### Project Specifications
-
-- [Elicitation Questions](https://github.com/bounswe/bounswe2026group4/wiki/Elicitation-Questions-%E2%80%90-Local-History-Story-Map)
-- [Project Requirements](https://github.com/bounswe/bounswe2026group4/wiki/Requirements)
-- [Scenarios](https://github.com/bounswe/bounswe2026group4/wiki/Scenarios)
 
 ---
 
