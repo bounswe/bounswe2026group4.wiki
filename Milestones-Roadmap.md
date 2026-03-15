@@ -27,6 +27,8 @@ The goal of this milestone is to build a **working core platform** where users c
   - Place name
   - Time information  
 - Story editing for the story owner  
+- Like stories  
+- Comment on stories
 
 ## Story Discovery
 
@@ -46,18 +48,6 @@ The goal of this milestone is to build a **working core platform** where users c
   - Time information
   - Short preview text  
 - Sorting by most recent  
-
-### Timeline View
-
-- Timeline interface for browsing stories by time  
-- Support for year, year range, or decade  
-- Opening stories from timeline 
-
-## Tags
-
-- Selecting tags when creating stories  
-- Maximum 3 tags per story  
-- Basic tag validation  
 
 ## Basic Search & Filtering
 
@@ -81,12 +71,20 @@ The goal of this milestone is to build a **working core platform** where users c
 
 This milestone focuses on **user interaction, moderation tools, notifications, and additional exploration features**.
 
-## Story Interaction
+## Tags
 
-- Like stories  
-- Comment on stories  
+- Selecting tags when creating stories  
+- Maximum 3 tags per story  
+- Basic tag validation  
+
+## Story Interaction  
 - Save/bookmark stories  
-- Remove like, comment, or bookmark  
+
+### Timeline View
+
+- Timeline interface for browsing stories by time  
+- Support for year, year range, or decade  
+- Opening stories from timeline 
 
 ## Reporting & Moderation
 
