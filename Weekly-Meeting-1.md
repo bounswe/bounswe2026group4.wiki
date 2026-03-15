@@ -4,8 +4,8 @@
 
 ## Details
 
-📅 **Date:** 16 / 12/ 2026
-📍 **Location:** Google Meet / bounswe2026group4
+📅 **Date:** 16 / 12/ 2026  
+📍 **Location:** Google Meet / bounswe2026group4   
 🕒 **Duration:** 20:00 – 21:00  
 📝 **Note Taker:** Mert Eren Kaplan  
 
