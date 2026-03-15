@@ -64,7 +64,10 @@
 - [Sequence Diagrams](https://github.com/bounswe/bounswe2026group4/wiki/Sequence-Diagrams)
 
 ---
+### Milestones
+- [MVP Milestone](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Milestone-Planing)
 
+---
 <details>
 <summary>Use Cases</summary>
 
