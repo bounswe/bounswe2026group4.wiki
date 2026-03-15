@@ -5,124 +5,195 @@
 # Milestone 1 — MVP (Core Platform)  
 **Deadline:** 7 April  
 
-The goal of this milestone is to build a **working core platform** where users can browse stories, create accounts, and submit stories. Interaction and moderation features will be implemented later.
+The goal of this milestone is to deliver a **working end-to-end platform** where guests can explore stories and registered users can create and interact with stories.
 
-## User Management
+## Authentication & User Access
 
-- User registration with email, username, and password  
-- Email verification during registration  
-- Login and logout functionality  
-- Password reset and password change  
-- Basic user profile page  
-- Profile information editing (bio, location, profile photo, birth year)  
-- Privacy settings for profile fields  
+- User registration with **email, username, and password**
+- Login and logout functionality
+- Role-based access:
+  - Guests → read-only access
+  - Registered users → story submission and interactions
+- Password hashing and secure authentication
 
-## Story Creation & Display
+## Profile
 
-- Story submission functionality  
+- Basic profile page
+- Display:
+  - Username
+  - Contribution count
+  - Submitted stories
+
+## Story Creation
+
+- Story submission interface
 - Required fields:
   - Title
   - Narrative text
-  - Location selection on map
+  - Geographic location (map pin)
   - Place name
-  - Time information  
-- Story editing for the story owner  
-- Like stories  
-- Comment on stories
+  - Time information (year or year range)
+- Image upload support:
+  - `.jpg`, `.jpeg`, `.png`
+  - Maximum 2MB
 
-## Story Discovery
+## Story Display
 
 ### Map View
 
-- Map interface with zoom and pan  
-- Display stories as pins on the map  
-- Story preview when clicking a pin  
-- Opening full story page from preview  
+- Map interface with zoom and pan
+- Display stories as pins
+- Pin preview popup showing:
+  - Title
+  - Place name
+  - Time information
+- Opening full story page from preview
 
 ### Feed View
 
-- Feed displaying stories in card format  
-- Each card shows:
+- Feed displaying stories in card format
+- Each card includes:
   - Title
   - Location
   - Time information
-  - Short preview text  
-- Sorting by most recent  
+  - Short preview text
+  - Media indicator
+- Sorting by **most recent**
 
-## Basic Search & Filtering
+### Story Page
 
-- Search by title, tags, or location name  
-- Filtering by:
-  - Tag
+- Full story narrative
+- Story metadata:
+  - Location
   - Time information
-  - Location  
+  - Contributor name (if public)
+  - Submission date
+- Display uploaded image
+- Comments section
+
+## Story Interactions
+
+- Like a story
+- Comment on a story
+- Remove own like
+- Remove own comment
+
+## Search & Filtering
+
+- Search by:
+  - Story title
+  - Location name
+- Filtering by:
+  - Time period (year / decade)
+  - Location
 
 ## Infrastructure
 
-- Initial database schema  
-- Backend API for users and stories  
-- Basic frontend layout for map, feed, and story pages  
-- Secure password hashing and authentication  
+- Initial database schema
+- Backend APIs for:
+  - Users
+  - Stories
+  - Likes
+  - Comments
+- Basic frontend layout:
+  - Map page
+  - Feed page
+  - Story page
+  - Profile page
+- HTTPS communication
+- Responsive layout (desktop + mobile)
 
 ---
 
-# Milestone 2 — Final Release (Interaction, Moderation & Advanced Features)  
+# Milestone 2 — Final Release (Extended Features & Moderation)  
 **Deadline:** 14 May  
 
-This milestone focuses on **user interaction, moderation tools, notifications, and additional exploration features**.
+This milestone focuses on **advanced features, moderation, media expansion, and engagement systems** that were deferred from MVP.
+
+## Authentication Improvements
+
+- Email verification with **6-digit code**
+- Password reset via email link
+- Account deletion with anonymization
+
+## Profile Enhancements
+
+- Profile photo upload
+- Profile fields:
+  - Location
+  - Birth date
+  - Bio
+- Profile privacy settings for fields
+
+## Story Interaction
+
+- Save / bookmark stories
 
 ## Tags
 
-- Selecting tags when creating stories  
-- Maximum 3 tags per story  
-- Basic tag validation  
+- Selecting predefined tags
+- Creating new tags
+- Maximum 3 tags per story
+- Tag formatting validation
+- Tag-based filtering and browsing
 
-## Story Interaction  
-- Save/bookmark stories  
+## Timeline View
 
-### Timeline View
-
-- Timeline interface for browsing stories by time  
-- Support for year, year range, or decade  
-- Opening stories from timeline 
+- Timeline interface for browsing stories by time
+- Support for:
+  - Exact year
+  - Year range
+  - Decade
+- Opening stories from timeline
 
 ## Reporting & Moderation
 
-- Reporting stories and comments  
-- Report reason selection  
-- Admin review interface  
+- Reporting stories and comments
+- Report reason selection
+- Admin moderation dashboard
 - Admin actions:
   - Remove stories
   - Remove comments
   - Ban users
-  - Remove inappropriate tags  
-- Report resolution tracking   
+  - Remove inappropriate tags
+- Report resolution tracking
 
 ## Notifications
 
-- Notifications for:
+- Notification events:
   - New likes
   - New comments
   - Moderation actions
-  - Report resolution  
-- Notification panel and unread indicators  
+  - Report resolution
+  - Badge earned
+- Notification panel
+- Unread indicators
+- Notification preference settings
 
 ## Media Support
 
-- Audio and video uploads for stories  
-- Media playback on story pages  
+- Audio upload support
+- Video upload support
+- Media playback on story pages
 
 ## Gamification
 
-- Points system for story contributions and engagement  
-- Badge system for:
-  - Registration
-  - Story contributions
-  - Points milestones  
+### Points System
+
+- Points for publishing stories
+- Points for likes, comments, and saves
+- Total points tracking per user
+
+### Badges
+
+- Registration badge
+- Story contribution badges
+- Points milestone badges
 
 ## System Improvements
 
-- Advanced search (including narrative text)  
-- Combined filtering across map, feed, and timeline  
-- Performance improvements  
-- UI consistency and responsiveness improvements
+- Advanced search including **story narrative text**
+- Combined filtering across map, feed, and timeline
+- Feed sorting by **most popular**
+- Performance improvements
+- UI consistency improvements
