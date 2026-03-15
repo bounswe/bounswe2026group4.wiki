@@ -1,0 +1,56 @@
+# Weekly Meeting — Week 5
+
+---
+
+## Details
+
+📅 **Date:** 15 / 03 / 2026  
+📍 **Location:** Google Meets  
+🕒 **Duration:** 16:00 – 17:00  
+📝 **Note Taker:**   
+
+---
+
+## 👥 Attendees
+
+- [ ] OĞUZ SEMİH ARIK
+- [ ] ÖMER FARUK ÇELİK
+- [ ] SEZİN DOĞAN
+- [ ] MERT EREN KAPLAN
+- [ ] AYSU KESKİN
+- [ ] KEMAL MAHMUTOĞULLARI
+- [ ] OSMAN YUSUF TOSUN
+- [ ] AHMET ÇAĞDAŞ GİRİTLİ
+
+---
+
+## Agenda
+
+1. Review the current state of the stub application  
+2. Review and merge remaining pull requests  
+3. Merge `feature/stub-app` branch into `main`  
+4. Decide on team structure and roles  
+5. Discuss and finalize the implementation plan  
+
+---
+
+## Discussion Items
+
+- Reviewed the current status of the stub application and confirmed that all individual implementations are completed.  
+- Remaining pull requests were examined and feedback was provided where necessary.  
+- Discussed merging the `feature/stub-app` branch into `main` after all PRs are approved.  
+- Discussed possible team structure options and responsibilities within the team.  
+- Outlined the general implementation plan for the upcoming development phase.  
+
+---
+
+## Action Items
+
+| # | Details | Assignee(s) | Deadline |
+|----|---------|-------------|----------|
+| 1 | Review and merge remaining pull requests | Team Members | 15.03.2026 |
+| 2 | Merge `feature/stub-app` branch into `main` | Repository Maintainers | 15.03.2026 |
+| 3 | Finalize and document team structure and roles | Team | 15.03.2026 |
+| 4 | Prepare and document the implementation plan | Team | 15.03.2026 |
+
+--- 
