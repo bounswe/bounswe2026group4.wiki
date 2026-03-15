@@ -41,7 +41,6 @@
 - Discussed theater we should merge the `feature/stub-app` branch into `main` after all PRs are approved.  
 - Discussed possible team structure options and distributed responsibilities within the team.  
 - Outlined the general implementation plan for the upcoming development phase.  
-
 ---
 
 ## Action Items
@@ -49,9 +48,8 @@
 | # | Details | Assignee(s) | Deadline |
 |----|---------|-------------|----------|
 | 1 | Handle conflicts and test the functionality for the stub-app branch | Aysu Keskin | 15.03.2026 |
-| 2 | Merge `feature/stub-app` branch into `main` | Repository Maintainers | 15.03.2026 |
-| 3 | Document the team structure and roles decided on the meeting | Oğuz Semih Arık  | 15.03.2026 |
-| 4 | Refine the [Milestone Roadmap](https://github.com/bounswe/bounswe2026group4/wiki/Milestones-Roadmap) page according to the discussions done during the meeting | Team | 15.03.2026 |
-| 5 | Refine the [MVP Milestone Planning](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Milestone-Planing) page according to the discussions done during the meeting | Team | 15.03.2026 |
-
+| 2 | Document the team structure and roles decided on the meeting | Oğuz Semih Arık  | 15.03.2026 |
+| 3 | Refine the [Milestone Roadmap](https://github.com/bounswe/bounswe2026group4/wiki/Milestones-Roadmap) page according to the discussions done during the meeting | Sezin Doğan | 15.03.2026 |
+| 4 | Refine the [MVP Milestone Planning](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Milestone-Planing) page according to the discussions done during the meeting | Aysu Keskin | 15.03.2026 |
+| 5 | Create and push a simple PR template | Kemal Mahmutoğulları | 18.03.2026 |
 --- 
