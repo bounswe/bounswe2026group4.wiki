@@ -46,7 +46,7 @@ The platform connects places with memories, ensuring that valuable neighborhood 
 
 ## 🧩 Team Structure & Roles
 
-During our team meeting, we decided to organize our development responsibilities based on functional areas of the system. This structure helps us coordinate development efficiently and clearly distribute responsibilities.
+We organized our development responsibilities based on functional areas of the system. This structure helps us coordinate development efficiently and clearly distribute responsibilities.
 
 ### Backend Development
 Responsible for server-side logic, data handling, API development, and database integration.
@@ -54,9 +54,9 @@ Responsible for server-side logic, data handling, API development, and database 
 - **Aysu Keskin**
 - **Oğuz Semih Arık**
 - **Ahmet Çağdaş Girit**
+- **Kemal Mahmutoğulları
 
-Aysu will also assist the **devops team** when needed.
-### Frontend Development
+### Frontend Development - Mobile Team
 Responsible for user interface, client-side interactions, visual components, and user experience.
 
 - **Sezin Doğan**
@@ -68,8 +68,8 @@ Responsible for user interface, client-side interactions, visual components, and
 Responsible for deployment processes, development environment setup, and infrastructure support.
 
 - **Kemal Mahmutoğulları**
+- **Aysu Keskin**
 
-Kemal will also assist the **backend team** when needed.
 
 ---
 
