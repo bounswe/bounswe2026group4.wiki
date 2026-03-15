@@ -43,6 +43,35 @@ The platform connects places with memories, ensuring that valuable neighborhood 
 - Search by location, date, or theme 
 
 ---
+
+## 🧩 Team Structure & Roles
+
+During our team meeting, we decided to organize our development responsibilities based on functional areas of the system. This structure helps us coordinate development efficiently and clearly distribute responsibilities.
+
+### Backend Development
+Responsible for server-side logic, data handling, API development, and database integration.
+
+- **Aysu Keskin**
+- **Oğuz Semih Arık**
+- **Ahmet Çağdaş Girit**
+
+### Frontend Development
+Responsible for user interface, client-side interactions, visual components, and user experience.
+
+- **Sezin Doğan**
+- **Osman Yusuf Tosun**
+- **Mert Eren Kaplan**
+- **Ömer Faruk Çelik**
+
+### DevOps
+Responsible for deployment processes, development environment setup, and infrastructure support.
+
+- **Kemal Mahmutoğulları**
+
+Kemal will also assist the **backend team** when needed.
+
+---
+
 ## 🚀 Planning
 
 Here you can find everything we documented during the initial phases of our project: Requirement Elicitation and Design
@@ -98,34 +127,6 @@ Here you can find everything we documented during the initial phases of our proj
 Here we have some templates to make our contributions to the project easier
 - [Personal Page Template](https://github.com/bounswe/bounswe2026group4/wiki/Personal-Page-Template)
 - [Weekly Meeting Template](https://github.com/bounswe/bounswe2026group4/wiki/Meeting-Notes-Template)
-
----
-
-## 🧩 Team Structure & Roles
-
-During our team meeting, we decided to organize our development responsibilities based on functional areas of the system. This structure helps us coordinate development efficiently and clearly distribute responsibilities.
-
-### Backend Development
-Responsible for server-side logic, data handling, API development, and database integration.
-
-- **Aysu Keskin**
-- **Oğuz Semih Arık**
-- **Ahmet Çağdaş Girit**
-
-### Frontend Development
-Responsible for user interface, client-side interactions, visual components, and user experience.
-
-- **Sezin Doğan**
-- **Osman Yusuf Tosun**
-- **Mert Eren Kaplan**
-- **Ömer Faruk Çelik**
-
-### DevOps
-Responsible for deployment processes, development environment setup, and infrastructure support.
-
-- **Kemal Mahmutoğulları**
-
-Kemal will also assist the **backend team** when needed.
 
 ---
 
