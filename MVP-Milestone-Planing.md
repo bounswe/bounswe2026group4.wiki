@@ -244,15 +244,6 @@ Run through all three core user flows on the deployed URL and confirm no crashes
 - [ ] Test account created for demo/evaluation (credentials documented internally)
 - [ ] All three core user flows verified on the production URL
 
----
-
-## Preliminary Documentation Checklist
-
-- [ ] `README.md` with: project description, tech stack, local setup instructions, environment variable reference
-- [ ] API endpoint reference (all MVP endpoints with method, auth requirement, request + response examples)
-- [ ] Database schema (table names, key columns, relationships)
-- [ ] Architecture overview (1-paragraph or diagram: frontend → API → DB → storage)
-- [ ] Known limitations section listing all deferred features from this plan
 
 ---
 
