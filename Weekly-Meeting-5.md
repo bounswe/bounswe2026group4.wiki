@@ -6,8 +6,8 @@
 
 📅 **Date:** 15 / 03 / 2026  
 📍 **Location:** Google Meets  
-🕒 **Duration:** 16:00 – 17:00  
-📝 **Note Taker:**   
+🕒 **Duration:** 16:00 – 16:40 
+📝 **Note Taker:** Aysu Keskin
 
 ---
 
@@ -39,7 +39,7 @@
 - Reviewed the current status of the stub application and confirmed that all individual implementations are completed.  
 - Remaining pull requests were examined and feedback was provided where necessary.  
 - Discussed merging the `feature/stub-app` branch into `main` after all PRs are approved.  
-- Discussed possible team structure options and responsibilities within the team.  
+- Discussed possible team structure options and distributed responsibilities within the team.  
 - Outlined the general implementation plan for the upcoming development phase.  
 
 ---
@@ -48,9 +48,10 @@
 
 | # | Details | Assignee(s) | Deadline |
 |----|---------|-------------|----------|
-| 1 | Review and merge remaining pull requests | Team Members | 15.03.2026 |
+| 1 | Handle conflicts and test the functionality for the stub-app branch | Aysu Keskin | 15.03.2026 |
 | 2 | Merge `feature/stub-app` branch into `main` | Repository Maintainers | 15.03.2026 |
-| 3 | Finalize and document team structure and roles | Team | 15.03.2026 |
+| 3 | Document the team structure and roles decided on the meeting | Oğuz Semih Arık  | 15.03.2026 |
 | 4 | Prepare and document the implementation plan | Team | 15.03.2026 |
+
 
 --- 
