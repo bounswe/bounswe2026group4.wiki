@@ -1,7 +1,3 @@
-## Milestones Roadmap
-
----
-
 # Milestone 1 — MVP (Core Platform)  
 **Deadline:** 7 April  
 
