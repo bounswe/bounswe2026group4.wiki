@@ -84,6 +84,12 @@ Here you can find everything we documented during the initial phases of our proj
 - [Customer Meeting with Kutay Eroğlu](https://github.com/bounswe/bounswe2026group4/wiki/Customer-Meeting-1)
 - [Customer Meeting with Utkan Gezer](https://github.com/bounswe/bounswe2026group4/wiki/Customer-Meeting-2)
 
+## Milestones
+
+Here you can find our detailed implementation plans for our milestones:
+- [Milestones Roadmap](https://github.com/bounswe/bounswe2026group4/wiki/Milestones-Roadmap)
+- [MVP Milestone Plan](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Milestone-Planing)
+
 ### Scenarios
 
 - [Scenario 1](https://github.com/bounswe/bounswe2026group4/wiki/Scenario:-Guest-User-Browsing-Boğaziçi-History-and-Registering-to-Comment)
