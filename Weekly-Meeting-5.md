@@ -51,7 +51,7 @@
 | 1 | Handle conflicts and test the functionality for the stub-app branch | Aysu Keskin | 15.03.2026 |
 | 2 | Merge `feature/stub-app` branch into `main` | Repository Maintainers | 15.03.2026 |
 | 3 | Document the team structure and roles decided on the meeting | Oğuz Semih Arık  | 15.03.2026 |
-| 4 | Prepare and document the implementation plan | Team | 15.03.2026 |
-
+| 4 | Refine the [Milestone Roadmap](https://github.com/bounswe/bounswe2026group4/wiki/Milestones-Roadmap) page according to the discussions done during the meeting | Team | 15.03.2026 |
+| 5 | Refine the [MVP Milestone Planning](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Milestone-Planing) page according to the discussions done during the meeting | Team | 15.03.2026 |
 
 --- 
