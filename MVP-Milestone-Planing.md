@@ -56,7 +56,6 @@ These are the minimum features needed to demonstrate a working end-to-end user f
 | **Filtering** | Filter by time period (year/decade) and location |
 | **Reporting** | Submit a report on a story or comment (stored for admin review) |
 | **Profile** | View own profile: username, contribution count, submitted stories |
-| **Admin (minimal)** | Admin can view reports and remove a story/comment |
 | **Non-functional** | HTTPS, password hashing, role-based access control, responsive layout (desktop + mobile) |
 
 ### ❌ Deferred to Post-MVP
@@ -79,6 +78,7 @@ These are explicitly cut to keep the deadline achievable. They are documented in
 | Feed sorting by most popular | 1.3.2.4 | Most recent sorting only for MVP |
 | Saved stories / bookmarks | 1.1.2.6 | Deferred |
 | Account deletion with anonymization | 1.1.2.11 | Deferred |
+| Admin moderation | 1.1.3.1–1.1.3.7 |  Deferred |
 
 ---
 
