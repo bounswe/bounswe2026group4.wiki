@@ -38,7 +38,7 @@
 
 - Reviewed the current status of the stub application and confirmed that all individual implementations are completed.  
 - Remaining pull requests were examined and feedback was provided where necessary.  
-- Discussed merging the `feature/stub-app` branch into `main` after all PRs are approved.  
+- Discussed theater we should merge the `feature/stub-app` branch into `main` after all PRs are approved.  
 - Discussed possible team structure options and distributed responsibilities within the team.  
 - Outlined the general implementation plan for the upcoming development phase.  
 
