@@ -5,7 +5,7 @@
 # Milestone 1 — MVP (Core Platform)  
 **Deadline:** 7 April  
 
-The goal of this milestone is to deliver a **working end-to-end platform** where guests can explore stories and registered users can create and interact with stories.
+The goal of this milestone is to deliver a working end-to-end platform where guests can explore stories and registered users can create and interact with stories.
 
 ## Authentication & User Access
 
