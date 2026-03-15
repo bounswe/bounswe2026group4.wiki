@@ -9,9 +9,9 @@ The goal of this milestone is to deliver a working end-to-end platform where gue
 
 ## Authentication & User Access
 
-- User registration with **email, username, and password**
+- User registration with email, username, and password
 - Login and logout functionality
-- Role-based access:
+- Role based access:
   - Guests → read-only access
   - Registered users → story submission and interactions
 - Password hashing and secure authentication
@@ -108,7 +108,7 @@ The goal of this milestone is to deliver a working end-to-end platform where gue
 # Milestone 2 — Final Release (Extended Features & Moderation)  
 **Deadline:** 14 May  
 
-This milestone focuses on **advanced features, moderation, media expansion, and engagement systems** that were deferred from MVP.
+This milestone focuses on advanced features, moderation, media expansion, and engagement systems that were deferred from MVP.
 
 ## Authentication Improvements
 
