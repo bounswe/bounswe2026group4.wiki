@@ -54,7 +54,6 @@ These are the minimum features needed to demonstrate a working end-to-end user f
 | **Media** | Image upload only (jpg/jpeg/png, max 2MB) |
 | **Search** | Search by story title and location name |
 | **Filtering** | Filter by time period (year/decade) and location |
-| **Reporting** | Submit a report on a story or comment (stored for admin review) |
 | **Profile** | View own profile: username, contribution count, submitted stories |
 | **Non-functional** | HTTPS, password hashing, role-based access control, responsive layout (desktop + mobile) |
 
@@ -74,39 +73,13 @@ These are explicitly cut to keep the deadline achievable. They are documented in
 | Notifications (in-app panel, preferences) | 1.6 | Entire section deferred |
 | Points system | 1.7.1 | Entire section deferred |
 | Badges and achievements | 1.7.2 | Entire section deferred |
-| Full admin moderation panel (ban, policy management) | 1.1.3.4, 1.1.3.8 | Report viewing + content removal is sufficient for MVP |
 | Feed sorting by most popular | 1.3.2.4 | Most recent sorting only for MVP |
 | Saved stories / bookmarks | 1.1.2.6 | Deferred |
 | Account deletion with anonymization | 1.1.2.11 | Deferred |
 | Admin moderation | 1.1.3.1–1.1.3.7 |  Deferred |
-
+| Reporting workflow | 1.5.1 | Deferred |
 ---
 
-## Core User Flows (MVP)
-
-These are the three end-to-end journeys that must work by April 7th.
-
-### Flow 1 — Guest Discovery
-```
-Landing page → Map view (see pins) → Click pin → Preview popup → Open story page → Read full story
-                         ↓
-                    Feed view → Browse cards → Open story page
-                         ↓
-                    Search bar → Enter query → Filtered results on map + feed
-```
-
-### Flow 2 — Registered User Contribution
-```
-Register → Login → Click "Submit Story" → Fill form (title, narrative, pin on map, place name, year) 
-→ Upload image (optional) → Submit → Story appears on map + feed
-```
-
-### Flow 3 — Registered User Engagement
-```
-Login → Open story page → Like story → Add comment → Report story/comment (if needed)
-```
-
----
 
 ## Sprint Plan
 
@@ -116,7 +89,7 @@ Login → Open story page → Like story → Add comment → Report story/commen
 
 #### Backend
 - [ ] **Project scaffolding** — repo, folder structure, linting, environment configs (`.env`)
-- [ ] **Database setup** — choose and configure DB (e.g., PostgreSQL); define initial schema for `users`, `stories`, `media`, `comments`, `likes`, `reports`
+- [ ] **Database setup** — choose and configure DB (e.g., PostgreSQL); define initial schema for `users`, `stories`, `media`, `comments`, `likes`
 - [ ] **Auth endpoints** — `POST /auth/register`, `POST /auth/login`, `POST /auth/logout`
 - [ ] **JWT / session middleware** — role-based guard middleware (guest, registered user, admin)
 - [ ] **Story CRUD endpoints** — `POST /stories`, `GET /stories`, `GET /stories/:id`, `PATCH /stories/:id`
@@ -144,21 +117,18 @@ Login → Open story page → Like story → Add comment → Report story/commen
 - [ ] **Search endpoint** — `GET /stories/search?q=` (searches title + location name)
 - [ ] **Like endpoints** — `POST /stories/:id/like`, `DELETE /stories/:id/like`
 - [ ] **Comment endpoints** — `POST /stories/:id/comments`, `DELETE /comments/:id`
-- [ ] **Report endpoint** — `POST /reports` (story or comment), stored with reason
 - [ ] **Image upload** — `POST /media/upload`; validate type (jpg/jpeg/png) and size (≤2MB); store file and return URL
 - [ ] **Profile endpoint** — `GET /users/:id` (username, contribution count, submitted stories)
-- [ ] **Admin endpoints** — `GET /admin/reports`, `DELETE /admin/stories/:id`, `DELETE /admin/comments/:id`
 - [ ] **Input validation** — required fields enforced on all write endpoints; meaningful error responses
 
 #### Frontend
 - [ ] **Map view** — fetch `/stories/map`, render pins; click pin shows preview popup (place name, time, title); click opens story page
 - [ ] **Feed view** — fetch `/stories/feed`, render story cards (title, location, date, preview text, media icons); pagination
-- [ ] **Story page** — full narrative, metadata, embedded image, like button, comments section, report button
+- [ ] **Story page** — full narrative, metadata, embedded image, like button, comments section
 - [ ] **Story submission form** — all required fields (title, narrative, map pin selection, place name, time info), optional image upload
 - [ ] **Search bar** — triggers `/stories/search`, updates map + feed results
 - [ ] **Time + location filter** — filter panel connected to feed and map
 - [ ] **Profile page** — own profile showing username and submitted stories list
-- [ ] **Admin page (minimal)** — list of reports; remove story/comment action
 
 ---
 
@@ -168,7 +138,7 @@ Login → Open story page → Like story → Add comment → Report story/commen
 
 #### Testing
 - [ ] **Unit tests** — auth logic, story validation, like/unlike logic, file upload validation, role guard middleware
-- [ ] **Integration tests** — full request/response for: register → login → create story → fetch story; like → unlike; submit report
+- [ ] **Integration tests** — full request/response for: register → login → create story → fetch story; like → unlike
 - [ ] **Frontend component tests** — story card render, form validation, map pin render
 - [ ] **Manual smoke test** — walk through all three core user flows on deployed environment
 
@@ -207,10 +177,10 @@ Quick reference from the SRS to what ships in MVP vs. what is deferred.
 | 1.1.2.5 | Comment on stories | ✅ Yes |
 | 1.1.2.6 | Save / bookmark stories | ❌ Deferred |
 | 1.1.2.7 | Remove own like/comment | ✅ Yes |
-| 1.1.2.8 | Report stories/comments | ✅ Yes |
+| 1.1.2.8 | Report stories/comments | ❌ Deferred |
 | 1.1.2.9 | Manage profile / visibility | ⚠️ Minimal (username only) |
 | 1.1.2.11 | Delete account with anonymization | ❌ Deferred |
-| 1.1.3.1–1.1.3.7 | Admin moderation | ⚠️ Minimal (view reports, remove content) |
+| 1.1.3.1–1.1.3.7 | Admin moderation | ❌ Deferred |
 | 1.2.1.1–1.2.1.6 | Register + login | ✅ Yes |
 | 1.2.1.2 | Email verification code | ❌ Deferred |
 | 1.2.1.8 | Change password | ✅ Yes |
@@ -228,7 +198,7 @@ Quick reference from the SRS to what ships in MVP vs. what is deferred.
 | 1.4.1 | Story submission (required fields) | ✅ Yes |
 | 1.4.2 | Media uploads | ⚠️ Images only |
 | 1.4.3 | Story status (published / removed) | ✅ Yes |
-| 1.5.1 | Reporting workflow | ✅ Yes |
+| 1.5.1 | Reporting workflow | ❌ Deferred |
 | 1.6 | Notifications | ❌ Deferred |
 | 1.7 | Points + badges | ❌ Deferred |
 | 2.1 | Performance targets | ✅ Best effort |
@@ -255,7 +225,6 @@ Quick reference from the SRS to what ships in MVP vs. what is deferred.
 - `POST /stories/:id/like` → like count increments; second POST does not double-count
 - `DELETE /stories/:id/like` → like count decrements
 - `POST /stories/:id/comments` → comment appears in `GET /stories/:id`
-- `POST /reports` → report stored and retrievable by admin
 - Guest attempting `POST /stories` → returns `401 Unauthorized`
 
 ### Manual Smoke Test (pre-submission checklist)
