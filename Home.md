@@ -55,6 +55,7 @@ Responsible for server-side logic, data handling, API development, and database 
 - **Oğuz Semih Arık**
 - **Ahmet Çağdaş Girit**
 
+Aysu will also assist the **devops team** when needed.
 ### Frontend Development
 Responsible for user interface, client-side interactions, visual components, and user experience.
 
