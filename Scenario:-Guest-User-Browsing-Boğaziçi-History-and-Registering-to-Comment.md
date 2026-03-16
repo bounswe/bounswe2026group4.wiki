@@ -17,7 +17,6 @@ Ali just enrolled in Bogazici University and he is interested in history. He wan
 ---
 
 ## Pre-Conditions
-State the assumptions required before this scenario starts.
 
 - The website is deployed and accessible via search engines.
 - There are existing posts related to Boğaziçi University and Hisarüstü.
