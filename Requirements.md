@@ -83,7 +83,7 @@ By offering these features, the platform aims to preserve local memory, connect 
 - 1.1.1.1 Unregistered users shall be able to view stories on the map interface.  
 - 1.1.1.2 Unregistered users shall be able to view stories in feed format.  
 - 1.1.1.3 Unregistered users shall be able to open and read full story details.  
-- 1.1.1.4 Unregistered users shall be able to view story metadata (location, time period, contributor name if public).  
+- 1.1.1.4 Unregistered users shall be able to view story metadata (location, time period, tags, contributor name if public).  
 - 1.1.1.5 Unregistered users shall be able to search locations on the map interface.  
 - 1.1.1.6 Unregistered users shall be able to filter stories based on metadata.  
 - 1.1.1.7 Unregistered users shall be able to register/create an account. Check section 1.2.1 for details.  
