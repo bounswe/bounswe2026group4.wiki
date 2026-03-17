@@ -23,7 +23,7 @@ All Week 1 and Week 2 deliverables of MVP are complete. Backend and frontend fou
 - Map view skeleton with map library embedded and dummy pins rendering
 - CI pipeline running lint and tests on push
 
-## Week 2 deliverables — Core Features (Mar 22–28)
+## Week 2 deliverables — Core Features (Mar 22–30)
 
 - Feed endpoint with pagination, sort-by-recent, and time/location filtering
 - Search endpoint searching by story title and location name
