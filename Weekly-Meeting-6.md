@@ -6,7 +6,7 @@
 
 📅 **Date:** 17 / 03 / 2026  
 📍 **Location:** Google meeting  
-🕒 **Duration:** 20:40 – 21:MM  
+🕒 **Duration:** 20:40 – 21:10  
 📝 **Note Taker:** AHMET ÇAĞDAŞ GİRİT  
 
 ---
