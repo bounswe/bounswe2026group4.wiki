@@ -7,7 +7,6 @@
 
 - [MVP Goal](#mvp-goal)
 - [Scope Decision: In vs. Out](#scope-decision-in-vs-out)
-- [Core User Flows (MVP)](#core-user-flows-mvp)
 - [Sprint Plan](#sprint-plan)
   - [Week 1 — Foundation (Mar 15–21)](#week-1--foundation-mar-1521)
   - [Week 2 — Core Features (Mar 22–28)](#week-2--core-features-mar-2228)
