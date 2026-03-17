@@ -5,7 +5,7 @@
 ## Details
 
 📅 **Date:** 17 / 03 / 2026  
-📍 **Location:** Google meeting  
+📍 **Location:** Google meets 
 🕒 **Duration:** 20:40 – 21:10  
 📝 **Note Taker:** AHMET ÇAĞDAŞ GİRİT  
 
@@ -26,22 +26,25 @@
 
 ## Agenda
 
-1. Which frameworks will be used for front-end and back-end ?
-2. What will be the implementation of the first week ?
+1. Discuss and finalize frameworks and tech stack (frontend, backend, database, deployment, tools)
+2. Align on project structure and development environment setup
+3. Begin the implementation stage by confirming initial development approach
+4. Break down and assign issues and tasks for Week 1
 
 ---
 
 ## Discussion Items
 
-- Mobil and web will use the same backend
-- 3 different branch (front-end, back-end, mobil) will me made, each developer will have their own sub-branch   
-- Deployment won't be done in first week 
-- Leafred will be used for the map.  
-- Env file will have any secret data and url the backend uses  
-- Gitignore file will be made
-- Whether MySQL or PostgreSQL will be used will be chosen later.
-- authentication end point will be made in first week.
-- back-end and front-end/mobile will make their own meeting at 18.03.2026 at 17:00.
+- React (frontend), React Native (mobile) and Django (backend) frameworks will be adopted
+- Mobile and web applications will utilize a shared backend
+- Three main branches (front-end, back-end, mobile) will be created, with individual sub-branches for each issue/feature.
+- Deployment activities will not be included in the first week
+- Leaflet will be used as the initial map library
+- A `.env` file will be used to manage secret data and backend URLs
+- An initial `.gitignore` file and a basic repository structure will be established
+- The database choice (MySQL vs PostgreSQL) will be finalized in tomorrow's meeting.
+- The authentication endpoint will be implemented during the first week
+- Backend and frontend/mobile teams will hold separate coordination meetings on 18.03.2026 at 17:00
 
 ---
 
@@ -49,8 +52,9 @@
 
 | # | Details | Assignee(s) | Deadline |
 |----|---------|-------------|----------|
-| 1 | Setting the backend folder. | Aysu Keskin | 24.03.2026 |
-| 2 | Setting folders and writing the .gitignore | Osman Yusuf Tosun | 24.03.2026 |
-| 3 | Will ask the teacher which frameworks will be used. | Sezin Doğan | 18.03.2026 |
+| 1 | Creating the backend folder structure | Aysu Keskin | 24.03.2026 |
+| 2 | Creating basic folder structure and writing the .gitignore file | Osman Yusuf Tosun | 24.03.2026 |
+| 3 | Backend Alignment Meeting | Backend team | 18.03.2026 |
+| 4 | Frontend Alignment Meeting | Frontend team | 18.03.2026 |
 
 ---
