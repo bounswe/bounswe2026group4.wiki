@@ -54,7 +54,7 @@ Responsible for server-side logic, data handling, API development, and database 
 - **Aysu Keskin**
 - **Oğuz Semih Arık**
 - **Ahmet Çağdaş Girit**
-- **Kemal Mahmutoğulları
+- **Kemal Mahmutoğulları**
 
 ### Frontend Development - Mobile Team
 Responsible for user interface, client-side interactions, visual components, and user experience.
@@ -69,7 +69,6 @@ Responsible for deployment processes, development environment setup, and infrast
 
 - **Kemal Mahmutoğulları**
 - **Aysu Keskin**
-
 
 ---
 
