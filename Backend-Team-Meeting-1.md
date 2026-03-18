@@ -1,4 +1,3 @@
-# Backend Team Meeting 
 
 ---
 
