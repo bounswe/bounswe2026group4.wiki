@@ -465,5 +465,3 @@ The following items were identified during Customer Meeting 1 and require later 
 * Full pre-verification of all stories is not required initially; reporting + moderation is a practical starting point.
 
 ---
-
-This document represents the refined initial draft and may be updated as the project evolves.
