@@ -25,9 +25,11 @@
 - [Weekly Meeting (15.03.2026)](Weekly-Meeting-5)
 - [Weekly Meeting (17.03.2026)](Weekly-Meeting-6)
 ---
+### Backend Team Meetings
 
+- [Backend Team Meeting 1 - 18.03.2026](https://github.com/bounswe/bounswe2026group4/wiki/Backend-Team-Meeting-1)
 
-
+---
 ### Project Specifications
 
 - [Elicitation Questions](https://github.com/bounswe/bounswe2026group4/wiki/Elicitation-Questions-%E2%80%90-Local-History-Story-Map)
