@@ -21,7 +21,7 @@
 
 ## Agenda
 
-1. Allocation of tasks for the completion of Week 1 Backend requirements in the Core App Milestone
+1. Allocation of tasks for the completion of Week 1 Backend requirements in the Core Implementation Complete Milestone
 2. Refresh our knowledge on branch/commit naming conventions and the general project structure.   
 
 ---
