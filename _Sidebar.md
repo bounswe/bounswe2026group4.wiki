@@ -35,6 +35,12 @@
 
 - [Mobile Team Meeting 1 - 18.03.2026](https://github.com/bounswe/bounswe2026group4/wiki/Mobile-Team-Meeting-1)
 
+--- 
+
+### Frontend Team Meetings
+
+- [Frontend Team Meeting 1 - 18.03.2026](https://github.com/bounswe/bounswe2026group4/wiki/Frontend-Team-Meeting-1)
+
 ---
 ### Project Specifications
 
