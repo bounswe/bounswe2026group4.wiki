@@ -4,7 +4,7 @@
 ## Details
 
 📅 **Date:** 18 / 03 / 2026  
-📍 **Location:** Google Meet 
+📍 **Location:** Google Meet  
 🕒 **Duration:** 17:00 – 17:30  
 📝 **Note Taker:** Sezin Doğan
 
