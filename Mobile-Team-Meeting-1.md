@@ -32,7 +32,7 @@
 
   * Mert
 
-    * Create the general **Initial Mobile App Skeleton (Flutter)**
+    * Create the general **Initial Mobile App Skeleton (react native)**
     * Establish project structure, routing, theme, and core modules
     * Design the **Login screen UI/UX** (no backend integration yet)
 
