@@ -1,7 +1,7 @@
 # ER Diagram for MySQL Database
 
  ER diagram for the Local History Story Map MySQL database.
-All 16 tables, fields, and relationships are derived directly from the Django models.
+All 16 tables, fields, and relationships match the current Django models.
 
 <img width="2247" height="865" alt="ER" src="https://github.com/user-attachments/assets/4857196c-2f29-4543-bf1e-26f36a286467" />
 
