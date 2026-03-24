@@ -1,6 +1,6 @@
 # ER Diagram for MySQL Database
 
-PlantUML IE (Information Engineering) ER diagram for the Local History Story Map MySQL database.
+ ER diagram for the Local History Story Map MySQL database.
 All 16 tables, fields, and relationships are derived directly from the Django models.
 
 > Paste the script below into a [PlantUML renderer](https://www.plantuml.com/plantuml/uml/) to view the rendered diagram.
