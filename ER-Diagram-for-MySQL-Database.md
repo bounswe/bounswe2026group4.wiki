@@ -10,259 +10,178 @@ All 16 tables, fields, and relationships are derived directly from the Django mo
 ```plantuml
 @startuml LocalHistoryStoryMap_ER
 
-skinparam linetype ortho
 skinparam defaultFontName Monospace
+skinparam nodesep 45
+skinparam ranksep 65
 skinparam entity {
     BackgroundColor White
     BorderColor #444444
     FontColor Black
 }
-
-' ── Entities ──────────────────────────────────────────────────────────────────
-
-entity "users" {
-    * id : INT
-    --
-    * email : VARCHAR(254)
-    * username : VARCHAR(150)
-    * password : VARCHAR(128)
-    * role : VARCHAR(20)
-    * is_username_public : BOOLEAN
-    * total_points : INT
-    * is_active : BOOLEAN
-    * is_email_verified : BOOLEAN
-    * is_staff : BOOLEAN
-    * date_joined : DATETIME
+skinparam package {
+    BackgroundColor #F5F5F5
+    BorderColor #999999
+    FontStyle Bold
 }
 
-entity "user_profiles" {
-    * id : INT
-    --
-    * user_id : INT <<FK>>
-    profile_photo : VARCHAR(100)
-    location : VARCHAR(255)
-    birth_date : DATE
-    bio : TEXT
-    * is_location_public : BOOLEAN
-    * is_birth_date_public : BOOLEAN
-    * is_photo_public : BOOLEAN
+package "Authentication" #E8F4FD {
+    entity "users" {
+        * id <<PK>>
+    }
+    entity "user_profiles" {
+        * id <<PK>>
+        --
+        * user_id <<FK>>
+    }
+    entity "email_verification_codes" {
+        * id <<PK>>
+        --
+        * user_id <<FK>>
+    }
 }
 
-entity "email_verification_codes" {
-    * id : INT
-    --
-    * user_id : INT <<FK>>
-    * code : VARCHAR(6)
-    * created_at : DATETIME
-    * expires_at : DATETIME
-    * is_used : BOOLEAN
+package "Content" #FFF8E8 {
+    entity "stories" {
+        * id <<PK>>
+        --
+        author_id <<FK, SET_NULL>>
+    }
+    entity "tags" {
+        * id <<PK>>
+    }
+    entity "story_tags" {
+        * id <<PK>>
+        --
+        * story_id <<FK>>
+        * tag_id <<FK>>
+    }
+    entity "media_items" {
+        * id <<PK>>
+        --
+        * story_id <<FK>>
+    }
 }
 
-entity "stories" {
-    * id : INT
-    --
-    author_id : INT <<FK, nullable>>
-    * title : VARCHAR(255)
-    * narrative_text : TEXT
-    * status : VARCHAR(10)
-    removal_reason : TEXT
-    * latitude : DECIMAL(9,6)
-    * longitude : DECIMAL(10,6)
-    * place_name : VARCHAR(255)
-    region : VARCHAR(255)
-    * period_type : VARCHAR(6)
-    * start_year : SMALLINT
-    end_year : SMALLINT
-    decade : SMALLINT
-    * like_count : INT
-    * save_count : INT
-    * created_at : DATETIME
-    * updated_at : DATETIME
+package "Interactions" #E8FDE8 {
+    entity "comments" {
+        * id <<PK>>
+        --
+        * story_id <<FK>>
+        author_id <<FK, SET_NULL>>
+    }
+    entity "likes" {
+        * id <<PK>>
+        --
+        * user_id <<FK>>
+        * story_id <<FK>>
+    }
+    entity "saved_stories" {
+        * id <<PK>>
+        --
+        * user_id <<FK>>
+        * story_id <<FK>>
+    }
 }
 
-entity "tags" {
-    * id : INT
-    --
-    * name : VARCHAR(50)
-    * is_predefined : BOOLEAN
-    * story_count : INT UNSIGNED
+package "Moderation" #FDE8E8 {
+    entity "reports" {
+        * id <<PK>>
+        --
+        reporter_id <<FK, SET_NULL>>
+        story_id <<FK, nullable>>
+        comment_id <<FK, nullable>>
+    }
 }
 
-entity "story_tags" {
-    * id : INT
-    --
-    * story_id : INT <<FK>>
-    * tag_id : INT <<FK>>
+package "Notifications" #F0E8FD {
+    entity "notifications" {
+        * id <<PK>>
+        --
+        * recipient_id <<FK, CASCADE>>
+        actor_id <<FK, SET_NULL>>
+        story_id <<FK, SET_NULL>>
+        comment_id <<FK, SET_NULL>>
+    }
+    entity "notification_preferences" {
+        * id <<PK>>
+        --
+        * user_id <<FK>>
+    }
 }
 
-entity "media_items" {
-    * id : INT
-    --
-    * story_id : INT <<FK>>
-    * file : VARCHAR(100)
-    * media_type : VARCHAR(5)
-    * file_size : INT UNSIGNED
-    * original_filename : VARCHAR(255)
-    * order : SMALLINT UNSIGNED
-    * uploaded_at : DATETIME
-}
-
-entity "comments" {
-    * id : INT
-    --
-    * story_id : INT <<FK>>
-    author_id : INT <<FK, nullable>>
-    * text : TEXT
-    * is_anonymized : BOOLEAN
-    * created_at : DATETIME
-    * updated_at : DATETIME
-}
-
-entity "likes" {
-    * id : INT
-    --
-    * user_id : INT <<FK>>
-    * story_id : INT <<FK>>
-    * created_at : DATETIME
-}
-
-entity "saved_stories" {
-    * id : INT
-    --
-    * user_id : INT <<FK>>
-    * story_id : INT <<FK>>
-    * saved_at : DATETIME
-}
-
-entity "reports" {
-    * id : INT
-    --
-    reporter_id : INT <<FK, nullable>>
-    story_id : INT <<FK, nullable>>
-    comment_id : INT <<FK, nullable>>
-    * reason : VARCHAR(20)
-    description : TEXT
-    * status : VARCHAR(10)
-    resolution_outcome : TEXT
-    * created_at : DATETIME
-    resolved_at : DATETIME
-}
-
-entity "notifications" {
-    * id : INT
-    --
-    * recipient_id : INT <<FK>>
-    actor_id : INT <<FK, nullable>>
-    * notification_type : VARCHAR(20)
-    * message : TEXT
-    story_id : INT <<FK, nullable>>
-    comment_id : INT <<FK, nullable>>
-    * is_read : BOOLEAN
-    * created_at : DATETIME
-}
-
-entity "notification_preferences" {
-    * id : INT
-    --
-    * user_id : INT <<FK>>
-    * notification_type : VARCHAR(20)
-    * is_enabled : BOOLEAN
-}
-
-entity "badges" {
-    * id : INT
-    --
-    * name : VARCHAR(100)
-    * description : TEXT
-    * criteria_type : VARCHAR(20)
-    * criteria_threshold : INT UNSIGNED
-}
-
-entity "user_badges" {
-    * id : INT
-    --
-    * user_id : INT <<FK>>
-    * badge_id : INT <<FK>>
-    * awarded_at : DATETIME
-}
-
-entity "point_transactions" {
-    * id : INT
-    --
-    * user_id : INT <<FK>>
-    * amount : SMALLINT
-    * event_type : VARCHAR(30)
-    story_id : INT <<FK, nullable>>
-    * created_at : DATETIME
+package "Gamification" #FDE8F8 {
+    entity "badges" {
+        * id <<PK>>
+    }
+    entity "user_badges" {
+        * id <<PK>>
+        --
+        * user_id <<FK>>
+        * badge_id <<FK>>
+    }
+    entity "point_transactions" {
+        * id <<PK>>
+        --
+        * user_id <<FK>>
+        story_id <<FK, SET_NULL>>
+    }
 }
 
 ' ── Relationships ──────────────────────────────────────────────────────────────
-' Notation: || = exactly one, |o = zero or one, o{ = zero or many, |{ = one or many
-' |o on the "one" side indicates a nullable FK (SET_NULL or optional association).
+' Line style convention:
+'   ——  solid line  = CASCADE  (child row deleted when parent is deleted)
+'   ..  dashed line = SET_NULL (child row survives; FK column set to NULL)
+'
+' Cardinality (IE notation):
+'   ||  exactly one    |o  zero or one
+'   o{  zero or many   |{  one or many
 
-' users <-> user_profiles: strict 1:1, CASCADE
+' Authentication
 users ||--|| user_profiles
-
-' users -> email_verification_codes: 1:N, CASCADE
 users ||--o{ email_verification_codes
 
-' users -> stories: author is SET_NULL on delete, so story.author_id can be NULL
-users |o--o{ stories
+' Content
+users    |o..o{ stories      : "author"
+stories  ||--o{ story_tags
+tags     ||--o{ story_tags
+stories  ||--o{ media_items
 
-' stories -> story_tags / tags -> story_tags: M:N through-table
-stories ||--o{ story_tags
-tags ||--o{ story_tags
+' Interactions
+stories  ||--o{ comments
+users    |o..o{ comments     : "author"
+users    ||--o{ likes
+stories  ||--o{ likes
+users    ||--o{ saved_stories
+stories  ||--o{ saved_stories
 
-' stories -> media_items: 1:N, CASCADE
-stories ||--o{ media_items
+' Moderation
+users    |o..o{ reports      : "reporter"
+stories  |o..o{ reports      : "story target"
+comments |o..o{ reports      : "comment target"
 
-' stories -> comments: 1:N, CASCADE
-stories ||--o{ comments
+' Notifications — TWO separate FKs from users, colour-coded:
+'   green solid  = recipient_id (CASCADE)  — the user who RECEIVES the notification
+'   red   dashed = actor_id     (SET_NULL) — the user who TRIGGERED the notification
+users    ||--o{ notifications  #009900 : "recipient (CASCADE)"
+users    |o..o{ notifications  #CC0000 : "actor (SET_NULL)"
+stories  |o..o{ notifications  : "context story"
+comments |o..o{ notifications  : "context comment"
+users    ||--o{ notification_preferences
 
-' users -> comments: author is SET_NULL on delete (anonymization)
-users |o--o{ comments
+' Gamification
+users    ||--o{ user_badges
+badges   ||--o{ user_badges
+users    ||--o{ point_transactions
+stories  |o..o{ point_transactions : "context story"
 
-' users/stories -> likes: M:N junction table, both FKs CASCADE
-users ||--o{ likes
-stories ||--o{ likes
-
-' users/stories -> saved_stories: M:N junction table, both FKs CASCADE
-users ||--o{ saved_stories
-stories ||--o{ saved_stories
-
-' users -> reports: reporter is SET_NULL on delete
-users |o--o{ reports
-
-' stories -> reports: nullable FK (report may target a comment, not a story)
-stories |o--o{ reports
-
-' comments -> reports: nullable FK (report may target a story, not a comment)
-comments |o--o{ reports
-
-' users -> notifications (recipient): CASCADE — inbox disappears with user
-users ||--o{ notifications : "receives"
-
-' users -> notifications (actor): SET_NULL — notification survives actor deletion
-users |o--o{ notifications : "triggers"
-
-' stories -> notifications: SET_NULL — notification survives story deletion
-stories |o--o{ notifications
-
-' comments -> notifications: SET_NULL — notification survives comment deletion
-comments |o--o{ notifications
-
-' users -> notification_preferences: 1:N, CASCADE
-users ||--o{ notification_preferences
-
-' users/badges -> user_badges: M:N junction table, both FKs CASCADE
-users ||--o{ user_badges
-badges ||--o{ user_badges
-
-' users -> point_transactions: 1:N, CASCADE
-users ||--o{ point_transactions
-
-' stories -> point_transactions: SET_NULL — history survives story deletion
-stories |o--o{ point_transactions
+' ── Legend ────────────────────────────────────────────────────────────────────
+legend bottom right
+  |= Line style    |= Meaning                          |
+  | solid ——        | CASCADE: child deleted with parent |
+  | dashed ...      | SET_NULL: FK nulled, row kept      |
+  | <color:#009900>green solid</color>  | recipient_id: owns the notification   |
+  | <color:#CC0000>red dashed</color>   | actor_id: triggered the notification  |
+endlegend
 
 @enduml
 ```
