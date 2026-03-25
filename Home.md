@@ -1,14 +1,15 @@
 
 # 🗺️ StoryMap
 
-<div align="center">
-  <img src="https://github.com/user-attachments/assets/25a0df8a-3fe5-43a1-a7ca-45bc6fad5821" alt="Story Map Logo" width="600">
-</div>
+
 
 
 Welcome to the official wiki of the **Local History Story Map** project.
 
 An interactive platform for collecting, mapping, and sharing neighborhood histories and historical photographs - preserving disappearing community stories through technology.
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/25a0df8a-3fe5-43a1-a7ca-45bc6fad5821" alt="Story Map Logo" width="600">
+</div>
 
 ---
 ## 👥 Who Are We?
