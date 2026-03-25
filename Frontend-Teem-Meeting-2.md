@@ -38,6 +38,6 @@
 |---|---------|-------------|----------|
 | 1 | Complete and polish login page implementation | Ömer Faruk Çelik | 02.04.2026 |
 | 2 | Complete and polish registration page implementation | Sezin Doğan | 02.04.2026 |
-| 3 | Implement shared/common UI components (navbar, input fields, etc.) | TBD | 02.04.2026 |
-| 4 | Start story view / feed page design and implementation | TBD | 02.04.2026 |
+| 3 | Implement shared/common UI components (navbar, input fields, etc.) | Ömer Faruk Çelik | 02.04.2026 |
+| 4 | Start story view / feed page design and implementation | Sezin Doğan | 02.04.2026 |
 | 5 | Coordinate with backend team on API endpoints for auth flow | Everyone | 02.04.2026 |
