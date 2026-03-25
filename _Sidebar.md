@@ -28,6 +28,7 @@
 ### Backend Team Meetings
 
 - [Backend Team Meeting 1 - 18.03.2026](https://github.com/bounswe/bounswe2026group4/wiki/Backend-Team-Meeting-1)
+- [Backend Team Meeting 2 - 25.03.2026](https://github.com/bounswe/bounswe2026group4/wiki/Backend-Team-Meeting-2)
 
 ---
 
