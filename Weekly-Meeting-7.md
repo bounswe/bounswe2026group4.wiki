@@ -1,4 +1,4 @@
-# Weekly Meeting — Week 6
+# Weekly Meeting — Week 7
 
 ---
 
