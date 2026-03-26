@@ -31,7 +31,7 @@ We opened our issues and orginazied the backlog accordingly.
 
 
 #### Ahmet Çağdaş Girit
-* Created issues for backend for week 5 of until the final milestone [#178](https://github.com/bounswe/bounswe2026group4/issues/178)[#185](https://github.com/bounswe/bounswe2026group4/issues/185)[#188](https://github.com/bounswe/bounswe2026group4/issues/185)
+* Created issues for backend for week 5 of until the final milestone [#178](https://github.com/bounswe/bounswe2026group4/issues/178)[#185](https://github.com/bounswe/bounswe2026group4/issues/185)[#188](https://github.com/bounswe/bounswe2026group4/issues/188)
 
 #### Mert Eren Kaplan
 
