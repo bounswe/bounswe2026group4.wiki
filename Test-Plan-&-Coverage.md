@@ -10,18 +10,18 @@
 - [6. Frontend Test Plan](#6-frontend-test-plan)
 - [7. CI/CD Integration](#7-cicd-integration)
 - [8. Core Use Case Scenarios](#8-core-use-case-scenarios)
-- [9. Acceptance Criteria](#9-acceptance-criteria)
+- [9. User Acceptance Criteria](#9-user-acceptance-criteria)
 - [10. Traceability Matrix](#10-traceability-matrix)
-- [11. Current Coverage Report](#11-current-coverage-report)
 
 ---
 
 ## 1. Overview
 
-This document defines the testing strategy, test plan, acceptance criteria, and current coverage status for the **Local History Story Map** project. The project follows a monorepo structure with a Django REST Framework backend and a React (Vite) frontend.
+This document defines the testing strategy, test plan, and acceptance criteria for the **Local History Story Map** project. The project follows a monorepo structure with a Django REST Framework backend, a React (Vite) frontend, and a React Native mobile app.
 
 **Testing Philosophy:**
 - Every feature must include unit tests (enforced via PR checklist)
+- Test-driven development (TDD) is the preferred workflow: write tests first, then implement
 - Tests must pass locally before opening a pull request
 - CI pipeline gates merges on test results
 
@@ -31,20 +31,39 @@ This document defines the testing strategy, test plan, acceptance criteria, and 
 
 ### 2.1 Test Pyramid
 
-| Level | Scope | Backend | Frontend | Status |
-|-------|-------|---------|----------|--------|
-| **Unit Tests** | Individual functions, models, serializers, validators, components | pytest + pytest-django | Vitest + Testing Library | Active |
-| **Integration Tests** | API endpoints, service layer, multi-model interactions | pytest + DRF APIClient | Vitest + mocked services | Partial |
-| **E2E Tests** | Full user flows across frontend and backend | Not yet implemented | Not yet implemented | Planned |
+We follow the standard test pyramid approach, prioritizing a large base of fast unit tests, supported by integration and API tests, with end-to-end tests covering critical user flows.
+
+| Level | Scope | What We Test | Tools |
+|-------|-------|-------------|-------|
+| **Unit Tests** | Individual functions, models, serializers, validators, components | Business logic correctness in isolation | pytest (backend), Vitest (frontend) |
+| **Integration / API Tests** | API endpoints, service layer, multi-model interactions | Data flow between layers, HTTP contracts, error responses | pytest + DRF APIClient (backend), Vitest + mocked services (frontend) |
+| **E2E Tests** | Full user flows across frontend and backend | Critical user journeys work end-to-end | Playwright (planned) |
 
 ### 2.2 Testing Principles
 
-1. **Isolation**: Each test is independent. `setup_method` / `beforeEach` resets state between tests.
+1. **Isolation**: Each test is independent. State is reset between tests using `setup_method` (backend) and `beforeEach` (frontend).
 2. **Real Database**: Backend tests run against a real MySQL 8.0 instance (via `pytest-django`), not mocks. This catches migration and constraint issues early.
-3. **Fast Hashing**: Test settings use `MD5PasswordHasher` instead of production bcrypt/argon2 to keep the test suite fast.
-4. **In-Memory Email**: Tests use Django's `locmem.EmailBackend` so email-sending logic is tested without external SMTP.
-5. **DOM Simulation**: Frontend tests run in a `jsdom` environment simulating browser behavior.
-6. **User-Centric Frontend Tests**: Frontend tests interact with components the way a user would — via labels, roles, and visible text — following Testing Library best practices.
+3. **Fast Test Execution**: Test settings use `MD5PasswordHasher` instead of production-grade hashers to keep the suite fast, and `locmem.EmailBackend` for in-memory email.
+4. **DOM Simulation**: Frontend tests run in a `jsdom` environment, simulating browser behavior without a real browser.
+5. **User-Centric Frontend Tests**: Frontend tests interact with components the way a real user would — via labels, roles, and visible text — following Testing Library best practices.
+6. **Mock External Dependencies**: API service calls in the frontend are mocked at the module level so component tests remain isolated from the backend.
+
+### 2.3 What Gets Tested at Each Layer
+
+| Backend Layer | What to Test |
+|---|---|
+| **Models** | Object creation, defaults, constraints, relationships, signals, validation, ordering |
+| **Serializers** | Field validation, required/optional fields, duplicate detection, write-only behavior |
+| **Services** | Business logic orchestration, error handling, edge cases |
+| **Views/API** | HTTP status codes, response payloads, authentication/authorization, error formats |
+| **Permissions** | Role-based access (guest, registered user, admin, owner) |
+| **Utilities** | Custom validators, exception handlers, shared helpers |
+
+| Frontend Layer | What to Test |
+|---|---|
+| **Pages** | Rendering, form validation, API submission, loading/error states, navigation |
+| **Components** | Prop rendering, user interactions, accessibility attributes |
+| **Services** | API call correctness (tested indirectly through page mocks or directly) |
 
 ---
 
@@ -52,13 +71,12 @@ This document defines the testing strategy, test plan, acceptance criteria, and 
 
 ### 3.1 Backend
 
-| Tool | Version | Purpose |
-|------|---------|---------|
-| `pytest` | latest | Test runner and assertion framework |
-| `pytest-django` | 4.x | Django integration (DB access, settings, fixtures) |
-| `factory-boy` | 3.x | Model factories (installed, not yet adopted) |
-| `coverage` | 7.x | Code coverage measurement (installed, not yet configured) |
-| `unittest.mock` | stdlib | Mocking for unit tests that don't need DB |
+| Tool | Purpose |
+|------|---------|
+| `pytest` + `pytest-django` | Test runner with Django integration (DB access, settings, fixtures) |
+| `factory-boy` | Model factory library for consistent test data generation |
+| `coverage` | Code coverage measurement and reporting |
+| `unittest.mock` | Mocking for isolated unit tests that don't need the database |
 
 **Configuration** (`backend/pytest.ini`):
 ```ini
@@ -73,17 +91,17 @@ python_functions = test_*
 - `DEBUG = False` — mirrors production behavior
 - Strips `debug_toolbar` from apps and middleware
 - Uses in-memory email backend
-- Uses fast password hasher (MD5) for speed
+- Uses fast password hasher for speed
 
 ### 3.2 Frontend
 
-| Tool | Version | Purpose |
-|------|---------|---------|
-| `vitest` | 4.1.1 | Test runner (integrated with Vite) |
-| `@testing-library/react` | 16.3.2 | Component rendering and querying |
-| `@testing-library/user-event` | 14.6.1 | Realistic user interaction simulation |
-| `@testing-library/jest-dom` | 6.9.1 | Custom DOM assertion matchers |
-| `jsdom` | 29.0.1 | Browser DOM environment for Node.js |
+| Tool | Purpose |
+|------|---------|
+| `vitest` | Test runner integrated with Vite build system |
+| `@testing-library/react` | Component rendering and DOM querying |
+| `@testing-library/user-event` | Realistic user interaction simulation |
+| `@testing-library/jest-dom` | Custom DOM assertion matchers (e.g., `toBeInTheDocument()`) |
+| `jsdom` | Browser DOM environment for Node.js |
 
 **Configuration** (in `frontend/vite.config.js`):
 ```js
@@ -95,18 +113,13 @@ test: {
 }
 ```
 
-**Test setup** (`frontend/src/test/setup.js`):
-```js
-import "@testing-library/jest-dom";
-```
-
 ### 3.3 Commands
 
 | Action | Command |
 |--------|---------|
 | Run backend tests | `cd backend && pytest -v` |
-| Run frontend tests (watch) | `cd frontend && npm test` |
-| Run frontend tests (single run) | `cd frontend && npm run test:run` |
+| Run frontend tests (watch mode) | `cd frontend && npm test` |
+| Run frontend tests (single run, CI) | `cd frontend && npm run test:run` |
 | Run frontend lint | `cd frontend && npm run lint` |
 
 ---
@@ -115,214 +128,185 @@ import "@testing-library/jest-dom";
 
 ### 4.1 Backend Test Organization
 
+Each Django app follows a consistent test structure:
+
 ```
 backend/
-├── conftest.py                    # Shared fixtures (user, second_user, story)
-├── users/
+├── conftest.py                    # Shared fixtures (user, story, etc.)
+├── <app>/
 │   └── tests/
-│       ├── test_models.py         # 23 tests
-│       ├── test_serializers.py    # 11 tests
-│       ├── test_services.py       # 12 tests
-│       ├── test_views.py          # 14 tests
-│       └── test_permissions.py    #  4 tests
-├── stories/
-│   └── tests/
-│       ├── test_models.py         # 16 tests
-│       ├── test_views.py          # placeholder
-│       └── test_filters.py        # placeholder
-├── interactions/
-│   └── tests/
-│       ├── test_models.py         # 26 tests
-│       ├── test_services.py       # placeholder
-│       └── test_views.py          # placeholder
-├── gamification/
-│   └── tests/
-│       ├── test_models.py         # 21 tests
-│       ├── test_services.py       # placeholder
-│       └── test_views.py          # placeholder
-├── media/
-│   └── tests/
-│       ├── test_models.py         #  9 tests
-│       └── test_views.py          # placeholder
-├── notifications/
-│   └── tests/
-│       ├── test_models.py         # 14 tests
-│       └── test_views.py          # placeholder
-├── reports/
-│   └── tests/
-│       ├── test_models.py         # 14 tests
-│       └── test_views.py          # placeholder
-├── tags/
-│   └── tests/
-│       ├── test_models.py         # 16 tests
-│       └── test_views.py          # placeholder
+│       ├── test_models.py         # Model layer tests
+│       ├── test_serializers.py    # Serializer validation tests
+│       ├── test_services.py       # Business logic / service layer tests
+│       ├── test_views.py          # API endpoint / view tests
+│       └── test_permissions.py    # Permission class tests
 └── common/
     └── tests/
-        ├── test_exceptions.py     #  7 tests
-        ├── test_validators.py     #  6 tests
-        └── test_permissions.py    # 11 tests
+        ├── test_exceptions.py     # Custom exception handler tests
+        ├── test_validators.py     # Shared validator tests
+        └── test_permissions.py    # Shared permission class tests
 ```
 
-**Total backend tests: ~205** (across model, serializer, service, view, and utility layers)
+**Apps with test coverage:** users, stories, interactions, gamification, media, notifications, reports, tags, common
 
 ### 4.2 Frontend Test Organization
+
+Frontend tests are co-located with the code they test using a `__tests__/` directory convention:
 
 ```
 frontend/src/
 ├── test/
-│   └── setup.js                   # Global test setup
-└── pages/
+│   └── setup.js                   # Global test setup (jest-dom matchers)
+├── pages/
+│   └── __tests__/
+│       └── <PageName>.test.jsx    # Page-level tests
+├── components/
+│   └── __tests__/
+│       └── <Component>.test.jsx   # Component-level tests
+└── services/
     └── __tests__/
-        ├── LoginPage.test.jsx     # 11 tests
-        └── RegisterPage.test.jsx  # 21 tests
+        └── <service>.test.js      # Service-level tests
 ```
-
-**Total frontend tests: 32**
 
 ### 4.3 Shared Fixtures & Helpers
 
-**Backend global fixtures** (`conftest.py`):
+**Backend**: A global `conftest.py` provides reusable pytest fixtures for common entities (users, stories). Each app may define local helper functions for creating test data specific to its domain.
 
-| Fixture | Description |
-|---------|-------------|
-| `user(db)` | Creates a basic `User` instance |
-| `second_user(db)` | Creates a second distinct `User` |
-| `story(user)` | Creates a published `Story` linked to `user` |
+**Frontend**: Each test file defines render helpers that wrap components with required providers (e.g., `BrowserRouter`) and form-fill helpers to reduce boilerplate. API services and router hooks are mocked using `vi.mock()`.
 
 ---
 
 ## 5. Backend Test Plan
 
-### 5.1 Model Layer Tests
+### 5.1 Model Layer
 
-Every Django app has comprehensive model tests covering:
+Every Django app must have model tests covering:
 
-| Test Category | What's Verified |
-|---------------|-----------------|
+| Category | What's Verified |
+|----------|-----------------|
 | **Creation** | Objects can be created with required fields |
 | **Defaults** | Default values are applied correctly (status, counters, flags) |
-| **Constraints** | Unique constraints, required fields, and validation rules |
-| **Relationships** | ForeignKey cascading (CASCADE, SET_NULL), OneToOne links |
-| **Signals** | Like/Save count increment/decrement via Django signals |
-| **Validation** | `clean()` methods, regex validators, password strength rules |
-| **Ordering** | Default model ordering (e.g., newest-first) |
+| **Constraints** | Unique constraints, required fields, validation rules |
+| **Relationships** | ForeignKey behavior (CASCADE, SET_NULL), OneToOne links |
+| **Signals** | Side effects triggered on save/delete (e.g., counter updates) |
+| **Validation** | `clean()` methods, regex validators, custom validators |
+| **Ordering** | Default queryset ordering |
 
-**Apps with model tests:** users, stories, interactions, gamification, media, notifications, reports, tags
+### 5.2 Serializer Layer
 
-### 5.2 Serializer Tests (Users App)
+Serializer tests validate the contract between API input/output and internal models:
 
-| Test Area | Tests |
-|-----------|-------|
-| `RegisterSerializer` | Email/username/password validation, duplicate detection, write-only fields |
-| `LoginSerializer` | Required field validation |
+- Required vs. optional field enforcement
+- Input validation rules (email format, password strength, uniqueness)
+- Write-only fields are excluded from responses
+- Nested serializer behavior
 
-### 5.3 Service Layer Tests (Users App)
+### 5.3 Service Layer
 
-| Service | Tests |
-|---------|-------|
-| `register_user` | User creation, password hashing, verification code generation |
-| `login_user` | Token generation, wrong credentials, inactive user, anti-enumeration |
-| `logout_user` | Token blacklisting, double-logout prevention, invalid token handling |
+Service tests verify business logic orchestration:
 
-### 5.4 API View Tests (Users App)
+- Correct model creation and mutation
+- Password hashing and token generation
+- Error handling for invalid inputs and edge cases
+- Anti-enumeration patterns (e.g., login does not reveal whether an email exists)
 
-| Endpoint | Tests |
-|----------|-------|
-| `POST /register` | Success (201), DB persistence, duplicate email/username (409), weak password (400), mismatched passwords (400), password not in response |
-| `POST /login` | Success (200), user info in response, wrong credentials (401), anti-enumeration, password not in response |
-| `POST /logout` | Success (205), unauthenticated (401), already-blacklisted token (400) |
+### 5.4 API / View Layer
 
-### 5.5 Permission Tests
+View tests validate the HTTP contract of each endpoint:
 
-| Module | Permissions Tested |
-|--------|-------------------|
-| `common` | `IsRegisteredUser`, `IsAdminUser`, `IsGuest`, `IsOwnerOrAdmin` (both `has_permission` and `has_object_permission`) |
-| `users` | `CanManageOwnProfile` (owner, admin, non-owner, unauthenticated) |
+| What to Test | Example |
+|---|---|
+| Success responses | Correct status code (200, 201, 204) and payload structure |
+| Client errors | 400 for validation failures, 409 for conflicts |
+| Auth errors | 401 for unauthenticated, 403 for forbidden |
+| Data persistence | Created objects exist in the database after POST |
+| Security | Sensitive fields (passwords) excluded from responses |
 
-### 5.6 Utility Tests
+### 5.5 Permission & Utility Tests
 
-| Module | Tests |
-|--------|-------|
-| `common/test_exceptions.py` | Custom DRF exception handler: field errors, auth errors, permission errors, non-field errors, non-DRF exceptions |
-| `common/test_validators.py` | Password strength validator: length, digit, uppercase, lowercase, multiple violations |
+- Every custom permission class is tested with all role combinations (guest, authenticated, owner, admin)
+- Custom exception handlers are tested to ensure consistent error response format
+- Shared validators (e.g., password strength) are tested with valid, invalid, and edge-case inputs
 
 ---
 
 ## 6. Frontend Test Plan
 
-### 6.1 LoginPage Tests (11 tests)
+### 6.1 Page Tests
 
-| Category | Test Cases |
-|----------|------------|
-| **Rendering** | All form fields and buttons render correctly |
-| **Validation** | Empty email, empty password, invalid email format |
-| **Submission** | Successful login calls API, navigates to home |
-| **Loading State** | Submit button disabled and shows loading text during API call |
-| **Error Handling** | API error message displayed with `role="alert"` |
-| **UI Interactions** | Password visibility toggle works |
-| **Navigation** | Registration redirect banner shown when coming from register, link to register page works |
+Each page component is tested for:
 
-### 6.2 RegisterPage Tests (21 tests)
+| Category | What's Verified |
+|----------|-----------------|
+| **Rendering** | All expected form fields, buttons, and text render correctly |
+| **Validation** | Client-side validation messages appear for invalid inputs |
+| **Submission** | Successful form submission calls the correct API with correct data |
+| **Loading State** | UI is disabled / shows loading indicator during API calls |
+| **Error Handling** | API error messages are displayed to the user |
+| **Navigation** | Page redirects correctly on success; links navigate to expected routes |
+| **Accessibility** | Error messages use `role="alert"`, elements are queryable by label/role |
 
-| Category | Test Cases |
-|----------|------------|
-| **Rendering** | All form fields and buttons render correctly |
-| **Validation** | Empty username, empty email, invalid email, short password, missing uppercase, missing lowercase, missing digit, password mismatch, empty confirm password |
-| **Submission** | Successful registration calls API with correct data, navigates to login |
-| **Loading State** | Submit button disabled during API call |
-| **Error Handling** | Generic API error display, backend field-specific errors (duplicate email, duplicate username) |
-| **UI Interactions** | Password visibility toggle, confirm password visibility toggle, errors clear on new input |
-| **Navigation** | Link to login page |
-| **Accessibility** | Error messages have `role="alert"` |
+### 6.2 Component Tests
+
+Shared UI components are tested for:
+
+- Correct rendering based on props
+- User interaction behavior (click, toggle, hover)
+- Accessibility attributes (ARIA labels, roles)
 
 ### 6.3 Frontend Testing Patterns
 
-- **Mocking Strategy**: API service calls are mocked at the module level (`vi.mock`); router hooks are mocked to test navigation without actual routing
+- **Mocking Strategy**: API service calls are mocked at the module level (`vi.mock`); router hooks are mocked to test navigation without real routing
 - **User Event Simulation**: All interactions use `@testing-library/user-event` for realistic event sequences (type, click, clear)
-- **Accessibility**: Tests query elements by role and label text, verify ARIA attributes
+- **Accessibility-First Queries**: Tests query elements by `role`, `labelText`, and `text` rather than CSS selectors or test IDs
 
 ---
 
 ## 7. CI/CD Integration
 
-### 7.1 Current Pipeline (`.github/workflows/ci.yml`)
+### 7.1 Pipeline Overview (`.github/workflows/ci.yml`)
+
+The CI pipeline runs automatically on pushes to `main` and pull requests targeting `main`. It consists of two parallel jobs:
 
 ```
-Trigger: push to main, PR targeting main
 ┌─────────────────────────────────┐  ┌─────────────────────────────────┐
 │  backend-tests                  │  │  frontend-checks                │
-│  ─────────────                  │  │  ────────────────               │
+│  ─────────────                  │  │  ────────────────                │
 │  • Ubuntu latest, Python 3.12   │  │  • Ubuntu latest, Node.js 20    │
 │  • MySQL 8.0 service container  │  │  • npm ci                       │
-│  • pip install requirements     │  │  • npm run lint                 │
-│  • pytest -v                    │  │  • npm run build                │
+│  • pip install requirements     │  │  • npm run lint                  │
+│  • pytest -v                    │  │  • npm run test:run              │
+│                                 │  │  • npm run build                 │
 └─────────────────────────────────┘  └─────────────────────────────────┘
 ```
+
+### 7.2 CI Rules
+
+- All backend tests must pass before a PR can be merged
+- All frontend lint checks, tests, and builds must pass before a PR can be merged
+- New features must include corresponding tests — PRs without tests will be flagged during review
 
 ---
 
 ## 8. Core Use Case Scenarios
 
-This section defines the end-to-end user journeys the MVP must successfully handle. Each scenario describes a realistic user flow, the steps involved, and the current test status of each step.
+This section defines the end-to-end user journeys the application must successfully handle. Each scenario represents a critical user flow that must be validated through a combination of unit, integration, and (where applicable) E2E tests.
 
 ### 8.1 Scenario 1: Guest Browses Stories on the Map
 
 > **Actor:** Unregistered visitor
 > **Goal:** Discover local history stories by exploring a map
 
-| Step | Action | Backend Test | Frontend Test | E2E Test |
-|------|--------|:---:|:---:|:---:|
-| 1 | Guest opens the application | — | Not Tested | Not Tested |
-| 2 | Map view loads with story pins | Story model tested | Not Tested | Not Tested |
-| 3 | Guest clicks a pin to see preview popup (title, place, time) | — | Not Tested | Not Tested |
-| 4 | Guest opens the full story page | — | Not Tested | Not Tested |
-| 5 | Guest reads narrative, sees image, location, time, contributor name | — | Not Tested | Not Tested |
-| 6 | Guest views comments section (read-only) | Comment model tested | Not Tested | Not Tested |
-| 7 | Guest switches to Feed view and browses story cards | — | Not Tested | Not Tested |
-| 8 | Guest uses search bar to find stories by title or location | — | Not Tested | Not Tested |
-| 9 | Guest filters stories by time period | — | Not Tested | Not Tested |
-
-**Overall Status:** Model layer tested; no API, frontend, or E2E coverage for this flow.
+| Step | Action | Test Approach |
+|------|--------|---------------|
+| 1 | Guest opens the application | Frontend: page renders without auth |
+| 2 | Map view loads with story pins | Backend: story list API returns published stories; Frontend: map component renders pins |
+| 3 | Guest clicks a pin to see preview popup | Frontend: popup displays title, place, time |
+| 4 | Guest opens the full story page | Backend: story detail API; Frontend: full page renders narrative + metadata |
+| 5 | Guest views comments (read-only) | Backend: comment list API; Frontend: comments section visible, submit hidden |
+| 6 | Guest switches to Feed view | Frontend: feed renders story cards sorted by most recent |
+| 7 | Guest searches by title or location | Backend: search API; Frontend: results update dynamically |
+| 8 | Guest filters by time period | Backend: filter API; Frontend: filter controls apply correctly |
 
 ---
 
@@ -331,21 +315,17 @@ This section defines the end-to-end user journeys the MVP must successfully hand
 > **Actor:** New user
 > **Goal:** Create an account, log in, and submit a local history story
 
-| Step | Action | Backend Test | Frontend Test | E2E Test |
-|------|--------|:---:|:---:|:---:|
-| 1 | User opens the registration page | — | Tested (21 tests) | Not Tested |
-| 2 | User fills in username, email, password, confirm password | Serializer validated | Tested (field validation) | Not Tested |
-| 3 | Registration rejected if duplicate email/username | Tested (409 response) | Tested (backend error display) | Not Tested |
-| 4 | Registration rejected if password too weak | Tested (400 response) | Tested (all rules) | Not Tested |
-| 5 | Registration succeeds, user redirected to login | Tested (201 response) | Tested (navigation) | Not Tested |
-| 6 | User logs in with credentials | Tested (200 + JWT) | Tested (11 tests) | Not Tested |
-| 7 | Login rejected if wrong credentials | Tested (401, anti-enum) | Tested (error display) | Not Tested |
-| 8 | User sees story submission form | — | Not Tested | Not Tested |
-| 9 | User fills in title, narrative, selects map location, adds time info | — | Not Tested | Not Tested |
-| 10 | User uploads an image (.jpg/.png, max 2MB) | Media model tested | Not Tested | Not Tested |
-| 11 | Story is created and visible on map/feed | Story model tested | Not Tested | Not Tested |
-
-**Overall Status:** Registration and login fully tested (backend + frontend). Story creation only has model-level tests.
+| Step | Action | Test Approach |
+|------|--------|---------------|
+| 1 | User opens registration page | Frontend: form renders all fields |
+| 2 | User submits valid registration data | Backend: user created (201), password hashed; Frontend: navigates to login |
+| 3 | Registration rejected for duplicate email/username | Backend: 409 response; Frontend: error displayed |
+| 4 | Registration rejected for weak password | Backend: 400 response; Frontend: validation messages shown |
+| 5 | User logs in with credentials | Backend: JWT tokens returned (200); Frontend: navigates to home |
+| 6 | Login rejected for wrong credentials | Backend: 401 (anti-enumeration); Frontend: generic error shown |
+| 7 | User fills in story submission form | Frontend: title, narrative, map pin, time info fields work |
+| 8 | User uploads an image | Backend: media stored; Frontend: preview shown |
+| 9 | Story created and visible on map/feed | Backend: story persisted with correct data; Frontend: appears in listings |
 
 ---
 
@@ -354,17 +334,13 @@ This section defines the end-to-end user journeys the MVP must successfully hand
 > **Actor:** Registered, logged-in user
 > **Goal:** Engage with stories through likes and comments
 
-| Step | Action | Backend Test | Frontend Test | E2E Test |
-|------|--------|:---:|:---:|:---:|
-| 1 | User opens a story page | — | Not Tested | Not Tested |
-| 2 | User clicks "Like" on a story | Like model + signal tested | Not Tested | Not Tested |
-| 3 | Like count increments on the story | Signal tested (increment) | Not Tested | Not Tested |
-| 4 | User unlikes the story | Signal tested (decrement) | Not Tested | Not Tested |
-| 5 | User writes and submits a comment | Comment model tested | Not Tested | Not Tested |
-| 6 | Comment appears under the story | — | Not Tested | Not Tested |
-| 7 | User deletes own comment | Cascade tested | Not Tested | Not Tested |
-
-**Overall Status:** Model and signal layers tested. No API endpoint, frontend, or E2E tests.
+| Step | Action | Test Approach |
+|------|--------|---------------|
+| 1 | User opens a story page | Frontend: interaction buttons visible for authenticated user |
+| 2 | User likes a story | Backend: like created, `like_count` incremented; Frontend: UI reflects liked state |
+| 3 | User unlikes the story | Backend: like removed, `like_count` decremented; Frontend: UI reverts |
+| 4 | User submits a comment | Backend: comment created; Frontend: comment appears in list |
+| 5 | User deletes own comment | Backend: comment removed; Frontend: comment disappears |
 
 ---
 
@@ -373,15 +349,12 @@ This section defines the end-to-end user journeys the MVP must successfully hand
 > **Actor:** Registered user
 > **Goal:** View profile with username, contribution count, and submitted stories
 
-| Step | Action | Backend Test | Frontend Test | E2E Test |
-|------|--------|:---:|:---:|:---:|
-| 1 | User navigates to their profile page | — | Not Tested | Not Tested |
-| 2 | Profile displays username and contribution count | User model tested | Not Tested | Not Tested |
-| 3 | Profile shows list of submitted stories | — | Not Tested | Not Tested |
-| 4 | User clicks a story to navigate to story page | — | Not Tested | Not Tested |
-| 5 | Profile privacy settings are respected | UserProfile model + permissions tested | Not Tested | Not Tested |
-
-**Overall Status:** Model and permission layers tested. No API or frontend tests.
+| Step | Action | Test Approach |
+|------|--------|---------------|
+| 1 | User navigates to profile page | Frontend: profile renders user info |
+| 2 | Profile displays username and contribution count | Backend: profile API returns correct data |
+| 3 | Profile shows submitted stories list | Backend: user stories API; Frontend: stories render as cards |
+| 4 | Privacy settings are respected | Backend: permission checks; Frontend: private fields hidden |
 
 ---
 
@@ -390,13 +363,10 @@ This section defines the end-to-end user journeys the MVP must successfully hand
 > **Actor:** Logged-in user
 > **Goal:** Securely end session
 
-| Step | Action | Backend Test | Frontend Test | E2E Test |
-|------|--------|:---:|:---:|:---:|
-| 1 | User clicks logout | Tested (205 response, token blacklisted) | Not Tested | Not Tested |
-| 2 | User is redirected to login/home | Tested (blacklist verified) | Not Tested | Not Tested |
-| 3 | Accessing protected routes fails after logout | Tested (401 for blacklisted token) | Not Tested | Not Tested |
-
-**Overall Status:** Backend fully tested. Frontend logout flow not yet tested.
+| Step | Action | Test Approach |
+|------|--------|---------------|
+| 1 | User clicks logout | Backend: refresh token blacklisted (205); Frontend: redirected to login |
+| 2 | Protected routes inaccessible after logout | Backend: 401 for blacklisted token; Frontend: auth guard redirects |
 
 ---
 
@@ -405,248 +375,182 @@ This section defines the end-to-end user journeys the MVP must successfully hand
 > **Actor:** Any user (guest or registered)
 > **Goal:** Find specific stories by title, location, or time period
 
-| Step | Action | Backend Test | Frontend Test | E2E Test |
-|------|--------|:---:|:---:|:---:|
-| 1 | User enters a search term in the search bar | — | Not Tested | Not Tested |
-| 2 | Results are filtered by story title match | — | Not Tested | Not Tested |
-| 3 | Results are filtered by location name match | — | Not Tested | Not Tested |
-| 4 | User applies time period filter (year/decade) | Story time types model tested | Not Tested | Not Tested |
-| 5 | User applies location filter | — | Not Tested | Not Tested |
-| 6 | Combined filters return correct results | — | Not Tested | Not Tested |
-
-**Overall Status:** Only time type model validation tested. Search/filter endpoints and frontend not yet tested.
+| Step | Action | Test Approach |
+|------|--------|---------------|
+| 1 | User enters a search term | Backend: search API filters by title/location; Frontend: results update |
+| 2 | User applies time period filter | Backend: filter by year/decade; Frontend: filter controls work |
+| 3 | User applies location filter | Backend: location-based filtering; Frontend: map updates |
+| 4 | Combined filters return correct results | Backend: multiple filters combine correctly; Frontend: UI consistent |
 
 ---
 
-### 8.7 Use Case Scenario Summary
-
-| Scenario | Backend | Frontend | E2E | Overall |
-|----------|:---:|:---:|:---:|---------|
-| 1. Guest browses stories on map | Partial (models) | None | None | Low |
-| 2. Register, login, create story | High (auth full) | High (auth pages) | None | Medium |
-| 3. Like and comment on stories | Partial (models/signals) | None | None | Low |
-| 4. View and manage profile | Partial (models/perms) | None | None | Low |
-| 5. Logout | Full | None | None | Medium |
-| 6. Search and filter stories | Minimal | None | None | Low |
-
----
-
-## 9. Acceptance Criteria
+## 9. User Acceptance Criteria
 
 ### 9.1 Per-PR Acceptance Criteria
 
-Every pull request must satisfy these criteria (from PR template):
+Every pull request must satisfy these criteria (enforced via PR template):
 
 - [ ] Project builds successfully
 - [ ] Code follows the style guidelines of this project
-- [ ] Code is commented in hard-to-understand parts
+- [ ] Hard-to-understand parts are commented
 - [ ] Self-review has been performed
 - [ ] Tests have been added or updated for the change
 - [ ] New and existing unit tests pass locally
 
 ### 9.2 Per-Feature Acceptance Criteria
 
-#### Authentication (Users App) — Complete
+#### Authentication & User Management
 
-| Criteria | Status |
-|----------|--------|
-| User can register with valid email, username, and password | Tested |
-| Registration rejects duplicate email/username | Tested |
-| Registration enforces password strength (8+ chars, uppercase, lowercase, digit) | Tested |
-| Registration rejects mismatched passwords | Tested |
-| User can log in with valid credentials | Tested |
-| Login returns JWT tokens and user info | Tested |
-| Login does not leak user existence (anti-enumeration) | Tested |
-| User can log out (token blacklisted) | Tested |
-| Double logout returns appropriate error | Tested |
-| Login page renders correctly and validates inputs | Tested |
-| Register page renders correctly and validates all fields | Tested |
-| Password visibility toggles work | Tested |
-| Navigation between login and register works | Tested |
-| Error messages are accessible (`role="alert"`) | Tested |
+| Criteria |
+|----------|
+| User can register with valid email, username, and password |
+| Registration rejects duplicate email/username |
+| Registration enforces password strength (8+ chars, uppercase, lowercase, digit) |
+| Registration rejects mismatched passwords |
+| User can log in with valid credentials and receives JWT tokens |
+| Login does not leak user existence (anti-enumeration) |
+| User can log out and token is invalidated |
+| Protected routes are inaccessible without valid authentication |
 
-#### Stories — Partial
+#### Stories
 
-| Criteria | Status |
-|----------|--------|
-| Story model supports all time types (exact, range, decade, approximate) | Tested |
-| Story has correct defaults (draft status, counters at 0) | Tested |
-| Deleting a user sets story author to NULL | Tested |
-| Story CRUD API endpoints | Not Tested |
-| Story filtering and search | Not Tested |
+| Criteria |
+|----------|
+| Story can be created with title, narrative, location, and time information |
+| Story supports all time types (exact year, year range, decade, approximate) |
+| Story supports image upload (.jpg, .png, max 2MB) |
+| Published stories are visible on the map and feed views |
+| Story detail page displays full narrative, metadata, and media |
+| Deleting a user does not delete their stories (author set to NULL) |
 
-#### Interactions (Comments, Likes, Saves) — Partial
+#### Interactions (Comments, Likes, Saves)
 
-| Criteria | Status |
-|----------|--------|
-| Like/unlike updates story `like_count` via signals | Tested |
-| Save/unsave updates story `save_count` via signals | Tested |
-| Unique constraint prevents duplicate likes/saves | Tested |
-| Cascade deletes work correctly | Tested |
-| Interaction API endpoints | Not Tested |
+| Criteria |
+|----------|
+| Registered user can like and unlike a story |
+| Like/unlike correctly updates the story's like count |
+| Registered user can comment on a story |
+| User can delete their own comment |
+| Duplicate likes/saves per user are prevented |
+| Registered user can save/bookmark a story |
 
-#### Gamification — Partial
+#### Profile
 
-| Criteria | Status |
-|----------|--------|
-| Badge creation with criteria types | Tested |
-| Point transactions with positive/negative amounts | Tested |
-| UserBadge uniqueness (one badge per user) | Tested |
-| Point values match requirements | Tested |
-| Gamification API endpoints and badge awarding logic | Not Tested |
+| Criteria |
+|----------|
+| User profile displays username, contribution count, and submitted stories |
+| Profile privacy settings control field visibility |
+| Only profile owner or admin can edit profile |
 
-#### Media — Partial
+#### Search & Filtering
 
-| Criteria | Status |
-|----------|--------|
-| Media item supports all types (image, video, audio, document) | Tested |
-| File size tracking and cascade delete | Tested |
-| Media upload/download API | Not Tested |
+| Criteria |
+|----------|
+| Users can search stories by title and location name |
+| Users can filter stories by time period (year/decade) |
+| Search and filters work across map, feed, and timeline views |
 
-#### Notifications — Partial
+#### Tags
 
-| Criteria | Status |
-|----------|--------|
-| All notification types supported | Tested |
-| Notification preferences per user | Tested |
-| Notification API endpoints | Not Tested |
+| Criteria |
+|----------|
+| Tags follow format validation (lowercase, hyphens, no spaces/special chars) |
+| Stories can have up to 3 tags |
+| Users can browse and filter stories by tag |
 
-#### Reports — Partial
+#### Gamification
 
-| Criteria | Status |
-|----------|--------|
-| Reports on stories and comments | Tested |
-| Duplicate report prevention per user | Tested |
-| Report API endpoints | Not Tested |
+| Criteria |
+|----------|
+| Points are awarded for publishing stories, receiving likes, comments, and saves |
+| Badges are awarded based on defined criteria (registration, milestones) |
+| Each user can earn a given badge only once |
+| Total points are displayed on the user profile |
 
-#### Tags — Partial
+#### Notifications
 
-| Criteria | Status |
-|----------|--------|
-| Tag format validation (lowercase, hyphens, no spaces) | Tested |
-| Story-tag relationship with uniqueness constraint | Tested |
-| Tag API endpoints | Not Tested |
+| Criteria |
+|----------|
+| Users receive notifications for likes, comments, moderation actions, and badges |
+| Notification preferences can be configured per user |
+| Unread notification count is displayed |
+
+#### Reporting & Moderation
+
+| Criteria |
+|----------|
+| Users can report stories and comments with a reason |
+| A user cannot submit duplicate reports on the same content |
+| Admins can review reports and take action (remove content, ban users) |
+
+#### Media
+
+| Criteria |
+|----------|
+| Image, audio, and video uploads are supported |
+| Media files are associated with stories and cascade-deleted with them |
+| Media playback works on story detail pages |
 
 ---
 
 ## 10. Traceability Matrix
 
-This section maps every major feature from the GitHub Project Roadmap to its associated test plan, ensuring full traceability between requirements and tests.
+This section maps every major feature from the project roadmap to its associated test approach, ensuring that every requirement has a defined validation plan.
 
-### 10.1 MVP Milestone (Due: April 7, 2026)
+### 10.1 MVP Milestone
 
-| Feature Area | GitHub Issue(s) | Unit Tests | Integration/API Tests | Frontend Tests | Use Case Scenario |
-|---|---|:---:|:---:|:---:|---|
-| **User Registration** | #117, #122 | `users/test_models.py` (23), `test_serializers.py` (11), `test_services.py` (12) | `users/test_views.py` — POST /register (6 tests) | `RegisterPage.test.jsx` (21 tests) | Scenario 2, Steps 1-5 |
-| **User Login** | #114, #117 | `users/test_models.py`, `test_services.py` | `users/test_views.py` — POST /login (5 tests) | `LoginPage.test.jsx` (11 tests) | Scenario 2, Steps 6-7 |
-| **User Logout** | #117 | `users/test_services.py` (logout_user) | `users/test_views.py` — POST /logout (3 tests) | Not tested | Scenario 5 |
-| **Password Hashing** | #115 | `users/test_models.py` (password hash check), `test_services.py` | — | — | Scenario 2 |
-| **JWT Auth & Role Guards** | #119 | `common/test_permissions.py` (11), `users/test_permissions.py` (4) | Authenticated endpoint tests in `users/test_views.py` | — | Scenarios 3, 4, 5 |
-| **Initial Database Schema** | #116, #138 | All `test_models.py` files across 9 apps (~155 tests) | — | — | All scenarios |
-| **Story Model & Creation** | #129, #138 | `stories/test_models.py` (16 tests) | Placeholder (`stories/test_views.py`) | Not tested | Scenario 2, Steps 8-11 |
-| **Story CRUD Endpoints** | #129 | Model layer only | Placeholder | Not tested | Scenarios 1, 2 |
-| **Story Feed Endpoint** | #140 | — | Placeholder | Not tested | Scenario 1, Step 7 |
-| **Story Search Endpoint** | #141 | — | Placeholder | Not tested | Scenario 6 |
-| **Map Data Endpoint** | #130 | Story model tested | Placeholder | Not tested | Scenario 1, Steps 2-3 |
-| **Image Upload** | #172 | `media/test_models.py` (9 tests) | Placeholder (`media/test_views.py`) | Not tested | Scenario 2, Step 10 |
-| **Like Endpoints** | #171 | `interactions/test_models.py` (like tests, signals) | Placeholder (`interactions/test_views.py`) | Not tested | Scenario 3, Steps 2-4 |
-| **Comment Endpoints** | #150 | `interactions/test_models.py` (comment tests) | Placeholder (`interactions/test_views.py`) | Not tested | Scenario 3, Steps 5-7 |
-| **User Profile Endpoint** | #173, #155 | `users/test_models.py` (UserProfile tests) | Placeholder | Not tested | Scenario 4 |
-| **Frontend App Shell & Nav** | #153 | — | — | Not tested | All scenarios |
-| **Frontend Map View** | #156 | — | — | Not tested | Scenario 1 |
-| **Frontend Feed View** | #158 | — | — | Not tested | Scenario 1, Step 7 |
-| **Frontend Story Detail Page** | #159 | — | — | Not tested | Scenarios 1, 3 |
-| **Frontend Story Submission** | #157 | — | — | Not tested | Scenario 2, Steps 8-11 |
-| **Frontend Like & Comment** | #160 | — | — | Not tested | Scenario 3 |
-| **Frontend Search & Filters** | #161 | — | — | Not tested | Scenario 6 |
-| **Frontend Profile Page** | #155 | — | — | Not tested | Scenario 4 |
-| **Frontend Auth Context & Routing** | #152 | — | — | Not tested | Scenarios 2, 5 |
-| **Frontend Shared UI States** | #151 | — | — | Not tested | All scenarios |
-| **CI Pipeline** | #118 | Backend tests in CI | pytest -v in CI | Lint + build only (no test run) | — |
-| **Docker (Backend)** | #131 | — | — | — | — |
-| **Docker (Frontend)** | #133 | — | — | — | — |
-| **CORS Configuration** | #147 | — | — | — | — |
-| **User Account Deletion** | #176 | — | Placeholder | Not tested | — |
+| Feature Area | GitHub Issue(s) | Unit Tests | API / Integration Tests | Frontend Tests | Use Case Scenario |
+|---|---|---|---|---|---|
+| **User Registration** | #117, #122 | Model, serializer, service tests | POST /register endpoint tests | Registration page tests | Scenario 2 |
+| **User Login** | #114, #117 | Model, service tests | POST /login endpoint tests | Login page tests | Scenario 2 |
+| **User Logout** | #117 | Service tests | POST /logout endpoint tests | Auth context tests | Scenario 5 |
+| **Password Hashing** | #115 | Model + service tests | — | — | Scenario 2 |
+| **JWT Auth & Role Guards** | #119 | Permission class tests | Authenticated endpoint tests | Protected route tests | Scenarios 3, 4, 5 |
+| **Database Schema** | #116, #138 | Model tests for all apps | — | — | All scenarios |
+| **Story CRUD** | #129 | Story model tests | Story endpoint tests | Story submission form tests | Scenarios 1, 2 |
+| **Story Feed** | #140 | Model tests | Feed endpoint tests | Feed view tests | Scenario 1 |
+| **Story Search** | #141 | Model tests | Search endpoint tests | Search UI tests | Scenario 6 |
+| **Map Data** | #130 | Model tests | Map endpoint tests | Map view tests | Scenario 1 |
+| **Image Upload** | #172 | Media model tests | Upload endpoint tests | Upload UI tests | Scenario 2 |
+| **Like Endpoints** | #171 | Interaction model + signal tests | Like endpoint tests | Like component tests | Scenario 3 |
+| **Comment Endpoints** | #150 | Comment model tests | Comment endpoint tests | Comment component tests | Scenario 3 |
+| **User Profile** | #173, #155 | User/profile model tests | Profile endpoint tests | Profile page tests | Scenario 4 |
+| **Frontend App Shell** | #153 | — | — | Layout and navigation tests | All scenarios |
+| **Frontend Map View** | #156 | — | — | Map rendering and interaction tests | Scenario 1 |
+| **Frontend Feed View** | #158 | — | — | Card rendering and sorting tests | Scenario 1 |
+| **Frontend Story Page** | #159 | — | — | Detail page rendering tests | Scenarios 1, 3 |
+| **Frontend Story Form** | #157 | — | — | Form validation and submission tests | Scenario 2 |
+| **Frontend Search & Filters** | #161 | — | — | Search and filter UI tests | Scenario 6 |
+| **Frontend Profile Page** | #155 | — | — | Profile rendering tests | Scenario 4 |
+| **Frontend Auth Context** | #152 | — | — | Auth state and route guard tests | Scenarios 2, 5 |
+| **CI Pipeline** | #118 | — | Backend tests run in CI | Frontend lint + test + build in CI | — |
 
-### 10.2 Final Release Milestone (Due: May 14, 2026)
+### 10.2 Final Release Milestone
 
-| Feature Area | GitHub Issue(s) | Unit Tests | Integration/API Tests | Frontend Tests | Use Case Scenario |
-|---|---|:---:|:---:|:---:|---|
-| **Email Verification** | #179 | `users/test_models.py` (EmailVerificationCode tests) | Not tested | Not tested | — |
-| **Password Reset** | #180 | — | Not tested | Not tested | — |
-| **Account Deletion + Anonymization** | #181 | — | Not tested | Not tested | — |
-| **Story Bookmark/Save** | #185 | `interactions/test_models.py` (SavedStory tests, signals) | Placeholder | Not tested | — |
-| **Tags** | — | `tags/test_models.py` (16 tests) | Placeholder (`tags/test_views.py`) | Not tested | — |
-| **Timeline View** | #183 | Story time types model tested | Not tested | Not tested | — |
-| **Reporting & Moderation** | — | `reports/test_models.py` (14 tests) | Placeholder (`reports/test_views.py`) | Not tested | — |
-| **Notifications** | #184 | `notifications/test_models.py` (14 tests) | Placeholder (`notifications/test_views.py`) | Not tested | — |
-| **Audio/Video Upload** | #182 | `media/test_models.py` (all types tested) | Placeholder | Not tested | — |
-| **Gamification (Points & Badges)** | #178, #186 | `gamification/test_models.py` (21 tests) | Placeholder (`gamification/test_views.py`) | Not tested | — |
-| **Advanced Search (Narrative Text)** | — | — | Not tested | Not tested | — |
-| **Feed Sort by Popularity** | — | — | Not tested | Not tested | — |
+| Feature Area | GitHub Issue(s) | Unit Tests | API / Integration Tests | Frontend Tests |
+|---|---|---|---|---|
+| **Email Verification** | #179 | Verification code model tests | Verification endpoint tests | Verification page tests |
+| **Password Reset** | #180 | Token model tests | Reset endpoint tests | Reset flow page tests |
+| **Account Deletion** | #176, #181 | Anonymization logic tests | Delete endpoint tests | Confirmation UI tests |
+| **Story Bookmarks** | #185 | SavedStory model + signal tests | Save endpoint tests | Save button component tests |
+| **Tags** | — | Tag model + validation tests | Tag endpoint tests | Tag selector component tests |
+| **Timeline View** | #183 | Time type model tests | Timeline data endpoint tests | Timeline view tests |
+| **Reporting & Moderation** | — | Report model tests | Report + admin action endpoint tests | Report UI + admin dashboard tests |
+| **Notifications** | #184 | Notification model + preference tests | Notification endpoint tests | Notification panel tests |
+| **Audio/Video Upload** | #182 | Media model tests (all types) | Upload endpoint tests | Media player component tests |
+| **Gamification** | #178, #186 | Badge, point, user-badge model tests | Gamification endpoint tests | Points/badge display tests |
 
-### 10.3 Mobile App Features
+### 10.3 Mobile App
 
-| Feature Area | GitHub Issue(s) | Tests | Status |
-|---|---|---|---|
-| **Mobile App Skeleton** | #112 | — | Not tested |
-| **Mobile Login Page** | #120 | — | Not tested |
-| **Mobile Registration Page** | #174 | — | Not tested |
-| **Mobile Auth Context & Routing** | #165 | — | Not tested |
-| **Mobile Map View** | #167 | — | Not tested |
-| **Mobile Feed View** | #164 | — | Not tested |
-| **Mobile Story Detail** | #162 | — | Not tested |
-| **Mobile Story Submission** | #169 | — | Not tested |
-| **Mobile Like & Comment** | #175 | — | Not tested |
-| **Mobile Search & Filters** | #177 | — | Not tested |
-| **Mobile Profile Page** | #168 | — | Not tested |
-| **Mobile UI State Components** | #163 | — | Not tested |
-| **Mobile App Layout Shell** | #166 | — | Not tested |
-
-### 10.4 Traceability Summary
-
-| Milestone | Total Features | With Unit Tests | With API Tests | With Frontend Tests | With E2E Tests |
-|-----------|:-:|:-:|:-:|:-:|:-:|
-| **MVP** | 28 | 12 (43%) | 3 (11%) | 2 (7%) | 0 (0%) |
-| **Final Release** | 12 | 7 (58%) | 0 (0%) | 0 (0%) | 0 (0%) |
-| **Mobile** | 13 | 0 (0%) | 0 (0%) | 0 (0%) | 0 (0%) |
-| **Total** | 53 | 19 (36%) | 3 (6%) | 2 (4%) | 0 (0%) |
-
-> **Note:** Many features have placeholder test files created (view tests for all backend apps), indicating the team has planned for test coverage but implementation is pending alongside the feature development.
-
----
-
-## 11. Current Coverage Report
-
-### 11.1 Test Count Summary
-
-| Layer | Tests | Status |
-|-------|-------|--------|
-| Backend — Model tests | ~155 | Active |
-| Backend — Serializer tests | 11 | Active |
-| Backend — Service tests | 12 | Active |
-| Backend — View/API tests | 14 | Active |
-| Backend — Permission tests | 15 | Active |
-| Backend — Utility tests | 13 | Active |
-| Frontend — Page tests | 32 | Active |
-| **Total** | **~252** | |
-
-### 11.2 Coverage by Layer
-
-| Layer | Apps Covered | Apps Missing |
-|-------|-------------|--------------|
-| **Models** | All 9 apps | — |
-| **Serializers** | users | stories, interactions, gamification, media, notifications, reports, tags |
-| **Services** | users | interactions, gamification |
-| **Views/API** | users | stories, interactions, gamification, media, notifications, reports, tags |
-| **Frontend Pages** | Login, Register | (future pages) |
-| **Frontend Components** | — | Button, Input, Label, Card |
-| **Frontend Services** | — | authService (tested indirectly via mocks) |
-
-### 11.3 Code Coverage Tooling
-
-| Tool | Installed | Configured | Running in CI |
-|------|-----------|------------|---------------|
-| `coverage` (Python) | Yes (7.x) | No | No |
-| `@vitest/coverage-v8` (JS) | No | No | No |
-
+| Feature Area | GitHub Issue(s) | Test Approach |
+|---|---|---|
+| **Mobile Login / Registration** | #120, #174 | Component tests mirroring web frontend patterns |
+| **Mobile Auth & Routing** | #165 | Auth context + protected route tests |
+| **Mobile Map View** | #167 | Map rendering and pin interaction tests |
+| **Mobile Feed View** | #164 | Card rendering and pagination tests |
+| **Mobile Story Detail** | #162 | Detail page rendering tests |
+| **Mobile Story Submission** | #169 | Form validation and submission tests |
+| **Mobile Interactions** | #175 | Like and comment component tests |
+| **Mobile Search & Filters** | #177 | Search and filter UI tests |
+| **Mobile Profile** | #168 | Profile rendering tests |
+| **Mobile UI Components** | #163, #166 | Shared component and layout tests |
