@@ -31,8 +31,7 @@ We opened our issues and orginazied the backlog accordingly.
 
 
 #### Ahmet Çağdaş Girit
-* Created a branch and implemented button 6 in it. [#79](https://github.com/bounswe/bounswe2026group4/issues/79)
-* Created a pull request for the branch I made. [#79](https://github.com/bounswe/bounswe2026group4/issues/79)
+* Created issues for backend for week 5 of until the final milestone [#178](https://github.com/bounswe/bounswe2026group4/issues/178)[#185](https://github.com/bounswe/bounswe2026group4/issues/185)[#188](https://github.com/bounswe/bounswe2026group4/issues/185)
 
 #### Mert Eren Kaplan
 
