@@ -9,11 +9,11 @@ We opened our issues and orginazied the backlog accordingly.
 ### Individual Contributions
 
 #### Oğuz Semih Arık
-* Discussed our already decided [Git conventions](https://github.com/bounswe/bounswe2026group4/wiki/Development-Workflow-Documentation) with the team to ensure everyone follows the same workflow and branching strategy.
-* Created my own branch and implemented **Button 7 functionality** to fetch and display **Random Joke** using a random joke API.     [#84](https://github.com/bounswe/bounswe2026group4/issues/84)
-* Participated in discussions about the **team structure and implementation plans** for the upcoming development phase. These discussions are ongoing and will continue in the next meetings. [#98](https://github.com/bounswe/bounswe2026group4/issues/98)
-* I created an issue about discussing implemetation plan at meeting
+* Opened and documented frontend implementation issues for the Core Implementation Complete and MVP Milestones. [#165](https://github.com/bounswe/bounswe2026group4/issues/165) [#167](https://github.com/bounswe/bounswe2026group4/issues/167) [#174](https://github.com/bounswe/bounswe2026group4/issues/174) [#190](https://github.com/bounswe/bounswe2026group4/issues/190) [#195](https://github.com/bounswe/bounswe2026group4/issues/195) [#205](https://github.com/bounswe/bounswe2026group4/issues/205)
 
+* Assigned prioritized mobile issues to the GitHub Project Roadmap until the upcoming milestone. [Roadmap View](https://github.com/orgs/bounswe/projects/152/views/4)
+* Participated in team discussions to define the testing strategy and user acceptance criteria. [#170](https://github.com/bounswe/bounswe2026group4/issues/170)
+* Identified and documented future backlog tasks for the post MVP development phase. [Backlog](https://github.com/orgs/bounswe/projects/152/views/1)
 
 
 #### Ömer Faruk Çelik
