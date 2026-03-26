@@ -37,18 +37,10 @@ We opened our issues and orginazied the backlog accordingly.
 * Created issues for backend for week 5 of until the final milestone [#178](https://github.com/bounswe/bounswe2026group4/issues/178)[#185](https://github.com/bounswe/bounswe2026group4/issues/185)[#188](https://github.com/bounswe/bounswe2026group4/issues/188)
 
 #### Mert Eren Kaplan
-
-* Discussed our previously established Git conventions with the team to ensure that everyone follows the same workflow and branching strategy.  
-  Documentation: https://github.com/bounswe/bounswe2026group4/wiki/Development-Workflow-Documentation
-
-* Contributed to the **stub application setup**, including replicating the base project structure and assisting with the creation of the **Dockerfile**.  
-  Related issue: [#78](https://github.com/bounswe/bounswe2026group4/issues/78)
-
-* Created my personal feature branch and implemented **Button 2 functionality**, which fetches and displays **random cat images** from a public API (The Cat API).  
-  Related issue: [#95](https://github.com/bounswe/bounswe2026group4/issues/95)
-
-* Participated in team discussions regarding the **project structure, task distribution, and implementation plans** for the upcoming development phase. These discussions are ongoing and will continue in future meetings. [#98](https://github.com/bounswe/bounswe2026group4/issues/98)
- 
+* Opened and documented Mobile implementation issues for the Core Implementation Complete and MVP Milestones. [#163](https://github.com/bounswe/bounswe2026group4/issues/163) [#166](https://github.com/bounswe/bounswe2026group4/issues/166) [#168](https://github.com/bounswe/bounswe2026group4/issues/168) [#177](https://github.com/bounswe/bounswe2026group4/issues/177) 
+* Assigned prioritized frontend issues to the GitHub Project Roadmap until the upcoming milestone. [Roadmap View](https://github.com/orgs/bounswe/projects/152/views/4)
+* Participated in team discussions to define the testing strategy and user acceptance criteria. [#170](https://github.com/bounswe/bounswe2026group4/issues/170)
+* Identified and documented future backlog tasks for the post MVP development phase. [Backlog](https://github.com/orgs/bounswe/projects/152/views/1)
 #### Aysu Keskin
 
 * Discussed our already decided [Git conventions](https://github.com/bounswe/bounswe2026group4/wiki/Development-Workflow-Documentation) with the team to ensure everyone follows the same workflow and branching strategy.
