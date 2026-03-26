@@ -53,11 +53,9 @@ We opened our issues and orginazied the backlog accordingly.
 #### Kemal Mahmutoğulları
 
 
-* Discussed our already decided [Git conventions](https://github.com/bounswe/bounswe2026group4/wiki/Development-Workflow-Documentation) with the team to ensure everyone follows the same workflow and branching strategy.
-* Contributed to the **stub-app setup**, including copying the base structure  
-  Related issue: [#78](https://github.com/bounswe/bounswe2026group4/issues/78)
-* Created my own branch and implemented **Button 3 functionality** to fetch and display **Istanbul weather** using a public weather API.     [#91](https://github.com/bounswe/bounswe2026group4/issues/91)
-* Participated in discussions about the **team structure and implementation plans** for the upcoming development phase. These discussions are ongoing and will continue in the next meetings. [#98](https://github.com/bounswe/bounswe2026group4/issues/98)
+* Opened and documented Backend implementation issues for the Core Implementation Complete and MVP Milestones. [#171](https://github.com/bounswe/bounswe2026group4/issues/171) [#172](https://github.com/bounswe/bounswe2026group4/issues/172) [#173](https://github.com/bounswe/bounswe2026group4/issues/173)
+* Participated in team discussions to define the testing strategy [#170](https://github.com/bounswe/bounswe2026group4/issues/170)
+* Found an issue in the CI workflow. and opened the issues for it. [#205](https://github.com/bounswe/bounswe2026group4/issues/205)
 
 #### Osman Yusuf Tosun
 
