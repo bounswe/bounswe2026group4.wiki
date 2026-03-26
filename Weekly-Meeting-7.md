@@ -4,7 +4,7 @@
 
 ## Details
 
-📅 **Date:** 22 / 03 / 2026  
+📅 **Date:** 25 / 03 / 2026  
 
 📍 **Location:** Google Meets  
 
