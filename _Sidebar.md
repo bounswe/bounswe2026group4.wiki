@@ -55,7 +55,7 @@
 ### Conventions
 
 - [Development-Workflow-Documentation](https://github.com/bounswe/bounswe2026group4/wiki/Development-Workflow-Documentation)
-
+- [Test Plan - Coverage](https://github.com/bounswe/bounswe2026group4/wiki/Test-Plan-&-Coverage)
 --- 
 
 ### Stakeholder Meetings
