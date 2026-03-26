@@ -22,21 +22,22 @@ We opened our issues and orginazied the backlog accordingly.
 
 #### Ömer Faruk Çelik
 
-* Opened and documented frontend implementation issues for the Core Implementation Complete and MVP Milestones. [#152](https://github.com/bounswe/bounswe2026group4/issues/152) [#153](https://github.com/bounswe/bounswe2026group4/issues/153) [#155](https://github.com/bounswe/bounswe2026group4/issues/155) [#156](https://github.com/bounswe/bounswe2026group4/issues/156) [#157](https://github.com/bounswe/bounswe2026group4/issues/157) [#179](https://github.com/bounswe/bounswe2026group4/issues/179) [#180](https://github.com/bounswe/bounswe2026group4/issues/180) [#181](https://github.com/bounswe/bounswe2026group4/issues/181) [#182](https://github.com/bounswe/bounswe2026group4/issues/182) [#183](https://github.com/bounswe/bounswe2026group4/issues/183) [#184](https://github.com/bounswe/bounswe2026group4/issues/184) [#185](https://github.com/bounswe/bounswe2026group4/issues/185) [#186](https://github.com/bounswe/bounswe2026group4/issues/186) 
-
-* Assigned prioritized frontend issues to the GitHub Project Roadmap until the upcoming milestone. [Roadmap View](https://github.com/orgs/bounswe/projects/152/views/4)
-* Participated in team discussions to define the testing strategy and user acceptance criteria. [#170](https://github.com/bounswe/bounswe2026group4/issues/170)
+* Opened and documented frontend implementation issues for the Core Implementation Complete and MVP Milestones. [#152](https://github.com/bounswe/bounswe2026group4/issues/152) [#153](https://github.com/bounswe/bounswe2026group4/issues/153) [#155](https://github.com/bounswe/bounswe2026group4/issues/155) [#156](https://github.com/bounswe/bounswe2026group4/issues/156) [#157](https://github.com/bounswe/bounswe2026group4/issues/157) 
 * Identified and documented future backlog tasks for the post MVP development phase.  [#187](https://github.com/bounswe/bounswe2026group4/issues/187), [Backlog](https://github.com/orgs/bounswe/projects/152/views/1)
+* Also opened and documented the remaining Frontend implementation issues for the Final milestone.
+[#179](https://github.com/bounswe/bounswe2026group4/issues/179) [#180](https://github.com/bounswe/bounswe2026group4/issues/180) [#181](https://github.com/bounswe/bounswe2026group4/issues/181) [#182](https://github.com/bounswe/bounswe2026group4/issues/182) [#183](https://github.com/bounswe/bounswe2026group4/issues/183) [#184](https://github.com/bounswe/bounswe2026group4/issues/184) [#185](https://github.com/bounswe/bounswe2026group4/issues/185) [#186](https://github.com/bounswe/bounswe2026group4/issues/186) 
+* Participated in team discussions to define the testing strategy and user acceptance criteria. [#170](https://github.com/bounswe/bounswe2026group4/issues/170)
 
 #### Sezin Doğan
 * Opened and documented frontend implementation issues for the Core Implementation Complete and MVP Milestones. [#151](https://github.com/bounswe/bounswe2026group4/issues/151) [#158](https://github.com/bounswe/bounswe2026group4/issues/158) [#159](https://github.com/bounswe/bounswe2026group4/issues/159) [#160](https://github.com/bounswe/bounswe2026group4/issues/160) [#161](https://github.com/bounswe/bounswe2026group4/issues/161)
-* Assigned prioritized frontend issues to the GitHub Project Roadmap until the upcoming milestone. [Roadmap View](https://github.com/orgs/bounswe/projects/152/views/4)
-* Participated in team discussions to define the testing strategy and user acceptance criteria. [#170](https://github.com/bounswe/bounswe2026group4/issues/170)
 * Identified and documented future backlog tasks for the post MVP development phase. [#187](https://github.com/bounswe/bounswe2026group4/issues/187), [Backlog](https://github.com/orgs/bounswe/projects/152/views/1)
+* Also opened and documented the remaining Frontend implementation issues for the Final milestone. [#196](https://github.com/bounswe/bounswe2026group4/issues/196) [#199](https://github.com/bounswe/bounswe2026group4/issues/199) [#200](https://github.com/bounswe/bounswe2026group4/issues/200) [#203](https://github.com/bounswe/bounswe2026group4/issues/203) [#207](https://github.com/bounswe/bounswe2026group4/issues/207) [#208](https://github.com/bounswe/bounswe2026group4/issues/208) [#210](https://github.com/bounswe/bounswe2026group4/issues/210) [#211](https://github.com/bounswe/bounswe2026group4/issues/151)
+* Participated in team discussions to define the testing strategy and user acceptance criteria. [#170](https://github.com/bounswe/bounswe2026group4/issues/170)
 
 
 #### Ahmet Çağdaş Girit
 * Created issues for backend for week 5 of until the final milestone [#178](https://github.com/bounswe/bounswe2026group4/issues/178)[#185](https://github.com/bounswe/bounswe2026group4/issues/185)[#188](https://github.com/bounswe/bounswe2026group4/issues/188)
+* Participated in team discussions to define the testing strategy and user acceptance criteria. [#170](https://github.com/bounswe/bounswe2026group4/issues/170)
 
 #### Mert Eren Kaplan
 * Opened and documented Mobile implementation issues for the Core Implementation Complete and MVP Milestones. [#163](https://github.com/bounswe/bounswe2026group4/issues/163) [#166](https://github.com/bounswe/bounswe2026group4/issues/166) [#168](https://github.com/bounswe/bounswe2026group4/issues/168) [#177](https://github.com/bounswe/bounswe2026group4/issues/177) 
