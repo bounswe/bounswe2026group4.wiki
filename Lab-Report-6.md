@@ -13,12 +13,10 @@
 
 #### Ömer Faruk Çelik
 
-
-* Discussed our already decided [Git conventions](https://github.com/bounswe/bounswe2026group4/wiki/Development-Workflow-Documentation) with the team to ensure everyone follows the same workflow and branching strategy.
-* Contributed to the **stub-app setup**, including copying the base structure and assisting with the **Dockerfile creation**.  
-  Related issue: [#78](https://github.com/bounswe/bounswe2026group4/issues/78)
-* Created my own branch and implemented **Button 8 functionality** to fetch and display **Dog Photo Generator** using dog photo api.     [#80](https://github.com/bounswe/bounswe2026group4/issues/80)
-* Participated in discussions about the **team structure and implementation plans** for the upcoming development phase. These discussions are ongoing and will continue in the next meetings. [#98](https://github.com/bounswe/bounswe2026group4/issues/98)
+* Opened and documented frontend implementation issues for the Core Implementation Complete and MVP Milestones. [#152](https://github.com/bounswe/bounswe2026group4/issues/152) [#153](https://github.com/bounswe/bounswe2026group4/issues/153) [#155](https://github.com/bounswe/bounswe2026group4/issues/155) [#156](https://github.com/bounswe/bounswe2026group4/issues/156) [#157](https://github.com/bounswe/bounswe2026group4/issues/157)
+* Assigned prioritized frontend issues to the GitHub Project Roadmap until the upcoming milestone. [Roadmap View](https://github.com/orgs/bounswe/projects/152/views/4)
+* Participated in team discussions to define the testing strategy and user acceptance criteria. [#170](https://github.com/bounswe/bounswe2026group4/issues/170)
+* Identified and documented future backlog tasks for the post MVP development phase. [Backlog](https://github.com/orgs/bounswe/projects/152/views/1)
 
 #### Sezin Doğan
 * Opened and documented frontend implementation issues for the Core Implementation Complete and MVP Milestones. [#151](https://github.com/bounswe/bounswe2026group4/issues/151) [#158](https://github.com/bounswe/bounswe2026group4/issues/158) [#159](https://github.com/bounswe/bounswe2026group4/issues/159) [#160](https://github.com/bounswe/bounswe2026group4/issues/160) [#161](https://github.com/bounswe/bounswe2026group4/issues/161)
