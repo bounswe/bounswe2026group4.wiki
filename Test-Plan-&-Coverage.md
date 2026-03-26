@@ -22,7 +22,6 @@ This document defines the testing strategy, test plan, acceptance criteria, and 
 
 **Testing Philosophy:**
 - Every feature must include unit tests (enforced via PR checklist)
-- Test-driven development (TDD) is the preferred workflow: write tests first, then implement
 - Tests must pass locally before opening a pull request
 - CI pipeline gates merges on test results
 
