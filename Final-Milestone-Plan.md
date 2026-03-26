@@ -112,7 +112,6 @@
 #### Backend
 - [ ] **Audio and video upload** — extend `POST /media/upload` to accept audio (mp3, wav, ogg) and video (mp4, webm); store in existing object storage; return playable URL
 - [ ] **Media validation** — validate MIME type server-side for all media categories; return descriptive errors on failure
-- [ ] **Tags schema** — create `tags` table and `story_tags` join table; enforce max 3 tags per story, lowercase + dash format, no duplicates per story
 - [ ] **Tag endpoints** — `GET /tags` lists all tags; `POST /tags` creates a new tag if the slug does not exist; assignment handled on story create/update
 - [ ] **Tag page endpoint** — `GET /tags/:slug/stories` returns a paginated feed of stories with that tag
 - [ ] **Search enhancements** — extend `GET /stories/search?q=` to match narrative text and tags in addition to title and location name
