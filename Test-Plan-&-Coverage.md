@@ -189,16 +189,6 @@ frontend/src/
 | `second_user(db)` | Creates a second distinct `User` |
 | `story(user)` | Creates a published `Story` linked to `user` |
 
-**Backend per-module helpers** (defined locally in each test file):
-- `_make_story()`, `_make_item()`, `make_user()` — convenience factories for test data
-- `make_request(role, is_authenticated)`, `make_anon_request()` — mock request builders for permission tests
-- `auth_client` — DRF `APIClient` with JWT Bearer token set
-
-**Frontend helpers** (defined in each test file):
-- `renderLoginPage()` / `renderRegisterPage()` — wraps component in `BrowserRouter`
-- `fillForm()` — fills all registration form fields with valid data
-- `vi.mock()` — mocks `authService` and `react-router-dom`
-
 ---
 
 ## 5. Backend Test Plan
@@ -301,18 +291,13 @@ Every Django app has comprehensive model tests covering:
 Trigger: push to main, PR targeting main
 ┌─────────────────────────────────┐  ┌─────────────────────────────────┐
 │  backend-tests                  │  │  frontend-checks                │
-│  ─────────────                  │  │  ────────────────                │
+│  ─────────────                  │  │  ────────────────               │
 │  • Ubuntu latest, Python 3.12   │  │  • Ubuntu latest, Node.js 20    │
 │  • MySQL 8.0 service container  │  │  • npm ci                       │
-│  • pip install requirements     │  │  • npm run lint                  │
-│  • pytest -v                    │  │  • npm run build                 │
-│  ✅ Tests executed              │  │  ⚠️  Tests NOT executed          │
+│  • pip install requirements     │  │  • npm run lint                 │
+│  • pytest -v                    │  │  • npm run build                │
 └─────────────────────────────────┘  └─────────────────────────────────┘
 ```
-
-### 7.2 Known CI Gap
-
-The frontend CI job runs `lint` and `build` but **does not run `npm run test:run`**. This means the 32 frontend tests are never executed in the CI pipeline. This is a known gap to be addressed.
 
 ---
 
