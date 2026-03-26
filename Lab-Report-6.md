@@ -36,6 +36,7 @@ We opened our issues and orginazied the backlog accordingly.
 
 #### Mert Eren Kaplan
 * Opened and documented Mobile implementation issues for the Core Implementation Complete and MVP Milestones. [#163](https://github.com/bounswe/bounswe2026group4/issues/163) [#166](https://github.com/bounswe/bounswe2026group4/issues/166) [#168](https://github.com/bounswe/bounswe2026group4/issues/168) [#177](https://github.com/bounswe/bounswe2026group4/issues/177) 
+*Also opened and documented the remaining Mobile implementation issues for the Final milestone [#189](https://github.com/bounswe/bounswe2026group4/issues/189) [#191](https://github.com/bounswe/bounswe2026group4/issues/191) [#194](https://github.com/bounswe/bounswe2026group4/issues/194) [#197](https://github.com/bounswe/bounswe2026group4/issues/197) 
 * Assigned prioritized frontend issues to the GitHub Project Roadmap until the upcoming milestone. [Roadmap View](https://github.com/orgs/bounswe/projects/152/views/4)
 * Participated in team discussions to define the testing strategy and user acceptance criteria. [#170](https://github.com/bounswe/bounswe2026group4/issues/170)
 * Identified and documented future backlog tasks for the post MVP development phase. [Backlog](https://github.com/orgs/bounswe/projects/152/views/1)
