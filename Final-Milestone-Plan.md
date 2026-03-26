@@ -1,5 +1,5 @@
 # Final Milestone Plan — Local History Story Map
-**Deadline:** TBD | **Planning Date:** March 26, 2026 | **Duration:** 5 weeks
+**Deadline:** 14-05-2026 | **Planning Date:** March 26, 2026 | **Duration:** 5 weeks
 
 ---
 
