@@ -1,10 +1,13 @@
 ### Test Plan & Coverage
+
 [Test Plan & Coverage Wiki page](https://github.com/bounswe/bounswe2026group4/wiki/Test-Plan-&-Coverage)
 
 ### Detailed Final Milestone Plan
+
+[Final Milestone Plan](https://github.com/bounswe/bounswe2026group4/wiki/Final-Milestone-Plan)
+
 A detailed plan with task distributions already existed for the Core Implementation Complete and MVP Milestones. To plan & document rest of the work we made a detailed plan for the final milestone as well.
 We opened our issues and orginazied the backlog accordingly.
-[Final Milestone Plan](https://github.com/bounswe/bounswe2026group4/wiki/Final-Milestone-Plan)
 
 ### Individual Contributions
 
