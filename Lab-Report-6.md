@@ -22,13 +22,13 @@ We opened our issues and orginazied the backlog accordingly.
 
 * Assigned prioritized frontend issues to the GitHub Project Roadmap until the upcoming milestone. [Roadmap View](https://github.com/orgs/bounswe/projects/152/views/4)
 * Participated in team discussions to define the testing strategy and user acceptance criteria. [#170](https://github.com/bounswe/bounswe2026group4/issues/170)
-* Identified and documented future backlog tasks for the post MVP development phase. [Backlog](https://github.com/orgs/bounswe/projects/152/views/1)
+* Identified and documented future backlog tasks for the post MVP development phase.  [#187](https://github.com/bounswe/bounswe2026group4/issues/187), [Backlog](https://github.com/orgs/bounswe/projects/152/views/1)
 
 #### Sezin Doğan
 * Opened and documented frontend implementation issues for the Core Implementation Complete and MVP Milestones. [#151](https://github.com/bounswe/bounswe2026group4/issues/151) [#158](https://github.com/bounswe/bounswe2026group4/issues/158) [#159](https://github.com/bounswe/bounswe2026group4/issues/159) [#160](https://github.com/bounswe/bounswe2026group4/issues/160) [#161](https://github.com/bounswe/bounswe2026group4/issues/161)
 * Assigned prioritized frontend issues to the GitHub Project Roadmap until the upcoming milestone. [Roadmap View](https://github.com/orgs/bounswe/projects/152/views/4)
 * Participated in team discussions to define the testing strategy and user acceptance criteria. [#170](https://github.com/bounswe/bounswe2026group4/issues/170)
-* Identified and documented future backlog tasks for the post MVP development phase. [Backlog](https://github.com/orgs/bounswe/projects/152/views/1)
+* Identified and documented future backlog tasks for the post MVP development phase. [#187](https://github.com/bounswe/bounswe2026group4/issues/187), [Backlog](https://github.com/orgs/bounswe/projects/152/views/1)
 
 
 #### Ahmet Çağdaş Girit
