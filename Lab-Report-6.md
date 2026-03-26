@@ -21,10 +21,11 @@
 * Participated in discussions about the **team structure and implementation plans** for the upcoming development phase. These discussions are ongoing and will continue in the next meetings. [#98](https://github.com/bounswe/bounswe2026group4/issues/98)
 
 #### Sezin Doğan
-* Discussed our already decided [Git conventions](https://github.com/bounswe/bounswe2026group4/wiki/Development-Workflow-Documentation) with the team to ensure everyone follows the same workflow and branching strategy.
-* Contributed to the **stub-app setup**, including copying the base structure and assisting with the **Dockerfile creation**[#78](https://github.com/bounswe/bounswe2026group4/issues/78)
-* Created my own branch and implemented **Button 5 functionality** to fetch and display **Istanbul weather** using a public weather API     [#83](https://github.com/bounswe/bounswe2026group4/issues/83)
-* Participated in discussions about the **team structure and implementation plans** for the upcoming development phase. These discussions are ongoing and will continue in the next meetings. [#98](https://github.com/bounswe/bounswe2026group4/issues/98)
+* Opened and documented frontend implementation issues for the Core Implementation Complete and MVP Milestones. [#151](https://github.com/bounswe/bounswe2026group4/issues/151) [#158](https://github.com/bounswe/bounswe2026group4/issues/158) [#159](https://github.com/bounswe/bounswe2026group4/issues/159) [#160](https://github.com/bounswe/bounswe2026group4/issues/160) [#161](https://github.com/bounswe/bounswe2026group4/issues/161)
+* Assigned prioritized frontend issues to the GitHub Project Roadmap until the upcoming milestone. [Roadmap View](https://github.com/orgs/bounswe/projects/152/views/4)
+* Participated in team discussions to define the testing strategy and user acceptance criteria. [#170](https://github.com/bounswe/bounswe2026group4/issues/170)
+* Identified and documented future backlog tasks for the post MVP development phase. [Backlog](https://github.com/orgs/bounswe/projects/152/views/1)
+
 
 #### Ahmet Çağdaş Girit
 * Created a branch and implemented button 6 in it. [#79](https://github.com/bounswe/bounswe2026group4/issues/79)
