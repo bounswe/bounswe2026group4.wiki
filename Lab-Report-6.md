@@ -61,6 +61,7 @@ We opened our issues and orginazied the backlog accordingly.
 * Opened and documented Backend implementation issues for the Core Implementation Complete and MVP Milestones. [#171](https://github.com/bounswe/bounswe2026group4/issues/171) [#172](https://github.com/bounswe/bounswe2026group4/issues/172) [#173](https://github.com/bounswe/bounswe2026group4/issues/173)
 * Participated in team discussions to define the testing strategy [#170](https://github.com/bounswe/bounswe2026group4/issues/170)
 * Found an issue in the CI workflow. and opened the issues for it. [#206](https://github.com/bounswe/bounswe2026group4/issues/206)
+* Opened issues #223(https://github.com/bounswe/bounswe2026group4/issues/223) to #231(https://github.com/bounswe/bounswe2026group4/issues/231) for final milestone completion.
 
 #### Osman Yusuf Tosun
 
