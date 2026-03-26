@@ -18,7 +18,10 @@ We opened our issues and orginazied the backlog accordingly.
 
 #### Ömer Faruk Çelik
 
-* Opened and documented frontend implementation issues for the Core Implementation Complete and MVP Milestones. [#152](https://github.com/bounswe/bounswe2026group4/issues/152) [#153](https://github.com/bounswe/bounswe2026group4/issues/153) [#155](https://github.com/bounswe/bounswe2026group4/issues/155) [#156](https://github.com/bounswe/bounswe2026group4/issues/156) [#157](https://github.com/bounswe/bounswe2026group4/issues/157)
+* Opened and documented frontend implementation issues for the Core Implementation Complete and MVP Milestones. [#152](https://github.com/bounswe/bounswe2026group4/issues/152) [#153](https://github.com/bounswe/bounswe2026group4/issues/153) [#155](https://github.com/bounswe/bounswe2026group4/issues/155) [#156](https://github.com/bounswe/bounswe2026group4/issues/156) [#157](https://github.com/bounswe/bounswe2026group4/issues/157) [#179](https://github.com/bounswe/bounswe2026group4/issues/179) [#180](https://github.com/bounswe/bounswe2026group4/issues/180) [#181](https://github.com/bounswe/bounswe2026group4/issues/181) [#182](https://github.com/bounswe/bounswe2026group4/issues/182) [#183](https://github.com/bounswe/bounswe2026group4/issues/183) [#184]
+(https://github.com/bounswe/bounswe2026group4/issues/184) [#185](https://github.com/bounswe/bounswe2026group4/issues/185) [#186]
+(https://github.com/bounswe/bounswe2026group4/issues/186) 
+
 * Assigned prioritized frontend issues to the GitHub Project Roadmap until the upcoming milestone. [Roadmap View](https://github.com/orgs/bounswe/projects/152/views/4)
 * Participated in team discussions to define the testing strategy and user acceptance criteria. [#170](https://github.com/bounswe/bounswe2026group4/issues/170)
 * Identified and documented future backlog tasks for the post MVP development phase. [Backlog](https://github.com/orgs/bounswe/projects/152/views/1)
