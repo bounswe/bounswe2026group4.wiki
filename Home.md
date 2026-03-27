@@ -59,17 +59,17 @@ We organized our development responsibilities based on functional areas of the s
 Responsible for server-side logic, data handling, API development, and database integration.
 
 - **Aysu Keskin** _(primary responsibility)_
-- **Oğuz Semih Arık**
 - **Ahmet Çağdaş Girit**
 - **Kemal Mahmutoğulları** _(secondary responsibility)_
 
 ### Frontend Development - Mobile Team
 Responsible for user interface, client-side interactions, visual components, and user experience.
 
-- **Sezin Doğan**
-- **Osman Yusuf Tosun**
-- **Mert Eren Kaplan**
-- **Ömer Faruk Çelik**
+- **Sezin Doğan** _(web)_
+- **Ömer Faruk Çelik** _(web)_
+- **Osman Yusuf Tosun** _(mobile)_
+- **Mert Eren Kaplan** _(mobile)_
+- **Oğuz Semih Arık** _(mobile)_
 
 ### DevOps
 Responsible for deployment processes, development environment setup, and infrastructure support.
