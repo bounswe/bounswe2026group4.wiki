@@ -1,6 +1,6 @@
 # Milestone: Core Implementation Complete
 
-**Due:** March 30, 2026
+**Due:** April 2, 2026
 **Sprint:** Week 1 – Week 2
 **Project:** Local History Story Map
 
@@ -47,7 +47,7 @@ This milestone is considered complete when all of the following are true:
 - A logged-in user can like and comment on a story
 - All API endpoints return correct responses with meaningful error messages
 - Role-based access is enforced on all restricted endpoints
-- All three core user flows are verified locally by end of March 28
+- All three core user flows are verified locally by end of March 30
 
 ## Out of scope
 
