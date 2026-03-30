@@ -4,57 +4,42 @@
 
 ## Details
 
-📅 **Date:** 30 / 03 / 2026  
-
-📍 **Location:** Google Meets  
-
-🕒 **Duration:** 20.00 - 20.30  
-
-📝 **Note Taker:** 
+📅 **Date:** 30 / 03 / 2025  
+📍 **Location:** Google Meets / Room Name  
+🕒 **Duration:** 20:00 – 20:30  
+📝 **Note Taker:** Name  
 
 ---
 
 ## 👥 Attendees
 
-- [x] OĞUZ SEMİH ARIK
-- [x] ÖMER FARUK ÇELİK
-- [x] SEZİN DOĞAN
-- [x] MERT EREN KAPLAN
-- [x] AYSU KESKİN
-- [x] KEMAL MAHMUTOĞULLARI
-- [x] OSMAN YUSUF TOSUN
-- [x] AHMET ÇAĞDAŞ GİRİTLİ
+- [ ] OĞUZ SEMİH ARIK
+- [ ] ÖMER FARUK ÇELİK
+- [ ] SEZİN DOĞAN
+- [ ] MERT EREN KAPLAN
+- [ ] AYSU KESKİN
+- [ ] KEMAL MAHMUTOĞULLARI
+- [ ] OSMAN YUSUF TOSUN
+- [ ] AHMET ÇAĞDAŞ GİRİTLİ
 
 ---
 
 ## Agenda
 
-1. Discuss whether Enginex should be used  
-2. Discuss database hosting options (Google Cloud)  
-3. Review team role changes  
-4. Decide on mobile development technology  
-5. Plan team structure and internal team meetings  
-6. Define issue and pull request workflow rules  
+1. Topic 1  
+2. Topic 2  
+3. Topic 3  
+4. Topic 4  
 
 ---
 
 ## Discussion Items
 
-- Discussed whether **Enginex** should be used in the project. No final decision was made and it may be revisited later if needed.  
-
-- Discussed the current database setup and the need for a **hosted solution to keep the database running continuously**. It was noted that a cloud service may be required for persistence and availability.  
-
-- Evaluated **Google Cloud** as a potential option for database hosting. The team discussed its **free trial offering (approximately 90 days)** and considered using it temporarily for the project. No final decision has been made yet.  
-
-- It was noted that **Oğuz Semih Arık will temporarily switch from backend to mobile development** to support the mobile side of the project.  
-
-- The team agreed to use **React Native** for mobile application development.  
-
-- Decided that **frontend, backend, and mobile teams will each hold separate internal meetings** to determine their own task distribution and workflows.  
-
-- Established that **all newly created issues must include start date and end date information** to improve task tracking and planning.  
-
-- Agreed that **pull requests must not be merged without receiving at least one review**, enforcing a stricter code review process.  
+- Discussion point 1  
+- Discussion point 2  
+- Discussion point 3  
+- Discussion point 4  
+- Discussion point 5  
 
 ---
 
@@ -62,8 +47,10 @@
 
 | # | Details | Assignee(s) | Deadline |
 |----|---------|-------------|----------|
-| 1 | Evaluate and finalize decision on Enginex usage | Team | TBA |
-| 2 | Further assess Google Cloud for database hosting and free trial usage | Team | TBA |
-| 3 | Organize separate meetings for frontend, backend, and mobile teams to define internal task distribution | Team | TBA |
-| 4 | Ensure all new issues include start and end dates | All Team Members | Ongoing |
-| 5 | Enforce PR review requirement before merging | All Team Members | Ongoing |
+| 1 | Task description | Name | DD.MM.YYYY |
+| 2 | Task description | Name | DD.MM.YYYY |
+| 3 | Task description | Name | DD.MM.YYYY |
+| 4 | Task description | Name | DD.MM.YYYY |
+| 5 | Task description | Name | DD.MM.YYYY |
+
+---
