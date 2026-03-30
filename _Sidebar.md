@@ -25,6 +25,8 @@
 - [Weekly Meeting (15.03.2026)](Weekly-Meeting-5)
 - [Weekly Meeting (17.03.2026)](Weekly-Meeting-6)
 - [Weekly Meeting (25.03.2026)](Weekly-Meeting-7)
+- [Weekly Meeting (30.03.2026)](Weekly-Meeting-8)
+
 ---
 ### Backend Team Meetings
 
