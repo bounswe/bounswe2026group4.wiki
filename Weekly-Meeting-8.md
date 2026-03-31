@@ -6,40 +6,37 @@
 
 📅 **Date:** 30 / 03 / 2025  
 📍 **Location:** Google Meets / Room Name  
-🕒 **Duration:** 20:00 – 20:30  
-📝 **Note Taker:** Name  
+🕒 **Duration:** 20:15 – 20:40  
+📝 **Note Taker:** Kemal Mahmutoğulları 
 
 ---
 
 ## 👥 Attendees
 
-- [ ] OĞUZ SEMİH ARIK
-- [ ] ÖMER FARUK ÇELİK
-- [ ] SEZİN DOĞAN
-- [ ] MERT EREN KAPLAN
-- [ ] AYSU KESKİN
-- [ ] KEMAL MAHMUTOĞULLARI
-- [ ] OSMAN YUSUF TOSUN
+- [x] OĞUZ SEMİH ARIK
+- [x] ÖMER FARUK ÇELİK
+- [x] SEZİN DOĞAN
+- [x] MERT EREN KAPLAN
+- [x] AYSU KESKİN
+- [x] KEMAL MAHMUTOĞULLARI
+- [x] OSMAN YUSUF TOSUN
 - [ ] AHMET ÇAĞDAŞ GİRİTLİ
 
 ---
 
 ## Agenda
 
-1. Topic 1  
-2. Topic 2  
-3. Topic 3  
-4. Topic 4  
+1. Exchange information about the progress we made up to now.
+2. Lay the route for the upcoming MVP delivery.
+
 
 ---
 
 ## Discussion Items
 
-- Discussion point 1  
-- Discussion point 2  
-- Discussion point 3  
-- Discussion point 4  
-- Discussion point 5  
+- Each team presented their progress.
+- Discussed what we should expect to deliver until the MVP milestone
+
 
 ---
 
@@ -47,10 +44,7 @@
 
 | # | Details | Assignee(s) | Deadline |
 |----|---------|-------------|----------|
-| 1 | Task description | Name | DD.MM.YYYY |
-| 2 | Task description | Name | DD.MM.YYYY |
-| 3 | Task description | Name | DD.MM.YYYY |
-| 4 | Task description | Name | DD.MM.YYYY |
-| 5 | Task description | Name | DD.MM.YYYY |
+| 1 | Meet up again right before the MVP milestone| Everyone | 02.04.2026 |
+
 
 ---
