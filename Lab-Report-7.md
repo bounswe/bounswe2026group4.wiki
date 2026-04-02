@@ -40,10 +40,12 @@
 
 #### Aysu Keskin
 
-* Opened and documented backend implementation issues for the Core Implementation Complete and MVP Milestones. [#221](https://github.com/bounswe/bounswe2026group4/issues/221) [#158](https://github.com/bounswe/bounswe2026group4/issues/158) [#220](https://github.com/bounswe/bounswe2026group4/issues/220) [#219](https://github.com/bounswe/bounswe2026group4/issues/219) [#218](https://github.com/bounswe/bounswe2026group4/issues/218) [#216](https://github.com/bounswe/bounswe2026group4/issues/216) [#212](https://github.com/bounswe/bounswe2026group4/issues/212) [#209](https://github.com/bounswe/bounswe2026group4/issues/209) [#204](https://github.com/bounswe/bounswe2026group4/issues/204)
-* Assigned prioritized backend issues to the GitHub Project Roadmap until the upcoming milestone. [Roadmap View](https://github.com/orgs/bounswe/projects/152/views/4)
-* Participated in team discussions to define the testing strategy and user acceptance criteria. [#170](https://github.com/bounswe/bounswe2026group4/issues/170)
-* Identified and documented future backlog tasks for the post MVP development phase. [#187](https://github.com/bounswe/bounswe2026group4/issues/187), [Backlog](https://github.com/orgs/bounswe/projects/152/views/1)
+* Scenario & User Flow Strategy: Actively participated in team discussions to define the core user scenario for the Milestone 1 Demo, ensuring the flows effectively showcase both the web and mobile platform capabilities. [#238](https://github.com/bounswe/bounswe2026group4/issues/283)
+
+* Role & Script Planning: Contributed to the delegation of presentation roles and the development of the demo script, focusing on clear transitions between narrating business logic and performing live actions. [#289](https://github.com/bounswe/bounswe2026group4/issues/289)
+
+* Demo Execution: Assigned as the time keeper and and backup technical support.
+
 
 
 
