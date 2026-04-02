@@ -14,11 +14,7 @@
 
 ### Meetings (Synchronous Communication)
 
-- **General Updates:** Each member/sub-team shares progress briefly.  
-- **Blockers & Issues:** Discuss current challenges and dependencies.  
-- **Planning:** Define tasks and priorities for the upcoming period.  
-- **Feedback:** Share suggestions on implementation and workflow.  
-- **Testing/Validation (if applicable):** Review results such as end-to-end tests.  
+ 
 - Important decisions should still be reflected on GitHub for traceability, via meeting notes.  
 
 ### Lab Hours
@@ -33,11 +29,12 @@
 ### Weekly Team Meetings (Mandatory)
 
 - Held once every week. Mondays, 20.00-21.00 unless decided otherwise unanimously  
-- Focus on:
-  - Progress updates  
-  - Blockers and challenges  
-  - Planning next steps  
-  - General feedback  
+- Meeting Structure:
+    - General Updates: Each member/sub-team shares progress briefly.  
+    - Blockers & Issues: Discuss current challenges and dependencies.  
+    - Planning: Define tasks and priorities for the upcoming period.  
+    - Feedback: Share suggestions on implementation and workflow.  
+    - Testing/Validation (if applicable): Review results such as end-to-end tests. 
 
 ### Sub-team Meetings
 
@@ -50,7 +47,7 @@
 
 - Dedicated meetings to evaluate milestone success.  
 - So far:
-  - **1 milestone meeting completed**  
+  - 1 milestone meeting completed  
 
 ---
 
