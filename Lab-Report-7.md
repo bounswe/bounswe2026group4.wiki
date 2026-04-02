@@ -29,8 +29,7 @@
 
 
 #### Ahmet Çağdaş Girit
-* Created issues for backend for week 5 of until the final milestone [#178](https://github.com/bounswe/bounswe2026group4/issues/178)[#185](https://github.com/bounswe/bounswe2026group4/issues/185)[#188](https://github.com/bounswe/bounswe2026group4/issues/188)
-* Participated in team discussions to define the testing strategy and user acceptance criteria. [#170](https://github.com/bounswe/bounswe2026group4/issues/170)
+* Participated in the creation of the story for the MVP demonstration.
 
 #### Mert Eren Kaplan
 * Opened and documented Mobile implementation issues for the Core Implementation Complete and MVP Milestones. [#163](https://github.com/bounswe/bounswe2026group4/issues/163) [#166](https://github.com/bounswe/bounswe2026group4/issues/166) [#168](https://github.com/bounswe/bounswe2026group4/issues/168) [#177](https://github.com/bounswe/bounswe2026group4/issues/177) 
