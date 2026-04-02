@@ -1,7 +1,3 @@
-# Frontend Team Meeting 3
-
----
-
 ## Details
 
 📅 **Date:** 02 / 04 / 2026  
