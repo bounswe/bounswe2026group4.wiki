@@ -93,6 +93,7 @@
 - [MVP Milestone](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Milestone-Planing)
 - [Core Implementation Complete](https://github.com/bounswe/bounswe2026group4/wiki/Core-Implementation-Complete-Milestone)
 - [Final Milestone](https://github.com/bounswe/bounswe2026group4/wiki/Final-Milestone-Plan)
+- [Milestone Meeting Notes](https://github.com/bounswe/bounswe2026group4/wiki/Milestone-Meeting-Notes)
 
 ---
 <details>
