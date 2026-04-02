@@ -36,7 +36,7 @@
 
 * Role & Script Planning: Contributed to the delegation of presentation roles and the development of the demo script, focusing on clear transitions between narrating business logic and performing live actions. [#289](https://github.com/bounswe/bounswe2026group4/issues/289)
 
-* Demo Execution: Assigned as the primary narrator for the Web Application portion of the demo, responsible for guiding the audience through the live dashboard navigation and validated user workflows.
+* Demo Execution: Assigned as the primary narrator for the Mobile Application portion of the demo, responsible for guiding the audience through the live dashboard navigation and validated user workflows.
 
 
 #### Aysu Keskin
