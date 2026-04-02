@@ -1,4 +1,4 @@
-This meeting was conducted to evaluate the success of our own Milestone: Core Implementation Complete which was due today and to plan the remaining tasks for the MVP milestone. The details of our milestone report can be found on the [Core Implementations Complete Milestone report](https://github.com/bounswe/bounswe2026group4/wiki/Milestone-Meeting-Notes-%E2%80%90-Core-Implementation-Milestone) wiki page.
+This meeting was conducted to evaluate the success of our own Milestone: Core Implementation Complete which was due today and to plan the remaining tasks for the MVP milestone. The details of our milestone report can be found on the [Core Implementations Complete Milestone report](https://github.com/bounswe/bounswe2026group4/wiki/Milestone-Success-Report-%E2%80%90-Core-Implementation-Milestone) wiki page.
 
 ---
 
