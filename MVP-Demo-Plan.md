@@ -240,13 +240,15 @@ This data supports a coherent, realistic, and meaningful user journey. It allows
 
 | Responsibility | Team Member | Description |
 |---|---|---|
-| Mobile Demo Driver | [Name] | Performs Ayşe’s story creation flow |
-| Scenario Narrator | [Name] | Explains the emotional and contextual meaning throughout the demo |
-| Web Demo Driver | [Name] | Performs the map-based discovery flow on the web |
-| Interaction Presenter | [Name] | Performs like and comment actions |
-| Timekeeper | [Name] | Ensures the demo stays within 8 minutes |
-| Observer / Note Taker | [Name] | Records evaluator reactions and feedback |
-| Backup Technical Support | [Name] | Handles tab switching, reloads, and fallback screens |
+| Mobile Demo Driver | Osman Yusuf Tosun | Performs Ayşe’s story creation flow |
+| Mobile Scenario Narrator | Mert Eren Kaplan | Explains the emotional and contextual meaning throughout the demo |
+| Web Demo Driver | Ömer Faruk Çelik | Performs the map-based discovery flow on the web |
+| Web Scenario Narrator | Sezin Doğan | Explains the emotional and contextual meaning throughout the demo |
+| Timekeeper | Aysu Keskin | Ensures the demo stays within 8 minutes |
+| Note Taker | Kemal Mahmutoğulları | Takes notes of evaluator reactions and feedback |
+| Observer  | Ahmet Çağdaş Girit | Records evaluator reactions and feedback |
+| Observer  | Oğuz Semih | Records evaluator reactions and feedback |
+| Backup Technical Support | Aysu Keskin | Handles tab switching, reloads, and fallback screens |
 
 ---
 
