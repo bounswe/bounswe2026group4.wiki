@@ -22,11 +22,11 @@
 * Participated in team discussions to define the testing strategy and user acceptance criteria. [#170](https://github.com/bounswe/bounswe2026group4/issues/170)
 
 #### Sezin Doğan
-* Opened and documented frontend implementation issues for the Core Implementation Complete and MVP Milestones. [#151](https://github.com/bounswe/bounswe2026group4/issues/151) [#158](https://github.com/bounswe/bounswe2026group4/issues/158) [#159](https://github.com/bounswe/bounswe2026group4/issues/159) [#160](https://github.com/bounswe/bounswe2026group4/issues/160) [#161](https://github.com/bounswe/bounswe2026group4/issues/161)
-* Identified and documented future backlog tasks for the post MVP development phase. [#187](https://github.com/bounswe/bounswe2026group4/issues/187), [Backlog](https://github.com/orgs/bounswe/projects/152/views/1)
-* Also opened and documented the remaining Frontend implementation issues for the Final milestone. [#196](https://github.com/bounswe/bounswe2026group4/issues/196) [#199](https://github.com/bounswe/bounswe2026group4/issues/199) [#200](https://github.com/bounswe/bounswe2026group4/issues/200) [#203](https://github.com/bounswe/bounswe2026group4/issues/203) [#207](https://github.com/bounswe/bounswe2026group4/issues/207) [#208](https://github.com/bounswe/bounswe2026group4/issues/208) [#210](https://github.com/bounswe/bounswe2026group4/issues/210) [#211](https://github.com/bounswe/bounswe2026group4/issues/151)
-* Participated in team discussions to define the testing strategy and user acceptance criteria. [#170](https://github.com/bounswe/bounswe2026group4/issues/170)
+* Scenario & User Flow Strategy: Actively participated in team discussions to define the core user scenario for the Milestone 1 Demo, ensuring the flows effectively showcase both the web and mobile platform capabilities. [#238](https://github.com/bounswe/bounswe2026group4/issues/283)
 
+* Role & Script Planning: Contributed to the delegation of presentation roles and the development of the demo script, focusing on clear transitions between narrating business logic and performing live actions.
+
+* Demo Execution: Assigned as the primary narrator for the Web Application portion of the demo, responsible for guiding the audience through the live dashboard navigation and validated user workflows.
 
 #### Ahmet Çağdaş Girit
 * Participated in the creation of the story for the MVP demonstration.
