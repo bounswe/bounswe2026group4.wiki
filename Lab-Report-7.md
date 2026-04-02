@@ -7,7 +7,7 @@
 #### Oğuz Semih Arık
 * Scenario & User Flow Strategy: Actively participated in team discussions to define the core user scenario for the Milestone 1 Demo, ensuring the flows effectively showcase both the web and mobile platform capabilities. [#238](https://github.com/bounswe/bounswe2026group4/issues/283)
 
-* Role & Script Planning: Contributed to the delegation of presentation roles and the development of the demo script, focusing on clear transitions between narrating business logic and performing live actions.
+* Role & Script Planning: Contributed to the delegation of presentation roles and the development of the demo script, focusing on clear transitions between narrating business logic and performing live actions. [#289](https://github.com/bounswe/bounswe2026group4/issues/289)
 
 * Demo Execution: Assigned as the observer for the mobile portion of the demo, responsible for Records evaluator reactions and feedback.
 
