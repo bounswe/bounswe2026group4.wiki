@@ -14,8 +14,8 @@
 
 ### Meetings (Synchronous Communication)
 
- 
-- Important decisions should still be reflected on GitHub for traceability, via meeting notes.  
+- Used for alignment, planning, and resolving blockers efficiently.  
+- Important decisions should still be reflected on GitHub for traceability.  
 
 ### Lab Hours
 
