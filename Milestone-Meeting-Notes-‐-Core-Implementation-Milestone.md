@@ -84,19 +84,18 @@ This milestone establishes the foundation of the application; covering authentic
 
    - Search bar and filter panel (text-based search) — ✅ Completed  
 
-
-## In Progress / Under Review
+#### In Progress / Under Review
 
 - Like & Comment functionality — 🔄 PR open, currently under review  
 - Story card bug fix — 🔄 PR open, currently under review  
 
-## Status Summary
+#### Status Summary
 
 - ✅ All core features implemented  
 - ✅ All tasks completed within deadline  
 - 🔄 Minor improvements and interaction features under review  
 
-## Next Steps Toward MVP
+#### Next Steps Toward MVP
 
 - Extend search functionality to support **coordinate-based searching** (dependent on backend completion)  
 - Finalize and merge open PRs (like/comment + bug fixes)  
