@@ -56,6 +56,8 @@
 
 * Role & Script Planning: Contributed to the delegation of presentation roles and the development of the demo script, focusing on clear transitions between narrating business logic and performing live actions. [#289](https://github.com/bounswe/bounswe2026group4/issues/289)
 
+* Assigned as note-taker in the demo session.
+
 
 #### Osman Yusuf Tosun
 
