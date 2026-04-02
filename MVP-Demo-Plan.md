@@ -15,7 +15,7 @@ Group 4
 **Demo Objective:**  
 The objective of this demo is to present a complete and emotionally meaningful end-to-end user journey that reflects the core vision of our project. Rather than presenting isolated features, we aim to demonstrate how the platform preserves local memory by connecting people to places through stories, and how those stories can later be rediscovered by others through map-based exploration.
 
-This demo focuses on one specific location: **Eski Çınar Parkı** in İstasyon Neighborhood, Ceyhan, Adana. Through this scenario, we show how the platform can transform a lost physical place into a living digital memory space. The demo highlights both content contribution on mobile and place-based discovery on the web.
+This demo focuses on one specific location: **Eski Çınar Parkı**, Kuzguncuk, Üsküdar, İstanbul. Through this scenario, we show how the platform can transform a lost physical place into a living digital memory space. The demo highlights both content contribution on mobile and place-based discovery on the web.
 
 ---
 
@@ -56,7 +56,7 @@ To keep the presentation focused and efficient:
 
 This demo follows two different residents connected through the same location, but from two very different points in time.
 
-The first user is **Ayşe Demir**, a woman who grew up in İstasyon Neighborhood in Ceyhan, Adana. She spent her childhood in a tightly knit community where neighbors knew one another, families gathered frequently, and public places played an essential role in daily life. One of the most meaningful places in her memory is **Eski Çınar Parkı**. It was not simply a park, but a social and emotional center of the neighborhood. Families met there in the evenings, children played there until sunset, wedding convoys passed through, and community events such as Ramadan gatherings took place there. In Ayşe’s memory, the park represents belonging, continuity, and shared joy. When the park was demolished and replaced by a multi-story residential building, she felt that the neighborhood had lost not only a physical space but also part of its collective memory. She fears that if no one documents these memories, future residents will never know what once existed there. Because of this, she decides to preserve her experience by creating a story on the mobile app and attaching it to the exact location of the former park. :contentReference[oaicite:2]{index=2}
+The first user is **Ayşe Demir**, a woman who grew up in Kuzguncuk Neighborhood in Üsküdar, İstanbul. She spent her childhood in a tightly knit community where neighbors knew one another, families gathered frequently, and public places played an essential role in daily life. One of the most meaningful places in her memory is **Eski Çınar Parkı**. It was not simply a park, but a social and emotional center of the neighborhood. Families met there in the evenings, children played there until sunset, wedding convoys passed through, and community events such as Ramadan gatherings took place there. In Ayşe’s memory, the park represents belonging, continuity, and shared joy. When the park was demolished and replaced by a multi-story residential building, she felt that the neighborhood had lost not only a physical space but also part of its collective memory. She fears that if no one documents these memories, future residents will never know what once existed there. Because of this, she decides to preserve her experience by creating a story on the mobile app and attaching it to the exact location of the former park.
 
 The second user is a woman who has recently moved into the apartment building that now stands where Eski Çınar Parkı once existed. Unlike Ayşe, she has no direct memory of the park and no emotional relationship with the neighborhood’s past. She is new to the area and wants to understand the history of the place she now calls home. Instead of using the platform as a generic content feed, she uses the **web map interface** to explore her surroundings geographically. As she navigates to her building’s location, she discovers a story pinned to that exact spot. By opening the story, reading Ayşe’s narrative, and viewing the historical photographs, she learns that the land beneath her current home once held an important social space filled with life, celebration, and childhood memory. She is moved by this discovery. What was invisible to her only moments earlier suddenly becomes emotionally real. In response, she likes the story and leaves a comment expressing sadness for what was lost and gratitude for being able to learn the hidden history of the place where she now lives.
 
@@ -85,7 +85,7 @@ This narrative demonstrates the unique value of our project: not only preserving
 **Goal:** To document and preserve the memory of a meaningful place that no longer physically exists.
 
 #### Background
-Ayşe Demir is a 35-year-old woman who grew up in İstasyon Neighborhood in Ceyhan, Adana. Her childhood was shaped by a strong neighborhood culture in which public space was deeply intertwined with social belonging. For Ayşe, Eski Çınar Parkı was one of the most emotionally important places in the neighborhood. It was where she played as a child, where families gathered in the evenings, and where collective experiences unfolded in visible, shared ways. The demolition of the park and its replacement by a residential building represents, for her, the erasure of a lived and communal past. She is motivated not only by nostalgia, but by a desire to preserve cultural continuity for younger generations and to create a digital space where lost places can still be remembered.
+Ayşe Demir is a 35-year-old woman who grew up in Kuzguncuk Neighborhood in Üsküdar, İstanbul. Her childhood was shaped by a strong neighborhood culture in which public space was deeply intertwined with social belonging. For Ayşe, Eski Çınar Parkı was one of the most emotionally important places in the neighborhood. It was where she played as a child, where families gathered in the evenings, and where collective experiences unfolded in visible, shared ways. The demolition of the park and its replacement by a residential building represents, for her, the erasure of a lived and communal past. She is motivated not only by nostalgia, but by a desire to preserve cultural continuity for younger generations and to create a digital space where lost places can still be remembered.
 
 #### Starting State
 Before the demo starts:
@@ -122,7 +122,7 @@ Before the demo starts:
 **Goal:** To learn about the history of the neighborhood through place-based discovery.
 
 #### Background
-The second user recently moved into the apartment building that now stands where Eski Çınar Parkı once existed. Unlike Ayşe, she has no lived memory of the old neighborhood. Her relationship to the place begins in the present: a new apartment, a new area, a new routine. However, she is curious about the neighborhood’s past and wants to understand the place beyond its current physical appearance. The web map interface is especially important in this scenario because it allows her to discover stories geographically rather than abstractly. She is not searching for a random post; she is searching for the memory of the exact place where she lives.
+The second user Öykü recently moved into the apartment building that now stands where Eski Çınar Parkı once existed. Unlike Ayşe, she has no lived memory of the old neighborhood. Her relationship to the place begins in the present: a new apartment, a new area, a new routine. However, she is curious about the neighborhood’s past and wants to understand the place beyond its current physical appearance. The web map interface is especially important in this scenario because it allows her to discover stories geographically rather than abstractly. She is not searching for a random post; she is searching for the memory of the exact place where she lives.
 
 #### Starting State
 Before this part begins:
@@ -188,25 +188,24 @@ The second user is already on Ayşe’s full story page.
 
 | Time | Speaker | Live Action | Talking Points |
 |---|---|---|---|
-| 0:00–0:20 | [Name] | Mobile app already open on story creation flow | “We begin directly with a resident who wants to preserve the memory of a place that no longer exists physically.” |
-| 0:20–0:50 | [Name] | Show story creation form | “This user is Ayşe Demir, who grew up in İstasyon Neighborhood in Ceyhan, Adana. One of the most meaningful places from her childhood was Eski Çınar Parkı.” |
-| 0:50–1:20 | [Name] | Select the former park location on the map | “That park has now been replaced by a residential building, and she fears that the memories tied to it may disappear over time.” |
-| 1:20–1:50 | [Name] | Fill in title, place name, and time range | “So she creates a story and links it to the exact location where the park once stood.” |
-| 1:50–2:20 | [Name] | Add written narrative | “In her narrative, she explains how the park functioned as a shared social space where people gathered, celebrated, and created memories together.” |
-| 2:20–2:40 | [Name] | Upload photographs and submit story | “She uploads historical photographs and publishes the story so that this memory becomes visible to others.” |
-| 2:40–3:00 | [Name] | Transition from mobile to web | “Now we move to another resident whose connection to the same place begins from the present.” |
-| 3:00–3:30 | [Name] | Web app already open on map interface | “This user has recently moved into the building that now stands where the park once existed.” |
-| 3:30–4:00 | [Name] | Navigate the map toward the neighborhood | “She wants to understand the history of the neighborhood, so she explores it through the map interface.” |
-| 4:00–4:40 | [Name] | Zoom and pan to the apartment location | “She moves to the exact place where she lives and looks for any stories tied to that location.” |
-| 4:40–5:10 | [Name] | Click the pin on the map | “There, she notices a story pinned to the same spot as her building.” |
-| 5:10–5:40 | [Name] | Open preview and full story page | “She opens the story and discovers that the place where she now lives used to be Eski Çınar Parkı.” |
-| 5:40–6:10 | [Name] | Show photographs and text | “Through the photographs and written memory, she sees that this was once a joyful and meaningful neighborhood space.” |
-| 6:10–6:40 | [Name] | Pause on story content | “Without the platform, this history would have remained invisible to her.” |
-| 6:40–6:55 | [Name] | Click like button | “She responds by liking the story.” |
-| 6:55–7:10 | [Name] | Type and submit comment | “She also leaves a comment expressing sadness for what was lost and appreciation for learning this hidden history.” |
-| 7:10–7:35 | [Name] | Show updated interaction state | “At this point, we have completed the full flow from preservation to rediscovery to engagement.” |
-| 7:35–8:00 | [Name] | End on story page or map | “This is the core value of our MVP: preserving disappearing places and helping people rediscover the layered history of where they live today.” |
-
+| 0:00–0:20 | Ayşe | Mobile app already open on story creation flow | “We begin directly with a resident who wants to preserve the memory of a place that no longer exists physically.” |
+| 0:20–0:50 | Ayşe | Show story creation form | “This user is Ayşe Demir, who grew up in Kuzguncuk Neighborhood in Üsküdar, İstanbul. One of the most meaningful places from her childhood was Eski Çınar Parkı.” |
+| 0:50–1:20 | Ayşe | Select the former park location on the map | “That park has now been replaced by a residential building, and she fears that the memories tied to it may disappear over time.” |
+| 1:20–1:50 | Ayşe | Fill in title, place name, and time range | “So she creates a story and links it to the exact location where the park once stood.” |
+| 1:50–2:20 | Ayşe | Add written narrative | “In her narrative, she explains how the park functioned as a shared social space where people gathered, celebrated, and created memories together.” |
+| 2:20–2:40 | Ayşe | Upload photographs and submit story | “She uploads historical photographs and publishes the story so that this memory becomes visible to others.” |
+| 2:40–3:00 | Ayşe | Transition from mobile to web | “Now we move to another resident whose connection to the same place begins from the present.” |
+| 3:00–3:30 | Öykü | Web app already open on map interface | “This user has recently moved into the building that now stands where the park once existed.” |
+| 3:30–4:00 | Öykü | Navigate the map toward the neighborhood | “She wants to understand the history of the neighborhood, so she explores it through the map interface.” |
+| 4:00–4:40 | Öykü | Zoom and pan to the apartment location | “She moves to the exact place where she lives and looks for any stories tied to that location.” |
+| 4:40–5:10 | Öykü | Click the pin on the map | “There, she notices a story pinned to the same spot as her building.” |
+| 5:10–5:40 | Öykü | Open preview and full story page | “She opens the story and discovers that the place where she now lives used to be Eski Çınar Parkı.” |
+| 5:40–6:10 | Öykü | Show photographs and text | “Through the photographs and written memory, she sees that this was once a joyful and meaningful neighborhood space.” |
+| 6:10–6:40 | Öykü | Pause on story content | “Without the platform, this history would have remained invisible to her.” |
+| 6:40–6:55 | Öykü | Click like button | “She responds by liking the story.” |
+| 6:55–7:10 | Öykü | Type and submit comment | “She also leaves a comment expressing sadness for what was lost and appreciation for learning this hidden history.” |
+| 7:10–7:35 | Öykü | Show updated interaction state | “At this point, we have completed the full flow from preservation to rediscovery to engagement.” |
+| 7:35–8:00 | Öykü | End on story page or map | “This is the core value of our MVP: preserving disappearing places and helping people rediscover the layered history of where they live today.” |
 ---
 
 ## 7. Demo Data Strategy
