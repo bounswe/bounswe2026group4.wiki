@@ -15,11 +15,11 @@
 
 #### Ömer Faruk Çelik
 
-* Opened and documented frontend implementation issues for the Core Implementation Complete and MVP Milestones. [#152](https://github.com/bounswe/bounswe2026group4/issues/152) [#153](https://github.com/bounswe/bounswe2026group4/issues/153) [#155](https://github.com/bounswe/bounswe2026group4/issues/155) [#156](https://github.com/bounswe/bounswe2026group4/issues/156) [#157](https://github.com/bounswe/bounswe2026group4/issues/157) 
-* Identified and documented future backlog tasks for the post MVP development phase.  [#187](https://github.com/bounswe/bounswe2026group4/issues/187), [Backlog](https://github.com/orgs/bounswe/projects/152/views/1)
-* Also opened and documented the remaining Frontend implementation issues for the Final milestone.
-[#179](https://github.com/bounswe/bounswe2026group4/issues/179) [#180](https://github.com/bounswe/bounswe2026group4/issues/180) [#181](https://github.com/bounswe/bounswe2026group4/issues/181) [#182](https://github.com/bounswe/bounswe2026group4/issues/182) [#183](https://github.com/bounswe/bounswe2026group4/issues/183) [#184](https://github.com/bounswe/bounswe2026group4/issues/184) [#185](https://github.com/bounswe/bounswe2026group4/issues/185) [#186](https://github.com/bounswe/bounswe2026group4/issues/186) 
-* Participated in team discussions to define the testing strategy and user acceptance criteria. [#170](https://github.com/bounswe/bounswe2026group4/issues/170)
+* Scenario & User Flow Strategy: Actively participated in team discussions to define the core user scenario for the Milestone 1 Demo, ensuring the flows effectively showcase both the web and mobile platform capabilities. [#238](https://github.com/bounswe/bounswe2026group4/issues/283)
+
+* Role & Script Planning: Contributed to the delegation of presentation roles and the development of the demo script, focusing on clear transitions between narrating business logic and performing live actions. [#289](https://github.com/bounswe/bounswe2026group4/issues/289)
+
+* Demo Execution: Served as the primary frontend navigator for the Web Application portion of the demo, responsible for driving the live dashboard and seamlessly executing validated user workflows.
 
 #### Sezin Doğan
 * Scenario & User Flow Strategy: Actively participated in team discussions to define the core user scenario for the Milestone 1 Demo, ensuring the flows effectively showcase both the web and mobile platform capabilities. [#238](https://github.com/bounswe/bounswe2026group4/issues/283)
