@@ -5,11 +5,11 @@
 ### Individual Contributions
 
 #### Oğuz Semih Arık
-* Opened and documented mobile implementation issues for the Core Implementation Complete and MVP Milestones. [#165](https://github.com/bounswe/bounswe2026group4/issues/165) [#167](https://github.com/bounswe/bounswe2026group4/issues/167) [#174](https://github.com/bounswe/bounswe2026group4/issues/174) [#190](https://github.com/bounswe/bounswe2026group4/issues/190) [#195](https://github.com/bounswe/bounswe2026group4/issues/195) [#205](https://github.com/bounswe/bounswe2026group4/issues/205) [#215](https://github.com/bounswe/bounswe2026group4/issues/215)
+* Scenario & User Flow Strategy: Actively participated in team discussions to define the core user scenario for the Milestone 1 Demo, ensuring the flows effectively showcase both the web and mobile platform capabilities. [#238](https://github.com/bounswe/bounswe2026group4/issues/283)
 
-* Assigned prioritized mobile issues to the GitHub Project Roadmap until the upcoming milestone. [Roadmap View](https://github.com/orgs/bounswe/projects/152/views/4)
-* Participated in team discussions to define the testing strategy and user acceptance criteria. [#170](https://github.com/bounswe/bounswe2026group4/issues/170)
-* Identified and documented future backlog tasks for the post MVP development phase. [Backlog](https://github.com/orgs/bounswe/projects/152/views/1)
+* Role & Script Planning: Contributed to the delegation of presentation roles and the development of the demo script, focusing on clear transitions between narrating business logic and performing live actions.
+
+* Demo Execution: Assigned as the primary narrator for the Web Application portion of the demo, responsible for guiding the audience through the live dashboard navigation and validated user workflows.
 
 
 
