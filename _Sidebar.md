@@ -32,8 +32,6 @@
 
 --- 
 
----
-
 ### Software Design
 
 - [Use Case Diagram](https://github.com/bounswe/bounswe2026group4/wiki/Use-Case-Diagram)
@@ -41,46 +39,15 @@
 - [Sequence Diagrams](https://github.com/bounswe/bounswe2026group4/wiki/Sequence-Diagrams)
 - [ER Diagram for MySQL Database](https://github.com/bounswe/bounswe2026group4/wiki/ER-Diagram-for-MySQL-Database)
 
-
-### Weekly Meetings
-
-- [Weekly Meeting (16.02.2026)](Weekly-Meeting-1)
-- [Weekly Meeting (23.02.2026)](Weekly-Meeting-2)
-- [Weekly Meeting (02.03.2026)](Weekly-Meeting-3)
-- [Weekly Meeting (10.03.2026)](Weekly-Meeting-4)
-- [Weekly Meeting (15.03.2026)](Weekly-Meeting-5)
-- [Weekly Meeting (17.03.2026)](Weekly-Meeting-6)
-- [Weekly Meeting (25.03.2026)](Weekly-Meeting-7)
-- [Weekly Meeting (30.03.2026)](Weekly-Meeting-8)
-- [MVP Planning Meeting](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Milestone-Planning-Meeting)
-
----
-### Backend Team Meetings
-
-- [Backend Team Meeting 1 - 18.03.2026](https://github.com/bounswe/bounswe2026group4/wiki/Backend-Team-Meeting-1)
-- [Backend Team Meeting 2 - 25.03.2026](https://github.com/bounswe/bounswe2026group4/wiki/Backend-Team-Meeting-2)
-
 ---
 
-### Mobile Team Meetings
+### Milestones
 
-- [Mobile Team Meeting 1 - 18.03.2026](https://github.com/bounswe/bounswe2026group4/wiki/Mobile-Team-Meeting-1)
-- [Mobile Team Meeting 2 - 02.04.2026](https://github.com/bounswe/bounswe2026group4/wiki/Mobile-Team-Meeting-2)
-
---- 
-
-### Frontend Team Meetings
-
-- [Frontend Team Meeting 1 - 18.03.2026](https://github.com/bounswe/bounswe2026group4/wiki/Frontend-Team-Meeting-1)
-- [Frontend Team Meeting 2 - 25.03.2026](https://github.com/bounswe/bounswe2026group4/wiki/Frontend-Teem-Meeting-2)
-- [Frontend Team Meeting 3 - 02.03.2026](https://github.com/bounswe/bounswe2026group4/wiki/Frontend-Team-Meeting-3)
-
---- 
-
-### Stakeholder Meetings
-
-- [Customer Meeting](https://github.com/bounswe/bounswe2026group4/wiki/Customer-Meeting-1)
-- [Stakeholder Meeting](https://github.com/bounswe/bounswe2026group4/wiki/Customer-Meeting-2)
+- [Milestones Roadmap](https://github.com/bounswe/bounswe2026group4/wiki/Milestones-Roadmap)
+- [Core Implementation Complete - Milestone Plan](https://github.com/bounswe/bounswe2026group4/wiki/Core-Implementation-Complete-Milestone)
+- [MVP - Milestone Plan](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Milestone-Planing)
+- [Final - Milestone Plan](https://github.com/bounswe/bounswe2026group4/wiki/Final-Milestone-Plan)
+- [Core Implementation Complete - Milestone Review](https://github.com/bounswe/bounswe2026group4/wiki/Milestone-Success-Report-%E2%80%90-Core-Implementation-Milestone)
 
 ---
 
@@ -95,14 +62,52 @@
 - [Lab 7 Report (02.04.2026)](https://github.com/bounswe/bounswe2026group4/wiki/Lab-Report-7)
 
 ---
-### Milestones
-- [Milestones Roadmap](https://github.com/bounswe/bounswe2026group4/wiki/Milestones-Roadmap)
-- [MVP Milestone](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Milestone-Planing)
-- [Core Implementation Complete](https://github.com/bounswe/bounswe2026group4/wiki/Core-Implementation-Complete-Milestone)
-- [Final Milestone](https://github.com/bounswe/bounswe2026group4/wiki/Final-Milestone-Plan)
-- [Core Implementation Complete - Milestone Report](https://github.com/bounswe/bounswe2026group4/wiki/Milestone-Success-Report-%E2%80%90-Core-Implementation-Milestone)
+
+### Weekly Meetings
+
+- [Weekly Meeting (16.02.2026)](Weekly-Meeting-1)
+- [Weekly Meeting (23.02.2026)](Weekly-Meeting-2)
+- [Weekly Meeting (02.03.2026)](Weekly-Meeting-3)
+- [Weekly Meeting (10.03.2026)](Weekly-Meeting-4)
+- [Weekly Meeting (15.03.2026)](Weekly-Meeting-5)
+- [Weekly Meeting (17.03.2026)](Weekly-Meeting-6)
+- [Weekly Meeting (25.03.2026)](Weekly-Meeting-7)
+- [Weekly Meeting (30.03.2026)](Weekly-Meeting-8)
+- [MVP Planning Meeting](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Milestone-Planning-Meeting)
 
 ---
+
+### Stakeholder Meetings
+
+- [Customer Meeting](https://github.com/bounswe/bounswe2026group4/wiki/Customer-Meeting-1)
+- [Stakeholder Meeting](https://github.com/bounswe/bounswe2026group4/wiki/Customer-Meeting-2)
+
+---
+<details>
+<summary>Backend Team Meetings</summary>
+- [Backend Team Meeting 1 - 18.03.2026](https://github.com/bounswe/bounswe2026group4/wiki/Backend-Team-Meeting-1)
+- [Backend Team Meeting 2 - 25.03.2026](https://github.com/bounswe/bounswe2026group4/wiki/Backend-Team-Meeting-2)
+</details>
+
+---
+
+<details>
+<summary>Mobile Team Meetings</summary>
+- [Mobile Team Meeting 1 - 18.03.2026](https://github.com/bounswe/bounswe2026group4/wiki/Mobile-Team-Meeting-1)
+- [Mobile Team Meeting 2 - 02.04.2026](https://github.com/bounswe/bounswe2026group4/wiki/Mobile-Team-Meeting-2)
+</details>
+
+--- 
+
+<details>
+<summary>Frontend Team Meetings</summary>
+- [Frontend Team Meeting 1 - 18.03.2026](https://github.com/bounswe/bounswe2026group4/wiki/Frontend-Team-Meeting-1)
+- [Frontend Team Meeting 2 - 25.03.2026](https://github.com/bounswe/bounswe2026group4/wiki/Frontend-Teem-Meeting-2)
+- [Frontend Team Meeting 3 - 02.03.2026](https://github.com/bounswe/bounswe2026group4/wiki/Frontend-Team-Meeting-3)
+</details>
+
+--- 
+
 <details>
 <summary>Use Cases</summary>
 
