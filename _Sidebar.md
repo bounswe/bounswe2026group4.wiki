@@ -85,25 +85,31 @@
 ---
 <details>
 <summary>Backend Team Meetings</summary>
+
 - [Backend Team Meeting 1 - 18.03.2026](https://github.com/bounswe/bounswe2026group4/wiki/Backend-Team-Meeting-1)
 - [Backend Team Meeting 2 - 25.03.2026](https://github.com/bounswe/bounswe2026group4/wiki/Backend-Team-Meeting-2)
+
 </details>
 
 ---
 
 <details>
 <summary>Mobile Team Meetings</summary>
+
 - [Mobile Team Meeting 1 - 18.03.2026](https://github.com/bounswe/bounswe2026group4/wiki/Mobile-Team-Meeting-1)
 - [Mobile Team Meeting 2 - 02.04.2026](https://github.com/bounswe/bounswe2026group4/wiki/Mobile-Team-Meeting-2)
+
 </details>
 
 --- 
 
 <details>
 <summary>Frontend Team Meetings</summary>
+
 - [Frontend Team Meeting 1 - 18.03.2026](https://github.com/bounswe/bounswe2026group4/wiki/Frontend-Team-Meeting-1)
 - [Frontend Team Meeting 2 - 25.03.2026](https://github.com/bounswe/bounswe2026group4/wiki/Frontend-Teem-Meeting-2)
 - [Frontend Team Meeting 3 - 02.03.2026](https://github.com/bounswe/bounswe2026group4/wiki/Frontend-Team-Meeting-3)
+
 </details>
 
 --- 
