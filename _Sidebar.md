@@ -65,6 +65,7 @@
 ### Mobile Team Meetings
 
 - [Mobile Team Meeting 1 - 18.03.2026](https://github.com/bounswe/bounswe2026group4/wiki/Mobile-Team-Meeting-1)
+- [Mobile Team Meeting 2 - 02.04.2026](https://github.com/bounswe/bounswe2026group4/wiki/Mobile-Team-Meeting-2)
 
 --- 
 
