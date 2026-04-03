@@ -98,11 +98,35 @@ Here you can find everything we documented during the initial phases of our proj
 
 --- 
 ## Tech Stack
-#### Backend:
 
-#### Frontend:
+### Backend                                                                                                                                       
+                                                                                                                                                
+  - Language: Python 3.12                                                                                                                       
+  - Framework: Django 4.2 + Django REST Framework 3.15                                                                                          
+  - Database: MySQL 8.0                                                                                                                         
+  - Testing: pytest, pytest-django, factory-boy                                                                                                 
+                                                                                                                                                
+  ### Frontend
+                                                                                                                                                
+  - Framework: React 19 (Vite 8)
+  - Styling: Tailwind CSS 4 + shadcn/ui
+  - Routing: React Router v7                                                                                                                    
+  - Maps: Leaflet                                                                                                           
+  - Testing: Vitest + React Testing Library                                                                                                     
+  
+  ### Mobile                                                                                                                                        
+                  
+  - Framework: React Native 0.81 via Expo 54
+  - Language: TypeScript 5.9
+  - Maps: react-native-maps                                                                                                                     
+  - Testing: Jest + jest-expo + testing-library/react-native
+  - Platforms: iOS, Android                                                                                                                     
+                  
+ ### Deployment & Infrastructure
 
-#### Mobile:
+  - Containers: Docker (multi-stage builds), Docker Compose (dev + prod configs)                                                                
+  - Reverse Proxy / Static Serving: Nginx (Alpine)                                                                                                                         
+  - CI/CD: GitHub Actions — runs pytest, ESLint + Vite build, Jest; auto-deploys to self-hosted server via SSH on successful CI
 
 ---
 
