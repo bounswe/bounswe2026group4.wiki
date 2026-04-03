@@ -1,3 +1,12 @@
+### Individual Use Cases
+- [Use Case For Scenario 1](https://github.com/bounswe/bounswe2026group4/wiki/Use-Case-Diagram-for-Scenario-1)
+- [Use Case For Scenario 2](https://github.com/bounswe/bounswe2026group4/wiki/Use-Case-Diagram-for-Scenario-2)
+- [Use Case For Scenario 3](https://github.com/bounswe/bounswe2026group4/wiki/Use-Case-Diagram-for-Scenario-3)
+- [Use Case For Scenario 4](https://github.com/bounswe/bounswe2026group4/wiki/Use-Case-Diagram-for-Scenario-4)
+
+---
+
+### Complete Use Case Diagram
 
 <img width="1269" height="2752" alt="image" src="https://github.com/user-attachments/assets/bb2edbf7-3ce7-4004-b905-c4a428772db5" />
 
