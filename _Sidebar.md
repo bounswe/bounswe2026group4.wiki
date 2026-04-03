@@ -15,6 +15,32 @@
 
 ---
 
+### Project Specifications
+
+- [Elicitation Questions](https://github.com/bounswe/bounswe2026group4/wiki/Elicitation-Questions-%E2%80%90-Local-History-Story-Map)
+- [Project Requirements](https://github.com/bounswe/bounswe2026group4/wiki/Requirements)
+- [Scenarios](https://github.com/bounswe/bounswe2026group4/wiki/Scenarios)
+- [MVP Demo Plan](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Demo-Plan)
+
+--- 
+
+### Team Conventions
+
+- [Development Workflow Conventions](https://github.com/bounswe/bounswe2026group4/wiki/Development-Workflow-Documentation)
+- [Test Plan](https://github.com/bounswe/bounswe2026group4/wiki/Test-Plan-&-Coverage)
+- [Communication Plan](https://github.com/bounswe/bounswe2026group4/wiki/Communication-Plan)
+
+--- 
+
+---
+
+### Software Design
+
+- [Use Case Diagram](https://github.com/bounswe/bounswe2026group4/wiki/Use-Case-Diagram)
+- [Class Diagram](https://github.com/bounswe/bounswe2026group4/wiki/Class-Diagram)
+- [Sequence Diagrams](https://github.com/bounswe/bounswe2026group4/wiki/Sequence-Diagrams)
+- [ER Diagram for MySQL Database](https://github.com/bounswe/bounswe2026group4/wiki/ER-Diagram-for-MySQL-Database)
+
 
 ### Weekly Meetings
 
@@ -48,21 +74,6 @@
 - [Frontend Team Meeting 2 - 25.03.2026](https://github.com/bounswe/bounswe2026group4/wiki/Frontend-Teem-Meeting-2)
 - [Frontend Team Meeting 3 - 02.03.2026](https://github.com/bounswe/bounswe2026group4/wiki/Frontend-Team-Meeting-3)
 
----
-### Project Specifications
-
-- [Elicitation Questions](https://github.com/bounswe/bounswe2026group4/wiki/Elicitation-Questions-%E2%80%90-Local-History-Story-Map)
-- [Project Requirements](https://github.com/bounswe/bounswe2026group4/wiki/Requirements)
-- [Scenarios](https://github.com/bounswe/bounswe2026group4/wiki/Scenarios)
-- [MVP Demo Plan](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Demo-Plan)
-
----
-
-### Conventions
-
-- [Development-Workflow-Documentation](https://github.com/bounswe/bounswe2026group4/wiki/Development-Workflow-Documentation)
-- [Test Plan - Coverage](https://github.com/bounswe/bounswe2026group4/wiki/Test-Plan-&-Coverage)
-- [Communication Plan](https://github.com/bounswe/bounswe2026group4/wiki/Communication-Plan)
 --- 
 
 ### Stakeholder Meetings
@@ -81,15 +92,6 @@
 - [Lab 5  Report (12.03.2026)](https://github.com/bounswe/bounswe2026group4/wiki/Lab-5-Report)
 - [Lab 6  Report (26.03.2026)](https://github.com/bounswe/bounswe2026group4/wiki/Lab-Report-6)
 - [Lab 7 Report (02.04.2026)](https://github.com/bounswe/bounswe2026group4/wiki/Lab-Report-7)
-
-
----
-
-### Diagrams
-- [Use Case Diagram](https://github.com/bounswe/bounswe2026group4/wiki/Use-Case-Diagram)
-- [Class Diagram](https://github.com/bounswe/bounswe2026group4/wiki/Class-Diagram)
-- [Sequence Diagrams](https://github.com/bounswe/bounswe2026group4/wiki/Sequence-Diagrams)
-- [ER Diagram for MySQL Database](https://github.com/bounswe/bounswe2026group4/wiki/ER-Diagram-for-MySQL-Database)
 
 ---
 ### Milestones
