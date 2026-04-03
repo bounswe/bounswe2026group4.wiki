@@ -56,7 +56,7 @@ This meeting was conducted to evaluate the success of our own Milestone: Core Im
 | 3 | Update communication plan, sidebar, and homepage | Sezin Doğan | 06.04.2026 |
 | 4 | Prepare and complete API documentation | Aysu Keskin | 06.04.2026 |
 | 5 | Clarify Moodle submission format with an email to assistants | Kemal Mahmutoğulları | 06.04.2026 |
-| 6 | Conduct general milestone review and finalize deliverables | Ömer Faruk Çelik | 10.06.2026 |
+| 6 | Conduct general milestone review and finalize deliverables | All Members | 10.06.2026 |
 | 7 | Writing testing part of milestone review for individual components | All Teams | 10.04.2026 |
 
 ---
