@@ -86,15 +86,40 @@ Here you can find everything we documented during the initial phases of our proj
 - [Elicitation Questions](https://github.com/bounswe/bounswe2026group4/wiki/Elicitation-Questions-%E2%80%90-Local-History-Story-Map)
 - [Requirements](https://github.com/bounswe/bounswe2026group4/wiki/Requirements)
 
+### Team Conventions
+
+- [Development Conventions](https://github.com/bounswe/bounswe2026group4/wiki/Development-Workflow-Documentation)
+- [Test Plan](https://github.com/bounswe/bounswe2026group4/wiki/Test-Plan-&-Coverage)
+- [Communication Plan](https://github.com/bounswe/bounswe2026group4/wiki/Communication-Plan)
+
 ### Customer Meetings
 - [Customer Meeting with Kutay Eroğlu](https://github.com/bounswe/bounswe2026group4/wiki/Customer-Meeting-1)
 - [Customer Meeting with Utkan Gezer](https://github.com/bounswe/bounswe2026group4/wiki/Customer-Meeting-2)
 
+--- 
+## Tech Stack
+#### Backend:
+
+#### Frontend:
+
+#### Mobile:
+
+---
+
 ## Milestones
 
+- [Project Plan](https://github.com/bounswe/bounswe2026group4/wiki/Milestones-Roadmap)
+
 Here you can find our detailed implementation plans for our milestones:
-- [Milestones Roadmap](https://github.com/bounswe/bounswe2026group4/wiki/Milestones-Roadmap)
-- [MVP Milestone Plan](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Milestone-Planing)
+- [Core Implementation Complete - Milestone Plan](https://github.com/bounswe/bounswe2026group4/wiki/Core-Implementation-Complete-Milestone)
+- [MVP - Milestone Plan](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Milestone-Planing)
+- [MVP Demo Plan](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Demo-Plan)
+- [Final - Milestone Plan](https://github.com/bounswe/bounswe2026group4/wiki/Final-Milestone-Plan)
+
+Here you can find the reviews and reports of our completed milestones:
+- [Core Implementation Complete - Milestone Review](https://github.com/bounswe/bounswe2026group4/wiki/Milestone-Success-Report-%E2%80%90-Core-Implementation-Milestone)
+
+--- 
 
 ### Scenarios
 
@@ -122,21 +147,58 @@ Here you can find our detailed implementation plans for our milestones:
 ---
 
 ## 📅 Weekly Meetings
-- [Weekly Meeting 1 (16.02.2026)](https://github.com/bounswe/bounswe2026group4/wiki/Weekly-Meeting-1)
-- [Weekly Meeting 2 (23.02.2026)](https://github.com/bounswe/bounswe2026group4/wiki/Weekly-Meeting-2)
-- [Weekly Meeting 3 (02.03.2026)](https://github.com/bounswe/bounswe2026group4/wiki/Weekly-Meeting-3)
-- [Weekly meeting 4 (10.03.2026)](https://github.com/bounswe/bounswe2026group4/wiki/Weekly-Meeting-4)
+
+- [Weekly Meeting (16.02.2026)](Weekly-Meeting-1)
+- [Weekly Meeting (23.02.2026)](Weekly-Meeting-2)
+- [Weekly Meeting (02.03.2026)](Weekly-Meeting-3)
+- [Weekly Meeting (10.03.2026)](Weekly-Meeting-4)
+- [Weekly Meeting (15.03.2026)](Weekly-Meeting-5)
+- [Weekly Meeting (17.03.2026)](Weekly-Meeting-6)
+- [Weekly Meeting (25.03.2026)](Weekly-Meeting-7)
+- [Weekly Meeting (30.03.2026)](Weekly-Meeting-8)
+- [MVP Planning Meeting](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Milestone-Planning-Meeting)
+
+<details>
+<summary>Backend Team Meetings</summary>
+
+- [Backend Team Meeting 1 - 18.03.2026](https://github.com/bounswe/bounswe2026group4/wiki/Backend-Team-Meeting-1)
+- [Backend Team Meeting 2 - 25.03.2026](https://github.com/bounswe/bounswe2026group4/wiki/Backend-Team-Meeting-2)
+
+</details>
+
+<details>
+<summary>Mobile Team Meetings</summary>
+
+- [Mobile Team Meeting 1 - 18.03.2026](https://github.com/bounswe/bounswe2026group4/wiki/Mobile-Team-Meeting-1)
+- [Mobile Team Meeting 2 - 02.04.2026](https://github.com/bounswe/bounswe2026group4/wiki/Mobile-Team-Meeting-2)
+
+</details>
+
+<details>
+<summary>Frontend Team Meetings</summary>
+
+- [Frontend Team Meeting 1 - 18.03.2026](https://github.com/bounswe/bounswe2026group4/wiki/Frontend-Team-Meeting-1)
+- [Frontend Team Meeting 2 - 25.03.2026](https://github.com/bounswe/bounswe2026group4/wiki/Frontend-Teem-Meeting-2)
+- [Frontend Team Meeting 3 - 02.03.2026](https://github.com/bounswe/bounswe2026group4/wiki/Frontend-Team-Meeting-3)
+
+</details>
 
 ---
 ## 💻 Lab Reports
-- [Lab Report 1 (12.02.2026)](https://github.com/bounswe/bounswe2026group4/wiki/Lab-Report-1)
-- [Lab Report 2 (19.02.2026)](https://github.com/bounswe/bounswe2026group4/wiki/Lab-Report-2)
-- [Lab Report 3 (26.02.2026)](https://github.com/bounswe/bounswe2026group4/wiki/Lab-Report-3)
-- [Lab Report 4 (05.03.2026)](https://github.com/bounswe/bounswe2026group4/wiki/Lab-Report-4)
+
+- [Lab 1  Report (12.02.2026)](Lab-Report-1)
+- [Lab 2  Report (19.02.2026)](Lab-Report-2)
+- [Lab 3  Report (26.02.2026)](https://github.com/bounswe/bounswe2026group4/wiki/Lab-Report-3)
+- [Lab 4  Report (05.03.2026)](https://github.com/bounswe/bounswe2026group4/wiki/Lab-Report-4)
+- [Lab 5  Report (12.03.2026)](https://github.com/bounswe/bounswe2026group4/wiki/Lab-5-Report)
+- [Lab 6  Report (26.03.2026)](https://github.com/bounswe/bounswe2026group4/wiki/Lab-Report-6)
+- [Lab 7 Report (02.04.2026)](https://github.com/bounswe/bounswe2026group4/wiki/Lab-Report-7)
+
 
 ---
 
 ## Templates
+
 Here we have some templates to make our contributions to the project easier
 - [Personal Page Template](https://github.com/bounswe/bounswe2026group4/wiki/Personal-Page-Template)
 - [Weekly Meeting Template](https://github.com/bounswe/bounswe2026group4/wiki/Meeting-Notes-Template)
@@ -149,4 +211,4 @@ Here we have some templates to make our contributions to the project easier
 
 ---
 
-_Last updated: [15.03.2026]_
+_Last updated: [04.04.2026]_
