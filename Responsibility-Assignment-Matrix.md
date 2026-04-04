@@ -1,10 +1,9 @@
 Responsibility Assignment Matrix:
 
+<img width="531" height="564" alt="Screenshot 2026-04-04 at 15 23 14" src="https://github.com/user-attachments/assets/8bd0dfc7-a831-4640-bf77-49105e6292bc" />
 
-
-<img width="531" height="564" alt="image" src="https://github.com/user-attachments/assets/5d79dd50-bf27-4e86-b65c-e2389e6ad09f" />
 
 
 And the excel file can be downloaded from here:
 
-[RAM.xlsx](https://github.com/user-attachments/files/26480563/RAM3.xlsx)
+[RAM.xls](https://github.com/user-attachments/files/26480575/RAM3.xls)
