@@ -141,4 +141,62 @@ This milestone established the backend foundation of the platform, including aut
 * 📝 Range-based filtering improvement has been identified and scheduled as a next backend task
 
 
+
+## Mobile
+
+The **Core Implementation Complete** milestone has been successfully achieved in terms of mobile. All planned foundational tasks were completed on time and the mobile application reached a runnable and structurally consistent state aligned with the project goals.
+
+This milestone establishes the foundation of the mobile application; covering navigation structure, authentication flow, core screens, and backend integration readiness.
+
+### Completed Features
+
+* Foundation & Setup:
+
+   - Initial mobile app setup with React Native and Expo Go — ✅ Completed by Mert  
+   - Project structure, routing, and core module organization — ✅ Completed by Mert  
+   - Expo-compatible dependency alignment and configuration — ✅ Completed by Mert  
+
+* App Layout & Navigation:
+
+   - Mobile app layout shell (AppLayout) with reusable structure — ✅ Completed  
+   - Mobile-friendly navigation system (bottom tab / routing structure) — ✅ Completed  
+   - Conditional navigation items based on authentication state — ✅ Completed  
+
+* Authentication:
+
+   - Login screen UI/UX implementation — ✅ Completed by Mert  
+   - Authentication flow integration (protected navigation & session handling) — ✅ Completed  
+
+* Core Pages & Functionality:
+
+   - Feed screen with story listing and navigation to detail — ✅ Completed  
+   - Story detail screen with media and map integration — ✅ Completed  
+   - Story submission screen aligned with backend API — ✅ Completed  
+   - Basic map integration for story visualization — ✅ Completed  
+
+* Backend Integration:
+
+   - API integration for fetching stories and submitting new stories — ✅ Completed  
+   - Alignment with backend request/response structure — ✅ Completed  
+
+### In Progress / Under Review
+
+- Like & Comment functionality on mobile — 🔄 PR open, currently under review  
+- Minor UI/UX improvements and consistency fixes — 🔄 Ongoing  
+
+### Status Summary
+
+- ✅ Mobile app is runnable on physical devices via Expo Go  
+- ✅ Core navigation and screen structure implemented  
+- ✅ Backend integration established for main flows  
+- 🔄 Some interaction features and refinements under review  
+
+### Next Steps Toward MVP
+
+- Complete and merge interaction features (like/comment)  
+- Improve UI/UX consistency across all screens  
+- Enhance map and filtering experience  
+- Optimize performance and finalize mobile responsiveness for MVP readiness  
+
+
 ---
