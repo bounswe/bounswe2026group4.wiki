@@ -158,31 +158,38 @@ This milestone establishes the foundation of the mobile application; covering na
 
 * App Layout & Navigation:
 
-   - Mobile app layout shell (AppLayout) with reusable structure — ✅ Completed  
-   - Mobile-friendly navigation system (bottom tab / routing structure) — ✅ Completed  
-   - Conditional navigation items based on authentication state — ✅ Completed  
+   - Mobile app layout shell (AppLayout) with reusable structure — ✅ Completed by Oğuz  
+   - Mobile-friendly navigation system (back navigation support, routing structure) — ✅ Completed by Oğuz  
+   - Conditional navigation items based on authentication state — ✅ Completed by Oğuz  
 
 * Authentication:
 
-   - Login screen UI/UX implementation — ✅ Completed by Mert  
-   - Authentication flow integration (protected navigation & session handling) — ✅ Completed  
+   - Login screen UI/UX implementation — ✅ Completed by Osman  
+   - Registration page implementation — ✅ Completed by Mert  
+   - Authentication state management — ✅ Completed by Oğuz  
 
 * Core Pages & Functionality:
 
-   - Feed screen with story listing and navigation to detail — ✅ Completed  
-   - Story detail screen with media and map integration — ✅ Completed  
-   - Story submission screen aligned with backend API — ✅ Completed  
-   - Basic map integration for story visualization — ✅ Completed  
+   - Feed screen with story listing and navigation to detail — ✅ Completed by Osman  
+   - Story detail screen with media and map integration — ✅ Completed by Oğuz  
+   - Story submission screen aligned with backend API — ✅ Completed by Osman  
+   - Map view with story pins — ✅ Completed by Mert  
+   - User profile page with submitted stories — ✅ Completed by Mert  
+
+* Search & Filtering:
+
+   - Search and filtering functionality — ✅ Completed by Oğuz  
 
 * Backend Integration:
 
-   - API integration for fetching stories and submitting new stories — ✅ Completed  
-   - Alignment with backend request/response structure — ✅ Completed  
+   - API integration for fetching stories and submitting new stories — ✅ Completed by Osman  
+   - Alignment with backend request/response structure — ✅ Completed by Osman  
 
 ### In Progress / Under Review
 
-- Like & Comment functionality on mobile — 🔄 PR open, currently under review  
-- Minor UI/UX improvements and consistency fixes — 🔄 Ongoing  
+- GitHub Actions setup for generating APK builds — 🔄 In progress  
+- UI/UX improvements and updates — 🔄 In progress  
+- Testing the application and identifying/fixing bugs — 🔄 In progress  
 
 ### Status Summary
 
@@ -197,6 +204,3 @@ This milestone establishes the foundation of the mobile application; covering na
 - Improve UI/UX consistency across all screens  
 - Enhance map and filtering experience  
 - Optimize performance and finalize mobile responsiveness for MVP readiness  
-
-
----
