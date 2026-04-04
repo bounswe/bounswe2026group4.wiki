@@ -63,7 +63,7 @@ This milestone establishes the foundation of the application; covering authentic
 
    - Search bar and filter panel (text-based search) — ✅ Completed by Sezin 
 
-#### In Progress / Under Review
+### In Progress / Under Review
 
 - Like & Comment functionality — 🔄 PR open, currently under review, by Sezin
 - Story card bug fix — 🔄 PR open, currently under review, by Sezin 
