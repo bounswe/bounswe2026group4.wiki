@@ -80,4 +80,65 @@ This milestone establishes the foundation of the application; covering authentic
 - Finalize and merge open PRs (like/comment + bug fixes)  
 - Continue integration and refinement for MVP readiness  
 
+## Backend
+
+The **Core Implementation Complete** milestone has been successfully achieved in terms of backend for the MVP scope. The main backend features planned for MVP were implemented and the backend reached a functional state that supports the core user flows of the application.
+
+This milestone established the backend foundation of the platform, including authentication, story management, search and filtering, interactions, media handling, and deployment readiness.
+
+### Completed Features
+
+* Foundation & Setup:
+
+  * Backend project structure and environment configuration — ✅ Completed
+  * Database integration and core schema setup — ✅ Completed
+  * JWT-based authentication and authorization infrastructure — ✅ Completed
+  * Role-based access control for protected actions — ✅ Completed
+
+* Authentication:
+
+  * User registration endpoint — ✅ Completed
+  * User login endpoint — ✅ Completed
+  * User logout endpoint — ✅ Completed
+
+* Core Story Functionality:
+
+  * Story creation endpoint — ✅ Completed
+  * Story listing and detail endpoints — ✅ Completed
+  * Story update functionality — ✅ Completed
+  * Map data endpoint for pinned stories — ✅ Completed
+  * Feed endpoint with pagination and recent-based listing — ✅ Completed
+
+* Search & Filtering:
+
+  * Basic search functionality for stories — ✅ Completed
+  * Filtering support for MVP-level story discovery — ✅ Completed
+
+* Interactions:
+
+  * Like functionality — ✅ Completed
+  * Comment functionality — ✅ Completed
+
+* Media & Profile Support:
+
+  * Image upload support for stories — ✅ Completed
+  * Profile-related backend support for submitted stories and user data — ✅ Completed
+
+* Testing & Integration:
+
+  * Core backend tests for major MVP flows — ✅ Completed
+
+#### In Progress / Under Review
+
+* Story delete functionality — 📝 issue opened, planned for implementation next
+* Filtering improvement for accepting range-based intervals — 📝 Issue created, planned for implementation next
+
+### Status Summary
+
+* ✅ All main backend features required for MVP have been implemented
+* ✅ Core API structure is functional and integrated with the application
+* 📝 Delete functionality has been identified and scheduled as a next backend task
+* 📝 Range-based filtering improvement has been identified and scheduled as a next backend task
+
+
 ---
