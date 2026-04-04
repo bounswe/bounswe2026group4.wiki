@@ -200,7 +200,6 @@ This milestone establishes the foundation of the mobile application; covering na
 
 ### Next Steps Toward MVP
 
-- Complete and merge interaction features (like/comment)  
 - Improve UI/UX consistency across all screens  
 - Enhance map and filtering experience  
 - Optimize performance and finalize mobile responsiveness for MVP readiness  
