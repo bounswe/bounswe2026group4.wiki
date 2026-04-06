@@ -29,6 +29,8 @@
 - [Communication Plan](https://github.com/bounswe/bounswe2026group4/wiki/Communication-Plan)
 - [Responsibility Assginment Matrix](https://github.com/bounswe/bounswe2026group4/wiki/Responsibility-Assignment-Matrix)
 
+---
+
 ### Team Conventions
 
 - [Development Conventions](https://github.com/bounswe/bounswe2026group4/wiki/Development-Workflow-Documentation)
