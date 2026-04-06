@@ -51,12 +51,13 @@ Her motivation is not only nostalgia, but the preservation of cultural continuit
 
 1. Ayşe logs into the platform.
 2. The system displays the map on the home page.
-3. Ayşe types “Eski Çınar Parkı” into the search bar.
-4. The system zooms into İstasyon Neighborhood.
-5. Ayşe marks the former park location on the map.
-6. She clicks “Add New Story.”
-7. The system opens the story submission form.
-8. Ayşe:
+3. Ayşe explores the map interface and decides to add a new memory.
+4. She clicks “Add Story.”
+5. The system opens the story submission form.
+6. In the location section of the form, Ayşe opens the embedded/selectable map.
+7. She navigates to Eski Çınar Parkı / İstasyon Neighborhood on the map.
+8. She marks the former park location from the map shown inside the story creation flow.
+8. Ayşe continues filling the form:
 
    * Enters the title: *“Growing Up in Eski Çınar Parkı”*
    * Selects the time range (1970–2005)
