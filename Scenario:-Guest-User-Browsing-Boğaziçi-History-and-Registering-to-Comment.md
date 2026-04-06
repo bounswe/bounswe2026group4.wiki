@@ -78,3 +78,16 @@ Ali just enrolled in Bogazici University and he is interested in history. He wan
 - 1.3.3.4 The story page shall display embedded multimedia content if available.  
 - 1.3.3.5 Multimedia content shall be viewable or playable directly on the story page.  
 - 1.3.5.1 The platform shall allow users to search stories.
+
+
+## Mock-ups
+<img width="1500" height="773" alt="1" src="https://github.com/user-attachments/assets/7363da8c-ae2f-4e55-a387-9d28fcde4234" />
+<img width="1497" height="746" alt="2" src="https://github.com/user-attachments/assets/1ccf9860-2bc1-49ee-ab22-ac576388b192" />
+<img width="1466" height="775" alt="3" src="https://github.com/user-attachments/assets/b83f63e9-dddd-446b-b0c4-bf20011b0518" />
+<img width="1482" height="785" alt="4" src="https://github.com/user-attachments/assets/7995c489-661b-4a75-99d4-02888ea60645" />
+<img width="1482" height="785" alt="5-comment-kırmızı" src="https://github.com/user-attachments/assets/ce366cdf-c443-4a51-b74d-b3d57c1721ef" />
+<img width="1474" height="782" alt="6" src="https://github.com/user-attachments/assets/a64cb59f-ac76-429c-a211-ecfa3024c3e9" />
+<img width="1476" height="781" alt="7-register-daire" src="https://github.com/user-attachments/assets/29f5dbb4-ff6c-4a3a-9170-5abb24d4450c" />
+<img width="1494" height="775" alt="8-email-verification-code" src="https://github.com/user-attachments/assets/09d18ef6-933c-4dfb-9edf-3e6baeb5a27c" />
+<img width="1492" height="770" alt="9" src="https://github.com/user-attachments/assets/6cfcde16-b616-4448-9eda-e9e782b9659a" />
+<img width="1485" height="775" alt="10" src="https://github.com/user-attachments/assets/39b596cb-9069-4a22-b258-f3a8ec04b66a" />
