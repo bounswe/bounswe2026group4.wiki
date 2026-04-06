@@ -22,8 +22,7 @@
 <img width="860" height="909" alt="image" src="https://github.com/user-attachments/assets/caf1566a-6dc3-4e57-bc36-bf6c66ab86a1" />
 
 ## Sequence Diagram for Comment on Story/Remove Own Comment
-<img width="733" height="820" alt="seq_diag" src="https://github.com/user-attachments/assets/b8e25ad3-c27d-4333-8e4d-68e9b15ba851" />
-
+<img width="656" height="817" alt="seq_diag" src="https://github.com/user-attachments/assets/cb02c8d0-f940-460b-9020-2eafc2388569" />
 
 ## Upload / Manage Story Media - Sequence Diagram
 <img width="819" height="1344" alt="image" src="https://github.com/user-attachments/assets/953f1942-744c-480c-a45a-b754633a5a93" />
