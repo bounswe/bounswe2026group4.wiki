@@ -53,23 +53,33 @@ By offering these features, the platform aims to preserve local memory, connect 
 ---
 
 ## Glossary
-
 * **User:** A person who uses the platform (e.g., visitor, registered user).
 * **Guest / Unregistered User:** A user who is not logged in and has read-only access.
 * **Registered User:** An authenticated user who can contribute and interact with content.
-* **Admin:** A privileged user who can review reports and moderate stories/comments/users, manage platform-wide settings, roles, and moderation policies.
+* **Admin:** A privileged user who can review reports and moderate stories/comments/users, and manage platform-wide moderation rules and policies.
 * **System:** The software platform, including frontend, backend, database, and integrations.
-* **Authentication:** The process of verifying a user’s identity (e.g., login).
-* **Authorization:** The process of granting permissions based on roles (e.g., guest, user, moderator, admin).
+* **Authentication:** The process of verifying a user's identity (e.g., login).
+* **Authorization:** The process of granting permissions based on roles (e.g., guest, registered user, admin).
 * **Personal Data:** Any information that can identify a user (e.g., name, email, location, IP).
 * **Session:** A temporary authenticated state that keeps the user logged in.
 * **Story:** A user-contributed historical narrative associated with a location and time period.
-* **Story Metadata:** Structured information attached to a story (e.g., location, time period, contributor visibility, media types).
+* **Story Metadata:** Structured information attached to a story (e.g., location, time period, tags, contributor visibility, media types).
+* **Story Card:** A compact representation of a story in the feed view, displaying the title, location, date or time period, a short preview text (first 20 words), and media type indicators.
+* **Story Preview:** A summary shown when a map pin is clicked, consisting of the place name, time information, and story title.
+* **Story Detail Page:** A dedicated page for a single story displaying the full written narrative, all story metadata (location, time period, contributor name if visible, submission date, number of likes, and comments), embedded multimedia content, and options to like, comment, save, and report.
+* **Place Name:** The venue, building, or location name provided by the contributor to identify the specific site a story is associated with.
+* **Tag:** A short keyword label attached to a story to indicate its theme or topic, following lowercase dash-separated formatting (e.g., `example-tag`).
+* **Media:** Multimedia files attached to a story, including images, audio recordings, and video.
+* **Feed View:** A list-based interface that displays stories as scrollable cards with title, location, date/time period, preview text, and media indicators.
+* **Map View:** An interactive map interface that displays story locations as pins and supports search and filtering.
+* **Timeline:** A feature that allows users to explore stories by time period, linked to a selected location or region.
 * **Report:** A complaint submitted by users for inappropriate or problematic content.
+* **Notification:** An in-platform alert delivered to a user in response to events such as new likes, comments, moderation actions, or badge awards.
+* **Points:** A cumulative score awarded to users based on story submissions and engagement received.
+* **Badge:** A visual achievement awarded to users upon reaching defined milestones in contributions or points.
+* **Contribution Count:** The number of published stories associated with a user's account, displayed on their public profile.
 * **Core Functionality:** The primary features of the platform (story discovery, contribution, and moderation).
 * **Bio:** A short description which a user may add to their profile.
-* **Story Preview:** Either a title, an image or a video thumbnail to represent the story on a map.
-
 ---
 
 ## 1. Functional Requirements
