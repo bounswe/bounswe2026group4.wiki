@@ -14,7 +14,6 @@
 - [Feature Requirements Mapping](#feature-requirements-mapping)
 - [Testing Strategy](#testing-strategy)
 - [Deployment Checklist](#deployment-checklist)
-- [Preliminary Documentation Checklist](#preliminary-documentation-checklist)
 - [Risk Register](#risk-register)
 - [Definition of Done](#definition-of-done)
 
