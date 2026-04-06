@@ -261,15 +261,30 @@ Run through all three core user flows on the deployed URL and confirm no crashes
 
 ## Definition of Done
 
-A feature is considered **done** when:
-1. The backend endpoint is implemented, validated, and returns correct responses
-2. The frontend consumes the endpoint and renders the result correctly
-3. Role-based access is enforced (guest vs. registered user vs. admin)
-4. At least one automated test (unit or integration) covers the happy path
-5. The feature works on the deployed production URL
+### Feature-Level Definition of Done
 
-The **MVP as a whole** is done when:
-1. All three core user flows complete without errors on the public URL
-2. The test suite passes in CI
-3. The README and API reference are committed to the repository
-4. The deployed URL is accessible over HTTPS
+A feature shall be considered complete only when all of the following conditions are met:
+
+- The related backend functionality has been fully implemented.
+- The corresponding API endpoint(s) operate correctly and include appropriate validation and error handling.
+- The frontend integration has been completed and the feature is accessible through the user interface.
+- Authorization and access control requirements have been correctly enforced where applicable.
+- At least one automated test covers the primary functionality of the feature.
+- The feature has been manually verified by the responsible developer.
+- The implementation has been reviewed and merged into the main branch.
+- The feature functions correctly in the deployed environment, if it is within MVP scope.
+
+### MVP-Level Definition of Done
+
+The MVP shall be considered complete only when all of the following conditions are met:
+
+- All core user flows operate end-to-end without critical errors.
+- The application is deployed at a publicly accessible URL.
+- HTTPS is enabled and functioning correctly in the deployed environment.
+- The production database is connected and functioning as expected.
+- Critical backend and frontend tests pass successfully in the CI pipeline.
+- All features defined within the agreed MVP scope have been implemented.
+- The README documentation has been completed and updated.
+- The API documentation has been prepared and reflects the implemented endpoints accurately.
+- Known limitations and deferred features have been clearly documented.
+- The system is ready for demonstration with realistic sample data.
