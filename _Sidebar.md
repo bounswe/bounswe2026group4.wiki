@@ -26,7 +26,7 @@
 ### Team Conventions
 
 - [Development Conventions](https://github.com/bounswe/bounswe2026group4/wiki/Development-Workflow-Documentation)
-- [Test Plan](https://github.com/bounswe/bounswe2026group4/wiki/Test-Plan-&-Coverage)
+- [Test Plan Coverage](https://github.com/bounswe/bounswe2026group4/wiki/Test-Plan-&-Coverage)
 - [Communication Plan](https://github.com/bounswe/bounswe2026group4/wiki/Communication-Plan)
 - [Responsibility Assginment Matrix](https://github.com/bounswe/bounswe2026group4/wiki/Responsibility-Assignment-Matrix)
 
