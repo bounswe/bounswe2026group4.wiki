@@ -3,8 +3,7 @@ This is the Use Case Diagram for [Scenario 4: Cultural Heritance Preservation Fr
 It is prepared by sub-group 1, @sezindogan and @AHMET-CAGDAS-GIRIT.  
 
 We assumed that the second reader that was only browsing was a guest user.   
-
-<img width="1269" height="743" alt="use_case" src="https://github.com/user-attachments/assets/7f7663f9-b44e-49a1-80c3-62fe2f8886bf" />
+<img width="1346" height="780" alt="use_case_4" src="https://github.com/user-attachments/assets/eeed0602-f132-4108-b90b-5d46a95397bb" />
 
 
 <details>
@@ -25,17 +24,16 @@ rectangle "Local History Story Map System" {
   (Verify Email) as UC2
   (Log In) as UC3
 
-  (Search Location) as UC4
-  (Select Location) as UC5
+  (Search Story by Location) as UC4
 
   (Browse Stories) as UC6
-  (Search Story by Storyteller Name) as UC7
+  (Search Story by Storyteller) as UC7
 
   (Add New Story) as UC8
   (Upload Media) as UC9
   (Upload Text) as UC10
   (Associate Story with Location and Time) as UC11
-  (View stories) as UC12
+  (View specific story) as UC12
   (Save story) as UC13
   (Add title) as UC14
   (Add other metadata) as UC15 
@@ -46,9 +44,8 @@ Guest --> UC4
 Guest --> UC6
 Guest --> UC7
 Guest --> UC1
-UC4 <-- UC5 : <<extend>>
-UC5 <-- UC12 : <<extend>>
-UC7 <-- UC6 : <<extend>>
+UC7 <.. UC6 : <<extend>>
+UC4 <.. UC6 : <<extend>>
 
 ' Registered user additional capabilities
 
@@ -56,13 +53,13 @@ Registered --> UC3
 Registered --> UC8
 
 
-UC1 --> UC2 : <<include>>
-UC6 <-- UC12 : <<extend>>
-UC8 <-- UC9 : <<extend>>
-UC8 --> UC10 : <<include>>
-UC8 --> UC11 : <<include>>
-UC8 --> UC13 : <<include>>
-UC8 --> UC14 : <<include>>
-UC8 <-- UC15 : <<extend>>
+UC1 ..> UC2 : <<include>>
+UC6 <.. UC12 : <<extend>>
+UC8 <.. UC9 : <<extend>>
+UC8 ..> UC10 : <<include>>
+UC8 ..> UC11 : <<include>>
+UC8 ..> UC13 : <<include>>
+UC8 ..> UC14 : <<include>>
+UC8 <.. UC15 : <<extend>>
 @enduml
 ```
