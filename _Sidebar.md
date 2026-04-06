@@ -20,16 +20,20 @@
 - [Elicitation Questions](https://github.com/bounswe/bounswe2026group4/wiki/Elicitation-Questions-%E2%80%90-Local-History-Story-Map)
 - [Project Requirements](https://github.com/bounswe/bounswe2026group4/wiki/Requirements)
 - [Scenarios](https://github.com/bounswe/bounswe2026group4/wiki/Scenarios)
-- [API Documentation](https://github.com/bounswe/bounswe2026group4/wiki/API-Documentation)
+
 
 --- 
+### Project Documentations
+
+- [API Documentation](https://github.com/bounswe/bounswe2026group4/wiki/API-Documentation)
+- [Communication Plan](https://github.com/bounswe/bounswe2026group4/wiki/Communication-Plan)
+- [Responsibility Assginment Matrix](https://github.com/bounswe/bounswe2026group4/wiki/Responsibility-Assignment-Matrix)
 
 ### Team Conventions
 
 - [Development Conventions](https://github.com/bounswe/bounswe2026group4/wiki/Development-Workflow-Documentation)
 - [Test Plan Coverage](https://github.com/bounswe/bounswe2026group4/wiki/Test-Plan-&-Coverage)
-- [Communication Plan](https://github.com/bounswe/bounswe2026group4/wiki/Communication-Plan)
-- [Responsibility Assginment Matrix](https://github.com/bounswe/bounswe2026group4/wiki/Responsibility-Assignment-Matrix)
+
 
 
 --- 
