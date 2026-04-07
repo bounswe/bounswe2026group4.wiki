@@ -1,1 +1,1 @@
-<img width="1011" height="1689" alt="image" src="https://github.com/user-attachments/assets/b947a79c-c89b-46d2-8afc-3103b0668d4c" />
+<img width="1120" height="1315" alt="updated-sequence-diagram" src="https://github.com/user-attachments/assets/627481f4-bc46-4a96-a100-aabffecc55de" />
