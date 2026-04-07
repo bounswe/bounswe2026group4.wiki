@@ -10,8 +10,8 @@
 
 ## Goals
 
-- Find her village using the application map.
-- Add her grandfather’s story to the village location.
+- Add her grandfather’s story through the story creation flow.
+- Select her village while creating the story.
 - Preserve the socio-cultural history of the region.
 - Make cultural heritage publicly accessible.
 - Prevent loss or corruption of oral history.
@@ -31,17 +31,18 @@
 
 - User opens the application and clicks the **Sign Up** button.
 - User registers with her e-mail and verifies the account.
-- User searches for her village using the search bar.
-- System displays matching locations.
-- User selects the correct village.
-- User clicks **Add New Story**.
+- User taps the **+ button** located on the main screen.
 - System opens a story creation form including:
   - Title (required)
+  - Location selection on the map
   - Text (optional)
   - Media upload (photo/video optional)
   - Validation rule: at least text OR media must be provided.
+- User enters the story title.
+- User selects her village on the map within the story creation form.
+- System associates the selected location with the story draft.
 - User uploads a video of her grandfather telling the story.
-- User fills the title and optional description.
+- User fills the optional description.
 - User clicks **Save Story**.
 - System saves the story and associates it with the selected location.
 - Later, another user (e.g., her mother) logs in.
@@ -74,9 +75,10 @@
 - Incorrect location selection.
 - Story moderation may reject content.
 
+---
+
 ## Mock-UP
 
-![User Onboarding & Landing Page](https://github.com/user-attachments/assets/8d659479-1855-4003-a36c-8bb1bd133efb)
-![Searching for Location & Adding Story Flow](https://github.com/user-attachments/assets/b5ef3709-bf86-4ad2-b442-87d3fa2e5dc9)
-
+![User Onboarding & Landing Page](https://github.com/user-attachments/assets/8d659479-1855-4003-a36c-8bb1bd133efb)  
+![Searching for Location & Adding Story Flow](https://github.com/user-attachments/assets/b5ef3709-bf86-4ad2-b442-87d3fa2e5dc9)  
 ![Story Discovery Flow](https://github.com/user-attachments/assets/4924da9e-311f-4e05-9b6a-a6247c14d8e7)
