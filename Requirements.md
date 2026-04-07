@@ -80,6 +80,7 @@ By offering these features, the platform aims to preserve local memory, connect 
 * **Contribution Count:** The number of published stories associated with a user's account, displayed on their public profile.
 * **Core Functionality:** The primary features of the platform (story discovery, contribution, and moderation).
 * **Bio:** A short description which a user may add to their profile.
+* **Geolocation Radius Filter:** A location-based filtering option that allows users to view stories within a selected distance (e.g., 1 km, 2 km, 5 km) from their current geographic location.
 ---
 
 ## 1. Functional Requirements
@@ -269,6 +270,15 @@ By offering these features, the platform aims to preserve local memory, connect 
 - 1.3.5.4 The system shall allow combining search and filter criteria.
 - 1.3.5.5 The system shall update map, feed, and timeline results consistently based on active search and filter criteria.  
 - 1.3.5.6 The system shall provide a clear way to remove individual filters or reset all active filters. 
+- 1.3.5.7 The system shall allow users to filter stories based on their current geographic location by selecting a distance radius (e.g., 1 km, 2 km, 5 km), and shall display stories located within that radius.
+
+- 1.3.5.8 The system shall request location permission before using the user’s current geographic location for filtering.
+
+- 1.3.5.9 If location permission is denied or unavailable, the system shall provide a meaningful message and prevent applying current-location-based filtering.
+
+- 1.3.5.10 The system shall allow combining current-location radius filtering with other search and filter criteria.
+
+- 1.3.5.11 The system shall update map, feed, and timeline results consistently when current-location radius filtering is applied.
 
 ---
 
@@ -440,6 +450,8 @@ By offering these features, the platform aims to preserve local memory, connect 
 **2.4.4** The system shall collect only the minimum required personal data for registration.  
 
 **2.4.5** The system shall respect user privacy preferences for profile visibility and contributor identity.  
+
+**2.4.6** The system shall use the user’s current geographic location for radius-based filtering only with the user’s permission.
 
 ---
 
