@@ -45,7 +45,6 @@
 - [Use Case Diagram](https://github.com/bounswe/bounswe2026group4/wiki/Use-Case-Diagram)
 - [Class Diagram](https://github.com/bounswe/bounswe2026group4/wiki/Class-Diagram)
 - [Sequence Diagrams](https://github.com/bounswe/bounswe2026group4/wiki/Sequence-Diagrams)
-- [ER Diagram for MySQL Database](https://github.com/bounswe/bounswe2026group4/wiki/ER-Diagram-for-MySQL-Database)
 
 ---
 
