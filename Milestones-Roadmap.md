@@ -97,8 +97,6 @@ The goal of this milestone is to deliver a working end-to-end platform where gue
 
 This milestone focuses on advanced features, moderation, media expansion, location intelligence, and engagement systems deferred from MVP.
 
-> ★ Items marked with ★ are newly added requirements.
-
 ## Authentication Improvements
 - Email verification with **6-digit code**
 - Password reset via email link
