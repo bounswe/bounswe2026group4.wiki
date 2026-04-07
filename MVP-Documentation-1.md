@@ -45,5 +45,5 @@
 > - [Milestones Roadmap](https://github.com/bounswe/bounswe2026group4/wiki/Milestones-Roadmap)`
 
 # Pre-release Version of Software
-
-[Link to Software Release]
+- [Link to Software Release](https://github.com/bounswe/bounswe2026group4/releases/tag/mvp-milestone)
+- [Deployed Web App Link](https://storymap.page)
