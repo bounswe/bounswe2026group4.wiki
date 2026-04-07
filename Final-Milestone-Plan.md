@@ -52,6 +52,7 @@
 - [ ] Users receive in-app notifications for relevant events and can configure preferences
 - [ ] The points system awards and deducts points correctly based on contributions and engagement
 - [ ] Badges are awarded for registration, story milestones, and point thresholds
+- [ ] A user can filter stories based on their current geographic location using a selectable distance radius (e.g., 1 km, 2 km, 5 km), and only stories within the selected radius are displayed
 - [ ] All new features are covered by automated tests and pass in CI
 - [ ] README and API reference are updated to reflect all new endpoints
 
@@ -71,6 +72,7 @@
 | Audio and video uploads | 1.4.2.1, 1.4.2.2 | Week 2 |
 | Tags (creation, attachment, filtering, tag pages) | 1.3.6, 1.3.5.2, 1.3.5.3 | Week 2 |
 | Search by narrative text and tags | 1.3.5.1 | Week 2 |
+| Current-location radius filtering | 1.3.5.7 | Week 2 |
 | Timeline feature | 1.3.4 | Week 3 |
 | Feed sorting by most popular | 1.3.2.4 | Week 3 |
 | Saved stories / bookmarks | 1.1.2.6, 1.2.2.5 | Week 3 |
@@ -79,7 +81,6 @@
 | Notifications (events, panel, preferences) | 1.6.1, 1.6.2, 1.6.3 | Week 4 |
 | Points system | 1.7.1 | Week 5 |
 | Badges and achievements | 1.7.2 | Week 5 |
-
 ---
 
 ## Sprint Plan
@@ -116,6 +117,7 @@
 - [ ] **Tag page endpoint** — `GET /tags/:slug/stories` returns a paginated feed of stories with that tag
 - [ ] **Search enhancements** — extend `GET /stories/search?q=` to match narrative text and tags in addition to title and location name
 - [ ] **Filter enhancements** — extend feed and map endpoints to accept a `tag` filter parameter; combining tag, time, and location filters must work correctly
+- [ ] **Current-location radius filtering** — extend feed and map endpoints to accept current-location-based filtering parameters (e.g., latitude, longitude, radius_km); return only stories located within the selected radius
 
 #### Frontend
 - [ ] **Story submission — media** — add audio and video upload fields alongside the existing image field
@@ -124,6 +126,8 @@
 - [ ] **Tag chips** — render tags as clickable chips on story page and feed cards
 - [ ] **Tag page** — clicking a tag opens a feed filtered to that tag
 - [ ] **Filter panel** — add tag filter to the existing filter panel (already built in MVP); individual filter removal and "Clear all" supported
+- [ ] **Current-location distance filter** — add a location-based filter option that requests user permission, detects the current location, and allows selecting a distance radius (e.g., 1 km, 2 km, 5 km)
+- [ ] **Location permission handling** — show a clear error or fallback message if location permission is denied or unavailable
 
 ---
 
@@ -222,6 +226,7 @@
 | 1.3.5.3 | Filter by tags | Week 2 |
 | 1.3.6 | Tags | Week 2 |
 | 1.4.2.1–1.4.2.2 | Audio and video uploads | Week 2 |
+| 1.3.5.7 | Current-location radius-based filtering | Week 2 |
 | 1.5.1 | Reporting workflow | Week 4 |
 | 1.6.1–1.6.3 | Notifications | Week 4 |
 | 1.7.1 | Points system | Week 5 |
@@ -241,6 +246,8 @@
 - Points award, deduction, and floor-at-zero logic
 - Badge trigger conditions
 - Notification preference filtering
+- Current-location radius filter parameter validation
+- Radius-based story distance filtering logic
 
 ### Integration Tests
 - Register → verify email → account active → login succeeds
@@ -251,6 +258,8 @@
 - Report story → admin sees it → admin resolves → status updated
 - Like story → points awarded → unlike → points deducted
 - Publish story → story-count badge awarded
+- Apply current-location radius filter → only stories within the selected radius are returned on map and feed
+- Deny location permission → current-location filter cannot be applied and a meaningful message is shown
 
 ### Manual Smoke Test
 Walk through all new flows on the deployed production URL. Re-verify the three MVP core flows to confirm no regressions.
