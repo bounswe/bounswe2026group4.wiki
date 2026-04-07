@@ -1,6 +1,7 @@
 # Software Requirements Specification
 
-[Project Requirements - SRS](https://github.com/bounswe/bounswe2026group4/wiki/Requirements)
+- [Project Requirements - SRS](https://github.com/bounswe/bounswe2026group4/wiki/Requirements)
+- [Elicitation Questions](https://github.com/bounswe/bounswe2026group4/wiki/Elicitation-Questions-%E2%80%90-Local-History-Story-Map)
 
 # Software Design (UML Diagrams)
 
