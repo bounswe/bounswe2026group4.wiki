@@ -1,6 +1,6 @@
 # Software Requirements Specification
 
-[SRS and related documents](https://github.com/bounswe/bounswe2026group4/wiki/Requirements)
+[Project Requirements - SRS](https://github.com/bounswe/bounswe2026group4/wiki/Requirements)
 
 # Software Design (UML Diagrams)
 
@@ -37,9 +37,11 @@
 
 - [Communication Plan](https://github.com/bounswe/bounswe2026group4/wiki/Communication-Plan)
 - [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2026group4/wiki/Responsibility-Assignment-Matrix)
-- [MVP Milestone Plan](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Milestone-Planing)
-- [Final Milestone Plan](https://github.com/bounswe/bounswe2026group4/wiki/Final-Milestone-Plan)
-- [Milestones Roadmap](https://github.com/bounswe/bounswe2026group4/wiki/Milestones-Roadmap)
+
+- **Project Plan:**
+> - [MVP Milestone Plan](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Milestone-Planing)`
+> - [Final Milestone Plan](https://github.com/bounswe/bounswe2026group4/wiki/Final-Milestone-Plan)`
+> - [Milestones Roadmap](https://github.com/bounswe/bounswe2026group4/wiki/Milestones-Roadmap)`
 
 # Pre-release Version of Software
 
