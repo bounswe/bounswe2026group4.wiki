@@ -22,3 +22,22 @@ Neutral start,she took notes.Suspicious look.Analyses the features.Somewhatdissa
 ### Questions and answers part
 
 She said she liked the senario and said we understood the task well.She is pleased.Future plan explanation made her analyse the webpage.She is satisfied with our future goals.She was interested in listening future features.She asked for a timeline feature.
+
+---
+
+## OĞUZ SEMİH ARIK – Additional Observations
+
+### General Impression
+
+- She expressed that she liked the scenario and smiled during multiple parts of the presentation.  
+- She stated that we successfully **captured the essence of the project**.
+
+### During Story & Presentation Flow
+
+- She showed positive reactions to the **photo usage** in the story.  
+- While Sezen was speaking, she actively **took notes**, indicating engagement.  
+- When it was mentioned that some places in the story no longer exist, she **explicitly agreed** and reacted positively to this concept.
+
+### Expectations & Feedback
+
+- She **strongly emphasized** that she wants to see a **timeline feature** in the final milestone.  
