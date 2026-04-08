@@ -18,9 +18,6 @@ Satisfied look at story.She tolerated external narrator.Looks at features of mob
 
 Neutral start,she took notes.Suspicious look.Analyses the features.Somewhatdissatisfied/neutral look.Took notes.She looks a bit dissatisfied while taking notes.Neutral look.Started to look suspicious again.
 
-### Mobile 2
-
-(There wasn't enough time for mobile 2)
 
 ### Questions and answers part
 
