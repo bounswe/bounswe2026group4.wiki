@@ -91,6 +91,7 @@
 
 - [Customer Meeting](https://github.com/bounswe/bounswe2026group4/wiki/Customer-Meeting-1)
 - [Stakeholder Meeting](https://github.com/bounswe/bounswe2026group4/wiki/Customer-Meeting-2)
+- [MVP customer meeting obverver notes](https://github.com/bounswe/bounswe2026group4/wiki/Observer-notes-from-MVP-presentation)
 
 ---
 <details>
