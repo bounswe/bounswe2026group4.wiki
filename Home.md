@@ -180,7 +180,8 @@ Here you can find the reviews and reports of our completed milestones:
 - [Weekly Meeting (17.03.2026)](Weekly-Meeting-6)
 - [Weekly Meeting (25.03.2026)](Weekly-Meeting-7)
 - [Weekly Meeting (30.03.2026)](Weekly-Meeting-8)
-- [MVP Planning Meeting](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Milestone-Planning-Meeting)
+- [Weekly Meeting (02.04.2026)](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Milestone-Planning-Meeting)
+- [Weekly Meeting (07.04.2026)](https://github.com/bounswe/bounswe2026group4/wiki/Weekly-Meeting-9)
 
 <details>
 <summary>Backend Team Meetings</summary>
