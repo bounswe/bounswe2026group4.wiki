@@ -45,4 +45,5 @@ She said she liked the senario and said we understood the task well.She is pleas
 
 ### Questions from assistants:
 - Kutay asked about the comment feature and whether it was complete or mocked, which we answered as complete. 
-- Questions about the upcoming timeline feature was raised. 
+- Questions about the upcoming timeline feature were raised. 
+- Kutay asked if we see one story or all stories associated with that location when a map pin is clicked. A feature that allows us to see all is expected.
