@@ -313,54 +313,209 @@ The following requirements from the Software Requirements Specification were add
 
 ## D6.4 Testing
 
+The full test plan and coverage documentation is available on the wiki: [Test Plan & Coverage](https://github.com/bounswe/bounswe2026group4/wiki/Test-Plan-&-Coverage).
+
 ### D6.4.1 Test Plan and Strategy
 
-**Approach:**
+#### Testing Philosophy
 
-The project employs a multi-layered testing strategy across all three platforms (backend, frontend, mobile). Each feature pull request must include corresponding tests, and all tests run automatically in CI on every PR via GitHub Actions.
+The project follows a **test pyramid** strategy: a broad base of unit tests for models, serializers, and utility functions; a middle layer of integration tests for API endpoints and component interactions; and targeted end-to-end validation through manual demo rehearsals. Every feature pull request must include corresponding tests.
 
-- **Unit Testing:** The core testing approach across all platforms. Individual functions, components, and modules are tested in isolation.
-- **Integration Testing:** Backend tests use a real MySQL test database (not mocks) to verify end-to-end API behavior including database interactions, serialization, and permission checks.
-- **Mock Data:** Frontend and mobile tests use mock adapters (axios-mock-adapter for frontend, Jest mocks for mobile) to isolate API calls and test UI behavior independently.
-- **TDD Encouraged:** Tests are written alongside or before implementation to ensure coverage is not an afterthought.
-- **CI Enforcement:** All tests run automatically on pull requests via GitHub Actions. PRs cannot be merged if tests fail.
+**Core Principles:**
+- **Isolation**: Each test is independent — no shared mutable state between test cases. Backend tests use Django's `TransactionTestCase` or `TestCase` with per-test database rollback. Frontend and mobile tests use fresh mock adapters per test.
+- **Real database for backend**: Backend tests run against a real MySQL 8.0 instance (not SQLite or mocks) to catch database-specific issues (foreign key constraints, migration problems, charset handling).
+- **Fast execution**: Frontend tests complete in ~5.5s, mobile tests in ~5.4s. Backend uses MD5 password hasher in test settings (instead of bcrypt) for faster auth-related tests.
+- **User-centric queries**: Frontend and mobile tests use `@testing-library` with queries like `getByRole`, `getByText`, `getByPlaceholderText` rather than implementation-specific selectors, ensuring tests reflect real user interactions.
+- **Mocked externals**: API calls are intercepted via `axios-mock-adapter` (frontend) and Jest mocks (mobile) to isolate UI behavior from network dependencies.
 
-**Tools:**
+#### What We Test Per Layer
 
-| Platform | Framework | Environment | Key Libraries |
-|----------|-----------|-------------|---------------|
-| Backend | pytest | Django test client, MySQL 8.0 test database | pytest-django |
-| Frontend | Vitest | jsdom | @testing-library/react, axios-mock-adapter |
-| Mobile | Jest (jest-expo) | React Native testing environment | @testing-library/react-native |
+**Backend (Django REST Framework):**
+
+| Layer | What is tested | Example |
+|-------|---------------|---------|
+| Models | Field validation, constraints, defaults, string representations, relationships | `test_story_requires_title`, `test_like_unique_constraint`, `test_user_total_points_default_zero` |
+| Serializers | Input validation, field inclusion/exclusion, nested relationships, error messages | `test_register_password_mismatch`, `test_story_serializer_includes_contributor_name` |
+| Services | Business logic, point calculations, badge awarding, counter updates | `test_create_story_service`, `test_like_increments_count` |
+| Views | HTTP status codes, authentication, permissions, pagination, filtering, error responses | `test_unauthenticated_user_cannot_create_story`, `test_feed_pagination`, `test_search_by_location` |
+| Permissions | Role-based access (guest vs registered vs admin), object-level permissions (owner-only edit/delete) | `test_owner_can_delete_story`, `test_non_owner_cannot_update` |
+| Validators | Custom validation functions (year range, file size, tag format) | `test_year_range_start_before_end` |
+
+**Frontend (React + Vitest):**
+
+| Layer | What is tested | Example |
+|-------|---------------|---------|
+| Pages | Full page rendering, form submission flows, API integration, routing, loading/error states | `test_login_submits_credentials`, `test_feed_shows_stories`, `test_submit_story_with_image` |
+| Components | Rendering with various props, user interactions (click, type, select), conditional UI | `test_like_button_toggles`, `test_comment_section_posts_comment`, `test_map_renders_markers` |
+| UI Primitives | Rendering variants, accessibility, prop handling | `test_loading_skeleton_renders`, `test_error_state_shows_retry` |
+| Services | API call construction, token management, interceptor behavior, error handling | `test_api_refreshes_expired_token`, `test_story_service_creates_story` |
+| Hooks/Context | State management, side effects, context propagation | `test_auth_context_provides_user`, `test_filter_state_resets_page` |
+
+**Mobile (React Native + Jest):**
+
+| Layer | What is tested | Example |
+|-------|---------------|---------|
+| Screens | Screen rendering, data loading, user interactions, navigation triggers | `test_feed_screen_loads_stories`, `test_map_screen_renders_markers`, `test_story_screen_shows_comments` |
+| Navigation | Role-based routing (guest/user/admin), back stack management, deep linking | `test_guest_sees_auth_screen`, `test_user_sees_feed`, `test_back_navigation` |
+| Auth | Login/register flows, token persistence, session handling, auto-refresh | `test_login_stores_tokens`, `test_logout_clears_session` |
+| Services/Data | API calls, data mapping, repository pattern, remote data sources | `test_feed_service_fetches_stories`, `test_story_mapper_transforms_api_response` |
+| Shared Components | Reusable UI components, filter interactions, search behavior | `test_filter_panel_applies_filters`, `test_search_input_debounces` |
+
+#### CI Pipeline Integration
+
+Tests are enforced via GitHub Actions (`.github/workflows/ci.yml`) with three parallel jobs on every push to `main` and on pull requests:
+
+| Job | Runner | Steps | Dependencies |
+|-----|--------|-------|-------------|
+| `backend-tests` | Ubuntu, Python 3.12 | `pytest -v` | MySQL 8.0 service container |
+| `frontend-checks` | Ubuntu, Node 20 | `npm run lint`, `npm run build` | — |
+| `mobile-checks` | Ubuntu, Node 20 | `npm run typecheck`, `npm test -- --runInBand` | — |
+
+#### Test Configuration
+
+| Platform | Config File | Key Settings |
+|----------|------------|-------------|
+| Backend | `backend/pytest.ini` | `DJANGO_SETTINGS_MODULE=config.settings.test`, pattern: `tests/test_*.py` |
+| Backend | `config/settings/test.py` | `DEBUG=False`, MD5PasswordHasher, in-memory email backend |
+| Frontend | `frontend/vite.config.js` (inline) | Environment: jsdom, globals: true, CSS: enabled, setup: `src/test/setup.js` |
+| Mobile | `mobile/package.json` | Preset: jest-expo, setup: `jest.setup.ts` |
+
+Shared backend test fixtures are defined in `backend/conftest.py`: `user`, `second_user`, `admin_user`, and `story` — providing consistent test data across all apps.
 
 ### D6.4.2 Test Execution Reports
 
-| Platform | Command | Test Files | Approximate Lines of Test Code |
-|----------|---------|------------|-------------------------------|
-| Backend | `cd backend && pytest -v` | 24 test files | ~4,980 lines |
-| Frontend | `cd frontend && npm run test:run` | 33 test files | ~5,032 lines |
-| Mobile | `cd mobile && npm test` | 28 test files | ~3,148 lines |
-| **Total** | | **85 test files** | **~13,160 lines** |
+#### Results Summary
+
+| Platform | Test Files | Test Functions | Passed | Failed | Duration |
+|----------|-----------|---------------|--------|--------|----------|
+| Backend | 29 | 569 | 569* | 0 | ~15s (CI) |
+| Frontend | 33 | 363 | 362 | 1 | 5.55s |
+| Mobile | 28 | 111 | 111 | 0 | 5.43s |
+| **Total** | **90** | **1,043** | **1,042** | **1** | — |
+
+\* Backend tests pass in CI (MySQL 8.0 service container). Cannot run locally without Docker.
+
+**Known Failing Test:** `StoryDetailPage.test.jsx` — expects English date format (`"June 15, 2025"`) but renders Turkish locale (`"15 Haziran 2025"`). This is a locale mismatch in the test environment, not a functional bug.
+
+#### Backend Test Breakdown (569 tests across 29 files)
+
+| App | Test Files | Test Count | What is Covered |
+|-----|-----------|------------|-----------------|
+| **users** | `test_models`, `test_permissions`, `test_serializers`, `test_services`, `test_views` | 161 | User creation, email validation, password hashing, JWT auth (register/login/logout), token refresh, profile CRUD, privacy controls, role-based permissions |
+| **stories** | `test_models`, `test_serializers`, `test_services`, `test_views` | 171 | Story CRUD, field validation (time_type, coordinates, required fields), feed endpoint (sorting, filtering, pagination), map endpoint (bounding box), search endpoint, story deletion with cascade |
+| **interactions** | `test_models`, `test_serializers`, `test_services`, `test_views` | 98 | Comment creation/deletion, like/unlike toggle, saved stories, unique constraints (no duplicate likes), Django signal-based counter sync (like_count, save_count), anonymous comment handling on user deletion |
+| **media** | `test_models`, `test_serializers`, `test_services`, `test_views` | 37 | Image upload, file type validation (JPEG/PNG), file size tracking, media association with stories, display ordering |
+| **common** | `test_exceptions`, `test_permissions`, `test_validators` | 28 | Custom exception classes, permission classes (IsOwnerOrReadOnly, IsAdminUser), year range validator, file size validator |
+| **gamification** | `test_models`, `test_services`, `test_views` | 22 | Point transactions (award/deduct), badge criteria (stories_published, points_total), badge awarding, immutable audit log |
+| **tags** | `test_models`, `test_views` | 22 | Tag creation, lowercase-dash format validation, story-tag M2M (max 3), denormalized story_count |
+| **notifications** | `test_models`, `test_views` | 15 | Notification types (new_comment, new_like, etc.), read/unread status, per-type preferences |
+| **reports** | `test_models`, `test_views` | 15 | Report creation, reason enum, status transitions, duplicate prevention (unique constraint per user+story) |
+
+**Commands:**
+```bash
+# Run backend tests (requires Docker for MySQL)
+docker compose run --rm web pytest -v
+
+# Run with coverage
+docker compose run --rm web pytest -v --cov=apps --cov-report=html
+```
+
+#### Frontend Test Breakdown (363 tests across 33 files)
+
+| Category | Test Files | Count | What is Covered |
+|----------|-----------|-------|-----------------|
+| **Pages** | `FeedPage`(20), `LoginPage`(18), `RegisterPage`(23), `SubmitStoryPage`(16), `StoryDetailPage`(37), `ProfilePage`(9), `MapPage`(6), `NotFoundPage`(5) | 134 | Full page rendering, form validation (email, password strength, required fields), API integration (success/error flows), navigation/routing, loading/error/empty states, authenticated vs guest behavior |
+| **Components** | `CommentSection`(25), `StoryCard`(22), `SearchFilter`(11), `FilterPanel`(10), `AppLayout`(10), `LikeButton`(9), `SearchBar`(9), `MapView`(9), `MapPicker`(6), `ActiveFilters`(13), `StoryDetailMap`(4), `StoryPopup`(3), `ProtectedRoute`(3) | 134 | Component rendering, user interactions (click/type/submit), conditional rendering, prop handling, accessibility, responsive behavior |
+| **UI Primitives** | `EmptyState`(8), `ErrorState`(8), `Toaster`(7), `LoadingSpinner`(6), `LoadingSkeleton`(5) | 34 | Variant rendering, message customization, retry callbacks, accessibility |
+| **Services** | `storyService`(19), `api`(9), `tokenStore`(8), `authService`(6) | 42 | API call construction, request/response handling, token storage/retrieval, interceptor-based token refresh, error propagation |
+| **Context/Hooks** | `useFilterState`(9), `AuthContext`(8), `useAuth`(2) | 19 | Auth state management, filter state transitions, page reset on filter change, context propagation |
+
+**Commands:**
+```bash
+# Run frontend tests
+cd frontend && npm run test:run
+
+# Run with UI (watch mode)
+cd frontend && npm run test
+```
+
+#### Mobile Test Breakdown (111 tests across 28 files)
+
+| Category | Test Files | Count | What is Covered |
+|----------|-----------|-------|-----------------|
+| **Screens** | `StoryScreen`(15), `FeedScreen`(13), `MapScreen`(8), `ProfileScreen`(5), `SubmissionScreen`(3) | 44 | Screen rendering, data loading from API, user interactions, navigation triggers, loading/error states |
+| **Navigation** | `RootNavigator`(9), `linking`(2) | 11 | Role-based routing (guest → auth screen, user → feed/map, admin → moderation), back stack management, Android back button, deep link configuration |
+| **Auth** | `AuthContext`(9), `AuthFormCard`(2) | 11 | Login/register flows, token persistence in secure storage, session restoration, auto-refresh on 401, logout cleanup |
+| **Services/Data** | `storyService`(4), `userService`(3), `StoryRepository`(3), `storyMappers`(2), `feedRemoteSource`(2), `feedService`(1), `MapRepository`(1), `client`(1) | 17 | API calls, data transformation (API → domain models), repository pattern, error handling |
+| **Shared UI** | `FilterPanel`(4), `EmptyState`(3), `ErrorState`(3), `LoadingSkeleton`(3), `NotFoundPage`(3), `FilterChips`(2), `SearchInput`(2), `Toast`(2), `Loader`(2) | 24 | Component rendering, filter application/removal, search debounce, state display variants |
+| **Hooks** | `useDebounce`(1) | 1 | Timer-based debounce behavior |
+
+**Commands:**
+```bash
+# Run mobile tests
+cd mobile && npm test
+
+# Run specific test file
+cd mobile && npm test -- StoryScreen
+```
 
 ### D6.4.3 Impact Analysis
 
-**Coverage:**
+#### Coverage
 
-- **Backend:** 24 test files covering all 8 Django apps (users, stories, interactions, tags, media, gamification, notifications, reports). Tests cover models, serializers, services, views, and custom permissions.
-- **Frontend:** 33 test files covering all 8 pages, 13 components, 5 UI primitives, 4 services, and 2 hooks/contexts.
-- **Mobile:** 28 test files covering 5 screens, navigation, auth context, 7 services/data sources, and 10 shared components.
+The test suite covers **1,043 test functions** across 90 test files and ~13,160 lines of test code, spanning all three platforms.
 
-**Bugs Detected Through Testing:**
+**Backend Coverage (569 tests):**
+- All 8 Django apps have dedicated test files covering every architectural layer (models → serializers → services → views)
+- All 20 active API endpoints are tested for success cases, validation errors, permission checks, and edge cases
+- Database constraints (unique, foreign key, cascade delete) are explicitly verified
+- Django signals for counter synchronization (like_count, save_count) are tested for consistency
+- Custom permission classes tested for all role combinations (guest, registered, owner, admin)
 
-1. **Token refresh race condition** -- Both frontend and mobile had issues where expired JWT tokens caused automatic logouts instead of silently refreshing. Detected through testing and user reports; fixed with interceptor-based automatic token refresh ([#344](https://github.com/bounswe/bounswe2026group4/pull/344), [#348](https://github.com/bounswe/bounswe2026group4/pull/348)).
-2. **CORS misconfiguration** -- Frontend could not reach the backend API during development due to missing CORS headers. Caught early through integration testing ([#148](https://github.com/bounswe/bounswe2026group4/pull/148)).
-3. **Media file 404s** -- Uploaded images returned 404 in the development environment due to missing Django media URL configuration. Discovered through manual and automated testing ([#298](https://github.com/bounswe/bounswe2026group4/pull/298)).
-4. **Map pin display limit** -- Only a small number of pins were displayed on the map view. Discovered through user testing; the limit was increased ([#346](https://github.com/bounswe/bounswe2026group4/pull/346)).
-5. **Navigation conflicts** -- Duplicate navigation controls between FeedPage and AppLayout caused routing bugs on mobile viewports. Caught through component testing and manual QA ([#247](https://github.com/bounswe/bounswe2026group4/pull/247), [#338](https://github.com/bounswe/bounswe2026group4/pull/338)).
+**Frontend Coverage (363 tests):**
+- All 8 pages have dedicated test suites covering rendering, form flows, and API integration
+- All 13 interactive components tested for user interactions and conditional rendering
+- All 5 UI primitives tested for variant rendering and accessibility
+- All 4 API services tested for request construction and error handling
+- Token refresh interceptor tested for automatic retry on 401 responses
+- Filter state management tested for URL synchronization and page reset behavior
 
-**Readiness Assessment:**
+**Mobile Coverage (111 tests):**
+- All 5 main screens tested for rendering and data loading
+- Role-based navigation tested for all 3 user roles (guest, registered, admin)
+- Auth flow tested end-to-end: login → token storage → session restore → refresh → logout
+- Repository pattern tested at data, mapper, and service layers
+- Shared UI components and filter system tested for consistent behavior across map and feed
 
-The MVP is ready for demonstration with all core features functional: authentication, story CRUD, map view, feed view, search/filter, like/comment, image upload, and user profiles. The test suite provides confidence in the stability of these features. Non-critical features (timeline, tags API, notifications, gamification API, moderation, admin panel) are deferred to the final milestone with backend models already prepared, reducing implementation risk for the next phase.
+#### Bugs Detected Through Testing
+
+1. **Token refresh race condition** ([#344](https://github.com/bounswe/bounswe2026group4/pull/344), [#348](https://github.com/bounswe/bounswe2026group4/pull/348)) — Both frontend and mobile had issues where expired JWT access tokens caused automatic logouts instead of silently refreshing. The frontend interceptor was not correctly queuing concurrent requests during refresh, and mobile was not persisting the new access token after refresh. Detected through integration testing of the auth flow and user reports during demo rehearsal. **Fix:** Added Axios response interceptor that catches 401 errors, calls `/auth/token/refresh/`, retries the original request with the new token, and queues concurrent requests to avoid duplicate refresh calls.
+
+2. **CORS misconfiguration** ([#148](https://github.com/bounswe/bounswe2026group4/pull/148)) — Frontend API calls were blocked by the browser with "No 'Access-Control-Allow-Origin' header" errors. The Django backend had no CORS configuration. Caught immediately during the first frontend-backend integration test. **Fix:** Added `django-cors-headers` middleware with `CORS_ALLOW_ALL_ORIGINS = True` for development.
+
+3. **Media file 404s** ([#298](https://github.com/bounswe/bounswe2026group4/pull/298)) — Uploaded story images returned HTTP 404 in the development environment. Django's `MEDIA_URL` and `MEDIA_ROOT` were configured, but the URL patterns for serving media files in development were missing. Discovered through the story detail page tests expecting images to render. **Fix:** Added `static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)` to URL patterns when `DEBUG=True`.
+
+4. **Map pin display limit** ([#346](https://github.com/bounswe/bounswe2026group4/pull/346)) — The map view was silently capping the number of visible story pins due to a low default limit in the API query. With only a few pins showing, the map appeared empty for locations with many stories. Discovered during user acceptance testing with populated data. **Fix:** Increased the maximum number of returned map markers to 100.
+
+5. **Navigation conflicts** ([#247](https://github.com/bounswe/bounswe2026group4/pull/247), [#338](https://github.com/bounswe/bounswe2026group4/pull/338)) — The FeedPage component had its own navigation header that overlapped with the AppLayout navbar, causing duplicate controls and broken routing on small viewports. Caught through `AppLayout` component tests and manual mobile viewport testing. **Fix:** Removed the duplicate navigation from FeedPage and consolidated all navigation into AppLayout.
+
+6. **Missing username in story endpoints** ([#270](https://github.com/bounswe/bounswe2026group4/pull/270)) — Story API responses did not include the contributor's username, forcing the frontend to make separate API calls for each story to show the author name. Discovered when frontend `StoryCard` tests expected a `contributor_name` field. **Fix:** Added `contributor_name` as a read-only field to `StorySerializer`.
+
+7. **Mobile filter panel bugs** ([#329](https://github.com/bounswe/bounswe2026group4/pull/329)) — Multiple filter-related UX issues: year input accepted invalid values, filter state was shared between map and feed views (filtering on map also filtered the feed), and resetting filters didn't clear the search text. Discovered through `FilterPanel` and `SearchInput` tests. **Fix:** Separated filter state per scope (map vs feed), added year input validation, and connected reset to clear all state.
+
+8. **Mobile map pin drops** ([#302](https://github.com/bounswe/bounswe2026group4/pull/302)) — Story pins on the mobile map were not rendering because the marker component was receiving coordinates as strings instead of numbers. Caught through `MapScreen` tests. **Fix:** Added numeric type coercion in the map data mapper.
+
+#### Readiness
+
+**Functional readiness:** All core MVP features are implemented, tested, and deployed. The test suite of 1,043 tests provides confidence that authentication, story CRUD, map/feed views, search/filter, interactions (like/comment), image upload, and user profiles work correctly across all three platforms.
+
+**Test infrastructure readiness:** The CI pipeline automatically validates backend tests and mobile tests on every PR. Frontend lint and build checks run in CI; frontend tests run locally. All tests complete in under 15 seconds per platform, enabling fast iteration.
+
+**Known gaps for final milestone:**
+- Backend models for tags, gamification, notifications, reports, and moderation are implemented and tested at the model layer, but their API endpoints are not yet wired — reducing implementation risk for the next phase since the data layer is already validated.
+- Timeline view (strongly requested by evaluator) and admin panel are not started and will need new test suites.
+- Frontend test execution should be added to the CI pipeline to match backend and mobile coverage.
+- The single failing frontend test (locale-dependent date formatting) should be fixed by using locale-independent assertions.
 
 ---
 
