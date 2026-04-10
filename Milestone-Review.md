@@ -1,0 +1,994 @@
+# CMPE354 D6-D7 Milestone Deliverable - Group 4
+
+**Project:** Local History Story Map (StoryMap)
+**Group:** 4
+**Repository:** [bounswe/bounswe2026group4](https://github.com/bounswe/bounswe2026group4)
+**Live URL:** [https://storymap.page](https://storymap.page)
+**Tech Stack:** React 19 (Vite) + Django 4.2 (DRF) + React Native (Expo 54) + MySQL 8.0
+
+## Team
+
+| Subgroup | Members |
+|----------|---------|
+| Frontend | Omer Faruk Celik ([omarreis01](https://github.com/omarreis01)), Sezin Dogan ([sezindogan](https://github.com/sezindogan)) |
+| Backend + DevOps | Aysu Keskin ([AysuKeskin](https://github.com/AysuKeskin)), Kemal Mahmutogullari ([KmalM](https://github.com/KmalM)), Ahmet Cagdas Girit ([AHMET-CAGDAS-GIRIT](https://github.com/AHMET-CAGDAS-GIRIT)) |
+| Mobile | Osman Yusuf Tosun ([OsmanYusufTosun](https://github.com/OsmanYusufTosun)), Mert Eren Kaplan ([MertErenKaplan](https://github.com/MertErenKaplan)), Oguz Semih Arik ([OguzSemih](https://github.com/OguzSemih)) |
+
+Kemal Mahmutogullari is also responsible for DevOps and deployment.
+
+---
+
+# D6. Milestone Review
+
+## D6.1 Project Status
+
+StoryMap is a platform where users share historical stories tied to geographic locations. The application features a map-centric interface where stories are pinned to real-world coordinates, allowing users to explore narratives across time and space. The MVP was successfully demonstrated on April 8, 2026, with all core features functional and deployed at [https://storymap.page](https://storymap.page).
+
+### Decisions Made During Development
+
+1. **Map-centric interface** chosen as the core UX paradigm (per Customer Meeting 1, Feb 18). The map is the primary entry point for discovering stories.
+2. **Global scope** for stories -- not limited to Turkey or any specific region. Users can share stories from anywhere in the world.
+3. **Guest access** provides read-only browsing; registration is required for creating stories and interacting (like, comment, save).
+4. **No strict pre-verification** of stories. The platform uses a reporting and moderation approach similar to Google Maps, allowing community-driven content quality control.
+5. **Flexible time resolution** for stories: exact year, approximate year, decade, or year range -- accommodating the inherently imprecise nature of historical memory.
+6. **Tech stack selection:** React (Vite) for web, Django REST Framework for backend, React Native (Expo) for mobile, MySQL for data storage.
+7. **Database hosting** initially on Google Cloud, later migrated to a DigitalOcean VPS for cost efficiency and operational simplicity.
+8. **Mobile framework switch:** The mobile team switched from native development to React Native (Expo) to accelerate cross-platform development.
+9. **PR review policy:** All pull requests require at least 1 review approval before merge, enforced throughout the project lifecycle.
+
+### Customer Feedback Summary
+
+**Customer Meeting 1** (February 18, 2026) -- Customer: Kutay Eroglu
+
+- The map is a MUST -- it is the core interface element of the platform.
+- Global scope is important; users should be able to explore stories from locations they have never visited.
+- Guest users should be able to see stories in read-only mode without registration.
+- Users can post stories about places they do not currently live in (e.g., family stories, childhood memories).
+- Filtering and searching are ABSOLUTE MUST features.
+- Like/dislike, commenting, and saving stories should all be supported.
+- Time representation should be flexible: "in my childhood," decades, year ranges are all valid.
+- Notifications are not in scope for the MVP.
+- Moderation should follow a reporting-based approach (similar to Google Maps).
+
+**Customer Meeting 2** (February 25, 2026) -- Stakeholder: Utkan Gezer
+
+- Story location refers to the place the memory is assigned to, not merely a map pinpoint.
+- Story components include a marginal distinguishing factor (time), a social component, and the wish to share.
+- Domain-specific input design is needed for time periods, tags, and metadata.
+
+**MVP Presentation Feedback** (April 8, 2026)
+
+- The evaluator liked the scenario and world-building approach.
+- The evaluator was satisfied with the demo overall.
+- Positive feedback on the use of childhood imagery in the demo scenario.
+- The evaluator strongly emphasized wanting a **timeline feature** in the final milestone.
+- Expected behavior: clicking a map pin should show ALL stories at that location, not just one.
+
+### Requirements Elicitation Questions
+
+The team conducted structured elicitation across the following categories:
+
+- **Vision and Scope:** Primary goal of the platform (preservation, education, community building), target user demographics, geographic coverage scope.
+- **User Profile Management:** User roles and permissions, guest access boundaries, profile information and privacy controls, reward/gamification systems, registration flow, age restrictions.
+- **Post Browsing:** Default view on the main page, display formats (map vs. feed vs. timeline), search capabilities, filtering options, who can create posts, bookmark functionality, place profile pages.
+- **Media Formats:** Supported media types (text, image, audio, video), interaction features (like, comment, share), story metadata requirements, notification preferences, transcription support, multi-location stories.
+- **Ethics and Privacy:** Complaint handling procedures, user privacy controls, content verification approach, handling of contradicting stories about the same event or location.
+
+---
+
+## D6.2 Deliverables
+
+### Documentation Deliverables
+
+| Deliverable | Status | Details |
+|-------------|--------|---------|
+| Software Requirements Specification | Completed | Full SRS published on the project wiki with numbered requirements covering functional and non-functional aspects |
+| Software Design (UML Diagrams) | Completed | Use case, class, and sequence diagrams published on the wiki |
+| Scenarios and Mockups | Completed | 4 detailed scenarios with corresponding web and mobile mockups |
+| Project Plan, Communication Plan, RAM | Completed | GitHub Projects board for task tracking, Discord for communication, responsibility assignment matrix documented |
+
+### Software Deliverables
+
+| Deliverable | Status | Details |
+|-------------|--------|---------|
+| Pre-release Software (0.1.0-alpha) | Completed | Deployed at [https://storymap.page](https://storymap.page) |
+| User Authentication (Register/Login/Logout) | Completed | JWT-based authentication with token refresh on all platforms |
+| Guest Access (Read-Only Browsing) | Completed | Implemented across web and mobile |
+| Story CRUD | Completed | Create, read, update, delete with all metadata fields |
+| Map View with Story Pins | Completed | Leaflet on web, react-native-maps on mobile |
+| Feed View with Cards and Pagination | Completed | Sorting (recent/popular) and filtering support |
+| Story Detail Page | Completed | Full narrative, metadata, multimedia, and interactions |
+| Search and Filter | Completed | By title, location, and time period |
+| Like/Comment System | Completed | With atomic counter updates via Django signals |
+| Image Upload | Completed | For story media attachments |
+| User Profile | Completed | Own and public profiles with privacy controls |
+| Story Deletion | Completed | With confirmation flow on web and mobile |
+| Docker + Deployment | Completed | Docker Compose (dev + prod), Nginx reverse proxy, CD pipeline |
+| CI/CD Pipeline | Completed | Backend tests, frontend lint+build, mobile typecheck+tests |
+| Android APK Build | Completed | GitHub Action for automated APK generation |
+
+### Planned for Final Milestone
+
+| Deliverable | Status | Details |
+|-------------|--------|---------|
+| Email Verification | In Progress | Database model ready, email service integration pending |
+| Tags System | In Progress | Models and validation done, API endpoints pending |
+| Notifications | In Progress | Models done, API endpoints pending |
+| Gamification (Points/Badges) | In Progress | Models and logic done, API endpoints pending |
+| Reporting/Moderation | In Progress | Models done, API endpoints pending |
+| Bookmarks/Saved Stories | In Progress | Backend model done, frontend and mobile pending |
+| Password Reset | Not Started | Planned for final milestone |
+| Timeline View | Not Started | Strongly requested by evaluator at MVP presentation |
+| Audio/Video Upload | Not Started | Planned for final milestone |
+| Admin Panel | Not Started | Planned for final milestone |
+| Geolocation Radius Filter | Not Started | Planned for final milestone |
+
+### UX Design with Focus on Domain-Specific Nature
+
+Our UX design is driven by the domain-specific nature of historical storytelling tied to geographic locations. Every design decision reflects the core concept: **stories are inseparable from the places where they happened**.
+
+#### Map as Primary Interface
+
+The map is the central interface element, as mandated by customer feedback. On the web, a full-viewport Leaflet map (`calc(100vh - 3.5rem)`) with OpenStreetMap tiles serves as the primary discovery surface. Each story appears as a pin marker at its geographic coordinates. Clicking a pin opens a popup showing the story title, location name, time period, and a "Read more" link — giving users enough context to decide whether to explore further without leaving the map.
+
+On mobile, the map is rendered via `react-native-maps` inside a rounded card (420px height, borderRadius 24). The mobile version adds **marker grouping/clustering** — when multiple stories exist at nearby coordinates, they are grouped with a count indicator. Tapping a cluster shows a scrollable preview list of stories within, while tapping a single marker shows a full preview card with a "Read full story" button.
+
+A domain-specific design choice: the map defaults to Istanbul (`[41.0082, 28.9784]`) as the initial view, reflecting the project's origin in a Boğaziçi University course and the Hisarüstü neighborhood data used for initial population.
+
+The search/filter overlay on web uses a frosted glass effect (`bg-background/95 backdrop-blur-sm`) positioned in the top-left corner, ensuring the map remains visible while filtering. On mobile, filters open as a full-screen modal overlay to maximize input space on smaller screens.
+
+#### Domain-Specific Time Input
+
+Historical memories are inherently imprecise — a user might remember "it was in the 1960s" or "around 1985" rather than an exact date. The platform addresses this with four time resolution types:
+
+| Time Type | Input | Display Format | Example |
+|-----------|-------|---------------|---------|
+| Exact Year | Single year field | `"1453"` | The fall of Constantinople |
+| Approximate Year | Single year field | `"c. 1453"` (with "circa" prefix) | "I think it was around 1453" |
+| Decade | Single year field | `"1450s"` | "It was in the 1450s" |
+| Year Range | Two fields (start/end) | `"1400–1500"` (en-dash) | A period spanning multiple years |
+
+This formatting is consistent across all surfaces (map popups, feed cards, story detail, search results) via a shared `formatTimePeriod()` utility.
+
+#### Story Submission Flow
+
+The submission form is designed to capture all domain-critical metadata in a single page:
+
+1. **Title & Narrative** — standard text inputs for the story content.
+2. **Interactive Map Picker** — a 300px Leaflet map where users click to place a pin at the story's location. Guidance text reads "Click on the map to select a location" until a pin is placed, then shows the selected coordinates. This ensures every story is geographically anchored.
+3. **Place Name** — a text field for the human-readable location name (e.g., "Hagia Sophia"), separate from coordinates.
+4. **Time Period** — a dropdown selects the time type, then conditional year inputs appear. Year Range shows two side-by-side inputs with validation ensuring start < end.
+5. **Tags** — 8 predefined domain-specific tags (Architecture, War, Culture, Trade, Religion, Daily Life, Art, Politics) shown as checkboxes. Maximum 3 tags enforced — additional checkboxes are disabled when the limit is reached. On mobile, tags are rendered as pill-shaped buttons with custom tag creation support.
+6. **Image Upload** — file input accepting JPEG/PNG (max 2MB) with inline preview. On mobile, users can choose from gallery or capture with camera.
+7. **Contributor Visibility** — a toggle allowing anonymous posting, respecting users who may share sensitive community stories.
+
+The two-step submission (create story → upload image) ensures the story is saved even if the image upload fails, with a toast warning the user.
+
+#### Feed View
+
+The web feed uses a responsive grid layout (1 column on mobile, 2 at 640px, 3 at 1024px). Each story card shows:
+- Title (capped to 2 lines with `line-clamp-2`) with a heart icon (filled red when liked)
+- Contributor name with user icon
+- Location with `MapPin` icon and time period with `Calendar` icon
+- Preview text (capped to 3 lines)
+
+The feed supports page-based pagination (12 stories per page) with URL-driven page state. Empty states show contextual messaging — "No stories yet" when the feed is truly empty vs. "No results found" when filters return nothing.
+
+On mobile, the feed uses infinite scroll (`FlatList` with `onEndReached`) and pull-to-refresh. Cards include a media badge indicator ("IMG" pill) and time/date pills with rounded styling. The **map and feed are connected via a horizontal swipe pager** — users can swipe between map and feed views seamlessly.
+
+#### Search and Filter System
+
+Searching is designed around how users think about historical content — by place, time, and topic:
+
+- **Search bar**: Debounced at 300ms, searches by title and location name. A clear button (X) appears when text is entered.
+- **Filter panel** (collapsible on web, modal on mobile):
+  - Year range: two number inputs with en-dash separator (min 1, max 2999)
+  - Location: text input for neighborhood, district, or city
+  - Active filter count shown as a badge on the filter button
+- **Active filter chips**: Removable pills showing current filters — search text in quotes (`"hagia sophia"`), year range (`"1400–1500"`), location (`"Location: Istanbul"`). A "Clear all" button removes all filters.
+- All filters are URL-driven on web (shareable filtered views) and context-driven on mobile (separate filter states for map and feed).
+
+#### Story Detail Page
+
+The detail page is an article-style layout (`max-w-3xl`, centered):
+- Back navigation with state-aware routing (returns to map or feed depending on origin)
+- Title (large, bold) with delete button for story owners/admins (confirmation dialog)
+- Metadata row: location, time period, submission date — each with appropriate icons
+- Images in responsive grid (full width for single image, 2-column for multiple)
+- Narrative rendered with typographic prose styling (`prose prose-neutral`), preserving paragraph breaks
+- **Embedded mini-map**: A small Leaflet map (200px height) showing the story's exact location — reinforcing the geographic anchor
+- Like button with optimistic updates and comment section with newest-first ordering
+
+On mobile, metadata is displayed as a 2×2 grid of labeled cards, and the mini-map sits in a rounded info-surface section with a floating location label overlay.
+
+#### Profile and Privacy
+
+User profiles display username, join date, story count, location, total points, and bio. Privacy is a first-class concern:
+- Four independent privacy toggles: username, location, birth date, and photo visibility
+- On mobile, these are pill-shaped "Public"/"Private" buttons with clear visual distinction (primary-bordered when public)
+- Profile editing with dirty-state detection — the save button only appears when changes are detected
+
+The profile avatar on mobile uses the first letter of the username in a colored circle (primary color on info-surface background).
+
+#### Authentication UX
+
+The login page adapts its messaging to context — when redirected from a protected route like `/submit-story`, it shows "Log in to submit a story" instead of a generic prompt. Post-login redirects users back to their intended destination.
+
+The registration page includes a **real-time password strength indicator**: 4 rules (8+ characters, uppercase, lowercase, number) shown as a checklist with green checkmarks or red X icons. Rules only turn red after the first submission attempt to avoid premature error states.
+
+On mobile, authentication uses a **single screen with toggle** between sign-in and register modes, wrapped in `KeyboardAvoidingView` for platform-appropriate keyboard behavior. Protected routes show an inline auth form with a contextual info banner above it — no separate redirect needed.
+
+#### Responsive Navigation
+
+- **Web desktop**: Sticky top header (56px) with horizontal nav links (Map, Feed, +Submit Story). Active link detection uses exact match for home and prefix match for sub-pages. Auth section shows username with profile link or Login/Register buttons.
+- **Web mobile**: Hamburger menu opens a side drawer (Sheet component) with vertical navigation.
+- **Mobile app**: Custom bottom tab bar with three items — Map (left), a raised floating action button for story submission (58×58 circle, elevated with shadow, centered), and Feed (right). The top bar shows MapPin icon with "StoryMap" branding and contextual back/profile buttons.
+
+#### Design System
+
+**Web**: Tailwind CSS with shadcn/ui components. CSS custom properties for theming (`bg-background`, `text-primary`, `text-destructive`, `bg-muted`). Consistent border radius (`rounded-xl` for cards, `rounded-md` for inputs, `rounded-full` for pills/badges).
+
+**Mobile**: Custom design tokens — primary near-black (`#171717`), white background, muted gray (`#737373`), danger red (`#DC2626`), success green (`#16A34A`). Heavy use of pill shapes (`borderRadius: 999`) for interactive elements and generous card radii (`borderRadius: 14-24`). Typography uses `fontWeight: 800` for headings. Spacing scale: xs=4, sm=8, md=16, lg=24, xl=32.
+
+### API Documentation
+
+The backend exposes 20 documented endpoints:
+
+| Category | Endpoints |
+|----------|-----------|
+| Authentication | `POST /auth/register/`, `POST /auth/login/`, `POST /auth/logout/`, `POST /auth/token/refresh/` |
+| Users | `GET /users/me/`, `PUT /users/me/`, `GET /users/{id}/` |
+| Stories | `GET /stories/`, `POST /stories/`, `GET /stories/feed/`, `GET /stories/map/`, `GET /stories/search/`, `GET /stories/{id}/`, `PUT /stories/{id}/`, `DELETE /stories/{id}/` |
+| Comments | `GET /stories/{id}/comments/`, `POST /stories/{id}/comments/`, `DELETE /comments/{id}/` |
+| Likes | `POST /stories/{id}/like/`, `DELETE /stories/{id}/like/` |
+| Media | `POST /stories/{id}/images/` |
+
+---
+
+## D6.3 Requirements
+
+The following requirements from the Software Requirements Specification were addressed in this milestone. Status indicators: completed, in progress, or not started.
+
+### 1.1 User Roles
+
+| Requirement | Description | Status |
+|-------------|-------------|--------|
+| 1.1.1 | **Unregistered Users (Guests):** Read-only access to map, feed, stories, search, and filter | Completed |
+| 1.1.2 | **Registered Users:** Create/edit stories, like, comment, save, report, manage profile | Partially Completed (report and save in progress) |
+| 1.1.3 | **Admins:** Review reports, remove stories/comments, ban users | Not Started (planned for final milestone) |
+
+### 1.2 Authentication and Profile
+
+| Requirement | Description | Status |
+|-------------|-------------|--------|
+| 1.2.1 | Registration with unique email, unique username, password (8+ chars, mixed case + number) | Completed |
+| 1.2.2 | Login/logout with JWT tokens | Completed |
+| 1.2.3 | Token refresh mechanism | Completed |
+| 1.2.4 | Email verification (6-digit code) | In Progress (model ready, integration pending) |
+| 1.2.5 | Password reset | Not Started |
+| 1.2.6 | Profile fields: photo, location, birth date, bio with privacy toggles | Completed |
+| 1.2.7 | Public profile: username, photo, location, contribution count, bio | Completed |
+
+### 1.3 Story Display
+
+| Requirement | Description | Status |
+|-------------|-------------|--------|
+| 1.3.1 | Map view with pins, coordinates, preview popup | Completed |
+| 1.3.2 | Feed view with card format, sorting, pagination | Completed |
+| 1.3.3 | Story page with full narrative, metadata, multimedia, interactions | Completed |
+| 1.3.4 | Timeline view | Not Started (planned for final milestone) |
+| 1.3.5 | Search by title, narrative, location | Completed |
+| 1.3.6 | Filtering by time and location | Completed (tag/topic and radius filtering pending) |
+| 1.3.7 | Tags (max 3, lowercase-dash format) | In Progress (models done, API pending) |
+
+### 1.4 Story Submission
+
+| Requirement | Description | Status |
+|-------------|-------------|--------|
+| 1.4.1 | Required fields: title, narrative, geographic location, place name, time info | Completed |
+| 1.4.2 | Flexible time resolution (exact year, approximate, decade, year range) | Completed |
+| 1.4.3 | Media: image upload | Completed |
+| 1.4.4 | Media: audio/video upload | Not Started |
+| 1.4.5 | Contributor visibility toggle | Completed |
+
+### 1.5-1.7 Advanced Features
+
+| Requirement | Description | Status |
+|-------------|-------------|--------|
+| 1.5 | Reporting and Moderation | In Progress (models done, API pending) |
+| 1.6 | Notifications | In Progress (models done, API pending) |
+| 1.7 | Gamification (Points/Badges) | In Progress (models + logic done, API pending) |
+
+### Non-Functional Requirements
+
+| Requirement | Description | Status |
+|-------------|-------------|--------|
+| NF-1 | HTTPS encryption | Completed |
+| NF-2 | Password hashing | Completed |
+| NF-3 | JWT-based authentication | Completed |
+| NF-4 | Responsive layout | Completed |
+| NF-5 | Docker containerization | Completed |
+
+---
+
+## D6.4 Testing
+
+### D6.4.1 Test Plan and Strategy
+
+**Approach:**
+
+The project employs a multi-layered testing strategy across all three platforms (backend, frontend, mobile). Each feature pull request must include corresponding tests, and all tests run automatically in CI on every PR via GitHub Actions.
+
+- **Unit Testing:** The core testing approach across all platforms. Individual functions, components, and modules are tested in isolation.
+- **Integration Testing:** Backend tests use a real MySQL test database (not mocks) to verify end-to-end API behavior including database interactions, serialization, and permission checks.
+- **Mock Data:** Frontend and mobile tests use mock adapters (axios-mock-adapter for frontend, Jest mocks for mobile) to isolate API calls and test UI behavior independently.
+- **TDD Encouraged:** Tests are written alongside or before implementation to ensure coverage is not an afterthought.
+- **CI Enforcement:** All tests run automatically on pull requests via GitHub Actions. PRs cannot be merged if tests fail.
+
+**Tools:**
+
+| Platform | Framework | Environment | Key Libraries |
+|----------|-----------|-------------|---------------|
+| Backend | pytest | Django test client, MySQL 8.0 test database | pytest-django |
+| Frontend | Vitest | jsdom | @testing-library/react, axios-mock-adapter |
+| Mobile | Jest (jest-expo) | React Native testing environment | @testing-library/react-native |
+
+### D6.4.2 Test Execution Reports
+
+| Platform | Command | Test Files | Approximate Lines of Test Code |
+|----------|---------|------------|-------------------------------|
+| Backend | `cd backend && pytest -v` | 24 test files | ~4,980 lines |
+| Frontend | `cd frontend && npm run test:run` | 33 test files | ~5,032 lines |
+| Mobile | `cd mobile && npm test` | 28 test files | ~3,148 lines |
+| **Total** | | **85 test files** | **~13,160 lines** |
+
+### D6.4.3 Impact Analysis
+
+**Coverage:**
+
+- **Backend:** 24 test files covering all 8 Django apps (users, stories, interactions, tags, media, gamification, notifications, reports). Tests cover models, serializers, services, views, and custom permissions.
+- **Frontend:** 33 test files covering all 8 pages, 13 components, 5 UI primitives, 4 services, and 2 hooks/contexts.
+- **Mobile:** 28 test files covering 5 screens, navigation, auth context, 7 services/data sources, and 10 shared components.
+
+**Bugs Detected Through Testing:**
+
+1. **Token refresh race condition** -- Both frontend and mobile had issues where expired JWT tokens caused automatic logouts instead of silently refreshing. Detected through testing and user reports; fixed with interceptor-based automatic token refresh ([#344](https://github.com/bounswe/bounswe2026group4/pull/344), [#348](https://github.com/bounswe/bounswe2026group4/pull/348)).
+2. **CORS misconfiguration** -- Frontend could not reach the backend API during development due to missing CORS headers. Caught early through integration testing ([#148](https://github.com/bounswe/bounswe2026group4/pull/148)).
+3. **Media file 404s** -- Uploaded images returned 404 in the development environment due to missing Django media URL configuration. Discovered through manual and automated testing ([#298](https://github.com/bounswe/bounswe2026group4/pull/298)).
+4. **Map pin display limit** -- Only a small number of pins were displayed on the map view. Discovered through user testing; the limit was increased ([#346](https://github.com/bounswe/bounswe2026group4/pull/346)).
+5. **Navigation conflicts** -- Duplicate navigation controls between FeedPage and AppLayout caused routing bugs on mobile viewports. Caught through component testing and manual QA ([#247](https://github.com/bounswe/bounswe2026group4/pull/247), [#338](https://github.com/bounswe/bounswe2026group4/pull/338)).
+
+**Readiness Assessment:**
+
+The MVP is ready for demonstration with all core features functional: authentication, story CRUD, map view, feed view, search/filter, like/comment, image upload, and user profiles. The test suite provides confidence in the stability of these features. Non-critical features (timeline, tags API, notifications, gamification API, moderation, admin panel) are deferred to the final milestone with backend models already prepared, reducing implementation risk for the next phase.
+
+---
+
+## D6.5 Planning and Team Process
+
+### Team Organization
+
+- **Project Management:** GitHub Projects board used to track issues, PRs, and overall progress. Each task is represented as an issue with labels for type, area, priority, and effort.
+- **Communication:** Discord server for asynchronous communication. Weekly in-person or online meetings for synchronization.
+- **Code Reviews:** All pull requests require at least 1 approval before merge. This policy caught several bugs early (CORS, media 404s, navigation conflicts).
+- **Branching Strategy:** Feature branches with naming conventions (`feat/`, `fix/`, `docs/`, `refactor/`, `chore/`).
+- **CI/CD:** Automated testing on every PR via GitHub Actions. Automatic deployment to production on merge to main.
+
+### Team Structure
+
+| Subgroup | Members | Scope |
+|----------|---------|-------|
+| Frontend | Omer Faruk Celik, Sezin Dogan | React web application |
+| Backend + DevOps | Aysu Keskin, Kemal Mahmutogullari, Ahmet Cagdas Girit | Django API, database, infrastructure |
+| Mobile | Osman Yusuf Tosun, Mert Eren Kaplan, Oguz Semih Arik | React Native mobile app |
+
+### Meeting History
+
+- **Full-team meetings:** 9 meetings documented on the wiki
+- **Sub-team meetings:** Backend (2), Frontend (3), Mobile (2)
+- **Customer meetings:** 2 meetings for requirements validation
+- **MVP planning meeting:** April 2, 2026
+- **Demo rehearsals:** 3-4 rehearsals before the presentation on April 8, 2026
+
+### Key Milestones
+
+| Period | Activities |
+|--------|------------|
+| Feb 12-17 | Project setup, issue templates, wiki structure |
+| Feb 18-25 | Customer meetings, requirements elicitation |
+| Mar 2-15 | Design documents (UML, scenarios, mockups), stub application |
+| Mar 18-22 | Project skeleton setup (Django, React, Expo), Docker, CI pipeline |
+| Mar 22-28 | Core backend (auth, story model, database), frontend auth pages |
+| Mar 28 - Apr 2 | Full feature implementation sprint (feed, map, search, profiles, interactions) |
+| Apr 2-7 | Bug fixes, deployment, demo preparation, pre-release |
+| Apr 8 | MVP demo presentation |
+
+### Process Evaluation
+
+**What worked well:**
+- GitHub Projects provided good visibility into task distribution and progress across the team.
+- The PR review process caught bugs early (CORS, media 404s, navigation conflicts), preventing them from reaching production.
+- The sub-team structure enabled effective parallel development across frontend, backend, and mobile.
+- Docker-based development environment ensured consistency across team members' machines.
+- The CD pipeline reduced deployment friction -- merging to main automatically deploys to production.
+- The mobile team's switch to React Native/Expo was a good decision for cross-platform development speed.
+
+**Challenges:**
+- The tight timeline required an intense development sprint in the final two weeks before the MVP demo.
+- Coordinating API contracts between frontend/mobile and backend required close communication.
+
+---
+
+# D7. Individual Contributions
+
+---
+
+## 1. Omer Faruk Celik
+
+- **Subgroup:** Frontend
+- **Responsibilities:** Frontend development lead, UI/UX implementation, frontend architecture setup
+
+### Main Contributions
+
+- Set up the initial frontend project structure with React + Vite + shadcn/ui + Tailwind CSS.
+- Implemented the authentication system: login page, auth context, protected routes, and session persistence across page refreshes.
+- Built the interactive map view with Leaflet, story pins, and preview popups.
+- Created the story submission form with an interactive map pin picker and image upload support.
+- Implemented the user profile page displaying the user's submitted stories.
+- Built the responsive app layout shell with navigation bar.
+- Added the story deletion flow with confirmation dialog.
+- Implemented the automatic token refresh interceptor to prevent session drops on token expiry.
+- Created the detailed testing plan document for the project.
+
+### Significant Issues
+
+**Code-Related:**
+
+| Issue | Description |
+|-------|-------------|
+| [#157](https://github.com/bounswe/bounswe2026group4/issues/157) | Story submission form with map pin picker and image upload -- core feature enabling users to create stories with geographic locations |
+| [#156](https://github.com/bounswe/bounswe2026group4/issues/156) | Interactive map view with story pins and preview popups -- the primary interface for the platform |
+| [#152](https://github.com/bounswe/bounswe2026group4/issues/152) | Auth context, protected routes, and logout -- security infrastructure for the frontend |
+
+**Non-Code-Related:**
+
+| Issue | Description |
+|-------|-------------|
+| [#170](https://github.com/bounswe/bounswe2026group4/issues/170) | Created detailed testing plan for the project |
+| [#305](https://github.com/bounswe/bounswe2026group4/issues/305) | Finalized RAM (Responsibility Assignment Matrix) document |
+| [#68](https://github.com/bounswe/bounswe2026group4/issues/68) | Created sequence diagram for viewing story on timeline |
+
+### Pull Requests
+
+| PR | Title | Changes |
+|----|-------|---------|
+| [#128](https://github.com/bounswe/bounswe2026group4/pull/128) | Create initial frontend folder structure with React + Vite + shadcn/ui | +3,664 / -0 |
+| [#142](https://github.com/bounswe/bounswe2026group4/pull/142) | Implement login page | +1,721 / -34 |
+| [#235](https://github.com/bounswe/bounswe2026group4/pull/235) | Auth context, protected routes, and logout | +808 / -49 |
+| [#239](https://github.com/bounswe/bounswe2026group4/pull/239) | App layout shell with responsive navigation | +954 / -27 |
+| [#248](https://github.com/bounswe/bounswe2026group4/pull/248) | User profile page with submitted stories | +277 / -3 |
+| [#249](https://github.com/bounswe/bounswe2026group4/pull/249) | Interactive map view with story pins and preview popups | +432 / -3 |
+| [#250](https://github.com/bounswe/bounswe2026group4/pull/250) | Story submission form with map pin picker and image upload | +824 / -18 |
+| [#290](https://github.com/bounswe/bounswe2026group4/pull/290) | Persist auth session across page refresh | +93 / -4 |
+| [#332](https://github.com/bounswe/bounswe2026group4/pull/332) | Story deletion flow on frontend | +1,912 / -143 |
+| [#344](https://github.com/bounswe/bounswe2026group4/pull/344) | Automatic token refresh interceptor (fixed token expiry causing logouts) | +194 / -6 |
+
+**Reviews:**
+Reviewed 12 PRs including: [#346](https://github.com/bounswe/bounswe2026group4/pull/346), [#339](https://github.com/bounswe/bounswe2026group4/pull/339), [#314](https://github.com/bounswe/bounswe2026group4/pull/314), [#296](https://github.com/bounswe/bounswe2026group4/pull/296), [#291](https://github.com/bounswe/bounswe2026group4/pull/291), [#275](https://github.com/bounswe/bounswe2026group4/pull/275), [#262](https://github.com/bounswe/bounswe2026group4/pull/262), [#247](https://github.com/bounswe/bounswe2026group4/pull/247), [#238](https://github.com/bounswe/bounswe2026group4/pull/238), [#232](https://github.com/bounswe/bounswe2026group4/pull/232), [#146](https://github.com/bounswe/bounswe2026group4/pull/146)
+
+### Tests
+
+- Frontend test infrastructure setup.
+- Tests for LoginPage, AuthContext, ProtectedRoute, and api service (token interceptor).
+- Test files located in `frontend/src/__tests__/`.
+
+### Additional Information
+
+- Designed the frontend architecture with a services layer (authService, storyService, interactionService, userService) and reusable hooks (useAuth, useDebounce, useFilterState).
+- Reviewed frontend PRs from Sezin and cross-reviewed mobile and backend PRs.
+
+---
+
+## 2. Sezin Dogan
+
+- **Subgroup:** Frontend
+- **Responsibilities:** Frontend feature development, UI components, search/filter system
+
+### Main Contributions
+
+- Implemented the registration page with comprehensive form validation and unit tests.
+- Built the feed view with story cards and pagination support.
+- Created the story detail page with full narrative display and metadata rendering.
+- Implemented the search bar and filter panel with time and location filters -- a feature the customer identified as an absolute must.
+- Built shared UI components: loading skeletons, error states, empty states, and toaster notifications.
+- Set up the initial Docker environment for frontend development.
+- Fixed navigation issues including duplicate controls and mobile responsiveness problems.
+- Added story interaction refinements (like/comment integration on the detail page).
+- Managed wiki organization and communication plan documentation.
+
+### Significant Issues
+
+**Code-Related:**
+
+| Issue | Description |
+|-------|-------------|
+| [#161](https://github.com/bounswe/bounswe2026group4/issues/161) | Search bar and time/location filter panel -- critical filtering feature demanded by customer |
+| [#158](https://github.com/bounswe/bounswe2026group4/issues/158) | Feed view with story cards and pagination -- main content browsing interface |
+| [#159](https://github.com/bounswe/bounswe2026group4/issues/159) | Story detail page with full narrative and metadata |
+
+**Non-Code-Related:**
+
+| Issue | Description |
+|-------|-------------|
+| [#307](https://github.com/bounswe/bounswe2026group4/issues/307) | Created and finalized Communication Plan document |
+| [#309](https://github.com/bounswe/bounswe2026group4/issues/309) | Organized wiki home page and sidebar |
+| [#289](https://github.com/bounswe/bounswe2026group4/issues/289) | Distributed roles for the Milestone Demo |
+
+### Pull Requests
+
+| PR | Title | Changes |
+|----|-------|---------|
+| [#146](https://github.com/bounswe/bounswe2026group4/pull/146) | Registration page with form validation and unit tests | +749 / -21 |
+| [#137](https://github.com/bounswe/bounswe2026group4/pull/137) | Initial frontend Docker setup | +38 / -0 |
+| [#232](https://github.com/bounswe/bounswe2026group4/pull/232) | Frontend UI primitives (loading, error, empty states) | +819 / -56 |
+| [#238](https://github.com/bounswe/bounswe2026group4/pull/238) | Frontend feed view with story cards | +823 / -15 |
+| [#247](https://github.com/bounswe/bounswe2026group4/pull/247) | Fix frontend navigation duplicate and unresponsive | +72 / -144 |
+| [#262](https://github.com/bounswe/bounswe2026group4/pull/262) | Frontend story detail page | +678 / -26 |
+| [#275](https://github.com/bounswe/bounswe2026group4/pull/275) | Frontend search and filter | +1,315 / -52 |
+| [#291](https://github.com/bounswe/bounswe2026group4/pull/291) | Frontend story card refinement | +55 / -40 |
+| [#296](https://github.com/bounswe/bounswe2026group4/pull/296) | Frontend story detail refinement | +1,160 / -25 |
+| [#314](https://github.com/bounswe/bounswe2026group4/pull/314) | Make submit story always visible for better UX | +49 / -8 |
+| [#339](https://github.com/bounswe/bounswe2026group4/pull/339) | Fix navigation bar conflict on mobile view | +1 / -1 |
+| [#346](https://github.com/bounswe/bounswe2026group4/pull/346) | Increase number of visible map pins | +4 / -3 |
+
+**Reviews:**
+Reviewed 8 PRs including: [#344](https://github.com/bounswe/bounswe2026group4/pull/344), [#332](https://github.com/bounswe/bounswe2026group4/pull/332), [#290](https://github.com/bounswe/bounswe2026group4/pull/290), [#250](https://github.com/bounswe/bounswe2026group4/pull/250), [#249](https://github.com/bounswe/bounswe2026group4/pull/249), [#248](https://github.com/bounswe/bounswe2026group4/pull/248), [#239](https://github.com/bounswe/bounswe2026group4/pull/239), [#142](https://github.com/bounswe/bounswe2026group4/pull/142)
+
+### Tests
+
+- RegisterPage tests (353 lines), FeedPage tests (295 lines), StoryDetailPage tests (564 lines).
+- SearchFilter, FilterPanel, ActiveFilters, SearchBar component tests.
+- StoryCard, CommentSection, LikeButton component tests.
+- UI primitive tests: Toaster, ErrorState, EmptyState, LoadingSkeleton, LoadingSpinner.
+- Test files located in `frontend/src/__tests__/`.
+
+### Additional Information
+
+- Wrote the most frontend test code among team members.
+- Organized 3 meeting agendas and managed wiki documentation.
+- Fixed critical UX bugs including story card character limits and map pin visibility limits.
+- Coordinated with the backend team on API integration details.
+
+---
+
+## 3. Aysu Keskin
+
+- **Subgroup:** Backend
+- **Responsibilities:** Backend development lead, API design, database modeling, backend architecture
+
+### Main Contributions
+
+- Set up the initial Django backend project structure.
+- Designed and implemented the complete authentication system (register, login, logout, JWT with token refresh).
+- Created the Story model with all metadata fields and flexible time resolution support.
+- Implemented story CRUD endpoints, feed endpoint with sorting/filtering, search endpoint, and map endpoint.
+- Built comment endpoints for story interactions.
+- Configured CORS for frontend integration.
+- Implemented user profile endpoints (`/users/me/`, public profiles).
+- Added the token refresh mechanism for JWT renewal.
+- Implemented story deletion endpoint.
+- Fixed media retrieval issues for story images.
+- Set up Docker environment for backend development.
+- Created comprehensive API documentation.
+- Designed models for tags, gamification, notifications, and reports (foundations for final milestone).
+
+### Significant Issues
+
+**Code-Related:**
+
+| Issue | Description |
+|-------|-------------|
+| [#117](https://github.com/bounswe/bounswe2026group4/issues/117) | Implement authentication endpoints -- foundational security infrastructure |
+| [#129](https://github.com/bounswe/bounswe2026group4/issues/129) | Story CRUD endpoints -- core data management for the platform |
+| [#140](https://github.com/bounswe/bounswe2026group4/issues/140) | Implement story feed endpoint with sorting and filters -- essential browsing feature |
+
+**Non-Code-Related:**
+
+| Issue | Description |
+|-------|-------------|
+| [#260](https://github.com/bounswe/bounswe2026group4/issues/260) | Created comprehensive API documentation for all backend endpoints |
+| [#187](https://github.com/bounswe/bounswe2026group4/issues/187) | Prepared and documented the Final Milestone plan |
+| [#283](https://github.com/bounswe/bounswe2026group4/issues/283) | Created MVP demo plan |
+
+### Pull Requests
+
+| PR | Title | Changes |
+|----|-------|---------|
+| [#111](https://github.com/bounswe/bounswe2026group4/pull/111) | Set up initial Django backend project structure | +124 / -0 |
+| [#126](https://github.com/bounswe/bounswe2026group4/pull/126) | Authentication endpoints for login/register/logout | +1,292 / -16 |
+| [#127](https://github.com/bounswe/bounswe2026group4/pull/127) | Reusable permission classes and profile access control | +248 / -2 |
+| [#132](https://github.com/bounswe/bounswe2026group4/pull/132) | Docker initial setup for backend | +261 / -31 |
+| [#139](https://github.com/bounswe/bounswe2026group4/pull/139) | Story Model Implementation | +280 / -16 |
+| [#148](https://github.com/bounswe/bounswe2026group4/pull/148) | Configure CORS for local development | +8 / -0 |
+| [#222](https://github.com/bounswe/bounswe2026group4/pull/222) | Comment endpoints | +351 / -6 |
+| [#236](https://github.com/bounswe/bounswe2026group4/pull/236) | Story feed endpoint | +565 / -29 |
+| [#237](https://github.com/bounswe/bounswe2026group4/pull/237) | Story search endpoint | +172 / -7 |
+| [#259](https://github.com/bounswe/bounswe2026group4/pull/259) | User me endpoints | +547 / -9 |
+| [#261](https://github.com/bounswe/bounswe2026group4/pull/261) | Story Map endpoint | +197 / -4 |
+| [#270](https://github.com/bounswe/bounswe2026group4/pull/270) | Add contributor_name to StorySerializer | +32 / -4 |
+| [#271](https://github.com/bounswe/bounswe2026group4/pull/271) | Story media details fixes | +425 / -9 |
+| [#321](https://github.com/bounswe/bounswe2026group4/pull/321) | Story delete endpoint | +75 / -5 |
+| [#345](https://github.com/bounswe/bounswe2026group4/pull/345) | Token refresh endpoint | +38 / -0 |
+
+**Reviews:**
+Reviewed 14 PRs including: [#334](https://github.com/bounswe/bounswe2026group4/pull/334), [#304](https://github.com/bounswe/bounswe2026group4/pull/304), [#298](https://github.com/bounswe/bounswe2026group4/pull/298), [#288](https://github.com/bounswe/bounswe2026group4/pull/288), [#287](https://github.com/bounswe/bounswe2026group4/pull/287), [#286](https://github.com/bounswe/bounswe2026group4/pull/286), [#285](https://github.com/bounswe/bounswe2026group4/pull/285), [#276](https://github.com/bounswe/bounswe2026group4/pull/276), [#244](https://github.com/bounswe/bounswe2026group4/pull/244), [#243](https://github.com/bounswe/bounswe2026group4/pull/243), [#242](https://github.com/bounswe/bounswe2026group4/pull/242), [#149](https://github.com/bounswe/bounswe2026group4/pull/149), [#144](https://github.com/bounswe/bounswe2026group4/pull/144), [#24](https://github.com/bounswe/bounswe2026group4/pull/24). Frequently provided thorough reviews with change requests before approval.
+
+### Tests
+
+- Backend test files for users (models, serializers, services, views, permissions).
+- Story tests (models, serializers, services, views).
+- Interaction tests (models, serializers, services, views).
+- Media tests (models, serializers, services, views).
+- Common tests (exceptions, validators, permissions).
+- Test files located in `backend/apps/*/tests/`.
+
+### Additional Information
+
+- Most prolific PR author (20 PRs) and reviewer (14 PRs reviewed) on the team.
+- Designed the complete database schema including models for future features.
+- Created the initial `.gitignore`, PR template, and CI pipeline configuration.
+- Designed the logo assets for the project.
+- Known for thorough code reviews -- frequently requested changes before approving PRs.
+
+---
+
+## 4. Kemal Mahmutogullari
+
+- **Subgroup:** Backend + DevOps
+- **Responsibilities:** Backend development, DevOps/infrastructure, deployment, CI/CD pipeline, database setup
+
+### Main Contributions
+
+- Set up the complete CI/CD pipeline (GitHub Actions for automated tests + auto-deploy on merge).
+- Provisioned and configured the production VPS on DigitalOcean.
+- Created the production Docker setup (`docker-compose.prod.yml`, Nginx reverse proxy, production Dockerfile).
+- Configured Nginx with SSL (HTTPS via Let's Encrypt).
+- Implemented the CD pipeline for automatic deployment on merge to main.
+- Set up the initial MySQL database.
+- Implemented like/unlike endpoints for stories.
+- Implemented the image upload endpoint for story media.
+- Implemented the public user profile endpoint.
+- Added `GET /stories/{id}/comments/` endpoint.
+- Wrote comprehensive README with deployment guide.
+- Simplified and created GitHub issue templates early in the project.
+
+### Significant Issues
+
+**Code-Related:**
+
+| Issue | Description |
+|-------|-------------|
+| [#281](https://github.com/bounswe/bounswe2026group4/issues/281) | Provision VPS and deploy MVP stack -- made the application publicly accessible |
+| [#303](https://github.com/bounswe/bounswe2026group4/issues/303) | Add CD pipeline to auto-deploy main to production -- automated deployment workflow |
+| [#171](https://github.com/bounswe/bounswe2026group4/issues/171) | Implement like endpoints for stories -- key interaction feature |
+
+**Non-Code-Related:**
+
+| Issue | Description |
+|-------|-------------|
+| [#2](https://github.com/bounswe/bounswe2026group4/issues/2) | Created initial issue templates for the repository |
+| [#103](https://github.com/bounswe/bounswe2026group4/issues/103) | Added Pull Request template |
+| [#42](https://github.com/bounswe/bounswe2026group4/issues/42) | Arranged meeting with stakeholder Utkan Gezer |
+
+### Pull Requests
+
+| PR | Title | Changes |
+|----|-------|---------|
+| [#18](https://github.com/bounswe/bounswe2026group4/pull/18) | Added issue templates | +259 / -0 |
+| [#24](https://github.com/bounswe/bounswe2026group4/pull/24) | Simplified issue templates and added quick_issue | +121 / -144 |
+| [#27](https://github.com/bounswe/bounswe2026group4/pull/27) | YAML template bug fix | +31 / -11 |
+| [#134](https://github.com/bounswe/bounswe2026group4/pull/134) | CI pipeline for backend tests and frontend checks | +113 / -0 |
+| [#144](https://github.com/bounswe/bounswe2026group4/pull/144) | Initial MySQL database setup | +2,313 / -50 |
+| [#242](https://github.com/bounswe/bounswe2026group4/pull/242) | Like/unlike endpoints for stories | +285 / -14 |
+| [#243](https://github.com/bounswe/bounswe2026group4/pull/243) | Image upload endpoint for story media | +503 / -6 |
+| [#244](https://github.com/bounswe/bounswe2026group4/pull/244) | Public user profile endpoint | +405 / -6 |
+| [#276](https://github.com/bounswe/bounswe2026group4/pull/276) | GET /stories/{id}/comments/ endpoint | +177 / -7 |
+| [#285](https://github.com/bounswe/bounswe2026group4/pull/285) | Production Django settings | +40 / -1 |
+| [#286](https://github.com/bounswe/bounswe2026group4/pull/286) | Production backend Dockerfile and entrypoint | +56 / -0 |
+| [#287](https://github.com/bounswe/bounswe2026group4/pull/287) | Nginx reverse proxy for production | +86 / -0 |
+| [#288](https://github.com/bounswe/bounswe2026group4/pull/288) | Production docker-compose and environment template | +85 / -0 |
+| [#304](https://github.com/bounswe/bounswe2026group4/pull/304) | CD workflow to auto-deploy main to production | +38 / -0 |
+| [#334](https://github.com/bounswe/bounswe2026group4/pull/334) | README with deployment guide | +212 / -37 |
+
+**Reviews:**
+Reviewed 14 PRs including: [#345](https://github.com/bounswe/bounswe2026group4/pull/345), [#321](https://github.com/bounswe/bounswe2026group4/pull/321), [#271](https://github.com/bounswe/bounswe2026group4/pull/271), [#270](https://github.com/bounswe/bounswe2026group4/pull/270), [#261](https://github.com/bounswe/bounswe2026group4/pull/261), [#259](https://github.com/bounswe/bounswe2026group4/pull/259), [#237](https://github.com/bounswe/bounswe2026group4/pull/237), [#236](https://github.com/bounswe/bounswe2026group4/pull/236), [#222](https://github.com/bounswe/bounswe2026group4/pull/222), [#149](https://github.com/bounswe/bounswe2026group4/pull/149), [#148](https://github.com/bounswe/bounswe2026group4/pull/148), [#132](https://github.com/bounswe/bounswe2026group4/pull/132), [#126](https://github.com/bounswe/bounswe2026group4/pull/126), [#125](https://github.com/bounswe/bounswe2026group4/pull/125). Primarily reviewed Aysu's backend PRs.
+
+### Tests
+
+- Backend tests for like endpoints, image upload, and user profile.
+- Gamification tests (models, services).
+- Tags tests (models).
+- Test files located in `backend/apps/*/tests/`.
+
+### Additional Information
+
+- Single-handedly set up the entire production infrastructure (VPS, Docker, Nginx, SSL, CD pipeline).
+- Database administrator -- set up and maintained MySQL throughout the project.
+- Most experienced with DevOps tooling in the team.
+- Early contributor to project organization (issue templates from week 1).
+- Close collaboration with Aysu on backend development (reviewed all her PRs).
+
+---
+
+## 5. Ahmet Cagdas Girit
+
+- **Subgroup:** Backend
+- **Responsibilities:** Backend development support, bug fixes, documentation
+
+### Main Contributions
+
+- Fixed the media display API bug that caused uploaded images to return 404 errors.
+- Implemented password hashing for user security.
+- Working on bounding-box geographic filtering for search and map endpoints.
+- Documented MVP presentation observer notes capturing evaluator feedback.
+- Created sequence diagrams and use case diagrams.
+
+### Significant Issues
+
+**Code-Related:**
+
+| Issue | Description |
+|-------|-------------|
+| [#294](https://github.com/bounswe/bounswe2026group4/issues/294) | Media files not served in development -- fixed critical bug where uploaded images returned 404 |
+| [#115](https://github.com/bounswe/bounswe2026group4/issues/115) | Add password hashing -- essential security feature |
+| [#274](https://github.com/bounswe/bounswe2026group4/issues/274) | Bounding-box filtering on search and filter endpoints (in progress) |
+
+**Non-Code-Related:**
+
+| Issue | Description |
+|-------|-------------|
+| [#350](https://github.com/bounswe/bounswe2026group4/issues/350) | Documented observer notes from MVP presentation (with Oğuz) |
+| [#106](https://github.com/bounswe/bounswe2026group4/issues/106) | Created Meeting 6 agenda |
+| [#63](https://github.com/bounswe/bounswe2026group4/issues/63) | Created sequence diagram for scenario 4 |
+
+### Pull Requests
+
+| PR | Title | Changes |
+|----|-------|---------|
+| [#298](https://github.com/bounswe/bounswe2026group4/pull/298) | Bug fix for media display API (fixed critical image serving issue) | +4 / -0 |
+| [#340](https://github.com/bounswe/bounswe2026group4/pull/340) | Added lat/lng filtering for stories/feed and stories/map (open) | +108 / -6 |
+| [#89](https://github.com/bounswe/bounswe2026group4/pull/89) | Stub app button | +32 / -2 |
+
+**Reviews:**
+No PR reviews submitted during this milestone.
+
+### Tests
+
+- Contributed to backend test files for media serving and story endpoint validation in `backend/apps/media/tests/` and `backend/apps/stories/tests/`.
+
+### Additional Information
+
+- Documented the MVP presentation observer notes which captured critical evaluator feedback, including the request for a timeline feature and the expected behavior of map pins showing all stories at a location.
+- Created UML diagrams (use case diagram for Scenario 4, sequence diagram).
+- Focused on fixing critical bugs that unblocked other team members.
+
+---
+
+## 6. Osman Yusuf Tosun
+
+- **Subgroup:** Mobile
+- **Responsibilities:** Mobile development, mobile app architecture, mobile deployment (APK)
+
+### Main Contributions
+
+- Created the initial mobile app folder structure.
+- Implemented the mobile login page with authentication flow.
+- Built the mobile feed view with story cards and pagination.
+- Implemented the story submission form with map pin picker and image upload on mobile.
+- Added like and comment components for story interaction.
+- Created the Android APK release workflow (GitHub Action) for automated app distribution.
+- Enhanced mobile UI and shell design.
+- Implemented story deletion flow on mobile.
+- Fixed the token refresh mechanism to prevent automatic logouts on mobile.
+- Added WebView-based map fallback for compatibility across devices.
+
+### Significant Issues
+
+**Code-Related:**
+
+| Issue | Description |
+|-------|-------------|
+| [#169](https://github.com/bounswe/bounswe2026group4/issues/169) | Story submission form with map pin picker and image upload -- core content creation on mobile |
+| [#330](https://github.com/bounswe/bounswe2026group4/issues/330) | Android APK release workflow and WebView map fallback -- enabled app distribution |
+| [#175](https://github.com/bounswe/bounswe2026group4/issues/175) | Like and comment components for story pages -- key interaction features |
+
+**Non-Code-Related:**
+
+| Issue | Description |
+|-------|-------------|
+| [#300](https://github.com/bounswe/bounswe2026group4/issues/300) | Milestone Review Meeting agenda |
+| [#154](https://github.com/bounswe/bounswe2026group4/issues/154) | Lab 6 Report wiki page |
+| [#121](https://github.com/bounswe/bounswe2026group4/issues/121) | Mobile Team Alignment Meeting 1 |
+
+### Pull Requests
+
+| PR | Title | Changes |
+|----|-------|---------|
+| [#109](https://github.com/bounswe/bounswe2026group4/pull/109) | Initial folder structure | +0 / -0 |
+| [#255](https://github.com/bounswe/bounswe2026group4/pull/255) | Mobile login page | +610 / -42 |
+| [#293](https://github.com/bounswe/bounswe2026group4/pull/293) | Mobile story submission | +1,098 / -68 |
+| [#306](https://github.com/bounswe/bounswe2026group4/pull/306) | Mobile feed view | +1,649 / -112 |
+| [#312](https://github.com/bounswe/bounswe2026group4/pull/312) | Like and comment feature | +693 / -31 |
+| [#325](https://github.com/bounswe/bounswe2026group4/pull/325) | UI enhancement | +449 / -222 |
+| [#331](https://github.com/bounswe/bounswe2026group4/pull/331) | Mobile APK and map API update | +629 / -153 |
+| [#348](https://github.com/bounswe/bounswe2026group4/pull/348) | Fix mobile refresh token | +213 / -6 |
+
+**Reviews:**
+Reviewed 10 PRs including: [#337](https://github.com/bounswe/bounswe2026group4/pull/337), [#333](https://github.com/bounswe/bounswe2026group4/pull/333), [#327](https://github.com/bounswe/bounswe2026group4/pull/327), [#319](https://github.com/bounswe/bounswe2026group4/pull/319), [#315](https://github.com/bounswe/bounswe2026group4/pull/315), [#311](https://github.com/bounswe/bounswe2026group4/pull/311), [#308](https://github.com/bounswe/bounswe2026group4/pull/308), [#299](https://github.com/bounswe/bounswe2026group4/pull/299), [#295](https://github.com/bounswe/bounswe2026group4/pull/295), [#257](https://github.com/bounswe/bounswe2026group4/pull/257)
+
+### Tests
+
+- Mobile screen tests (FeedScreen, StoryScreen, SubmissionScreen, ProfileScreen).
+- Navigation tests (RootNavigator).
+- Service tests (userService, feedService).
+- Test files located in `mobile/src/__tests__/`.
+
+### Additional Information
+
+- Responsible for the mobile app's APK build pipeline, enabling automated distribution.
+- Created the initial mobile project structure.
+- Active PR reviewer for the mobile team (10 reviews).
+- Set up the wiki sidebar and meeting notes template early in the project.
+
+---
+
+## 7. Mert Eren Kaplan
+
+- **Subgroup:** Mobile
+- **Responsibilities:** Mobile development, mobile infrastructure setup, mobile CI
+
+### Main Contributions
+
+- Set up the mobile app skeleton with Expo and React Native.
+- Configured Expo Go for the development workflow.
+- Built shared mobile UI state components (loading, error, empty states).
+- Implemented the mobile registration page.
+- Created the interactive map view for mobile with story pins.
+- Built the user profile page for mobile.
+- Added mobile CI checks (typecheck + tests) to GitHub Actions.
+- Fixed various mobile bugs (password visibility, self-profile navigation, map pins).
+- Added back navigation support across mobile flows.
+
+### Significant Issues
+
+**Code-Related:**
+
+| Issue | Description |
+|-------|-------------|
+| [#251](https://github.com/bounswe/bounswe2026group4/issues/251) | Make Mobile App Runnable with Expo Go -- enabled fast development iteration |
+| [#177](https://github.com/bounswe/bounswe2026group4/issues/177) | Search bar and time/location filter panel -- essential filtering on mobile |
+| [#318](https://github.com/bounswe/bounswe2026group4/issues/318) | Add Mobile CI Checks -- quality assurance for mobile code |
+
+**Non-Code-Related:**
+
+| Issue | Description |
+|-------|-------------|
+| [#81](https://github.com/bounswe/bounswe2026group4/issues/81) | Lab 5 Report wiki page |
+| [#121](https://github.com/bounswe/bounswe2026group4/issues/121) | Mobile Team Alignment Meeting 1 |
+| [#66](https://github.com/bounswe/bounswe2026group4/issues/66) | Created sequence diagram for login/logout use case |
+
+### Pull Requests
+
+| PR | Title | Changes |
+|----|-------|---------|
+| [#240](https://github.com/bounswe/bounswe2026group4/pull/240) | Creating initial mobile skeleton | +1,082 / -0 |
+| [#252](https://github.com/bounswe/bounswe2026group4/pull/252) | Mobile Expo Go setup | +8,477 / -9 |
+| [#254](https://github.com/bounswe/bounswe2026group4/pull/254) | Build Shared Mobile UI State Components | +3,936 / -92 |
+| [#292](https://github.com/bounswe/bounswe2026group4/pull/292) | Registration page for mobile | +670 / -44 |
+| [#295](https://github.com/bounswe/bounswe2026group4/pull/295) | Map for mobile | +1,124 / -107 |
+| [#302](https://github.com/bounswe/bounswe2026group4/pull/302) | Fix mobile story map pins | +64 / -12 |
+| [#315](https://github.com/bounswe/bounswe2026group4/pull/315) | Profile for mobile | +1,447 / -35 |
+| [#319](https://github.com/bounswe/bounswe2026group4/pull/319) | Mobile CI checks | +65 / -8 |
+| [#327](https://github.com/bounswe/bounswe2026group4/pull/327) | Profile and password bug fix | +311 / -66 |
+| [#337](https://github.com/bounswe/bounswe2026group4/pull/337) | Map view fix | +93 / -4 |
+
+**Reviews:**
+Reviewed 6 PRs including: [#348](https://github.com/bounswe/bounswe2026group4/pull/348), [#331](https://github.com/bounswe/bounswe2026group4/pull/331), [#329](https://github.com/bounswe/bounswe2026group4/pull/329), [#325](https://github.com/bounswe/bounswe2026group4/pull/325), [#282](https://github.com/bounswe/bounswe2026group4/pull/282), [#256](https://github.com/bounswe/bounswe2026group4/pull/256)
+
+### Tests
+
+- Mobile tests for MapScreen, FilterPanel, FilterChips, SearchInput.
+- Toast, LoadingSkeleton, ErrorState, EmptyState component tests.
+- useDebounce hook tests.
+- Test files located in `mobile/src/__tests__/`.
+
+### Additional Information
+
+- Largest single PR in the project ([#252](https://github.com/bounswe/bounswe2026group4/pull/252): +8,477 lines for Expo Go setup).
+- Set up the mobile development infrastructure from scratch.
+- Added CI pipeline for mobile quality checks.
+- Fixed critical map-related bugs that affected story pin display.
+
+---
+
+## 8. Oguz Semih Arik
+
+- **Subgroup:** Mobile
+- **Responsibilities:** Mobile development, mobile story features, backend story endpoints
+
+### Main Contributions
+
+- Implemented Story CRUD endpoints on the backend (contributed to backend alongside mobile work).
+- Built the mobile story detail page with full narrative and metadata display.
+- Implemented mobile auth state management (AuthContext, secure token storage).
+- Created the mobile app layout shell with navigation.
+- Added mobile search and filter functionality.
+- Implemented back navigation support across mobile flows.
+- Added the mobile story delete flow.
+- Fixed complex filter panel behavior issues (year input, search/filter state separation, reset logic).
+
+### Significant Issues
+
+**Code-Related:**
+
+| Issue | Description |
+|-------|-------------|
+| [#167](https://github.com/bounswe/bounswe2026group4/issues/167) | Interactive map view with story pins and preview popups (mobile) |
+| [#165](https://github.com/bounswe/bounswe2026group4/issues/165) | Auth context, protected routes, and logout (mobile) -- security infrastructure |
+| [#328](https://github.com/bounswe/bounswe2026group4/issues/328) | Filter panel behavior fixes -- multiple UX improvements in one issue |
+
+**Non-Code-Related:**
+
+| Issue | Description |
+|-------|-------------|
+| [#350](https://github.com/bounswe/bounswe2026group4/issues/350) | Documented observer notes from MVP presentation (with Ahmet) |
+| [#99](https://github.com/bounswe/bounswe2026group4/issues/99) | Decided and documented team structure for the project |
+| [#145](https://github.com/bounswe/bounswe2026group4/issues/145) | Meeting 7 agenda |
+
+### Pull Requests
+
+| PR | Title | Changes |
+|----|-------|---------|
+| [#149](https://github.com/bounswe/bounswe2026group4/pull/149) | Story CRUD endpoints and tests (backend contribution) | +524 / -9 |
+| [#256](https://github.com/bounswe/bounswe2026group4/pull/256) | Mobile story detail page | +757 / -19 |
+| [#257](https://github.com/bounswe/bounswe2026group4/pull/257) | Mobile auth state management | +1,301 / -206 |
+| [#282](https://github.com/bounswe/bounswe2026group4/pull/282) | Mobile app layout shell | +574 / -38 |
+| [#308](https://github.com/bounswe/bounswe2026group4/pull/308) | Mobile search and filters | +1,254 / -492 |
+| [#311](https://github.com/bounswe/bounswe2026group4/pull/311) | Mobile back navigation support | +264 / -31 |
+| [#329](https://github.com/bounswe/bounswe2026group4/pull/329) | Fix map search and filter behavior issues | +443 / -109 |
+| [#333](https://github.com/bounswe/bounswe2026group4/pull/333) | Mobile story delete flow | +220 / -3 |
+
+**Reviews:**
+Reviewed 11 PRs including: [#348](https://github.com/bounswe/bounswe2026group4/pull/348), [#312](https://github.com/bounswe/bounswe2026group4/pull/312), [#306](https://github.com/bounswe/bounswe2026group4/pull/306), [#302](https://github.com/bounswe/bounswe2026group4/pull/302), [#293](https://github.com/bounswe/bounswe2026group4/pull/293), [#292](https://github.com/bounswe/bounswe2026group4/pull/292), [#252](https://github.com/bounswe/bounswe2026group4/pull/252), [#241](https://github.com/bounswe/bounswe2026group4/pull/241), [#240](https://github.com/bounswe/bounswe2026group4/pull/240), [#139](https://github.com/bounswe/bounswe2026group4/pull/139), [#127](https://github.com/bounswe/bounswe2026group4/pull/127). Reviewed both mobile and backend PRs.
+
+### Tests
+
+- Backend Story CRUD tests (contributed to backend test suite).
+- Mobile AuthContext tests (395 lines), AuthFormCard tests.
+- StoryRepository, storyMappers, storyService tests.
+- MapRepository tests.
+- RootNavigator tests (467 lines).
+- Test files located in `mobile/src/__tests__/` and `backend/apps/stories/tests/`.
+
+### Additional Information
+
+- Unique cross-team contributor: implemented backend Story CRUD endpoints in addition to mobile work.
+- Most diverse PR reviewer (reviewed both mobile and backend PRs, 11 total).
+- Documented team structure decisions.
+- Standardized meeting notes format on the wiki.
+- Authored the largest test files in the project: RootNavigator tests (467 lines) and AuthContext tests (395 lines).
+
+---
+
+## D7 Summary
+
+| Member | Subgroup | PRs Authored | PRs Reviewed | Issues (Code) | Issues (Non-Code) |
+|--------|----------|-------------|-------------|---------------|-------------------|
+| Ömer Faruk Çelik | Frontend | 11 | 12 | 18 | 17 |
+| Sezin Doğan | Frontend | 13 | 8 | 27 | 21 |
+| Aysu Keskin | Backend | 20 | 14 | 30 | 22 |
+| Kemal Mahmutoğulları | Backend + DevOps | 17 | 14 | 23 | 22 |
+| Ahmet Çağdaş Girit | Backend | 5 | 0 | 3 | 9 |
+| Osman Yusuf Tosun | Mobile | 9 | 10 | 15 | 12 |
+| Mert Eren Kaplan | Mobile | 13 | 6 | 17 | 12 |
+| Oğuz Semih Arık | Mobile | 11 | 11 | 9 | 12 |
