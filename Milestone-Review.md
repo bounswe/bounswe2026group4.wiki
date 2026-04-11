@@ -116,7 +116,7 @@ StoryMap is a platform where users share historical stories tied to geographic l
 - The evaluator was satisfied with the demo overall.
 - Positive feedback on the use of childhood imagery in the demo scenario.
 - The evaluator strongly emphasized wanting a **timeline feature** in the final milestone.
-- Expected behavior: user should be able to see all the stories associated with a place in a time-line format.
+- Expected behavior: user should be able to see all the stories associated with a place in a timeline format.
 
 ### Requirements Elicitation Questions
 
@@ -834,6 +834,11 @@ No PR reviews submitted during this milestone.
 - Documented the MVP presentation observer notes which captured critical evaluator feedback, including the request for a timeline feature and the expected behavior of map pins showing all stories at a location.
 - Created UML diagrams (use case diagram for Scenario 4, sequence diagram).
 - Focused on fixing critical bugs that unblocked other team members.
+
+---
+
+## 6. Aysu Keskin
+[Aysu Keskin Individual Contribution](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Individual-Contribution-%E2%80%90-Aysu-Keskin)
 
 ---
 
