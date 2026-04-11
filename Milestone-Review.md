@@ -548,12 +548,12 @@ Areas for improvement:
 - [Development Workflow Documentation](https://github.com/bounswe/bounswe2026group4/wiki/Development-Workflow-Documentation)
 - [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2026group4/wiki/Responsibility-Assignment-Matrix)
 - [Milestones Roadmap](https://github.com/bounswe/bounswe2026group4/wiki/Milestones-Roadmap)
-- [Core Implementation Complete Milestone](https://github.com/bounswe/bounswe2026group4/wiki/Core-Implementation-Complete-Milestone)
-- [MVP Milestone Plan](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Milestone-Planing)
-- [Final Milestone Plan](https://github.com/bounswe/bounswe2026group4/wiki/Final-Milestone-Plan)
+- [Core Implementation Complete Milestone Plan](https://github.com/bounswe/bounswe2026group4/wiki/Core-Implementation-Complete-Milestone)
 - [Core Implementation Complete - Milestone Review](https://github.com/bounswe/bounswe2026group4/wiki/Milestone-Success-Report-%E2%80%90-Core-Implementation-Milestone) 
+- [MVP Milestone Plan](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Milestone-Planing)
 - [MVP Demo Plan](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Demo-Plan)
-- [Meetings Index](https://github.com/bounswe/bounswe2026group4/wiki/Meetings)
+- [Final Milestone Plan](https://github.com/bounswe/bounswe2026group4/wiki/Final-Milestone-Plan)
+- [Meeting Notes](https://github.com/bounswe/bounswe2026group4/wiki/Meetings)
 - [Github Projects Screenshots](https://github.com/bounswe/bounswe2026group4/wiki/Project-Roadmap-Screenshots)
 
 ---
