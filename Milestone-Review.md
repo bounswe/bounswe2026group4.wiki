@@ -572,36 +572,26 @@ The process was centered around:
 - **Wiki-based documentation** for planning, meeting notes, customer feedback, scenarios, and milestone artifacts — kept current throughout the semester
 - **Structured branching and commit conventions** (`feat/`, `fix/`, `refactor/`, `docs/` prefixes; `type: description` commit format) enforced across all sub-teams
 
-Planning was organized in two phases. The MVP was planned in a [3-week sprint](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Milestone-Planing) (March 15 – April 6) with explicit in-scope / out-of-scope decisions, a risk register, and a Definition of Done. An internal [Core Implementation Complete gate](https://github.com/bounswe/bounswe2026group4/wiki/Core-Implementation-Complete-Milestone) was set for April 2 to confirm all core features were working before the polish and deployment phase. The final milestone was planned in a [5-week sprint](https://github.com/bounswe/bounswe2026group4/wiki/Final-Milestone-Plan) with weekly gates (FM1–FM5) covering all remaining features. One process adjustments were made during the semester: Oğuz Semih Arık transferred from the backend team to the mobile team due to imbalanced workloads. Minor scope changes happened in the Milestone plans which were all documented in the related wiki pages.
+Planning was organized as follows:
+- The MVP was planned in a [3-week sprint](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Milestone-Planing) (March 15 – April 6) with explicit in-scope / out-of-scope decisions, a risk register, and a Definition of Done. 
+- An internal [Core Implementation Complete gate](https://github.com/bounswe/bounswe2026group4/wiki/Core-Implementation-Complete-Milestone) was set for April 2 to confirm all core features were working before the polish and deployment phase. 
+- The final milestone was planned in a [5-week sprint](https://github.com/bounswe/bounswe2026group4/wiki/Final-Milestone-Plan) with weekly gates (FM1–FM5) covering all remaining features. 
+- One process adjustment was made during the semester: Oğuz Semih Arık transferred from the backend team to the mobile team due to imbalanced workloads. 
+- Minor scope changes happened in the Milestone plans which were all documented in the related wiki pages.
 
 ### Evaluation
 
 **Version Control**
 
-Every change followed the same path: GitHub issue → named branch (`feat/`, `fix/`) → PR with at least 1 approval → merge, with direct pushes to `main` blocked. The review policy paid off in concrete terms — it caught a CORS misconfiguration, image 404s from missing media URL patterns, a duplicate navbar overlapping the app layout, and map pins rendering as strings instead of numbers on mobile, none of which reached production. Commit conventions (`type: description`) kept the history readable across three platforms.
+Every change followed the same path: GitHub issue → named branch (`feat/`, `fix/`) → PR with at least 1 approval → merge, with direct pushes to `main` blocked. The review policy paid off in concrete terms — it caught allowed us to catch bugs early and fix them in their individual branches before ever being merged into main. Commit conventions (`type: description`) kept the history readable across three platforms.
 
 **Project Management**
 
-Running web, mobile, and backend in parallel required explicit planning. The MVP was structured as a 3-week sprint with an internal April 2 gate (Core Implementation Complete) to confirm all end-to-end flows worked before the deployment phase began. Deferred features were listed by name with documented rationale — not vaguely cut — so scope stayed stable in the final sprint. Nine full-team and seven sub-team meetings were held across the semester, all documented on the wiki. Ownership was tracked via the Responsibility Assignment Matrix.
-
-**Collaboration**
-
-The communication plan required that decisions made verbally be written back to GitHub — no undocumented decisions. The MVP demo was prepared as a structured operation: assigned presenter roles, a timed 8-minute script built around a single narrative scenario (Eski Çınar Parkı), pre-seeded live data, and a documented fallback plan for each failure mode. This specificity in demo preparation directly shaped the positive evaluator feedback.
+Running web, mobile, and backend in parallel required explicit planning. The MVP was structured as a 3-week sprint with an internal April 2 milestone (Core Implementation Complete) to confirm all end-to-end flows worked before the deployment phase began. Deferred features were listed by name with documented rationale so scope stayed stable and prevented feature creep. This allowed us to finish our MVP implementation earlier than the due date and left time for extensive testing and polishing. Our project was deployed on April 3rd, almost 5 days before the due date. Nine full-team and seven sub-team meetings were held across the semester, all documented on the wiki. Ownership was tracked via the Responsibility Assignment Matrix.
 
 **Design Tools**
 
-UML artifacts (4 use-case diagrams, 1 class diagram, 8 per-member sequence diagrams) were authored in PlantUML and committed to the wiki, keeping them version-controlled alongside the code. The same scenarios written for requirements elicitation drove the mockups — and one of them (Eski Çınar Parkı) became the narrative spine of the MVP demo, giving the design artifacts continuity all the way through to presentation day.
-
-**Development Stack**
-
-- **Frontend:** React 19 (Vite) + Tailwind CSS + shadcn/ui + Leaflet
-- **Mobile:** React Native (Expo 54) + react-native-maps
-- **Backend:** Django 4.2 (DRF) + MySQL 8.0 + JWT
-- **Deployment:** Docker Compose, Nginx, DigitalOcean VPS, HTTPS
-
-**Testing**
-
-1,043 automated tests across three platforms: 569 backend (pytest against a real MySQL instance via Docker — intentionally not mocked, to catch migration and constraint issues), 363 frontend (Vitest + Testing Library), 111 mobile (jest-expo). The suite caught a JWT refresh race condition independently on both frontend and mobile, and a missing `contributor_name` field in story serializers that would have forced redundant API calls on every feed render. All three core user flows were verified manually on the production URL before the demo.
+UML artifacts (4 use-case diagrams, 1 class diagram, 8 per-member sequence diagrams) were authored in PlantUML and committed to the wiki, keeping them version-controlled alongside the code. The same scenarios written for requirements elicitation drove the mockups — and one of them (Eski Çınar Parkı) became the narrative spine of the MVP demo, giving the design artifacts continuity all the way through to presentation day and making our implementation phase focused and easy.
 
 **Reflection**
 
@@ -614,7 +604,6 @@ What worked well:
 Areas for improvement:
 
 - Most implementation compressed into the last two weeks of the sprint; workload should be distributed earlier, and team members should flag overloaded tasks sooner so others can step in before it compounds.
-- API shape mismatches (e.g., missing `contributor_name`, token refresh race condition) surfaced only at integration or test time. A shared OpenAPI contract agreed before frontend and mobile begin consuming endpoints would catch these earlier.
 - Frontend unit tests ran locally but were not enforced in CI during the MVP phase. This is a committed fix for the final milestone, not a deferred one.
 
 ### Links to Screenshots and Documents
