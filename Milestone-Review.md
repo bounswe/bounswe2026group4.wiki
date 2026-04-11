@@ -47,15 +47,6 @@
     - [Evaluation](#evaluation)
     - [Links to Screenshots and Documents](#links-to-Screenshots-and-Documents)
 - [D7. Individual Contributions](#d7-individual-contributions)
-  - [1. Oguz Semih Arik](#1-oguz-semih-arik)
-  - [2. Omer Faruk Celik](#2-omer-faruk-celik)
-  - [3. Sezin Dogan](#3-sezin-dogan)
-  - [4. Ahmet Cagdas Girit](#4-ahmet-cagdas-girit)
-  - [5. Mert Eren Kaplan](#5-mert-eren-kaplan)
-  - [6. Aysu Keskin](#6-aysu-keskin)
-  - [7. Kemal Mahmutogullari](#7-kemal-mahmutogullari)
-  - [8. Osman Yusuf Tosun](#8-osman-yusuf-tosun)
-  - [D7 Summary](#d7-summary)
 
 
 ## Team
