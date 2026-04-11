@@ -64,10 +64,6 @@ I took an active role in several core parts of the project, mainly focusing on b
     * Verified ignored file patterns and repository cleanliness. - No dedicated test file.
 * [PR #111](https://github.com/bounswe/bounswe2026group4/pull/111): Set up the initial Django backend project structure with separated settings and domain-based apps.
     * Verified that the intended backend structure, placeholder files, and settings organization were created correctly. - No dedicated test file.
-* [PR #105](https://github.com/bounswe/bounswe2026group4/pull/105): Restored missing button paths in handler.js after a merge-related regression. - Resolved a conflict/regression caused by merge handling in the stub-app branch.
-    * Verified that the affected buttons routed correctly again after the fix. - No dedicated test file.
-* [PR #88](https://github.com/bounswe/bounswe2026group4/pull/88): Implemented my individual stub-app task by adding a currency-rates page backed by a public API.
-    * Verified correct button navigation and successful rendering of API-fetched exchange rate data. - No dedicated test file.
 
 
 #### Reviewed / Merged
