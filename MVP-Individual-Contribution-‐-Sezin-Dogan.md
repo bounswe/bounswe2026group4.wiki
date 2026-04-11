@@ -15,7 +15,7 @@ I focused primarily on frontend development, building the core content browsing 
 * Managed wiki organization (both sidebar and home page) throughout the semester to ensure easy navigation.
 * Prepared the communication plan documentation.
 * Prepared the Milestones Roadmap Document to serve as an overview of our milestone scopes.
-* Organised various meeting agendas and tool notes in multiple meetings.
+* Organised various meeting agendas and took notes in multiple meetings.
 * Acted as the speaker during the stakeholder meetings and clearly communicated our elicitation questions to the stakeholders, ensuring high quality feedback.
 
 ### 3. Significant Issues (Top 3 per category):
