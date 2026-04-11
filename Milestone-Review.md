@@ -618,8 +618,8 @@ Areas for improvement:
 | 1 | Oguz Semih Arik | [Individual Contribution MVP](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Individual-Contribution-%E2%80%90-O%C4%9Fuz-Semih-Ar%C4%B1k) |
 | 2 | Omer Faruk Celik | [Individual Contribution MVP](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Individual-Contribution-%E2%80%90-Omer-Faruk-Celik) |
 | 3 | Sezin Doğan | [Individual Contribution MVP](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Individual-Contribution-%E2%80%90-Sezin-Dogan) |
-| 4 | Kemal Mahmutogullari | [Individual Contributions MVP](https://github.com/bounswe/bounswe2026group4/wiki/Kemal-Mahmuto%C4%9Fullar%C4%B1-Individual-Contributions-MVP) |
-| 5 | Ahmet Cagdas Girit | [Individual Contribution MVP](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Individual-Contribution-%E2%80%90-Ahmet-Cagdas-Girit) |
+| 4 | Ahmet Cagdas Girit | [Individual Contribution MVP](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Individual-Contribution-%E2%80%90-Ahmet-Cagdas-Girit) |
+| 5 | Mert Eren Kaplan | [Individual Contribution MVP](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Individual-Contribution-%E2%80%90-MERT-EREN-KAPLAN) |
 | 6 | Aysu Keskin | [Individual Contribution MVP](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Individual-Contribution-%E2%80%90-Aysu-Keskin) |
-| 7 | Osman Yusuf Tosun | [Individual Contribution MVP](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Individual-Contribution-%E2%80%90-Osman-Yusuf-Tosun) |
-| 8 | Mert Eren Kaplan | [Individual Contribution MVP](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Individual-Contribution-%E2%80%90-MERT-EREN-KAPLAN) |
+| 7 | Kemal Mahmutogullari | [Individual Contributions MVP](https://github.com/bounswe/bounswe2026group4/wiki/Kemal-Mahmuto%C4%9Fullar%C4%B1-Individual-Contributions-MVP) |
+| 8 | Osman Yusuf Tosun | [Individual Contribution MVP](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Individual-Contribution-%E2%80%90-Osman-Yusuf-Tosun) |
