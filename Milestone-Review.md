@@ -382,8 +382,6 @@ Shared backend test fixtures are defined in `backend/conftest.py`: `user`, `seco
 
 \* Backend tests pass in CI (MySQL 8.0 service container). Cannot run locally without Docker.
 
-**Known Failing Test:** `StoryDetailPage.test.jsx` — expects English date format (`"June 15, 2025"`) but renders Turkish locale (`"15 Haziran 2025"`). This is a locale mismatch in the test environment, not a functional bug.
-
 #### Backend Test Breakdown (569 tests across 29 files)
 
 | App | Test Files | Test Count | What is Covered |
