@@ -85,12 +85,12 @@ The team conducted structured elicitation across the following categories:
 
 | Deliverable | Status | Details |
 |-------------|--------|---------|
-| Software Requirements Specification | Completed | Full SRS published on the project wiki with numbered requirements covering functional and non-functional aspects |
+| Software Requirements Specification | Completed | Full [SRS](https://github.com/bounswe/bounswe2026group4/wiki/Requirements) published on the project wiki with numbered requirements covering functional and non-functional aspects |
 | Software Design (UML Diagrams) | Completed | Use case, class, and sequence diagrams published on the wiki |
 | Scenarios and Mockups | Completed | 4 detailed scenarios with corresponding web and mobile mockups |
 | Project Plan, Communication Plan, RAM | Completed | Project planning, regular weekly meetings, milestone tracking, and responsibility assignment documentation prepared throughout the semester |
-| API Documentation | Completed | Comprehensive API documentation prepared with endpoint descriptions, request/response structures, and example usages |
-| UX Design | Completed | Domain-specific UX decisions documented through scenarios, mockups, and interface design artifacts for both web and mobile |
+| API Documentation | Completed | Comprehensive [API documentation](https://github.com/bounswe/bounswe2026group4/wiki/API-Documentation) prepared with endpoint descriptions, request/response structures, and example usages |
+| UX Design | Completed | Domain-specific [UX decisions](https://github.com/bounswe/bounswe2026group4/wiki/MVP-%E2%80%90-UX-design) documented through scenarios, mockups, and interface design artifacts for both web and mobile |
 
 
 
