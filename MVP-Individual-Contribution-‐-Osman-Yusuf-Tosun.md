@@ -10,7 +10,7 @@
 - Built the mobile feed view with story cards and pagination.
 - Developed the mobile story submission flow, including map pin selection and image upload.
 - Added like and comment components for story interaction.
-- Implemented story deletion on mobile.
+- Reviewed implementation of story deletion on mobile.
 - Improved the mobile UI and application shell for a more consistent user experience.
 - Added the Android APK release workflow for automated mobile build distribution.
 - Introduced a WebView-based map fallback to improve compatibility across devices and release builds.
