@@ -55,7 +55,7 @@ Reviewed 8 PRs including: [#344](https://github.com/bounswe/bounswe2026group4/pu
 
 ### Tests
 
-- RegisterPage tests (353 lines), FeedPage tests (295 lines), StoryDetailPage tests (564 lines).
+- RegisterPage tests, FeedPage tests, StoryDetailPage tests.
 - SearchFilter, FilterPanel, ActiveFilters, SearchBar component tests.
 - StoryCard, CommentSection, LikeButton component tests.
 - UI primitive tests: Toaster, ErrorState, EmptyState, LoadingSkeleton, LoadingSpinner.
@@ -63,7 +63,6 @@ Reviewed 8 PRs including: [#344](https://github.com/bounswe/bounswe2026group4/pu
 
 ### Additional Information
 
-- Wrote the most frontend test code among team members.
 - Organized 3 meeting agendas and managed wiki documentation.
 - Fixed critical UX bugs including story card character limits and map pin visibility limits.
 - Coordinated with the backend team on API integration details.
