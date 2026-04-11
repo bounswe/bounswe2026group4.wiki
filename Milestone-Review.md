@@ -114,21 +114,7 @@ The team conducted structured elicitation across the following categories:
 | CI/CD Pipeline | Completed | Backend tests, frontend lint+build, mobile typecheck+tests |
 | Android APK Build | Completed | GitHub Action for automated APK generation |
 
-### Planned for Final Milestone
 
-| Deliverable | Status | Details |
-|-------------|--------|---------|
-| Email Verification | In Progress | Database model ready, email service integration pending |
-| Tags System | In Progress | Models and validation done, API endpoints pending |
-| Notifications | In Progress | Models done, API endpoints pending |
-| Gamification (Points/Badges) | In Progress | Models and logic done, API endpoints pending |
-| Reporting/Moderation | In Progress | Models done, API endpoints pending |
-| Bookmarks/Saved Stories | In Progress | Backend model done, frontend and mobile pending |
-| Password Reset | Not Started | Planned for final milestone |
-| Timeline View | Not Started | Strongly requested by evaluator at MVP presentation |
-| Audio/Video Upload | Not Started | Planned for final milestone |
-| Admin Panel | Not Started | Planned for final milestone |
-| Geolocation Radius Filter | Not Started | Planned for final milestone |
 
 ### Evaluation of Deliverable Status and Their Impact on the Project Plan
 
