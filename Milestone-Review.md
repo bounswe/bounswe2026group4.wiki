@@ -1,10 +1,10 @@
 # CMPE354 D6-D7 Milestone Deliverable - Group 4
 
-**Project:** Local History Story Map (StoryMap)
-**Group:** 4
-**Repository:** [bounswe/bounswe2026group4](https://github.com/bounswe/bounswe2026group4)
-**Live URL:** [https://storymap.page](https://storymap.page)
-**Tech Stack:** React 19 (Vite) + Django 4.2 (DRF) + React Native (Expo 54) + MySQL 8.0
+**Project:** Local History Story Map (StoryMap)   
+**Group:** 4    
+**Repository:** [bounswe/bounswe2026group4](https://github.com/bounswe/bounswe2026group4)        
+**Live URL:** [https://storymap.page](https://storymap.page)     
+**Tech Stack:** React 19 (Vite) + Django 4.2 (DRF) + React Native (Expo 54) + MySQL 8.0     
 
 ## Table of Contents
 
