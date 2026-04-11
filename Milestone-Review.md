@@ -703,12 +703,12 @@ Reviewed 8 PRs including: [#344](https://github.com/bounswe/bounswe2026group4/pu
 
 ---
 
-# Aysu Keskin (Backend / DevOps Support)
+## Aysu Keskin (Backend / DevOps Support)
 
-## 1. Responsibilities:
+### 1. Responsibilities:
 I took an active role in several core parts of the project, mainly focusing on backend development while also contributing to DevOps-related work. Alongside implementation, I was involved in technical decision-making, coordination between development and planning activities, and various design and documentation efforts throughout the project.
 
-## 2. Main Contributions:
+### 2. Main Contributions:
 * Set up the initial Django backend architecture and project structure.
 * Implemented the project’s core authentication and authorization backend.
 * Developed major story discovery endpoints, including the feed, search, and map APIs.
@@ -723,20 +723,20 @@ I took an active role in several core parts of the project, mainly focusing on b
 * Defined and documented team conventions for branches, commits, and pull request workflows.
 * Prepared API documentation to support development, integration, and project documentation needs.
 
-## 3. Significant Issues (Top 3 per category):
+### 3. Significant Issues (Top 3 per category):
 
-### Code-Related:
+#### Code-Related:
 * [Issue #117](https://github.com/bounswe/bounswe2026group4/issues/117): Implement authentication endpoints for registration, login, and logout, forming the initial secure access flow of the backend.
 * [Issue #140](https://github.com/bounswe/bounswe2026group4/issues/140): Implement the public story feed endpoint, which became one of the core discovery APIs of the platform.
 * [Issue #267](https://github.com/bounswe/bounswe2026group4/issues/267): Implement comment endpoints for stories, adding one of the main interaction features of the platform.
 
-### Non-Code-Related / Coordination / Infrastructure-Supporting:
+#### Non-Code-Related / Coordination / Infrastructure-Supporting:
 * [Issue #31](https://github.com/bounswe/bounswe2026group4/issues/31): Finalize the initial project requirements, helping define the main structure of the requirements document and refine the system’s functional and non-functional requirements in a more detailed and testable way.
 * [Issue #100](https://github.com/bounswe/bounswe2026group4/issues/100): Prepare the MVP Milestone Planning & Documentation, defining the MVP scope, core user flows, weekly execution plan, and overall milestone expectations for the team.
 * [Issue #187](https://github.com/bounswe/bounswe2026group4/issues/187): Prepare and document the Final Milestone plan page, structuring the final implementation phase with its goals, sprint breakdown, risks, testing strategy, and completion criteria.
 * 
 
-## 4. Pull Requests:
+### 4. Pull Requests:
 * [PR #345](https://github.com/bounswe/bounswe2026group4/pull/345): Added the JWT token refresh endpoint (POST /auth/token/refresh/) and completed the authentication flow with refresh-token support.
     * Added tests for valid refresh tokens, invalid refresh tokens, blacklisted token reuse, and token rotation behavior. - [`backend/apps/users/tests/test_views.py`](https://github.com/bounswe/bounswe2026group4/blob/main/backend/apps/users/tests/test_views.py)
 * [PR #321](https://github.com/bounswe/bounswe2026group4/pull/321): Added backend delete support for stories by implementing DELETE /stories/<pk>/.
@@ -775,7 +775,7 @@ I took an active role in several core parts of the project, mainly focusing on b
     * Verified correct button navigation and successful rendering of API-fetched exchange rate data. - No dedicated test file.
 
 
-### Reviewed / Merged
+#### Reviewed / Merged
 * [PR #334](https://github.com/bounswe/bounswe2026group4/pull/334): Reviewed and merged the README rewrite that improved deployment and platform setup documentation.
 * [PR #304](https://github.com/bounswe/bounswe2026group4/pull/304): Reviewed and merged the CD workflow for automated production deployment.
 * [PR #298](https://github.com/bounswe/bounswe2026group4/pull/298): Reviewed and merged the backend media display API fix that was important for frontend integration.
@@ -792,7 +792,7 @@ I took an active role in several core parts of the project, mainly focusing on b
 * [PR #27](https://github.com/bounswe/bounswe2026group4/pull/27): Reviewed and merged the YAML issue-template bug fix.
 * [PR #24](https://github.com/bounswe/bounswe2026group4/pull/24): Reviewed and merged the issue template improvements, including the addition of the quick_issue template.
 
-## 5. Additional Information
+### 5. Additional Information
 * I contributed significantly to the **MVP demo planning** process by thinking through and documenting the demo flow in detail, preparing the story used during the presentation, and adding mock stories to the application to make the demo smoother and more effective.
 * I contributed to the project’s visual identity by helping choose the project name and designing logo assets for the wiki, mobile app, and web app.
 
