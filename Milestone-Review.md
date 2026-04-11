@@ -610,14 +610,16 @@ Areas for improvement:
 
 - [Communication Plan](https://github.com/bounswe/bounswe2026group4/wiki/Communication-Plan)
 - [Development Workflow Documentation](https://github.com/bounswe/bounswe2026group4/wiki/Development-Workflow-Documentation)
+- [Milestones Roadmap](https://github.com/bounswe/bounswe2026group4/wiki/Milestones-Roadmap)
+- [Core I](url)
 - [MVP Milestone Plan](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Milestone-Planing)
 - [Final Milestone Plan](https://github.com/bounswe/bounswe2026group4/wiki/Final-Milestone-Plan)
 - [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2026group4/wiki/Responsibility-Assignment-Matrix)
 - [MVP Demo Plan](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Demo-Plan)
-- [Test Plan & Coverage](https://github.com/bounswe/bounswe2026group4/wiki/Test-Plan-&-Coverage)
 - [Core Implementation Complete Milestone](https://github.com/bounswe/bounswe2026group4/wiki/Core-Implementation-Complete-Milestone)
 - [Weekly Meeting Notes (1–9)](https://github.com/bounswe/bounswe2026group4/wiki/Weekly-Meeting-1)
 - [Sub-team Meeting Notes](https://github.com/bounswe/bounswe2026group4/wiki/Backend-Team-Meeting-1)
+- [Github Projects Screenshots](https://github.com/bounswe/bounswe2026group4/wiki/Project-Roadmap-Screenshots)
 
 ---
 
