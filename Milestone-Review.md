@@ -8,55 +8,17 @@
 
 ## Table of Contents
 
-- [Team](#team)
 - [D6. Milestone Review](#d6-milestone-review)
   - [D6.1 Project Status](#d61-project-status)
-    - [Decisions Made During Development](#decisions-made-during-development)
-    - [Customer Feedback Summary](#customer-feedback-summary)
-    - [Requirements Elicitation Questions](#requirements-elicitation-questions)
   - [D6.2 Deliverables](#d62-deliverables)
-    - [Documentation Deliverables](#documentation-deliverables)
-    - [Software Deliverables](#software-deliverables)
-    - [Planned for Final Milestone](#planned-for-final-milestone)
-    - [Evaluation of Deliverable Status and Their Impact on the Project Plan](#evaluation-of-deliverable-status-and-their-impact-on-the-project-plan)
-    - [UX Design with Focus on Domain-Specific Nature](#ux-design-with-focus-on-domain-specific-nature)
-    - [API Documentation](#api-documentation)
   - [D6.3 Requirements](#d62-requirements)
-    - [1. User Role and Core Interaction Requirements](#1-user-role-and-core-interaction-requirements)
-    - [2. Authentication and Profile Requirements](#2-authentication-and-profile-requirements)
-    - [3. Story Display and Discovery Requirements](#3-story-display-and-discovery-requirements)
-    - [4. Story Submission and Media Requirements](#4-story-submission-and-media-requirements)
-    - [5. Non-Functional Requirements](#5-non-functional-requirements)
-    - [6. Explicitly Deferred Requirements](#6-explicitly-deferred-requirements)
   - [D6.4 Testing](#d64-testing)
     - [D6.4.1 Test Plan and Strategy](#d641-test-plan-and-strategy)
-      - [Testing Philosophy](#testing-philosophy)
-      - [What We Test Per Layer](#what-we-test-per-layer)
-      - [CI Pipeline Integration](#ci-pipeline-integration)
-      - [Test Configuration](#test-configuration)
     - [D6.4.2 Test Execution Reports](#d642-test-execution-reports)
-      - [Results Summary](#results-summary)
-      - [Backend Test Breakdown (569 tests across 29 files)](#backend-test-breakdown-569-tests-across-29-files)
-      - [Frontend Test Breakdown (363 tests across 33 files)](#frontend-test-breakdown-363-tests-across-33-files)
-      - [Mobile Test Breakdown (111 tests across 28 files)](#mobile-test-breakdown-111-tests-across-28-files)
     - [D6.4.3 Impact Analysis](#d643-impact-analysis)
-      - [Coverage](#coverage)
-      - [Bugs Detected Through Testing](#bugs-detected-through-testing)
   - [D6.5 Planning and Team Process](#d65-planning-and-team-process)
-    - [Description](#description)
-    - [Evaluation](#evaluation)
-    - [Links to Screenshots and Documents](#links-to-Screenshots-and-Documents)
 - [D7. Individual Contributions](#d7-individual-contributions)
 
-
-## Team
-
-| Subgroup | Members |
-|----------|---------|
-| Frontend | [Ömer Faruk Çelik](https://github.com/bounswe/bounswe2026group4/wiki/%C3%96mer-Faruk-%C3%87elik), [Sezin Doğan](https://github.com/bounswe/bounswe2026group4/wiki/Sezin-Do%C4%9Fan) |
-| Backend | [Aysu Keskin](https://github.com/bounswe/bounswe2026group4/wiki/Aysu-Keskin), [Kemal Mahmutoğulları](https://github.com/bounswe/bounswe2026group4/wiki/Kemal-Mahmutogullari), [Ahmet Çağdaş Girit](https://github.com/bounswe/bounswe2026group4/wiki/Ahmet-%C3%87a%C4%9Fda%C5%9F-Girit) |
-| DevOps | [Kemal Mahmutoğulları](https://github.com/bounswe/bounswe2026group4/wiki/Kemal-Mahmutogullari), [Aysu Keskin](https://github.com/bounswe/bounswe2026group4/wiki/Aysu-Keskin) |
-| Mobile | [Osman Yusuf Tosun](https://github.com/bounswe/bounswe2026group4/wiki/Osman-Yusuf-Tosun), [Mert Eren Kaplan](https://github.com/bounswe/bounswe2026group4/wiki/Mert-Eren-Kaplan), [Oğuz Semih Arık](https://github.com/bounswe/bounswe2026group4/wiki/Oguz-Semih-Arik) |
 ---
 
 # D6. Milestone Review
@@ -611,13 +573,13 @@ Areas for improvement:
 
 # D7. Individual Contributions
 
-| # | Name | Contribution Link |
-|---|------|-------------------|
-| 1 | Oguz Semih Arik | [Individual Contribution MVP](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Individual-Contribution-%E2%80%90-O%C4%9Fuz-Semih-Ar%C4%B1k) |
-| 2 | Omer Faruk Celik | [Individual Contribution MVP](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Individual-Contribution-%E2%80%90-Omer-Faruk-Celik) |
-| 3 | Sezin Doğan | [Individual Contribution MVP](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Individual-Contribution-%E2%80%90-Sezin-Dogan) |
-| 4 | Ahmet Cagdas Girit | [Individual Contribution MVP](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Individual-Contribution-%E2%80%90-Ahmet-Cagdas-Girit) |
-| 5 | Mert Eren Kaplan | [Individual Contribution MVP](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Individual-Contribution-%E2%80%90-MERT-EREN-KAPLAN) |
-| 6 | Aysu Keskin | [Individual Contribution MVP](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Individual-Contribution-%E2%80%90-Aysu-Keskin) |
-| 7 | Kemal Mahmutogullari | [Individual Contributions MVP](https://github.com/bounswe/bounswe2026group4/wiki/Kemal-Mahmuto%C4%9Fullar%C4%B1-Individual-Contributions-MVP) |
-| 8 | Osman Yusuf Tosun | [Individual Contribution MVP](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Individual-Contribution-%E2%80%90-Osman-Yusuf-Tosun) |
+| # | Name | Subgroup | Contribution Link |
+|---|------|----------|-------------------|
+| 1 | Oguz Semih Arik | Mobile | [Individual Contribution MVP](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Individual-Contribution-%E2%80%90-O%C4%9Fuz-Semih-Ar%C4%B1k) |
+| 2 | Omer Faruk Celik | Frontend | [Individual Contribution MVP](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Individual-Contribution-%E2%80%90-Omer-Faruk-Celik) |
+| 3 | Sezin Doğan | Frontend | [Individual Contribution MVP](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Individual-Contribution-%E2%80%90-Sezin-Dogan) |
+| 4 | Ahmet Cagdas Girit | Backend | [Individual Contribution MVP](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Individual-Contribution-%E2%80%90-Ahmet-Cagdas-Girit) |
+| 5 | Mert Eren Kaplan | Mobile | [Individual Contribution MVP](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Individual-Contribution-%E2%80%90-MERT-EREN-KAPLAN) |
+| 6 | Aysu Keskin | Backend, Dev-Ops | [Individual Contribution MVP](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Individual-Contribution-%E2%80%90-Aysu-Keskin) |
+| 7 | Kemal Mahmutogullari | Dev-Ops, Backend | [Individual Contributions MVP](https://github.com/bounswe/bounswe2026group4/wiki/Kemal-Mahmuto%C4%9Fullar%C4%B1-Individual-Contributions-MVP) |
+| 8 | Osman Yusuf Tosun |  Mobile |[Individual Contribution MVP](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Individual-Contribution-%E2%80%90-Osman-Yusuf-Tosun) |
