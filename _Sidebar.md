@@ -56,7 +56,8 @@
 - [MVP Demo Plan](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Demo-Plan)
 - [MVP Documentation 1 (D1-D5)](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Documentation-1)
 - [Final - Milestone Plan](https://github.com/bounswe/bounswe2026group4/wiki/Final-Milestone-Plan)
-- [Core Implementation Complete - Milestone Review](https://github.com/bounswe/bounswe2026group4/wiki/Milestone-Success-Report-%E2%80%90-Core-Implementation-Milestone)
+- [Core Implementation Complete - Milestone Review](https://github.com/bounswe/bounswe2026group4/wiki/Milestone-Success-Report-%E2%80%90-Core-Implementation-Milestone) 
+- [MVP- Milestone Review](https://github.com/bounswe/bounswe2026group4/wiki/Milestone-Review)
 
 ---
 
