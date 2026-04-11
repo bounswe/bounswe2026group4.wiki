@@ -361,7 +361,7 @@ Shared backend test fixtures are defined in `backend/conftest.py`: `user`, `seco
 
 ### D6.4.2 Test Execution Reports
 
-## Generated Unit Test Reports are [here](https://github.com/bounswe/bounswe2026group4/wiki/Generated-Unit-Test-Reports)
+#### Generated Unit Test Reports are [here](https://github.com/bounswe/bounswe2026group4/wiki/Generated-Unit-Test-Reports)
 
 #### Results Summary
 
