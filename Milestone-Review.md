@@ -473,17 +473,7 @@ The test suite covers **1,043 test functions** across 90 test files and ~13,160 
 
 8. **Mobile map pin drops** ([#302](https://github.com/bounswe/bounswe2026group4/pull/302)) — Story pins on the mobile map were not rendering because the marker component was receiving coordinates as strings instead of numbers. Caught through `MapScreen` tests. **Fix:** Added numeric type coercion in the map data mapper.
 
-#### Readiness
 
-**Functional readiness:** All core MVP features are implemented, tested, and deployed. The test suite of 1,043 tests provides confidence that authentication, story CRUD, map/feed views, search/filter, interactions (like/comment), image upload, and user profiles work correctly across all three platforms.
-
-**Test infrastructure readiness:** The CI pipeline automatically validates backend tests and mobile tests on every PR. Frontend lint and build checks run in CI; frontend tests run locally. All tests complete in under 15 seconds per platform, enabling fast iteration.
-
-**Known gaps for final milestone:**
-- Backend models for tags, gamification, notifications, reports, and moderation are implemented and tested at the model layer, but their API endpoints are not yet wired — reducing implementation risk for the next phase since the data layer is already validated.
-- Timeline view (strongly requested by evaluator) and admin panel are not started and will need new test suites.
-- Frontend test execution should be added to the CI pipeline to match backend and mobile coverage.
-- The single failing frontend test (locale-dependent date formatting) should be fixed by using locale-independent assertions.
 
 ---
 
