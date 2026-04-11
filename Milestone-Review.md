@@ -361,6 +361,8 @@ Shared backend test fixtures are defined in `backend/conftest.py`: `user`, `seco
 
 ### D6.4.2 Test Execution Reports
 
+## Generated Unit Test Reports are [here](https://github.com/bounswe/bounswe2026group4/wiki/Generated-Unit-Test-Reports)
+
 #### Results Summary
 
 | Platform | Test Files | Test Functions | Passed | Failed | Duration |
@@ -486,6 +488,11 @@ The test suite covers **1,043 test functions** across 90 test files and ~13,160 
 
 **Test infrastructure readiness:** The CI pipeline automatically validates backend tests and mobile tests on every PR. Frontend lint and build checks run in CI; frontend tests run locally. All tests complete in under 15 seconds per platform, enabling fast iteration.
 
+**Known gaps for final milestone:**
+- Backend models for tags, gamification, notifications, reports, and moderation are implemented and tested at the model layer, but their API endpoints are not yet wired — reducing implementation risk for the next phase since the data layer is already validated.
+- Timeline view (strongly requested by evaluator) and admin panel are not started and will need new test suites.
+- Frontend test execution should be added to the CI pipeline to match backend and mobile coverage.
+- The single failing frontend test (locale-dependent date formatting) should be fixed by using locale-independent assertions.
 
 ---
 
