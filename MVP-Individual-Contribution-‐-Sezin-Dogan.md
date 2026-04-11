@@ -4,15 +4,19 @@
 I focused primarily on frontend development, building the core content browsing and discovery features of the platform. My work spanned the full lifecycle of user-facing features: from the initial registration experience and shared UI components to the feed, story detail, and the search and filter system that the customer emphasized as critical. I also contributed to wiki organization, various design and documentation efforts throughout the project.
 
 ### 2. Main Contributions:
+* Set up the initial Docker environment for frontend development.
 * Implemented the registration page with comprehensive form validation and unit tests.
 * Built the feed view with story cards and pagination support.
 * Created the story detail page with full narrative display and metadata rendering.
-* Implemented the search bar and filter panel with time and location filters — a feature the customer identified as an absolute must.
+* Implemented the search bar and filter panel with time and location filters.
 * Built shared UI components: loading skeletons, error states, empty states, and toaster notifications.
-* Set up the initial Docker environment for frontend development.
-* Fixed navigation issues including duplicate controls and mobile responsiveness problems.
-* Added story interaction refinements (like/comment integration on the detail page).
-* Managed wiki organization and communication plan documentation.
+* Fixed navigation issues including duplicate controls and small view responsiveness problems.
+* Added story interactions like/comment integration on the detail page.
+* Managed wiki organization (both sidebar and home page) throughout the semester to ensure easy navigation.
+* Prepared the communication plan documentation.
+* Prepared the Milestones Roadmap Document to serve as an overview of our milestone scopes.
+* Organised various meeting agendas and tool notes in multiple meetings.
+* Acted as the speaker during the stakeholder meetings and clearly communicated our elicitation questions to the stakeholders, ensuring high quality feedback.
 
 ### 3. Significant Issues (Top 3 per category):
 
@@ -22,9 +26,9 @@ I focused primarily on frontend development, building the core content browsing 
 * [Issue #159](https://github.com/bounswe/bounswe2026group4/issues/159): Create the story detail page with full narrative display and metadata — the page where users read full stories, see media, and interact through likes and comments.
 
 #### Non-Code-Related:
+* [Issue #41](https://github.com/bounswe/bounswe2026group4/issues/41): Integrated discussed changes into the Functional Requirements document — merging admin and moderator roles into a single role, eliminating redundant requirements, clarifying timeline feature specifications, streamlining complaint and reporting procedures, and ensuring consistency across all functional specifications based on decisions from the second weekly meeting. 
 * [Issue #307](https://github.com/bounswe/bounswe2026group4/issues/307): Created and finalized the Communication Plan document, defining team communication channels, response time expectations, and meeting norms for the project.
 * [Issue #309](https://github.com/bounswe/bounswe2026group4/issues/309): Organized the wiki home page and sidebar to make project documentation more navigable and consistent for the whole team.
-* [Issue #289](https://github.com/bounswe/bounswe2026group4/issues/289): Distributed and documented roles for the Milestone Demo, coordinating who would present which parts of the application.
 
 ### 4. Pull Requests:
 * [PR #137](https://github.com/bounswe/bounswe2026group4/pull/137): Added the initial Dockerized frontend setup with the necessary configuration to run the frontend in a container during local development.
@@ -66,3 +70,5 @@ I focused primarily on frontend development, building the core content browsing 
 * Organized 3 meeting agendas and maintained wiki documentation throughout the milestone, keeping team records accessible and up to date.
 * Fixed critical UX issues that directly improved the demo experience: enforcing character limits on story cards prevented layout breakage, and increasing the map pin limit ensured more stories were visible during the live demo.
 * Coordinated with the backend team on API integration details, bridging alignment between frontend expectations and backend responses throughout the implementation phase.
+* Did extensive manual end to end testing on the web app, detected 5 bugs and opened issues for all of them, making sure the related team was informed. 
+* Took active roles in all the meetings, ensuring no important points/topics were forgotten or overlooked.
