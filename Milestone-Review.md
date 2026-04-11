@@ -639,7 +639,7 @@ Areas for improvement:
 ---
 
 ## 4. Kemal Mahmutogullari
-
+[Kemal Mahmutoğulları Individual Contributions](https://github.com/bounswe/bounswe2026group4/wiki/Kemal-Mahmuto%C4%9Fullar%C4%B1-Individual-Contributions-MVP)
 ---
 
 ## 5. Ahmet Cagdas Girit
