@@ -7,7 +7,7 @@ I took an active role in several core parts of the project, mainly focusing on b
 * Set up the initial Django backend architecture and project structure.
 * Implemented the project’s core authentication and authorization backend.
 * Developed major story discovery endpoints, including the feed, search, and map APIs.
-* Added essential user/account and interaction flows such as /users/me/, comments, story deletion, and token refresh.
+* Added essential user/account and interaction flows such as /users/me/ endpoints, comments, story deletion, and token refresh.
 * Improved API responses for frontend integration by adding contributor, media, and interaction-related fields, and fixed related performance issues.
 * Supported backend infrastructure and team workflow through Docker setup, .gitignore, and CORS configuration.
 * Contributed significantly to the creation and refinement of the requirements document by helping shape its core structure and expanding it with many new and more detailed requirement items.
