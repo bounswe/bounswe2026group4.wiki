@@ -116,7 +116,7 @@ StoryMap is a platform where users share historical stories tied to geographic l
 - The evaluator was satisfied with the demo overall.
 - Positive feedback on the use of childhood imagery in the demo scenario.
 - The evaluator strongly emphasized wanting a **timeline feature** in the final milestone.
-- Expected behavior: clicking a map pin should show ALL stories at that location, not just one.
+- Expected behavior: user should be able to see all the stories associated with a place in a time-line format.
 
 ### Requirements Elicitation Questions
 
