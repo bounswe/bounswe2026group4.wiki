@@ -506,56 +506,75 @@ The test suite covers **1,043 test functions** across 90 test files and ~13,160 
 
 ## D6.5 Planning and Team Process
 
-### Team Organization
+### Description
 
-- **Project Management:** GitHub Projects board used to track issues, PRs, and overall progress. Each task is represented as an issue with labels for type, area, priority, and effort.
-- **Communication:** Discord server for asynchronous communication. Weekly in-person or online meetings for synchronization.
-- **Code Reviews:** All pull requests require at least 1 approval before merge. This policy caught several bugs early (CORS, media 404s, navigation conflicts).
-- **Branching Strategy:** Feature branches with naming conventions (`feat/`, `fix/`, `docs/`, `refactor/`, `chore/`).
-- **CI/CD:** Automated testing on every PR via GitHub Actions. Automatic deployment to production on merge to main.
+The team of 8 members was organized into three sub-teams from the start of the semester and operated under a shared set of documented processes throughout the project.
 
-### Team Structure
+The process was centered around:
 
-| Subgroup | Members | Scope |
-|----------|---------|-------|
-| Frontend | Omer Faruk Celik, Sezin Dogan | React web application |
-| Backend + DevOps | Aysu Keskin, Kemal Mahmutogullari, Ahmet Cagdas Girit | Django API, database, infrastructure |
-| Mobile | Osman Yusuf Tosun, Mert Eren Kaplan, Oguz Semih Arik | React Native mobile app |
+- **GitHub issues and pull requests** as the main technical coordination mechanism — all tasks were tracked as issues, all changes went through PRs with at least 1 required approval before merge, and no direct pushes to `main` were permitted
+- **Google Meets** for weekly Monday evening full-team meetings (9 held across the semester), covering progress updates, blockers, and planning for the upcoming period
+- **Sub-team meetings** held as needed for detailed technical coordination within frontend, backend, and mobile groups (7 sub-team meetings documented)
+- **Wiki-based documentation** for planning, meeting notes, customer feedback, scenarios, and milestone artifacts — kept current throughout the semester
+- **Structured branching and commit conventions** (`feat/`, `fix/`, `refactor/`, `docs/` prefixes; `type: description` commit format) enforced across all sub-teams
 
-### Meeting History
+Planning was organized in two phases. The MVP was planned in a [3-week sprint](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Milestone-Planing) (March 15 – April 6) with explicit in-scope / out-of-scope decisions, a risk register, and a Definition of Done. An internal [Core Implementation Complete gate](https://github.com/bounswe/bounswe2026group4/wiki/Core-Implementation-Complete-Milestone) was set for April 2 to confirm all core features were working before the polish and deployment phase. The final milestone was planned in a [5-week sprint](https://github.com/bounswe/bounswe2026group4/wiki/Final-Milestone-Plan) with weekly gates (FM1–FM5) covering all remaining features. One process adjustments were made during the semester: Oğuz Semih Arık transferred from the backend team to the mobile team due to imbalanced workloads. Minor scope changes happened in the Milestone plans which were all documented in the related wiki pages.
 
-- **Full-team meetings:** 9 meetings documented on the wiki
-- **Sub-team meetings:** Backend (2), Frontend (3), Mobile (2)
-- **Customer meetings:** 2 meetings for requirements validation
-- **MVP planning meeting:** April 2, 2026
-- **Demo rehearsals:** 3-4 rehearsals before the presentation on April 8, 2026
+### Evaluation
 
-### Key Milestones
+**Version Control**
 
-| Period | Activities |
-|--------|------------|
-| Feb 12-17 | Project setup, issue templates, wiki structure |
-| Feb 18-25 | Customer meetings, requirements elicitation |
-| Mar 2-15 | Design documents (UML, scenarios, mockups), stub application |
-| Mar 18-22 | Project skeleton setup (Django, React, Expo), Docker, CI pipeline |
-| Mar 22-28 | Core backend (auth, story model, database), frontend auth pages |
-| Mar 28 - Apr 2 | Full feature implementation sprint (feed, map, search, profiles, interactions) |
-| Apr 2-7 | Bug fixes, deployment, demo preparation, pre-release |
-| Apr 8 | MVP demo presentation |
+Every change followed the same path: GitHub issue → named branch (`feat/`, `fix/`) → PR with at least 1 approval → merge, with direct pushes to `main` blocked. The review policy paid off in concrete terms — it caught a CORS misconfiguration, image 404s from missing media URL patterns, a duplicate navbar overlapping the app layout, and map pins rendering as strings instead of numbers on mobile, none of which reached production. Commit conventions (`type: description`) kept the history readable across three platforms.
 
-### Process Evaluation
+**Project Management**
 
-**What worked well:**
-- GitHub Projects provided good visibility into task distribution and progress across the team.
-- The PR review process caught bugs early (CORS, media 404s, navigation conflicts), preventing them from reaching production.
-- The sub-team structure enabled effective parallel development across frontend, backend, and mobile.
-- Docker-based development environment ensured consistency across team members' machines.
-- The CD pipeline reduced deployment friction -- merging to main automatically deploys to production.
-- The mobile team's switch to React Native/Expo was a good decision for cross-platform development speed.
+Running web, mobile, and backend in parallel required explicit planning. The MVP was structured as a 3-week sprint with an internal April 2 gate (Core Implementation Complete) to confirm all end-to-end flows worked before the deployment phase began. Deferred features were listed by name with documented rationale — not vaguely cut — so scope stayed stable in the final sprint. Nine full-team and seven sub-team meetings were held across the semester, all documented on the wiki. Ownership was tracked via the Responsibility Assignment Matrix.
 
-**Challenges:**
-- The tight timeline required an intense development sprint in the final two weeks before the MVP demo.
-- Coordinating API contracts between frontend/mobile and backend required close communication.
+**Collaboration**
+
+The communication plan required that decisions made verbally be written back to GitHub — no undocumented decisions. The MVP demo was prepared as a structured operation: assigned presenter roles, a timed 8-minute script built around a single narrative scenario (Eski Çınar Parkı), pre-seeded live data, and a documented fallback plan for each failure mode. This specificity in demo preparation directly shaped the positive evaluator feedback.
+
+**Design Tools**
+
+UML artifacts (4 use-case diagrams, 1 class diagram, 8 per-member sequence diagrams) were authored in PlantUML and committed to the wiki, keeping them version-controlled alongside the code. The same scenarios written for requirements elicitation drove the mockups — and one of them (Eski Çınar Parkı) became the narrative spine of the MVP demo, giving the design artifacts continuity all the way through to presentation day.
+
+**Development Stack**
+
+- **Frontend:** React 19 (Vite) + Tailwind CSS + shadcn/ui + Leaflet
+- **Mobile:** React Native (Expo 54) + react-native-maps
+- **Backend:** Django 4.2 (DRF) + MySQL 8.0 + JWT
+- **Deployment:** Docker Compose, Nginx, DigitalOcean VPS, HTTPS
+
+**Testing**
+
+1,043 automated tests across three platforms: 569 backend (pytest against a real MySQL instance via Docker — intentionally not mocked, to catch migration and constraint issues), 363 frontend (Vitest + Testing Library), 111 mobile (jest-expo). The suite caught a JWT refresh race condition independently on both frontend and mobile, and a missing `contributor_name` field in story serializers that would have forced redundant API calls on every feed render. All three core user flows were verified manually on the production URL before the demo.
+
+**Reflection**
+
+What worked well:
+
+- The PR review policy and named scope boundary kept quality high and the final sprint focused — buffer days were spent on polish, not on firefighting integration failures.
+- The CI/CD pipeline made deployment automatic on merge to main; Docker environment parity meant production behavior matched local development throughout.
+- Sub-team ownership with documented API contracts let frontend, backend, and mobile progress in parallel without waiting on each other.
+
+Areas for improvement:
+
+- Most implementation compressed into the last two weeks of the sprint; workload should be distributed earlier, and team members should flag overloaded tasks sooner so others can step in before it compounds.
+- API shape mismatches (e.g., missing `contributor_name`, token refresh race condition) surfaced only at integration or test time. A shared OpenAPI contract agreed before frontend and mobile begin consuming endpoints would catch these earlier.
+- Frontend unit tests ran locally but were not enforced in CI during the MVP phase. This is a committed fix for the final milestone, not a deferred one.
+
+### Links to Screenshots and Documents
+
+- [Communication Plan](https://github.com/bounswe/bounswe2026group4/wiki/Communication-Plan)
+- [Development Workflow Documentation](https://github.com/bounswe/bounswe2026group4/wiki/Development-Workflow-Documentation)
+- [MVP Milestone Plan](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Milestone-Planing)
+- [Final Milestone Plan](https://github.com/bounswe/bounswe2026group4/wiki/Final-Milestone-Plan)
+- [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2026group4/wiki/Responsibility-Assignment-Matrix)
+- [MVP Demo Plan](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Demo-Plan)
+- [Test Plan & Coverage](https://github.com/bounswe/bounswe2026group4/wiki/Test-Plan-&-Coverage)
+- [Core Implementation Complete Milestone](https://github.com/bounswe/bounswe2026group4/wiki/Core-Implementation-Complete-Milestone)
+- [Weekly Meeting Notes (1–9)](https://github.com/bounswe/bounswe2026group4/wiki/Weekly-Meeting-1)
+- [Sub-team Meeting Notes](https://github.com/bounswe/bounswe2026group4/wiki/Backend-Team-Meeting-1)
 
 ---
 
