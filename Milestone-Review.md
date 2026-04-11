@@ -191,7 +191,7 @@ From a project planning perspective, the completion of the core MVP deliverables
 In conclusion, the current deliverable status reflects a successful MVP strategy: the project achieved its essential goals, delivered the main user journey in a deployable form, and created a solid technical and documentation foundation for the remaining milestone work. The incomplete deliverables do not indicate a planning failure; rather, they reflect conscious scope control decisions made to ensure that the most critical features were completed with adequate implementation, testing, documentation, and deployment quality.
 
 ### UX Design with Focus on Domain-Specific Nature
-Link here
+[UX Design](https://github.com/bounswe/bounswe2026group4/wiki/MVP-%E2%80%90-UX-design)
 
 ### API Documentation 
 
