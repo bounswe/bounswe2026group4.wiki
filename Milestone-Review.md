@@ -801,7 +801,7 @@ I took an active role in several core parts of the project, mainly focusing on b
 * [Issue #140](https://github.com/bounswe/bounswe2026group4/issues/140): Implement the public story feed endpoint, which became one of the core discovery APIs of the platform.
 * [Issue #267](https://github.com/bounswe/bounswe2026group4/issues/267): Implement comment endpoints for stories, adding one of the main interaction features of the platform.
 
-#### Non-Code-Related / Coordination / Infrastructure-Supporting:
+#### Non-Code-Related:
 * [Issue #31](https://github.com/bounswe/bounswe2026group4/issues/31): Finalize the initial project requirements, helping define the main structure of the requirements document and refine the system’s functional and non-functional requirements in a more detailed and testable way.
 * [Issue #100](https://github.com/bounswe/bounswe2026group4/issues/100): Prepare the MVP Milestone Planning & Documentation, defining the MVP scope, core user flows, weekly execution plan, and overall milestone expectations for the team.
 * [Issue #187](https://github.com/bounswe/bounswe2026group4/issues/187): Prepare and document the Final Milestone plan page, structuring the final implementation phase with its goals, sprint breakdown, risks, testing strategy, and completion criteria.
