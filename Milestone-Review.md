@@ -631,6 +631,7 @@ Areas for improvement:
 
 ## 2. Omer Faruk Celik
 [Omer Faruk Celik Individual Contribution MVP](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Individual-Contribution-%E2%80%90-Omer-Faruk-Celik)
+
 ---
 
 ## Sezin Doğan
