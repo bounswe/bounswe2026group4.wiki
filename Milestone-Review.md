@@ -53,10 +53,9 @@
 
 | Subgroup | Members |
 |----------|---------|
-| Frontend | Omer Faruk Celik ([[omarreis01](https://github.com/omarreis01)](https://github.com/omarreis01)), Sezin Dogan ([[sezindogan](https://github.com/sezindogan)](https://github.com/sezindogan)) |
-| Backend + DevOps | Aysu Keskin ([[AysuKeskin](https://github.com/AysuKeskin)](https://github.com/AysuKeskin)), Kemal Mahmutogullari ([[KmalM](https://github.com/KmalM)](https://github.com/KmalM)), Ahmet Cagdas Girit ([[AHMET-CAGDAS-GIRIT](https://github.com/AHMET-CAGDAS-GIRIT)](https://github.com/AHMET-CAGDAS-GIRIT)) |
-| Mobile | Osman Yusuf Tosun ([[OsmanYusufTosun](https://github.com/OsmanYusufTosun)](https://github.com/OsmanYusufTosun)), Mert Eren Kaplan ([[MertErenKaplan](https://github.com/MertErenKaplan)](https://github.com/MertErenKaplan)), Oguz Semih Arik ([[OguzSemih](https://github.com/OguzSemih)](https://github.com/OguzSemih)) |seperate backend and devops, kemal and aysu are devops and kemal aysu çağdaş are backend
-
+| Frontend | Omer Faruk Celik ([omarreis01](https://github.com/omarreis01)), Sezin Dogan ([sezindogan](https://github.com/sezindogan)) |
+| Backend + DevOps | Aysu Keskin ([AysuKeskin](https://github.com/AysuKeskin)), Kemal Mahmutogullari ([KmalM](https://github.com/KmalM)), Ahmet Cagdas Girit ([AHMET-CAGDAS-GIRIT](https://github.com/AHMET-CAGDAS-GIRIT)) |
+| Mobile | Osman Yusuf Tosun ([OsmanYusufTosun](https://github.com/OsmanYusufTosun)), Mert Eren Kaplan ([MertErenKaplan](https://github.com/MertErenKaplan)), Oguz Semih Arik ([OguzSemih](https://github.com/OguzSemih)) |
 ---
 
 # D6. Milestone Review
