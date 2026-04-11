@@ -613,106 +613,13 @@ Areas for improvement:
 
 # D7. Individual Contributions
 
----
-
-## 1. Oguz Semih Arik
-[Oguz Semih Arik Individual Contribution MVP](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Individual-Contribution-%E2%80%90-O%C4%9Fuz-Semih-Ar%C4%B1k)
-
----
-
-## 2. Omer Faruk Celik
-[Omer Faruk Celik Individual Contribution MVP](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Individual-Contribution-%E2%80%90-Omer-Faruk-Celik)
-
----
-
-## Sezin Doğan
-[Sezin Doğan Individual Contribution MVP](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Individual-Contribution-%E2%80%90-Sezin-Dogan)
-
----
-
-## 4. Kemal Mahmutogullari
-[Kemal Mahmutoğulları Individual Contributions](https://github.com/bounswe/bounswe2026group4/wiki/Kemal-Mahmuto%C4%9Fullar%C4%B1-Individual-Contributions-MVP)
----
-
-## 5. Ahmet Cagdas Girit
-
-- **Subgroup:** Backend
-- **Responsibilities:** Backend development support, bug fixes, documentation
-
-### Main Contributions
-
-- Fixed the media display API bug that caused uploaded images to return 404 errors.
-- Implemented password hashing for user security.
-- Working on bounding-box geographic filtering for search and map endpoints.
-- Documented MVP presentation observer notes capturing evaluator feedback.
-- Created sequence diagrams and use case diagrams.
-
-### Significant Issues
-
-**Code-Related:**
-
-| Issue | Description |
-|-------|-------------|
-| [#294](https://github.com/bounswe/bounswe2026group4/issues/294) | Media files not served in development -- fixed critical bug where uploaded images returned 404 |
-| [#115](https://github.com/bounswe/bounswe2026group4/issues/115) | Add password hashing -- essential security feature |
-| [#274](https://github.com/bounswe/bounswe2026group4/issues/274) | Bounding-box filtering on search and filter endpoints (in progress) |
-
-**Non-Code-Related:**
-
-| Issue | Description |
-|-------|-------------|
-| [#350](https://github.com/bounswe/bounswe2026group4/issues/350) | Documented observer notes from MVP presentation (with Oğuz) |
-| [#106](https://github.com/bounswe/bounswe2026group4/issues/106) | Created Meeting 6 agenda |
-| [#63](https://github.com/bounswe/bounswe2026group4/issues/63) | Created sequence diagram for scenario 4 |
-
-### Pull Requests
-
-| PR | Title | Changes |
-|----|-------|---------|
-| [#298](https://github.com/bounswe/bounswe2026group4/pull/298) | Bug fix for media display API (fixed critical image serving issue) | +4 / -0 |
-| [#340](https://github.com/bounswe/bounswe2026group4/pull/340) | Added lat/lng filtering for stories/feed and stories/map (open) | +108 / -6 |
-| [#89](https://github.com/bounswe/bounswe2026group4/pull/89) | Stub app button | +32 / -2 |
-
-**Reviews:**
-No PR reviews submitted during this milestone.
-
-### Tests
-
-- Contributed to backend test files for media serving and story endpoint validation in `backend/apps/media/tests/` and `backend/apps/stories/tests/`.
-
-### Additional Information
-
-- Documented the MVP presentation observer notes which captured critical evaluator feedback, including the request for a timeline feature and the expected behavior of map pins showing all stories at a location.
-- Created UML diagrams (use case diagram for Scenario 4, sequence diagram).
-- Focused on fixing critical bugs that unblocked other team members.
-
----
-
-## 6. Aysu Keskin
-[Aysu Keskin Individual Contribution](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Individual-Contribution-%E2%80%90-Aysu-Keskin)
-
----
-
-## 6. Osman Yusuf Tosun
-[Osman Yusuf Tosun Individual Contribution MVP](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Individual-Contribution-%E2%80%90-Osman-Yusuf-Tosun)
-
----
-
-## 7. Mert Eren Kaplan
-[MERT EREN KAPLAN Individual Contribution MVP](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Individual-Contribution-%E2%80%90-MERT-EREN-KAPLAN)
-
----
-
-
-## D7 Summary
-
-| Member | Subgroup | PRs Authored | PRs Reviewed | Issues (Code) | Issues (Non-Code) |
-|--------|----------|-------------|-------------|---------------|-------------------|
-| Ömer Faruk Çelik | Frontend | 11 | 12 | 18 | 17 |
-| Sezin Doğan | Frontend | 13 | 8 | 27 | 21 |
-| Aysu Keskin | Backend | 20 | 14 | 30 | 22 |
-| Kemal Mahmutoğulları | Backend + DevOps | 17 | 14 | 23 | 22 |
-| Ahmet Çağdaş Girit | Backend | 5 | 0 | 3 | 9 |
-| Osman Yusuf Tosun | Mobile | 9 | 10 | 15 | 12 |
-| Mert Eren Kaplan | Mobile | 13 | 6 | 17 | 12 |
-| Oğuz Semih Arık | Mobile | 11 | 11 | 9 | 12 |
+| # | Name | Contribution Link |
+|---|------|-------------------|
+| 1 | Oguz Semih Arik | [Individual Contribution MVP](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Individual-Contribution-%E2%80%90-O%C4%9Fuz-Semih-Ar%C4%B1k) |
+| 2 | Omer Faruk Celik | [Individual Contribution MVP](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Individual-Contribution-%E2%80%90-Omer-Faruk-Celik) |
+| 3 | Sezin Doğan | [Individual Contribution MVP](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Individual-Contribution-%E2%80%90-Sezin-Dogan) |
+| 4 | Kemal Mahmutogullari | [Individual Contributions MVP](https://github.com/bounswe/bounswe2026group4/wiki/Kemal-Mahmuto%C4%9Fullar%C4%B1-Individual-Contributions-MVP) |
+| 5 | Ahmet Cagdas Girit | [Individual Contribution MVP](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Individual-Contribution-%E2%80%90-Ahmet-Cagdas-Girit) |
+| 6 | Aysu Keskin | [Individual Contribution MVP](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Individual-Contribution-%E2%80%90-Aysu-Keskin) |
+| 7 | Osman Yusuf Tosun | [Individual Contribution MVP](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Individual-Contribution-%E2%80%90-Osman-Yusuf-Tosun) |
+| 8 | Mert Eren Kaplan | [Individual Contribution MVP](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Individual-Contribution-%E2%80%90-MERT-EREN-KAPLAN) |
