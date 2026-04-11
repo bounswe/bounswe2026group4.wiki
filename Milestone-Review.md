@@ -363,16 +363,7 @@ Shared backend test fixtures are defined in `backend/conftest.py`: `user`, `seco
 
 #### Generated Unit Test Reports are [here](https://github.com/bounswe/bounswe2026group4/wiki/Generated-Unit-Test-Reports)
 
-#### Results Summary
 
-| Platform | Test Files | Test Functions | Passed | Failed | Duration |
-|----------|-----------|---------------|--------|--------|----------|
-| Backend | 29 | 569 | 569* | 0 | ~15s (CI) |
-| Frontend | 33 | 363 | 362 | 1 | 5.55s |
-| Mobile | 28 | 111 | 111 | 0 | 5.43s |
-| **Total** | **90** | **1,043** | **1,042** | **1** | — |
-
-\* Backend tests pass in CI (MySQL 8.0 service container). Cannot run locally without Docker.
 
 #### Backend Test Breakdown (569 tests across 29 files)
 
