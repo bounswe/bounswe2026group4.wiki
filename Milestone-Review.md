@@ -1,4 +1,4 @@
-# CMPE354 D6-D7 Milestone Deliverable - Group 4
+# CMPE354 D6-D7 Milestone Deliverable
 
 **Project:** Local History Story Map (StoryMap)   
 **Group:** 4    
@@ -53,9 +53,10 @@
 
 | Subgroup | Members |
 |----------|---------|
-| Frontend | Omer Faruk Celik ([omarreis01](https://github.com/omarreis01)), Sezin Dogan ([sezindogan](https://github.com/sezindogan)) |
-| Backend + DevOps | Aysu Keskin ([AysuKeskin](https://github.com/AysuKeskin)), Kemal Mahmutogullari ([KmalM](https://github.com/KmalM)), Ahmet Cagdas Girit ([AHMET-CAGDAS-GIRIT](https://github.com/AHMET-CAGDAS-GIRIT)) |
-| Mobile | Osman Yusuf Tosun ([OsmanYusufTosun](https://github.com/OsmanYusufTosun)), Mert Eren Kaplan ([MertErenKaplan](https://github.com/MertErenKaplan)), Oguz Semih Arik ([OguzSemih](https://github.com/OguzSemih)) |
+| Frontend | [Ömer Faruk Çelik](https://github.com/bounswe/bounswe2026group4/wiki/%C3%96mer-Faruk-%C3%87elik), [Sezin Doğan](https://github.com/bounswe/bounswe2026group4/wiki/Sezin-Do%C4%9Fan) |
+| Backend | [Aysu Keskin](https://github.com/bounswe/bounswe2026group4/wiki/Aysu-Keskin), [Kemal Mahmutoğulları](https://github.com/bounswe/bounswe2026group4/wiki/Kemal-Mahmutogullari), [Ahmet Çağdaş Girit](https://github.com/bounswe/bounswe2026group4/wiki/Ahmet-%C3%87a%C4%9Fda%C5%9F-Girit) |
+| DevOps | [Kemal Mahmutoğulları](https://github.com/bounswe/bounswe2026group4/wiki/Kemal-Mahmutogullari), [Aysu Keskin](https://github.com/bounswe/bounswe2026group4/wiki/Aysu-Keskin) |
+| Mobile | [Osman Yusuf Tosun](https://github.com/bounswe/bounswe2026group4/wiki/Osman-Yusuf-Tosun), [Mert Eren Kaplan](https://github.com/bounswe/bounswe2026group4/wiki/Mert-Eren-Kaplan), [Oğuz Semih Arık](https://github.com/bounswe/bounswe2026group4/wiki/Oguz-Semih-Arik) |
 ---
 
 # D6. Milestone Review
