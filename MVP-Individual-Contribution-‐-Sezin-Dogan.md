@@ -72,4 +72,5 @@ I focused primarily on frontend development, building the core content browsing 
 * Fixed critical UX issues that directly improved the demo experience: enforcing character limits on story cards prevented layout breakage, and increasing the map pin limit ensured more stories were visible during the live demo.
 * Coordinated with the backend team on API integration details, bridging alignment between frontend expectations and backend responses throughout the implementation phase.
 * Did extensive manual end to end testing on the web app, detected 5 bugs and opened issues for all of them, making sure the related team was informed. 
-* Took active roles in all the meetings, ensuring no important points/topics were forgotten or overlooked.
+* Took active roles in all meetings, ensuring no important points/topics were forgotten or overlooked.
+* Took an active role as the Web Narrator in the MVP Presentation.
