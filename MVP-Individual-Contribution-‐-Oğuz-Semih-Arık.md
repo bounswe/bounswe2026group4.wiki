@@ -1,4 +1,4 @@
-## 8. Oguz Semih Arik
+## Oguz Semih Arik
 
 - **Subgroup:** Mobile
 - **Responsibilities:** Mobile development, mobile story features, backend story endpoints
