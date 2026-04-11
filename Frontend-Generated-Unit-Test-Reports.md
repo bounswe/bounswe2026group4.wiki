@@ -1,6 +1,8 @@
 # Frontend Generated Unit Test Reports
 
-_Auto-generated: 2026-04-11 16:52 UTC — CI run_
+_Auto-generated: 2026-04-11 17:00 UTC — CI run_
+
+**[📄 View full HTML report](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/bounswe/bounswe2026group4/Frontend-Generated-Unit-Test-Reports.html)**
 
 ---
 
