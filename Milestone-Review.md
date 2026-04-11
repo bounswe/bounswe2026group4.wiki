@@ -715,7 +715,6 @@ I took an active role in several core parts of the project, mainly focusing on b
 * Added essential user/account and interaction flows such as /users/me/, comments, story deletion, and token refresh.
 * Improved API responses for frontend integration by adding contributor, media, and interaction-related fields, and fixed related performance issues.
 * Supported backend infrastructure and team workflow through Docker setup, .gitignore, and CORS configuration.
-* 
 * Contributed significantly to the creation and refinement of the requirements document by helping shape its core structure and expanding it with many new and more detailed requirement items.
 * Contributed to the identification and refinement of the elicitation questions, and took part in the preparation and execution of the customer and stakeholder meeting process.
 * Played a major role in the project’s class diagram work, from early development to the preparation of the final consolidated version.
