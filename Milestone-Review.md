@@ -245,69 +245,154 @@ The backend exposes 20 documented endpoints:
 
 ---
 
-## D6.3 Requirements
+### D6.3 Requirements Covered During MVP
 
-The following requirements from the Software Requirements Specification were addressed in this milestone. Status indicators: completed, in progress, or not started.
+This milestone focused on implementing the requirements necessary to deliver the core MVP flow of the platform. Based on the MVP scope and feature requirements mapping, the covered requirements are grouped below by functional area. 
 
-### 1.1 User Roles
+#### 1. User Role and Core Interaction Requirements
 
-| Requirement | Description | Status |
-|-------------|-------------|--------|
-| 1.1.1 | **Unregistered Users (Guests):** Read-only access to map, feed, stories, search, and filter | Completed |
-| 1.1.2 | **Registered Users:** Create/edit stories, like, comment, save, report, manage profile | Partially Completed (report and save in progress) |
-| 1.1.3 | **Admins:** Review reports, remove stories/comments, ban users | Not Started (planned for final milestone) |
+The following guest and registered user requirements were fully covered during MVP:
 
-### 1.2 Authentication and Profile
+- **1.1.1.1** Unregistered users shall be able to view stories on the map interface.
+- **1.1.1.2** Unregistered users shall be able to view stories in feed format.
+- **1.1.1.3** Unregistered users shall be able to open and read full story details.
+- **1.1.1.4** Unregistered users shall be able to view story metadata.
+- **1.1.1.5** Unregistered users shall be able to search locations on the map interface.
+- **1.1.1.6** Unregistered users shall be able to filter stories based on metadata.
+- **1.1.1.7** Unregistered users shall be able to register/create an account.
+- **1.1.1.8** Unregistered users shall have read-only access and shall not be able to perform restricted actions such as like, comment, save, submit, or report stories.
 
-| Requirement | Description | Status |
-|-------------|-------------|--------|
-| 1.2.1 | Registration with unique email, unique username, password (8+ chars, mixed case + number) | Completed |
-| 1.2.2 | Login/logout with JWT tokens | Completed |
-| 1.2.3 | Token refresh mechanism | Completed |
-| 1.2.4 | Email verification (6-digit code) | In Progress (model ready, integration pending) |
-| 1.2.5 | Password reset | Not Started |
-| 1.2.6 | Profile fields: photo, location, birth date, bio with privacy toggles | Completed |
-| 1.2.7 | Public profile: username, photo, location, contribution count, bio | Completed |
+- **1.1.2.1** Registered users shall be able to log in by providing email and password and log out securely.
+- **1.1.2.2** Registered users shall be able to create and submit stories.
+- **1.1.2.3** Registered users shall be able to edit their own stories.
+- **1.1.2.4** Registered users shall be able to like stories.
+- **1.1.2.5** Registered users shall be able to comment on stories.
+- **1.1.2.10** Registered users shall be able to do everything the unregistered users can do. 
 
-### 1.3 Story Display
+The following user-related requirement was partially covered:
 
-| Requirement | Description | Status |
-|-------------|-------------|--------|
-| 1.3.1 | Map view with pins, coordinates, preview popup | Completed |
-| 1.3.2 | Feed view with card format, sorting, pagination | Completed |
-| 1.3.3 | Story page with full narrative, metadata, multimedia, interactions | Completed |
-| 1.3.4 | Timeline view | Not Started (planned for final milestone) |
-| 1.3.5 | Search by title, narrative, location | Completed |
-| 1.3.6 | Filtering by time and location | Completed (tag/topic and radius filtering pending) |
-| 1.3.7 | Tags (max 3, lowercase-dash format) | In Progress (models done, API pending) |
+- **1.1.2.7** Registered users shall be able to remove their like, comment and bookmark.  
+  MVP coverage includes removing likes and comments, but not bookmark removal, since saved stories/bookmarks were deferred.
 
-### 1.4 Story Submission
+- **1.1.2.9** Registered users shall be able to manage their profile information and visibility settings.  
+  MVP coverage was limited to a minimal profile implementation centered on username, contribution count, submitted stories, and a limited subset of profile fields. 
 
-| Requirement | Description | Status |
-|-------------|-------------|--------|
-| 1.4.1 | Required fields: title, narrative, geographic location, place name, time info | Completed |
-| 1.4.2 | Flexible time resolution (exact year, approximate, decade, year range) | Completed |
-| 1.4.3 | Media: image upload | Completed |
-| 1.4.4 | Media: audio/video upload | Not Started |
-| 1.4.5 | Contributor visibility toggle | Completed |
+#### 2. Authentication and Profile Requirements
 
-### 1.5-1.7 Advanced Features
+The following authentication requirements were fully covered during MVP:
 
-| Requirement | Description | Status |
-|-------------|-------------|--------|
-| 1.5 | Reporting and Moderation | In Progress (models done, API pending) |
-| 1.6 | Notifications | In Progress (models done, API pending) |
-| 1.7 | Gamification (Points/Badges) | In Progress (models + logic done, API pending) |
+- **1.2.1.1** The system shall require a unique email address during registration.
+- **1.2.1.3** The system shall require a unique user name during registration.
+- **1.2.1.4** The system shall require a password that meets the specified criteria during registration.
+- **1.2.1.5** The system shall require password confirmation during registration.
+- **1.2.1.6** The system shall authenticate users via email and password during log-in.
+- **1.2.1.7** The system shall allow users to log out of their account.
+- **1.2.1.8** The system shall allow users to change their password after logging in.
+- **1.2.1.10** The system shall provide meaningful error messages for failed login attempts without exposing personal data. 
 
-### Non-Functional Requirements
+The following profile-related requirement was partially covered:
 
-| Requirement | Description | Status |
-|-------------|-------------|--------|
-| NF-1 | HTTPS encryption | Completed |
-| NF-2 | Password hashing | Completed |
-| NF-3 | JWT-based authentication | Completed |
-| NF-4 | Responsive layout | Completed |
-| NF-5 | Docker containerization | Completed |
+- **1.2.2.1** The system shall allow users to optionally provide and update profile information.  
+  Within MVP, this was covered only partially, limited to **bio** support rather than the full profile field set. 
+
+#### 3. Story Display and Discovery Requirements
+
+The following map, feed, and story page requirements were fully covered during MVP:
+
+- **1.3.1.1** The platform shall allow users to select a specific geographic location on the map when creating a story.
+- **1.3.1.2** The system shall require users to provide a place name in addition to selecting the geographic location.
+- **1.3.1.3** The platform shall display stories on the map, each represented by a pin associated with a specific geographic coordinate.
+- **1.3.1.5** Clicking on a pin shall display a short story preview including place name, time information, and story title.
+- **1.3.1.6** The map shall support zooming and panning.
+- **1.3.1.7** The map shall allow users to open the full story page by clicking on the preview.
+- **1.3.1.8** The map shall update displayed stories based on active search queries and filters.
+
+- **1.3.2.1** The platform shall provide a feed view displaying stories in card format.
+- **1.3.2.2** Each story card in the feed shall include title, location, date or time period, short preview text, and media indicators.
+- **1.3.2.3** The feed shall preserve applied filters and search criteria when a user clicks on a story and returns from the story page.
+- **1.3.2.5** The feed shall support continuous scrolling or pagination.
+
+- **1.3.3.1** Selecting a story from the feed or map shall open a dedicated story page.
+- **1.3.3.2** The story page shall display the full written narrative.
+- **1.3.3.3** The story page shall display story metadata including location, year or approximate time period, contributor name if visible, submission date, number of likes, and comments. 
+
+The following discovery-related requirements were partially covered:
+
+- **1.3.2.4** The feed shall allow sorting by most recent and most popular.  
+  MVP supports sorting by **most recent** only; **most popular** was deferred.
+
+- **1.3.5.1** The platform shall allow users to search stories by story title, story narrative text, tags, and location name.  
+  MVP coverage includes search by **story title** and **location name** only. Search by narrative text and tags was deferred.
+
+- **1.3.5.2** The system shall support filtering based on time information, location, and tag/topic/theme.  
+  MVP supports filtering by **time information** and **location** only. Tag/topic/theme-based filtering was deferred.
+
+
+- **1.3.5.5** The system shall update map, feed, and timeline results consistently based on active search and filter criteria.  
+  MVP covers consistent updates for **map** and **feed**, but not for **timeline**, since the timeline feature was deferred. 
+
+#### 4. Story Submission and Media Requirements
+
+The following submission requirements were fully covered during MVP:
+
+- **1.4.1.1** The system shall require a minimum set of fields for story submission to support authenticity and discoverability.
+- **1.4.1.2** The system shall support flexible time resolution for stories.
+- **1.4.1.4** The system shall allow users to submit stories associated with locations different from their profile location. 
+
+The following media and lifecycle requirements were partially covered:
+
+- **1.4.2.1** The system shall support story media uploads including images, audio recordings, and video.  
+  MVP supports **image uploads only**. Audio and video were deferred.
+
+- **1.4.2.3** The system shall validate media file type and file size during upload.  
+  This requirement was covered for image uploads within MVP scope.
+
+- **1.4.2.4** The system shall associate uploaded media with the story record and preserve media metadata needed for rendering.  
+  This was covered only for the image-upload flow implemented in MVP.
+
+- **1.4.3.1** The system shall maintain a story status, including at minimum Published and Removed.  
+  This requirement was covered at the backend level only during MVP. 
+
+#### 5. Non-Functional Requirements
+
+The following non-functional requirements were fully covered during MVP:
+
+- **2.2.2** All forms shall provide clear validation messages for incorrect or missing inputs.
+- **2.4.1** All communication between client and server shall use HTTPS.
+- **2.4.2** User passwords shall be stored securely using hashing mechanisms.
+- **2.4.3** The system shall enforce role-based authorization for guest, registered user, and admin actions.
+- **2.5.1** The platform shall function correctly on modern web browsers (Chrome, Firefox, Edge).
+- **2.5.2** The platform shall support responsive layouts for desktop and mobile screen sizes. 
+
+The following non-functional requirements were partially covered:
+
+- **2.1.1** The system shall respond to common user actions within 2 seconds under normal usage conditions.
+- **2.1.2** Search and filtering operations shall return results within 2 seconds for typical data sizes.
+- **2.1.3** The system shall support at least 100 concurrent active users while maintaining the defined response time requirements.  
+  Performance targets were addressed on a best-effort basis during MVP, but were not treated as fully validated completed requirements.
+
+- **2.2.1** The platform shall provide a consistent interface across map, feed, timeline, and story pages.  
+  MVP covers consistency across implemented views, but not across the timeline interface, since the timeline feature was deferred. 
+
+#### 6. Explicitly Deferred Requirements
+
+The following requirement groups were explicitly deferred from MVP scope:
+
+- **1.1.2.6** Saved stories / bookmarks
+- **1.1.2.8** Reporting stories and comments
+- **1.1.2.11** Account deletion with anonymization
+- **1.1.3.1–1.1.3.7** Admin moderation functionality
+- **1.2.1.2** Email verification via 6-digit code
+- **1.2.1.9** Password reset via email
+- **1.2.2.2–1.2.3.2** Full profile privacy and public profile display features
+- **1.3.4.1–1.3.4.4** Timeline feature
+- **1.3.5.3**, **1.3.5.6–1.3.5.11** Advanced filtering, filter reset behavior, and current-location radius filtering
+- **1.3.6.1–1.3.6.5** Tag creation, management, and tag-based browsing
+- **1.4.2.2** Support for combining multiple media types in a single story beyond the MVP image-only flow
+- **1.5.1.1–1.5.1.3** Reporting workflow
+- **1.6.1.1–1.6.3.2** Notifications
+- **1.7.1–1.7.2.3** Points, badges, and gamification features. 
+
 
 ---
 
