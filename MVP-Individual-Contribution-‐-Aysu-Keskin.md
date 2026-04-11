@@ -90,3 +90,6 @@ I took an active role in several core parts of the project, mainly focusing on b
 ### 5. Additional Information
 * I contributed significantly to the **MVP demo planning** process by thinking through and documenting the demo flow in detail, preparing the story used during the presentation, and adding mock stories to the application to make the demo smoother and more effective.
 * I contributed to the project’s visual identity by helping choose the project name and designing logo assets for the wiki, mobile app, and web app.
+* Although I was mainly part of the backend team, I also regularly reviewed the frontend and mobile interfaces, identified user-facing bugs and inconsistencies, and helped ensure that these issues were communicated to the relevant teams and resolved.
+* I actively participated in all team-wide and subteam meetings throughout the project. In many of these meetings, I took a leading role in the discussions by helping shape decisions, clarify priorities, and move topics toward concrete outcomes.
+* I also took meeting notes in some of the team and subteam meetings, helping ensure that discussions, action items, and follow-up decisions were documented clearly and remained accessible to the team.
