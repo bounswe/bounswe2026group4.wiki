@@ -21,7 +21,7 @@
     - [Evaluation of Deliverable Status and Their Impact on the Project Plan](#evaluation-of-deliverable-status-and-their-impact-on-the-project-plan)
     - [UX Design with Focus on Domain-Specific Nature](#ux-design-with-focus-on-domain-specific-nature)
     - [API Documentation](#api-documentation)
-  - [D6.2 Requirements](#d62-requirements)
+  - [D6.3 Requirements](#d62-requirements)
     - [1. User Role and Core Interaction Requirements](#1-user-role-and-core-interaction-requirements)
     - [2. Authentication and Profile Requirements](#2-authentication-and-profile-requirements)
     - [3. Story Display and Discovery Requirements](#3-story-display-and-discovery-requirements)
@@ -43,11 +43,9 @@
       - [Coverage](#coverage)
       - [Bugs Detected Through Testing](#bugs-detected-through-testing)
   - [D6.5 Planning and Team Process](#d65-planning-and-team-process)
-    - [Team Organization](#team-organization)
-    - [Team Structure](#team-structure)
-    - [Meeting History](#meeting-history)
-    - [Key Milestones](#key-milestones)
-    - [Process Evaluation](#process-evaluation)
+    - [Description](#description)
+    - [Evaluation](#evaluation)
+    - [Links to Screenshots and Documents](#links-to-Screenshots-and-Documents)
 - [D7. Individual Contributions](#d7-individual-contributions)
   - [1. Oguz Semih Arik](#1-oguz-semih-arik)
   - [2. Omer Faruk Celik](#2-omer-faruk-celik)
@@ -201,7 +199,7 @@ In conclusion, the current deliverable status reflects a successful MVP strategy
 
 ---
 
-## D6.2 Requirements
+## D6.3 Requirements
 
 This milestone focused on implementing the requirements necessary to deliver the core MVP flow of the platform. Based on the MVP scope and feature requirements mapping, the covered requirements are grouped below by functional area. 
 
@@ -617,8 +615,7 @@ Areas for improvement:
 - [Final Milestone Plan](https://github.com/bounswe/bounswe2026group4/wiki/Final-Milestone-Plan)
 - [Core Implementation Complete - Milestone Review](https://github.com/bounswe/bounswe2026group4/wiki/Milestone-Success-Report-%E2%80%90-Core-Implementation-Milestone) 
 - [MVP Demo Plan](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Demo-Plan)
-- [Weekly Meeting Notes (1–9)](https://github.com/bounswe/bounswe2026group4/wiki/Weekly-Meeting-1)
-- [Sub-team Meeting Notes](https://github.com/bounswe/bounswe2026group4/wiki/Backend-Team-Meeting-1)
+- [Meetings Index](https://github.com/bounswe/bounswe2026group4/wiki/Meetings)
 - [Github Projects Screenshots](https://github.com/bounswe/bounswe2026group4/wiki/Project-Roadmap-Screenshots)
 
 ---
