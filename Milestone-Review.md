@@ -85,10 +85,10 @@ The team conducted structured elicitation across the following categories:
 
 | Deliverable | Status | Details |
 |-------------|--------|---------|
-| D1 - Software Requirements Specification | Completed | Full SRS published on the project wiki with numbered requirements covering functional and non-functional aspects |
-| D2 - Software Design (UML Diagrams) | Completed | Use case, class, and sequence diagrams published on the wiki |
-| D3 - Scenarios and Mockups | Completed | 4 detailed scenarios with corresponding web and mobile mockups |
-| D4 - Project Plan, Communication Plan, RAM | Completed | Project planning, regular weekly meetings, milestone tracking, and responsibility assignment documentation prepared throughout the semester |
+| Software Requirements Specification | Completed | Full SRS published on the project wiki with numbered requirements covering functional and non-functional aspects |
+| Software Design (UML Diagrams) | Completed | Use case, class, and sequence diagrams published on the wiki |
+| Scenarios and Mockups | Completed | 4 detailed scenarios with corresponding web and mobile mockups |
+| Project Plan, Communication Plan, RAM | Completed | Project planning, regular weekly meetings, milestone tracking, and responsibility assignment documentation prepared throughout the semester |
 | API Documentation | Completed | Comprehensive API documentation prepared with endpoint descriptions, request/response structures, and example usages |
 | UX Design | Completed | Domain-specific UX decisions documented through scenarios, mockups, and interface design artifacts for both web and mobile |
 
@@ -98,7 +98,7 @@ The team conducted structured elicitation across the following categories:
 
 | Deliverable | Status | Details |
 |-------------|--------|---------|
-| D5 - Pre-release Software (0.1.0-alpha) | Completed | Deployed at [https://storymap.page](https://storymap.page) |
+| Pre-release Software (0.1.0-alpha) | Completed | Deployed at [https://storymap.page](https://storymap.page) |
 | User Authentication (Register/Login/Logout) | Completed | JWT-based authentication with token refresh on all platforms |
 | Guest Access (Read-Only Browsing) | Completed | Implemented across web and mobile |
 | Story CRUD | Completed | Create, read, update, delete with all metadata fields |
