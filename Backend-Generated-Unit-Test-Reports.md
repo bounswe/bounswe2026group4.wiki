@@ -1,12 +1,12 @@
 # Backend Generated Unit Test Reports
 
-_Auto-generated: 2026-04-11 18:39 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/24288962239)_
+_Auto-generated: 2026-04-15 13:02 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/24455905453)_
 
 **[📄 View full HTML report](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/bounswe/bounswe2026group4/Backend-Generated-Unit-Test-Reports.html)**
 
 ---
 
-**✅ All passed** &nbsp;·&nbsp; 569 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 569 total &nbsp;·&nbsp; 7.63 s
+**✅ All passed** &nbsp;·&nbsp; 586 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 586 total &nbsp;·&nbsp; 7.49 s
 
 <details>
 <summary>Full test list</summary>
@@ -289,6 +289,12 @@ _Auto-generated: 2026-04-11 18:39 UTC — [CI run](https://github.com/bounswe/bo
 | `TestGetStorySearch::test_get_story_search_excludes_draft_stories` | ✅ passed | 0 ms |
 | `TestGetStorySearch::test_get_story_search_returns_no_results_when_no_match` | ✅ passed | 0 ms |
 | `TestGetStorySearch::test_get_story_search_returns_multiple_matches` | ✅ passed | 0 ms |
+| `TestGetStorySearch::test_get_story_search_filters_by_year_from` | ✅ passed | 0 ms |
+| `TestGetStorySearch::test_get_story_search_filters_by_year_to` | ✅ passed | 0 ms |
+| `TestGetStorySearch::test_get_story_search_filters_by_year_from_and_year_to` | ✅ passed | 0 ms |
+| `TestGetStorySearch::test_get_story_search_filters_by_location` | ✅ passed | 0 ms |
+| `TestGetStorySearch::test_get_story_search_excludes_non_matching_location` | ✅ passed | 0 ms |
+| `TestGetStorySearch::test_get_story_search_combined_text_year_and_location` | ✅ passed | 0 ms |
 | `TestDeleteStory::test_delete_removes_story_from_db` | ✅ passed | 0 ms |
 | `TestDeleteStory::test_delete_returns_none` | ✅ passed | 0 ms |
 | `TestStoryFeedView::test_returns_200_for_unauthenticated_user` | ✅ passed | 0 ms |
@@ -331,6 +337,12 @@ _Auto-generated: 2026-04-11 18:39 UTC — [CI run](https://github.com/bounswe/bo
 | `TestStorySearchView::test_search_endpoint_returns_400_when_q_is_blank` | ✅ passed | 0 ms |
 | `TestStorySearchView::test_search_endpoint_returns_empty_list_when_no_match` | ✅ passed | 0 ms |
 | `TestStorySearchView::test_search_endpoint_excludes_removed_stories` | ✅ passed | 0 ms |
+| `TestStorySearchView::test_search_filters_by_year_from` | ✅ passed | 0 ms |
+| `TestStorySearchView::test_search_filters_by_year_to` | ✅ passed | 0 ms |
+| `TestStorySearchView::test_search_filters_by_location` | ✅ passed | 0 ms |
+| `TestStorySearchView::test_search_with_combined_filters` | ✅ passed | 0 ms |
+| `TestStorySearchView::test_search_returns_400_for_invalid_year_range` | ✅ passed | 0 ms |
+| `TestStorySearchView::test_search_returns_400_for_invalid_sort_by` | ✅ passed | 0 ms |
 | `TestStoryMapView::test_returns_200_without_authentication` | ✅ passed | 0 ms |
 | `TestStoryMapView::test_response_is_paginated` | ✅ passed | 0 ms |
 | `TestStoryMapView::test_result_contains_exactly_map_fields` | ✅ passed | 0 ms |
@@ -546,6 +558,11 @@ _Auto-generated: 2026-04-11 18:39 UTC — [CI run](https://github.com/bounswe/bo
 | `TestSearchQuerySerializer::test_empty_string_fails` | ✅ passed | 0 ms |
 | `TestSearchQuerySerializer::test_whitespace_only_fails` | ✅ passed | 0 ms |
 | `TestSearchQuerySerializer::test_single_character_passes` | ✅ passed | 0 ms |
+| `TestSearchQuerySerializer::test_valid_with_all_filter_params` | ✅ passed | 0 ms |
+| `TestSearchQuerySerializer::test_year_from_greater_than_year_to_fails` | ✅ passed | 0 ms |
+| `TestSearchQuerySerializer::test_invalid_sort_by_fails` | ✅ passed | 0 ms |
+| `TestSearchQuerySerializer::test_defaults_sort_by_to_recent_when_omitted` | ✅ passed | 0 ms |
+| `TestSearchQuerySerializer::test_filter_params_are_optional` | ✅ passed | 0 ms |
 | `TestCanManageOwnProfile::test_owner_can_manage_own_profile` | ✅ passed | 0 ms |
 | `TestCanManageOwnProfile::test_admin_can_manage_any_profile` | ✅ passed | 0 ms |
 | `TestCanManageOwnProfile::test_registered_user_cannot_manage_other_profile` | ✅ passed | 0 ms |
