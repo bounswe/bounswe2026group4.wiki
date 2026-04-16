@@ -109,6 +109,41 @@ Our product is a platform for discovering and contributing location-based commun
 
 ---
 
+### A.7 CORS — Cross-Origin Resource Sharing (RFC 6454 / WHATWG Fetch Living Standard)
+
+**Which standard:** [RFC 6454 — The Web Origin Concept](https://datatracker.ietf.org/doc/html/rfc6454) and the [WHATWG Fetch Living Standard](https://fetch.spec.whatwg.org/) (which supersedes the W3C CORS spec for browsers).
+
+**Why we chose it:**
+- Our platform is consumed by two separate origins: the React SPA (`http://localhost:5173` in dev, `https://storymap.page` in production) and the Expo mobile client. Without an explicit CORS policy, browsers block cross-origin `XMLHttpRequest` / `fetch` calls by default.
+- CORS lets us declare exactly which origins may make credentialed requests to the Django API. Using `CORS_ALLOWED_ORIGINS` with an explicit allowlist is stricter and safer than enabling `CORS_ALLOW_ALL_ORIGINS`, which would expose the API to any browser-based origin.
+
+**How it is integrated (code pointers):**
+- `requirements/base.txt` — `django-cors-headers` pulled in as a dependency.
+- `backend/config/settings/base.py` — `'corsheaders'` in `THIRD_PARTY_APPS`; `'corsheaders.middleware.CorsMiddleware'` is the second entry in `MIDDLEWARE` (positioned before `CommonMiddleware`, as the library requires).
+- `backend/config/settings/development.py` — `CORS_ALLOWED_ORIGINS = ['http://localhost:5173']` allows the local Vite dev server.
+- `backend/config/settings/production.py` — `CORS_ALLOWED_ORIGINS = env.list('CORS_ALLOWED_ORIGINS')` reads the allowlist from the environment, keeping the production origin out of source control.
+
+---
+
+### A.8 HTTP Security Headers — HSTS (RFC 6797), X-Frame-Options, X-Content-Type-Options
+
+**Which standard:**
+- [HSTS — RFC 6797](https://datatracker.ietf.org/doc/html/rfc6797): instructs browsers to only connect over HTTPS for a given duration.
+- [X-Frame-Options](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-Frame-Options): prevents the app from being embedded in an `<iframe>` on a foreign origin (clickjacking defence).
+- [X-Content-Type-Options](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-Content-Type-Options): disables browser MIME-type sniffing, which can otherwise be exploited to execute a script disguised as an image.
+
+**Why we chose it:**
+- These three headers are a minimum-viable security baseline for any web-facing service. Together they defend against HTTPS downgrade attacks, clickjacking, and MIME confusion attacks — all cheap to add and with no compatibility cost on modern browsers.
+- Django's built-in `SecurityMiddleware` emits all three without requiring any additional dependency. The HSTS header is only activated in production, where TLS is enforced (see A.5).
+
+**How it is integrated (code pointers):**
+- `backend/config/settings/base.py` — `'django.middleware.security.SecurityMiddleware'` is the first entry in `MIDDLEWARE`; it adds `X-Content-Type-Options: nosniff` on every response (Django default, `SECURE_CONTENT_TYPE_NOSNIFF = True`).
+- `backend/config/settings/base.py` — `'django.middleware.clickjacking.XFrameOptionsMiddleware'` (last entry in `MIDDLEWARE`) adds `X-Frame-Options: DENY` on every response.
+- `backend/config/settings/production.py` — `SECURE_HSTS_SECONDS = 31536000` and `SECURE_HSTS_INCLUDE_SUBDOMAINS = True` instruct `SecurityMiddleware` to emit `Strict-Transport-Security: max-age=31536000; includeSubDomains` in production, telling browsers to enforce HTTPS for one year.
+- `backend/config/settings/production.py` — `SECURE_PROXY_SSL_HEADER = ('HTTP_X_FORWARDED_PROTO', 'https')`, `SESSION_COOKIE_SECURE = True`, and `CSRF_COOKIE_SECURE = True` complement HSTS by ensuring cookies are never transmitted over plain HTTP.
+
+---
+
 ## Part B — Standards We Plan to Adopt
 
 The following four standards are not yet in the code. They are listed here because each one maps cleanly onto our existing domain model and solves a concrete problem we have today (SEO-friendly structured data for stories, map interop, and expressing uncertain historical dates). For each one we state *what* we will add and *where* in the existing code it will land.
@@ -251,6 +286,90 @@ The following four standards are not yet in the code. They are listed here becau
 
 ---
 
+### B.5 Content Security Policy — W3C CSP Level 2/3 — *planned*
+
+**Which standard:** [Content Security Policy Level 2](https://www.w3.org/TR/CSP2/) and [Level 3](https://www.w3.org/TR/CSP3/) — W3C Recommendations that allow a server to declare which content sources (scripts, styles, images, fonts, media) the browser is permitted to load for a given page.
+
+**Why we chose it:**
+- CSP is the primary browser-enforced defence against Cross-Site Scripting (XSS). Even if an attacker manages to inject a `<script>` tag into our React frontend, a strict CSP can prevent it from executing or exfiltrating data by blocking inline scripts and restricting script sources to our own domain.
+- Our React SPA loads scripts only from its own origin and a CDN for map tiles (Leaflet / OpenStreetMap); this small, well-known set of sources makes a tight policy straightforward to write and maintain.
+- CSP also blocks mixed-content loads (HTTP assets on an HTTPS page), reinforcing A.5 (TLS) and A.8 (HSTS).
+
+**How we plan to integrate it:**
+- Add `add_header` directives to the `server` block in `nginx/nginx.conf`. The header applies to all responses served by nginx (both the React SPA and static assets):
+
+```nginx
+add_header Content-Security-Policy
+  "default-src 'self';
+   script-src  'self';
+   style-src   'self' 'unsafe-inline';
+   img-src     'self' data: https://tile.openstreetmap.org;
+   font-src    'self';
+   connect-src 'self' https://storymap.page;
+   frame-ancestors 'none';"
+  always;
+```
+
+- `frame-ancestors 'none'` in the CSP supersedes `X-Frame-Options` (A.8) and provides the same clickjacking protection for CSP-aware browsers.
+- The policy will be validated with the [CSP Evaluator](https://csp-evaluator.withgoogle.com/) before merging. A `Content-Security-Policy-Report-Only` mode will be used in staging first so any violations are logged without breaking functionality.
+
+---
+
+### B.6 API Rate Limiting — RFC 6585 (429 Too Many Requests) — *planned*
+
+**Which standard:** [RFC 6585 §4 — 429 Too Many Requests](https://datatracker.ietf.org/doc/html/rfc6585#section-4), which defines the HTTP status code for rate-limit responses, and [DRF's throttling framework](https://www.django-rest-framework.org/api-guide/throttling/) which implements the complementary `Retry-After` header.
+
+**Why we chose it:**
+- The login (`POST /auth/login/`) and token-refresh (`POST /auth/refresh/`) endpoints are the most sensitive surfaces in the API: an attacker can test millions of credential combinations against them without any server-side pushback. Rate limiting limits the blast radius of a credential-stuffing or brute-force attack.
+- DRF's built-in throttle classes implement the RFC 6585 `429` response and the `Retry-After` header with no additional dependencies, so the cost of adoption is a few lines of settings.
+
+**How we plan to integrate it:**
+- Add `DEFAULT_THROTTLE_CLASSES` and `DEFAULT_THROTTLE_RATES` to `REST_FRAMEWORK` in `backend/config/settings/base.py`:
+
+```python
+REST_FRAMEWORK = {
+    ...
+    'DEFAULT_THROTTLE_CLASSES': [
+        'rest_framework.throttling.AnonRateThrottle',
+        'rest_framework.throttling.UserRateThrottle',
+    ],
+    'DEFAULT_THROTTLE_RATES': {
+        'anon': '60/minute',
+        'user': '300/minute',
+    },
+}
+```
+
+- Apply a tighter, view-level throttle on the authentication endpoints in `backend/apps/users/views.py` using `throttle_classes = [ScopedRateThrottle]` and a custom `login` scope (e.g. `'login': '10/minute'`).
+- On throttle, DRF returns `HTTP 429` with a `Retry-After` header indicating how many seconds the client must wait, as specified in RFC 6585.
+
+---
+
+### B.7 Argon2 Password Hashing — NIST SP 800-63B — *planned*
+
+**Which standard:** [NIST Special Publication 800-63B — Digital Identity Guidelines: Authentication and Lifecycle Management](https://pages.nist.gov/800-63-3/sp800-63b.html), specifically Section 5.1.1 on memorized secret verifiers, which mandates a memory-hard KDF (such as Argon2, bcrypt, or PBKDF2 with a high iteration count) for password storage.
+
+**Why we chose it:**
+- Django's default password hasher is PBKDF2-SHA256 with 870,000 iterations (Django 5.x). This satisfies NIST SP 800-63B's minimum requirement, but Argon2id — winner of the [Password Hashing Competition (2015)](https://www.password-hashing.net/) — is memory-hard in addition to being compute-hard. Memory hardness makes GPU-based cracking attacks significantly more expensive than PBKDF2 alone.
+- NIST SP 800-63B also specifies minimum password length (8 characters) and prohibits storing passwords as plain text or with reversible encryption — both already satisfied by Django's auth framework; documenting the standard makes the policy explicit.
+- Argon2 is supported by Django via the `argon2-cffi` package with a one-line settings change; migrating is transparent for existing users because Django re-hashes on next login.
+
+**How we plan to integrate it:**
+- Add `argon2-cffi` to `requirements/base.txt`.
+- Set `PASSWORD_HASHERS` in `backend/config/settings/base.py` so Argon2id is the primary hasher and PBKDF2 remains as a legacy fallback for existing hashes:
+
+```python
+PASSWORD_HASHERS = [
+    'django.contrib.auth.hashers.Argon2PasswordHasher',   # new hashes
+    'django.contrib.auth.hashers.PBKDF2PasswordHasher',   # legacy fallback
+]
+```
+
+- Existing stored PBKDF2 hashes are not broken: Django detects the hasher from the stored prefix and re-hashes to Argon2 on the user's next successful login.
+- The `MinimumLengthValidator` already set in `AUTH_PASSWORD_VALIDATORS` (base.py line 104) enforces the NIST SP 800-63B minimum-length requirement.
+
+---
+
 ## Summary Table
 
 | # | Standard | Status | Where in Our System |
@@ -261,10 +380,15 @@ The following four standards are not yet in the code. They are listed here becau
 | A.4 | WGS 84 (EPSG:4326) | **Adopted** | `Story.location_lat` / `location_lng` decimal fields; Leaflet on the frontend |
 | A.5 | HTTPS / TLS (RFC 8446) | **Adopted** | nginx reverse proxy with Let's Encrypt cert; production-only HTTPS origins |
 | A.6 | IANA Media Types (MIME) | **Adopted** | `MediaItem.media_type` in `apps/media/models.py`; Pillow + python-magic in `requirements/base.txt` |
+| A.7 | CORS (RFC 6454 / WHATWG Fetch) | **Adopted** | `corsheaders` middleware in `base.py`; `CORS_ALLOWED_ORIGINS` in `development.py` and `production.py` |
+| A.8 | HTTP Security Headers — HSTS (RFC 6797), X-Frame-Options, X-Content-Type-Options | **Adopted** | `SecurityMiddleware` + `XFrameOptionsMiddleware` in `base.py`; `SECURE_HSTS_*` in `production.py` |
 | B.1 | Schema.org vocabulary | Planned | `<StructuredData>` component on story and profile pages |
 | B.2 | JSON-LD 1.1 | Planned | `<script type="application/ld+json">` on story and profile pages |
 | B.3 | GeoJSON (RFC 7946) | Planned | New content type / route on `apps/stories/views.py::StoryMapView` |
 | B.4 | EDTF (Extended Date/Time Format) | Planned | Derived `temporal_coverage` field on `StoryDetailSerializer` in `apps/stories/serializers.py` |
+| B.5 | Content Security Policy — W3C CSP Level 2/3 | Planned | `add_header Content-Security-Policy` in `nginx/nginx.conf` |
+| B.6 | API Rate Limiting — RFC 6585 (429) | Planned | `DEFAULT_THROTTLE_CLASSES` / `DEFAULT_THROTTLE_RATES` in `config/settings/base.py`; `throttle_classes` on auth views |
+| B.7 | Argon2 Password Hashing — NIST SP 800-63B | Planned | `PASSWORD_HASHERS` in `config/settings/base.py`; `argon2-cffi` in `requirements/base.txt` |
 
 ---
 
@@ -278,7 +402,14 @@ The following four standards are not yet in the code. They are listed here becau
 - WGS 84 / EPSG:4326 — https://epsg.io/4326
 - TLS 1.3 (RFC 8446) — https://datatracker.ietf.org/doc/html/rfc8446
 - IANA Media Types — https://www.iana.org/assignments/media-types/
+- CORS — The Web Origin Concept (RFC 6454) — https://datatracker.ietf.org/doc/html/rfc6454
+- CORS — WHATWG Fetch Living Standard — https://fetch.spec.whatwg.org/
+- HSTS (RFC 6797) — https://datatracker.ietf.org/doc/html/rfc6797
 - Schema.org — https://schema.org/
 - JSON-LD 1.1 — https://www.w3.org/TR/json-ld11/
 - GeoJSON (RFC 7946) — https://datatracker.ietf.org/doc/html/rfc7946
 - EDTF (Extended Date/Time Format) — https://www.loc.gov/standards/datetime/
+- Content Security Policy Level 2 — https://www.w3.org/TR/CSP2/
+- Content Security Policy Level 3 — https://www.w3.org/TR/CSP3/
+- RFC 6585 — Additional HTTP Status Codes — https://datatracker.ietf.org/doc/html/rfc6585
+- NIST SP 800-63B — Digital Identity Guidelines — https://pages.nist.gov/800-63-3/sp800-63b.html
