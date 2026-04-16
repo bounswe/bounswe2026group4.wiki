@@ -93,7 +93,7 @@
 
 ## Sprint Plan
 
-### Week 1 — Profile Enhancements & Follows
+### Week 1 (14 April - 20 April) — Profile Enhancements & Follows
 
 **Goal:** Users can manage a complete profile with optional fields and per-field privacy controls. Users can follow each other.
 
@@ -119,7 +119,7 @@
 
 ---
 
-### Week 2 — Media, Tags, Search, Bookmarks & Popular Feed
+### Week 2 (20 April - 26 April) — Media, Tags, Search, Bookmarks & Popular Feed
 
 **Goal:** Stories support all media types. Tag system is fully functional. Search covers narrative text and tags. Bookmarks and popular sort are live.
 
@@ -152,7 +152,7 @@
 
 ---
 
-### Week 3 — Notifications, Email Service Foundation & Timeline
+### Week 3 (26 April - 2 May) — Notifications, Email Service Foundation & Timeline
 
 **Goal:** In-app notifications are live with configurable preferences. Email provider is integrated and transactional templates are ready to be wired into auth flows in Week 4. Timeline view is live end-to-end.
 
@@ -178,7 +178,7 @@
 
 ---
 
-### Week 4 — Email-dependent Auth & Gamification
+### Week 4 (2 May - 8 May) — Email-dependent Auth & Gamification
 
 **Goal:** Email verification and password reset work end-to-end. Points and badges are live.
 
@@ -200,7 +200,7 @@
 
 ---
 
-### Week 5 — Reporting, Moderation, Testing & Release
+### Week 5 (8 May - 14 May) — Reporting, Moderation, Testing & Release
 
 **Goal:** Users can report content. Admins have a functional moderation panel. All tests pass in CI. Production deployment is updated and verified.
 
