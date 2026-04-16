@@ -27,7 +27,7 @@
 
 * Engaged in the team’s project retrospective by analyzing progress since the beginning of the semester and evaluating the impact of specific managerial decisions on the development lifecycle. [#366](https://github.com/bounswe/bounswe2026group4/issues/366)
 
-* Created the "Use of Standards" wiki page and documented the standards, tools, and best practices adopted throughout the project. [#366](https://github.com/bounswe/bounswe2026group4/issues/366) [#366](https://github.com/bounswe/bounswe2026group4/issues/367)
+* Created the "Use of Standards" wiki page and documented the standards, tools, and best practices adopted throughout the project.[#367](https://github.com/bounswe/bounswe2026group4/issues/367)
 
 #### Sezin Doğan
 * Contributed to the selection of project-specific standards (such as Schema.org or JSON-LD) by identifying relevant terms and structures to integrate into the system architecture. [#367](https://github.com/bounswe/bounswe2026group4/issues/367)
