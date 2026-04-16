@@ -34,9 +34,8 @@
 ### Team Conventions
 
 - [Development Conventions](https://github.com/bounswe/bounswe2026group4/wiki/Development-Workflow-Documentation)
-- [Test Plan Coverage](https://github.com/bounswe/bounswe2026group4/wiki/Test-Plan-&-Coverage)
-
-
+- [Test Plan & Coverage](https://github.com/bounswe/bounswe2026group4/wiki/Test-Plan-&-Coverage)
+- [Project Retrospective](https://github.com/bounswe/bounswe2026group4/wiki/Project-Retrospective)
 
 --- 
 
