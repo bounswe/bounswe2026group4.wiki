@@ -66,11 +66,9 @@
 
 #### Kemal Mahmutoğulları
 
-* Scenario & User Flow Strategy: Actively participated in team discussions to define the core user scenario for the Milestone 1 Demo, ensuring the flows effectively showcase both the web and mobile platform capabilities. [#238](https://github.com/bounswe/bounswe2026group4/issues/283)
-
-* Opened several PR's for the MVP deployment process.
-
-* Assigned as note-taker in the demo session.
+* Contributed to the selection of project-specific standards by identifying relevant terms and structures to integrate into the system architecture. [#367](https://github.com/bounswe/bounswe2026group4/issues/367)
+* Identified Security Standards to follow.
+* Neeted out the notes I took at the Customer meeting today. [Customer Meeting 3]
 
 
 #### Osman Yusuf Tosun
