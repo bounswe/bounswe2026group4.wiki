@@ -53,11 +53,13 @@
 
 #### Aysu Keskin
 
-* Scenario & User Flow Strategy: Actively participated in team discussions to define the core user scenario for the Milestone 1 Demo, ensuring the flows effectively showcase both the web and mobile platform capabilities. [#238](https://github.com/bounswe/bounswe2026group4/issues/283)
+* Contributed to the selection of project-specific standards (such as Schema.org or JSON-LD) by identifying relevant terms and structures to integrate into the system architecture. [#367](https://github.com/bounswe/bounswe2026group4/issues/367)
 
-* Role & Script Planning: Contributed to the delegation of presentation roles and the development of the demo script, focusing on clear transitions between narrating business logic and performing live actions. [#289](https://github.com/bounswe/bounswe2026group4/issues/289)
+* Participated in the strategic planning of the final milestone, helping to refine the remaining work plan, open new issues, and break down complex tasks into manageable sub-tasks. [#369](https://github.com/bounswe/bounswe2026group4/issues/369)
 
-* Demo Execution: Assigned as the time keeper and and backup technical support.
+* Engaged in the team’s project retrospective by analyzing progress since the beginning of the semester and evaluating the impact of specific managerial decisions on the development lifecycle. [#366](https://github.com/bounswe/bounswe2026group4/issues/366)
+
+* Revised the "Final Milestone Plan" wiki page and documented the revised the plan according to feedbacks received. [#366](https://github.com/bounswe/bounswe2026group4/issues/366)
 
 
 #### Kemal Mahmutoğulları
