@@ -67,8 +67,8 @@
 #### Kemal Mahmutoğulları
 
 * Contributed to the selection of project-specific standards by identifying relevant terms and structures to integrate into the system architecture. [#367](https://github.com/bounswe/bounswe2026group4/issues/367)
-* Identified Security Standards to follow.
-* Neeted out the notes I took at the Customer meeting today. [Customer Meeting 3]
+* Identified Security Standards to follow. [Use of Standards](https://github.com/bounswe/bounswe2026group4/wiki/Use-of-Standards)
+* Neeted out the notes I took at the Customer meeting today. [Customer Meeting 3](https://github.com/bounswe/bounswe2026group4/wiki/Customer-Meeting-3)
 
 
 #### Osman Yusuf Tosun
