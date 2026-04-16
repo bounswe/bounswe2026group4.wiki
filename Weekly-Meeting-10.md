@@ -1,7 +1,3 @@
-# Weekly Meeting — Week 10
-
----
-
 ## Details
 
 📅 **Date:** 16 / 04 / 2026  
