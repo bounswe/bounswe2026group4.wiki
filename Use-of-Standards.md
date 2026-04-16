@@ -109,7 +109,7 @@ Our product is a platform for discovering and contributing location-based commun
 
 ## Part B — Standards We Plan to Adopt
 
-The following standards are not yet in the code. They are listed here because they map cleanly onto our domain model and the lab prompt (W3C, JSON-LD, Schema.org) specifically calls them out. For each one we state *what* we will add and *where* in the existing code it will land.
+The following four standards are not yet in the code. They are listed here because each one maps cleanly onto our existing domain model and solves a concrete problem we have today (SEO-friendly structured data for stories, map interop, and expressing uncertain historical dates). For each one we state *what* we will add and *where* in the existing code it will land.
 
 ### B.1 Schema.org Vocabulary — *planned*
 
@@ -132,7 +132,7 @@ The following standards are not yet in the code. They are listed here because th
 | `dateModified` | `Story.updated_at` |
 | `author` | `Person` built from `Story.user` (omitted if `contributor_visible=False`) |
 | `contentLocation` | `Place` with nested `GeoCoordinates` from `location_lat` / `location_lng` / `location_name` |
-| `temporalCoverage` | Derived from `time_type` + year fields (see B.4) |
+| `temporalCoverage` | EDTF string derived from `time_type` + year fields (see B.4) |
 | `keywords` | Tags from `apps/tags` |
 | `image` / `audio` / `video` | `MediaItem` entries grouped by `media_type` |
 | `interactionStatistic` | `InteractionCounter` for `like_count`, `save_count` |
@@ -225,37 +225,23 @@ The following standards are not yet in the code. They are listed here because th
 
 ---
 
-### B.4 ISO 8601 Intervals for Narrative Time (`temporalCoverage`) — *planned*
+### B.4 EDTF (Extended Date/Time Format) — *planned*
 
-**Which standard:** The interval representation defined in [ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html) (e.g. `1960/1969` for a decade, `1950/1975` for a range).
+**Which standard:** [Extended Date/Time Format (EDTF)](https://www.loc.gov/standards/datetime/) — a Library of Congress extension of ISO 8601 designed specifically for uncertain, approximate, and historical dates.
 
 **Why we chose it:**
-- Our `Story` model carries four `time_type` values (`exact_year`, `approximate_year`, `decade`, `year_range`) to express when a story happened. Today they are exposed to clients as separate raw fields (`year`, `year_start`, `year_end`) and rendered in the UI. To feed `schema:temporalCoverage` (see B.1 / B.2) and to give any future third-party consumer a single machine-readable value, we need a single canonical ISO 8601 string.
-- ISO 8601 is already in use elsewhere in the system (A.3), so extending it to narrative time is internally consistent.
+- Our `Story` model carries four `time_type` values (`exact_year`, `approximate_year`, `decade`, `year_range`). Plain ISO 8601 can express `exact_year` (`1965`) and `year_range` (`1950/1975`) but **has no notation for `approximate_year` or `decade`**. EDTF adds exactly the missing forms: `~1965` for "approximately 1965", `196X` for "some year in the 1960s", `1965?` for "uncertain 1965". This makes EDTF the right standard for oral-history content, where the narrator often cannot pin down an exact date.
+- EDTF is maintained by the Library of Congress and is the standard used by digital-archive and linked-data cultural-heritage systems — the same ecosystems our content could interoperate with in the future.
+- EDTF is a superset of ISO 8601, so values like `1965` and `1950/1975` remain valid in both notations — we don't break A.3.
 
 **How we plan to integrate it:**
-- Add a derived, read-only `temporal_coverage` field to `StoryDetailSerializer` in `backend/apps/stories/serializers.py`:
+- Add a derived, read-only `temporal_coverage` field to `StoryDetailSerializer` in `backend/apps/stories/serializers.py` that produces an EDTF string for every story:
   - `exact_year=1965` → `"1965"`
-  - `approximate_year=1965` → `"1965"` (the "approximate" qualifier stays in `time_type`)
-  - `decade=1960` → `"1960/1969"`
+  - `approximate_year=1965` → `"~1965"` *(EDTF-specific)*
+  - `decade=1960` → `"196X"` *(EDTF-specific)*
   - `year_range=1950..1975` → `"1950/1975"`
-- The same string is emitted into Schema.org's `temporalCoverage` (B.1).
-
----
-
-### B.5 WCAG 2.1 Level AA + WAI-ARIA 1.2 — *planned*
-
-**Which standard:** [WCAG 2.1 Level AA](https://www.w3.org/TR/WCAG21/) and [WAI-ARIA 1.2](https://www.w3.org/TR/wai-aria-1.2/).
-
-**Why we chose it:**
-- A community-history platform should be usable by everyone, including users who rely on screen readers or keyboard navigation. WCAG 2.1 AA is the common benchmark for accessible web apps and is widely adopted by heritage and public-sector sites — the closest analogs to our product.
-- Our own NFR 2.2 calls for a consistent, usable interface across the map, feed, timeline, and story pages; WCAG turns "usable" into measurable criteria we can check.
-
-**How we plan to integrate it:**
-- Frontend (`frontend/src/`): use semantic HTML (`<article>`, `<nav>`, `<main>`, `<time datetime="…">`) and ARIA attributes on interactive components. Radix UI primitives (already listed in `frontend/package.json` as `@radix-ui/react-dialog`) provide WAI-ARIA-compliant dialog and popover behaviour out of the box.
-- Enforce WCAG AA contrast ratios (4.5:1 normal / 3:1 large) in the Tailwind theme and provide alt text on every uploaded image.
-- Ensure all interactive elements (map pins, feed cards, like/save/comment/report buttons) are reachable and operable via keyboard with a visible focus outline.
-- Add `eslint-plugin-jsx-a11y` to the ESLint config and run [axe-core](https://github.com/dequelabs/axe-core) or Lighthouse audits on the staging build as part of manual QA.
+- The same string is emitted into Schema.org's `temporalCoverage` property (see B.1 / B.2), which accepts EDTF expressions alongside plain ISO 8601.
+- This single standard replaces what would otherwise have been two separate entries (one for ISO 8601 intervals, one for approximate-date handling) and solves a concrete modelling problem we already have.
 
 ---
 
@@ -272,8 +258,7 @@ The following standards are not yet in the code. They are listed here because th
 | B.1 | Schema.org vocabulary | Planned | `<StructuredData>` component on story and profile pages |
 | B.2 | JSON-LD 1.1 | Planned | `<script type="application/ld+json">` on story and profile pages |
 | B.3 | GeoJSON (RFC 7946) | Planned | New content type / route on `apps/stories/views.py::StoryMapView` |
-| B.4 | ISO 8601 intervals for `temporalCoverage` | Planned | Derived field on `StoryDetailSerializer` in `apps/stories/serializers.py` |
-| B.5 | WCAG 2.1 AA + WAI-ARIA 1.2 | Planned | Frontend (`frontend/src/`), Tailwind theme, ESLint config |
+| B.4 | EDTF (Extended Date/Time Format) | Planned | Derived `temporal_coverage` field on `StoryDetailSerializer` in `apps/stories/serializers.py` |
 
 ---
 
@@ -290,5 +275,4 @@ The following standards are not yet in the code. They are listed here because th
 - Schema.org — https://schema.org/
 - JSON-LD 1.1 — https://www.w3.org/TR/json-ld11/
 - GeoJSON (RFC 7946) — https://datatracker.ietf.org/doc/html/rfc7946
-- WCAG 2.1 — https://www.w3.org/TR/WCAG21/
-- WAI-ARIA 1.2 — https://www.w3.org/TR/wai-aria-1.2/
+- EDTF (Extended Date/Time Format) — https://www.loc.gov/standards/datetime/
