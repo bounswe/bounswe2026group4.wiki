@@ -93,8 +93,7 @@
 - [Customer Meeting](https://github.com/bounswe/bounswe2026group4/wiki/Customer-Meeting-1)
 - [Stakeholder Meeting](https://github.com/bounswe/bounswe2026group4/wiki/Customer-Meeting-2)
 - [MVP customer meeting obverver notes](https://github.com/bounswe/bounswe2026group4/wiki/Observer-notes-from-MVP-presentation)
-- [MVP customer meeting obverver notes - AHMET ÇAĞDAŞ GİRİT](https://github.com/bounswe/bounswe2026group4/wiki/Observer-notes-from-MVP-presentation-%E2%80%90-AHMET-%C3%87A%C4%9EDA%C5%9E-G%C4%B0R%C4%B0T)
-- [MVP customer meeting obverver notes - OĞUZ SEMİH ARIK](https://github.com/bounswe/bounswe2026group4/wiki/Observer-notes-from-MVP-presentation-%E2%80%90-O%C4%9EUZ-SEM%C4%B0H-ARIK)
+
 
 ---
 <details>
