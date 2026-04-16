@@ -1,7 +1,3 @@
-# Weekly Meeting — Week X
-
----
-
 ## Details
 
 📅 **Date:** 07 / 04 / 2026    
