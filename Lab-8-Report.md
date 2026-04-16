@@ -3,7 +3,7 @@
 [.](https://github.com/bounswe/bounswe2026group4/wiki/)
 
 ### Project Retrospective
-=Project Retrospective](https://github.com/bounswe/bounswe2026group4/wiki/Project-Retrospective)
+[Project Retrospective](https://github.com/bounswe/bounswe2026group4/wiki/Project-Retrospective)
 
 
 ### Individual Contributions
