@@ -137,17 +137,7 @@ Frontend unit tests were written and ran locally throughout the sprint, but the 
 
 ### 3. Multiple Integration Bugs Discovered Late
 
-Several bugs surfaced during integration testing that were not caught at the unit level:
-
-| Bug | Discovery Point | PRs |
-|-----|----------------|-----|
-| CORS misconfiguration — all frontend API calls blocked | First frontend-backend integration | [#148](https://github.com/bounswe/bounswe2026group4/pull/148) |
-| Media file 404s — URL patterns for serving media missing | Story detail page tests | [#298](https://github.com/bounswe/bounswe2026group4/pull/298) |
-| Map pin display capped at a low limit, map appeared empty | User acceptance testing with real data | [#346](https://github.com/bounswe/bounswe2026group4/pull/346) |
-| Duplicate navigation header on FeedPage | AppLayout tests + mobile viewport testing | [#247](https://github.com/bounswe/bounswe2026group4/pull/247), [#338](https://github.com/bounswe/bounswe2026group4/pull/338) |
-| Missing `contributor_name` in story responses — extra API calls per story | Frontend StoryCard tests | [#270](https://github.com/bounswe/bounswe2026group4/pull/270) |
-| Mobile filter state shared across map/feed views; reset didn't clear search | FilterPanel and SearchInput tests | [#329](https://github.com/bounswe/bounswe2026group4/pull/329) |
-| Mobile map pins not rendering — coordinates passed as strings not numbers | MapScreen tests | [#302](https://github.com/bounswe/bounswe2026group4/pull/302) |
+Several bugs surfaced during integration testing that were not caught at the unit level.
 
 **Root cause:** Platform-level unit tests verify individual components in isolation but do not catch configuration gaps, missing URL patterns, or behavioral differences between platforms that only appear when the full stack is assembled.
 
