@@ -5,6 +5,9 @@
 ### Project Retrospective
 [Project Retrospective](https://github.com/bounswe/bounswe2026group4/wiki/Project-Retrospective)
 
+### Revised Final Plan
+
+[Revised Final Plan](https://github.com/bounswe/bounswe2026group4/wiki/Final-Milestone-Plan)
 
 ### Individual Contributions
 
