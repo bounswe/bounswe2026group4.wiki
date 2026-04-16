@@ -18,7 +18,7 @@ Our product is a platform for discovering and contributing location-based commun
 **Which standard:** [JWT — RFC 7519](https://datatracker.ietf.org/doc/html/rfc7519) (signed, self-contained access and refresh tokens) and [OAuth 2.0 Bearer Token Usage — RFC 6750](https://datatracker.ietf.org/doc/html/rfc6750) (the `Authorization: Bearer <token>` HTTP scheme).
 
 **Why we chose it:**
-- Our platform has three roles (guest, registered user, admin) and both a single-page React app *and* an Expo mobile client that need a stateless, cross-origin credential. A signed JWT lets the backend verify identity without a session lookup, which is what we want for horizontally-scalable deployment behind nginx.
+- Our platform has three roles (guest, registered user, admin) and both a single-page React app *and* an Expo mobile client that need a stateless, cross-origin credential. A signed JWT lets the backend verify identity from the token itself, without touching the session store — which is the right fit for a REST API consumed by two separate client codebases.
 - RFC 7519 defines the claims (`sub`, `exp`, `iat`, `jti`) and signing method we rely on; RFC 6750 defines the header format both axios (web) and the mobile client send.
 - Staying on the standard means future integrations (SSO, third-party OAuth providers) can consume the same tokens without a translation layer.
 
@@ -87,7 +87,8 @@ Our product is a platform for discovering and contributing location-based commun
 - Let's Encrypt certificates are free and automatable, so there is no reason not to require TLS everywhere in production.
 
 **How it is integrated (code pointers):**
-- `nginx/` — the reverse proxy terminates TLS using a Let's Encrypt certificate issued by Certbot (see `README.md` — `## Production Deployment / SSL certificate`). HTTP traffic is redirected to HTTPS.
+- `nginx/nginx.conf` — the reverse proxy terminates TLS using a Let's Encrypt certificate. TLS versions are pinned explicitly: `ssl_protocols TLSv1.2 TLSv1.3;` (line 19) and `ssl_ciphers HIGH:!aNULL:!MD5;` (line 20). The HTTP :80 server block issues a `301` redirect to `https://` (lines 5–9), so there is no plaintext surface.
+- `nginx/nginx.conf` — certificates are mounted at runtime from the `nginx/certs` volume (`ssl_certificate`, `ssl_certificate_key` on lines 17–18); provisioning via Certbot is documented in the project `README.md`.
 - `backend/config/settings/production.py` — production settings set `ALLOWED_HOSTS` and CORS origins to the HTTPS domain; the frontend `VITE_API_URL` is required to be `https://…`.
 - Live domain (https://storymap.page) is reachable only over HTTPS.
 
@@ -98,12 +99,13 @@ Our product is a platform for discovering and contributing location-based commun
 **Which standard:** [IANA Media Types registry](https://www.iana.org/assignments/media-types/) — specifically the `image/jpeg`, `image/png`, `audio/*`, and `video/*` types.
 
 **Why we chose it:**
-- Our story submissions accept images, audio, and video (req. 1.4.2.1). Using standard MIME types rather than ad-hoc file-extension checks means we can validate content on the server using `python-magic` (which reads the file's actual bytes) instead of trusting the filename.
-- The profile-photo requirement (1.2.2.4 — JPEG/PNG only, under 2 MB) is expressed in IANA type names.
+- Our story submissions accept images (with audio and video planned — req. 1.4.2.1). Using IANA-registered MIME types rather than ad-hoc file-extension checks lets us verify a file's *actual* content type from its bytes instead of trusting the HTTP `Content-Type` header, which is client-controlled and trivially spoofed.
+- The profile-photo requirement (1.2.2.4 — JPEG/PNG only, under 2 MB) is expressed directly in IANA type names.
 
 **How it is integrated (code pointers):**
-- `requirements/base.txt` — `Pillow==10.*` for image validation and `python-magic==0.4.*` for MIME detection.
-- `backend/apps/media/models.py` — `MediaItem.media_type` uses `TextChoices` with values `image`, `audio`, `video`, plus `file_size` and `original_filename` fields.
+- `requirements/base.txt` — `Pillow==10.*` for image decoding and `python-magic==0.4.*` for MIME detection from file bytes.
+- `backend/apps/media/serializers.py` — `ImageUploadSerializer.validate_file` performs two-layer validation: Pillow's `ImageField` confirms the file is a decodable image, then `magic.from_buffer(value.read(1024), mime=True)` (line 28) detects the real MIME type and checks it against `ALLOWED_MIME_TYPES = {'image/jpeg', 'image/png'}` (line 6).
+- `backend/apps/media/models.py` — `MediaItem.media_type` stores the broad category (`image` / `audio` / `video`) as a `TextChoices` enum, alongside `file_size` and `original_filename` for auditability.
 
 ---
 
@@ -132,7 +134,7 @@ The following four standards are not yet in the code. They are listed here becau
 | `dateModified` | `Story.updated_at` |
 | `author` | `Person` built from `Story.user` (omitted if `contributor_visible=False`) |
 | `contentLocation` | `Place` with nested `GeoCoordinates` from `location_lat` / `location_lng` / `location_name` |
-| `temporalCoverage` | EDTF string derived from `time_type` + year fields (see B.4) |
+| `temporalCoverage` | ISO 8601 interval derived from `time_type` + year fields (the richer EDTF form stays on the API side — see B.4) |
 | `keywords` | Tags from `apps/tags` |
 | `image` / `audio` / `video` | `MediaItem` entries grouped by `media_type` |
 | `interactionStatistic` | `InteractionCounter` for `like_count`, `save_count` |
@@ -235,12 +237,16 @@ The following four standards are not yet in the code. They are listed here becau
 - EDTF is a superset of ISO 8601, so values like `1965` and `1950/1975` remain valid in both notations — we don't break A.3.
 
 **How we plan to integrate it:**
-- Add a derived, read-only `temporal_coverage` field to `StoryDetailSerializer` in `backend/apps/stories/serializers.py` that produces an EDTF string for every story:
+- Add a derived, read-only `temporal_coverage` field to `StoryDetailSerializer` in `backend/apps/stories/serializers.py` that produces an EDTF string for every story. This is the **internal / API** representation and preserves the full uncertainty of the narrator's memory:
   - `exact_year=1965` → `"1965"`
-  - `approximate_year=1965` → `"~1965"` *(EDTF-specific)*
-  - `decade=1960` → `"196X"` *(EDTF-specific)*
+  - `approximate_year=1965` → `"~1965"` *(EDTF-specific, "approximately 1965")*
+  - `decade=1960` → `"196X"` *(EDTF-specific, "some year in the 1960s")*
   - `year_range=1950..1975` → `"1950/1975"`
-- The same string is emitted into Schema.org's `temporalCoverage` property (see B.1 / B.2), which accepts EDTF expressions alongside plain ISO 8601.
+- **Interop with Schema.org (B.1 / B.2):** Google's Rich Results validator is not guaranteed to accept EDTF-specific forms like `~1965` or `196X` in the `temporalCoverage` property — it expects plain ISO 8601. To keep structured-data validation passing, the `<StructuredData>` component will emit the **ISO 8601 interval form** into JSON-LD, derived from the same underlying fields:
+  - `exact_year=1965` / `approximate_year=1965` → `"1965"`
+  - `decade=1960` → `"1960/1969"`
+  - `year_range=1950..1975` → `"1950/1975"`
+- So: the EDTF string is our richer, archive-grade internal representation; the ISO 8601 interval is the lossy-but-validator-safe subset we publish to search engines. Both are derived from the same `time_type` + year fields and stay in sync by construction.
 - This single standard replaces what would otherwise have been two separate entries (one for ISO 8601 intervals, one for approximate-date handling) and solves a concrete modelling problem we already have.
 
 ---
