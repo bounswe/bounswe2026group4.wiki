@@ -86,6 +86,7 @@
 - [Weekly Meeting (30.03.2026)](Weekly-Meeting-8)
 - [Weekly Meeting (02.04.2026)](https://github.com/bounswe/bounswe2026group4/wiki/MVP-Milestone-Planning-Meeting)
 - [Weekly Meeting (07.04.2026)](https://github.com/bounswe/bounswe2026group4/wiki/Weekly-Meeting-9)
+- [Weekly Meeting (16.04.2026)](https://github.com/bounswe/bounswe2026group4/wiki/Weekly-Meeting-10)
 
 ---
 
