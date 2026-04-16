@@ -1,6 +1,6 @@
 ### Use of Standards
 
-[.](https://github.com/bounswe/bounswe2026group4/wiki/)
+[Use of Standards](https://github.com/bounswe/bounswe2026group4/wiki/Use-of-Standards)
 
 ### Project Retrospective
 [Project Retrospective](https://github.com/bounswe/bounswe2026group4/wiki/Project-Retrospective)
