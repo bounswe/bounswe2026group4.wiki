@@ -1,7 +1,7 @@
 # Customer Meeting 3
 
 **Date:** April 16, 2026
-**Timekeeper:** Aysu Keskin *(perfect timing)*
+**Timekeeper:** Aysu Keskin 
 
 ---
 
@@ -36,6 +36,7 @@ Notification > Gamification > Moderation
 
 | Area | Feedback |
 |------|----------|
+| Appraise to MVP demo Timekeeper | Congratulations Aysu! |
 | Empty state | When no stories exist at a location (e.g. Beykoz), users should understand this immediately with a clear UI signal. |
 | Year filter default | Default value of 0 is wrong. Find a statistical sweet spot from the actual data profile; seed data may help. |
 | Mock/seed data | Mock data must be realistic and logically consistent. |
