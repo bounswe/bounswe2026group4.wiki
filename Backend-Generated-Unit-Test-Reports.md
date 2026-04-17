@@ -1,12 +1,12 @@
 # Backend Generated Unit Test Reports
 
-_Auto-generated: 2026-04-17 19:35 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/24583148342)_
+_Auto-generated: 2026-04-17 20:16 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/24584744557)_
 
 **[📄 View full HTML report](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/bounswe/bounswe2026group4/Backend-Generated-Unit-Test-Reports.html)**
 
 ---
 
-**✅ All passed** &nbsp;·&nbsp; 590 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 590 total &nbsp;·&nbsp; 14.57 s
+**✅ All passed** &nbsp;·&nbsp; 602 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 602 total &nbsp;·&nbsp; 7.58 s
 
 <details>
 <summary>Full test list</summary>
@@ -408,6 +408,8 @@ _Auto-generated: 2026-04-17 19:35 UTC — [CI run](https://github.com/bounswe/bo
 | `TestUserProfile::test_profile_can_be_created_for_user` | ✅ passed | 0 ms |
 | `TestUserProfile::test_privacy_flags_default_to_true` | ✅ passed | 0 ms |
 | `TestUserProfile::test_optional_text_fields_default_to_blank` | ✅ passed | 0 ms |
+| `TestUserProfile::test_first_name_and_last_name_store_correctly` | ✅ passed | 0 ms |
+| `TestUserProfile::test_is_name_public_can_be_set_false` | ✅ passed | 0 ms |
 | `TestUserProfile::test_optional_nullable_fields_default_to_none` | ✅ passed | 0 ms |
 | `TestUserProfile::test_birth_date_stores_and_retrieves_correctly` | ✅ passed | 0 ms |
 | `TestUserProfile::test_profile_str_contains_username` | ✅ passed | 0 ms |
@@ -442,6 +444,9 @@ _Auto-generated: 2026-04-17 19:35 UTC — [CI run](https://github.com/bounswe/bo
 | `TestPublicUserProfileSerializer::test_birth_year_hidden_when_flag_false` | ✅ passed | 0 ms |
 | `TestPublicUserProfileSerializer::test_birth_year_returns_integer_year_only` | ✅ passed | 0 ms |
 | `TestPublicUserProfileSerializer::test_no_profile_returns_null_for_optional_fields` | ✅ passed | 0 ms |
+| `TestPublicUserProfileSerializer::test_first_name_and_last_name_visible_when_is_name_public_true` | ✅ passed | 0 ms |
+| `TestPublicUserProfileSerializer::test_first_name_and_last_name_hidden_when_is_name_public_false` | ✅ passed | 0 ms |
+| `TestPublicUserProfileSerializer::test_first_name_null_when_no_profile` | ✅ passed | 0 ms |
 | `TestCurrentUserSerializer::test_contains_all_expected_fields` | ✅ passed | 0 ms |
 | `TestCurrentUserSerializer::test_field_values_match_user` | ✅ passed | 0 ms |
 | `TestCurrentUserSerializer::test_profile_is_none_when_no_profile_exists` | ✅ passed | 0 ms |
@@ -449,6 +454,7 @@ _Auto-generated: 2026-04-17 19:35 UTC — [CI run](https://github.com/bounswe/bo
 | `TestCurrentUserSerializer::test_profile_returns_all_privacy_flags_to_owner` | ✅ passed | 0 ms |
 | `TestCurrentUserSerializer::test_profile_birth_date_returned_as_full_date_not_year_only` | ✅ passed | 0 ms |
 | `TestCurrentUserSerializer::test_profile_photo_none_when_not_set` | ✅ passed | 0 ms |
+| `TestCurrentUserSerializer::test_profile_returns_name_fields_to_owner` | ✅ passed | 0 ms |
 | `TestUpdateCurrentUserSerializer::test_valid_new_username_passes` | ✅ passed | 0 ms |
 | `TestUpdateCurrentUserSerializer::test_same_username_as_own_passes` | ✅ passed | 0 ms |
 | `TestUpdateCurrentUserSerializer::test_duplicate_username_from_other_user_fails` | ✅ passed | 0 ms |
@@ -526,6 +532,9 @@ _Auto-generated: 2026-04-17 19:35 UTC — [CI run](https://github.com/bounswe/bo
 | `TestUserPublicProfileView::test_birth_year_returns_integer_year_only` | ✅ passed | 0 ms |
 | `TestUserPublicProfileView::test_inactive_user_returns_404` | ✅ passed | 0 ms |
 | `TestUserPublicProfileView::test_no_profile_returns_null_for_optional_fields` | ✅ passed | 0 ms |
+| `TestUserPublicProfileView::test_name_visible_when_is_name_public_true` | ✅ passed | 0 ms |
+| `TestUserPublicProfileView::test_name_hidden_when_is_name_public_false` | ✅ passed | 0 ms |
+| `TestUserPublicProfileView::test_name_null_when_no_profile` | ✅ passed | 0 ms |
 | `TestCurrentUserView::test_get_unauthenticated_returns_401` | ✅ passed | 0 ms |
 | `TestCurrentUserView::test_get_authenticated_returns_200` | ✅ passed | 0 ms |
 | `TestCurrentUserView::test_get_response_has_success_and_data_envelope` | ✅ passed | 0 ms |
@@ -545,6 +554,9 @@ _Auto-generated: 2026-04-17 19:35 UTC — [CI run](https://github.com/bounswe/bo
 | `TestCurrentUserView::test_patch_duplicate_username_returns_400` | ✅ passed | 0 ms |
 | `TestCurrentUserView::test_patch_empty_body_returns_200` | ✅ passed | 0 ms |
 | `TestCurrentUserView::test_patch_response_has_success_and_data_envelope` | ✅ passed | 0 ms |
+| `TestCurrentUserView::test_patch_name_fields_updates_in_db` | ✅ passed | 0 ms |
+| `TestCurrentUserView::test_patch_is_name_public_updates_in_db` | ✅ passed | 0 ms |
+| `TestCurrentUserView::test_get_profile_includes_name_fields_for_owner` | ✅ passed | 0 ms |
 | `TestCommentCreateSerializer::test_create_serializer_valid` | ✅ passed | 0 ms |
 | `TestCommentCreateSerializer::test_create_serializer_blank_text_fails` | ✅ passed | 0 ms |
 | `TestCommentCreateSerializer::test_create_serializer_missing_text_fails` | ✅ passed | 0 ms |
