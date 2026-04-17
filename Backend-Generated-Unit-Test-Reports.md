@@ -1,12 +1,12 @@
 # Backend Generated Unit Test Reports
 
-_Auto-generated: 2026-04-16 19:10 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/24528846675)_
+_Auto-generated: 2026-04-17 19:35 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/24583148342)_
 
 **[📄 View full HTML report](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/bounswe/bounswe2026group4/Backend-Generated-Unit-Test-Reports.html)**
 
 ---
 
-**✅ All passed** &nbsp;·&nbsp; 586 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 586 total &nbsp;·&nbsp; 8.24 s
+**✅ All passed** &nbsp;·&nbsp; 590 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 590 total &nbsp;·&nbsp; 14.57 s
 
 <details>
 <summary>Full test list</summary>
@@ -68,6 +68,8 @@ _Auto-generated: 2026-04-16 19:10 UTC — [CI run](https://github.com/bounswe/bo
 | `TestCommentResponseSerializer::test_response_serializer_with_author` | ✅ passed | 0 ms |
 | `TestCommentResponseSerializer::test_response_serializer_anonymized` | ✅ passed | 0 ms |
 | `TestCommentResponseSerializer::test_response_serializer_includes_required_fields` | ✅ passed | 0 ms |
+| `TestCommentResponseSerializer::test_response_serializer_hides_username_when_private` | ✅ passed | 0 ms |
+| `TestCommentResponseSerializer::test_response_serializer_shows_username_when_public` | ✅ passed | 0 ms |
 | `TestLikeResponseSerializer::test_contains_expected_fields` | ✅ passed | 0 ms |
 | `TestLikeResponseSerializer::test_story_id_matches` | ✅ passed | 0 ms |
 | `TestLikeResponseSerializer::test_id_matches` | ✅ passed | 0 ms |
@@ -128,6 +130,8 @@ _Auto-generated: 2026-04-16 19:10 UTC — [CI run](https://github.com/bounswe/bo
 | `TestStoryCommentList::test_story_not_found_returns_404` | ✅ passed | 0 ms |
 | `TestStoryCommentList::test_removed_story_returns_404` | ✅ passed | 0 ms |
 | `TestStoryCommentList::test_anonymized_comment_shows_null_author` | ✅ passed | 0 ms |
+| `TestStoryCommentList::test_private_username_author_shows_null_in_list` | ✅ passed | 0 ms |
+| `TestStoryCommentList::test_public_username_author_shows_username_in_list` | ✅ passed | 0 ms |
 | `TestStoryCommentList::test_only_returns_comments_for_requested_story` | ✅ passed | 0 ms |
 | `TestMediaItem::test_media_item_can_be_created` | ✅ passed | 0 ms |
 | `TestMediaItem::test_order_defaults_to_zero` | ✅ passed | 0 ms |
