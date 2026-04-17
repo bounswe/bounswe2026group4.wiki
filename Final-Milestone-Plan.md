@@ -5,17 +5,21 @@
 
 ## Table of Contents
 
+
 - [Milestone Overview](#milestone-overview)
 - [Milestone Goals and Success Criteria](#milestone-goals-and-success-criteria)
 - [Scope: Deferred Features Now In Scope](#scope-deferred-features-now-in-scope)
 - [Sprint Plan](#sprint-plan)
-  - [Week 1 — Profile Enhancements & Follows](#week-1--profile-enhancements--follows)
-  - [Week 2 — Media, Tags, Search, Bookmarks & Popular Feed](#week-2--media-tags-search-bookmarks--popular-feed)
-  - [Week 3 — Notifications, Email Service Foundation & Timeline](#week-3--notifications-email-service-foundation--timeline)
-  - [Week 4 — Email-dependent Auth & Gamification](#week-4--email-dependent-auth--gamification)
-  - [Week 5 — Reporting, Moderation, Testing & Release](#week-5--reporting-moderation-testing--release)
+  - [Week 1 (14 April - 20 April) — Profile Enhancements & Follows](#week-1-14-april---20-april--profile-enhancements--follows)
+  - [Week 2 (20 April - 26 April) — Media, Tags, Search, Bookmarks & Popular Feed](#week-2-20-april---26-april--media-tags-search-bookmarks--popular-feed)
+  - [Week 3 (26 April - 2 May) — Notifications, Email Service Foundation & Timeline](#week-3-26-april---2-may--notifications-email-service-foundation--timeline)
+  - [Week 4 (2 May - 8 May) — Email-dependent Auth & Gamification](#week-4-2-may---8-may--email-dependent-auth--gamification)
+  - [Week 5 (8 May - 14 May) — Reporting, Moderation, Testing & Release](#week-5-8-may---14-may--reporting-moderation-testing--release)
 - [Feature Requirements Mapping](#feature-requirements-mapping)
 - [Testing Strategy](#testing-strategy)
+  - [Unit Tests](#unit-tests)
+  - [Integration Tests](#integration-tests)
+  - [Manual Smoke Test](#manual-smoke-test)
 - [Risk Register](#risk-register)
 - [Definition of Done](#definition-of-done)
 
