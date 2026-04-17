@@ -17,9 +17,6 @@
   - [Week 5 (8 May - 14 May) — Reporting, Moderation, Testing & Release](#week-5-8-may---14-may--reporting-moderation-testing--release)
 - [Feature Requirements Mapping](#feature-requirements-mapping)
 - [Testing Strategy](#testing-strategy)
-  - [Unit Tests](#unit-tests)
-  - [Integration Tests](#integration-tests)
-  - [Manual Smoke Test](#manual-smoke-test)
 - [Risk Register](#risk-register)
 - [Definition of Done](#definition-of-done)
 
