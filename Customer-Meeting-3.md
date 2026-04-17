@@ -1,7 +1,7 @@
 # Customer Meeting 3
 
 **Date:** April 16, 2026
-**Timekeeper:** Aysu Keskin 
+**Note Taker:** Kemal Mahmutoğulları 
 
 ---
 
