@@ -1,12 +1,12 @@
 # Backend Generated Unit Test Reports
 
-_Auto-generated: 2026-04-18 19:40 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/24612338052)_
+_Auto-generated: 2026-04-18 20:23 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/24613114626)_
 
 **[📄 View full HTML report](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/bounswe/bounswe2026group4/Backend-Generated-Unit-Test-Reports.html)**
 
 ---
 
-**✅ All passed** &nbsp;·&nbsp; 638 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 638 total &nbsp;·&nbsp; 8.48 s
+**✅ All passed** &nbsp;·&nbsp; 643 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 643 total &nbsp;·&nbsp; 7.87 s
 
 <details>
 <summary>Full test list</summary>
@@ -236,11 +236,6 @@ _Auto-generated: 2026-04-18 19:40 UTC — [CI run](https://github.com/bounswe/bo
 | `TestStorySerializerCreate::test_create_returns_story_instance` | ✅ passed | 0 ms |
 | `TestStorySerializerUpdate::test_update_changes_specified_fields` | ✅ passed | 0 ms |
 | `TestStorySerializerUpdate::test_update_does_not_change_unspecified_fields` | ✅ passed | 0 ms |
-| `TestStoryMapSerializer::test_contains_exactly_required_map_fields` | ✅ passed | 0 ms |
-| `TestStoryMapSerializer::test_excludes_heavy_fields` | ✅ passed | 0 ms |
-| `TestStoryMapSerializer::test_coordinates_are_present_and_correct` | ✅ passed | 0 ms |
-| `TestStoryMapSerializer::test_exact_year_story_has_year_set` | ✅ passed | 0 ms |
-| `TestStoryMapSerializer::test_year_range_story_has_year_start_and_end` | ✅ passed | 0 ms |
 | `TestStoryDetailSerializer::test_media_items_is_empty_list_when_no_media` | ✅ passed | 0 ms |
 | `TestStoryDetailSerializer::test_media_items_contains_uploaded_files` | ✅ passed | 0 ms |
 | `TestStoryDetailSerializer::test_media_items_ordered_by_order_field` | ✅ passed | 0 ms |
@@ -259,6 +254,13 @@ _Auto-generated: 2026-04-18 19:40 UTC — [CI run](https://github.com/bounswe/bo
 | `TestStoryFeedSerializerUserInteractionFields::test_user_has_saved_is_false_when_user_not_saved` | ✅ passed | 0 ms |
 | `TestStoryFeedSerializerUserInteractionFields::test_reads_user_has_liked_from_annotation_when_present` | ✅ passed | 0 ms |
 | `TestStoryFeedSerializerUserInteractionFields::test_reads_user_has_saved_from_annotation_when_present` | ✅ passed | 0 ms |
+| `TestStoryMapGeoJSONSerializer::test_feature_has_required_geojson_keys` | ✅ passed | 0 ms |
+| `TestStoryMapGeoJSONSerializer::test_geometry_is_point_with_coordinates` | ✅ passed | 0 ms |
+| `TestStoryMapGeoJSONSerializer::test_coordinates_are_lng_lat_order` | ✅ passed | 0 ms |
+| `TestStoryMapGeoJSONSerializer::test_coordinates_are_float_not_decimal_strings` | ✅ passed | 0 ms |
+| `TestStoryMapGeoJSONSerializer::test_properties_contains_required_fields` | ✅ passed | 0 ms |
+| `TestStoryMapGeoJSONSerializer::test_properties_contains_year_range_fields` | ✅ passed | 0 ms |
+| `TestStoryMapGeoJSONSerializer::test_many_true_returns_list_of_features` | ✅ passed | 0 ms |
 | `TestGetStoryFeed::test_returns_only_published_stories` | ✅ passed | 0 ms |
 | `TestGetStoryFeed::test_excludes_removed_stories` | ✅ passed | 0 ms |
 | `TestGetStoryFeed::test_excludes_draft_stories` | ✅ passed | 0 ms |
@@ -348,15 +350,18 @@ _Auto-generated: 2026-04-18 19:40 UTC — [CI run](https://github.com/bounswe/bo
 | `TestStorySearchView::test_search_returns_400_for_invalid_year_range` | ✅ passed | 0 ms |
 | `TestStorySearchView::test_search_returns_400_for_invalid_sort_by` | ✅ passed | 0 ms |
 | `TestStoryMapView::test_returns_200_without_authentication` | ✅ passed | 0 ms |
-| `TestStoryMapView::test_response_is_paginated` | ✅ passed | 0 ms |
-| `TestStoryMapView::test_result_contains_exactly_map_fields` | ✅ passed | 0 ms |
+| `TestStoryMapView::test_response_is_feature_collection` | ✅ passed | 0 ms |
+| `TestStoryMapView::test_response_is_not_paginated` | ✅ passed | 0 ms |
+| `TestStoryMapView::test_each_story_is_a_geojson_feature` | ✅ passed | 0 ms |
+| `TestStoryMapView::test_coordinates_are_lng_lat_order` | ✅ passed | 0 ms |
 | `TestStoryMapView::test_only_published_stories_appear` | ✅ passed | 0 ms |
-| `TestStoryMapView::test_empty_result_when_no_published_stories` | ✅ passed | 0 ms |
+| `TestStoryMapView::test_empty_feature_collection_when_no_published_stories` | ✅ passed | 0 ms |
+| `TestStoryMapView::test_returns_all_stories_without_pagination` | ✅ passed | 0 ms |
 | `TestStoryMapView::test_year_from_filter_excludes_older_stories` | ✅ passed | 0 ms |
 | `TestStoryMapView::test_year_to_filter_excludes_newer_stories` | ✅ passed | 0 ms |
 | `TestStoryMapView::test_location_filter_is_case_insensitive` | ✅ passed | 0 ms |
 | `TestStoryMapView::test_invalid_year_range_returns_400` | ✅ passed | 0 ms |
-| `TestStoryMapView::test_narrative_not_exposed_in_results` | ✅ passed | 0 ms |
+| `TestStoryMapView::test_narrative_not_exposed_in_properties` | ✅ passed | 0 ms |
 | `TestStoryDetailMediaItems::test_get_story_detail_includes_media_items_field` | ✅ passed | 0 ms |
 | `TestStoryDetailMediaItems::test_get_story_detail_media_items_empty_when_no_media` | ✅ passed | 0 ms |
 | `TestStoryDetailMediaItems::test_get_story_detail_media_items_contains_uploaded_images` | ✅ passed | 0 ms |
