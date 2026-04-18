@@ -1,12 +1,12 @@
 # Backend Generated Unit Test Reports
 
-_Auto-generated: 2026-04-18 18:36 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/24611199668)_
+_Auto-generated: 2026-04-18 19:40 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/24612338052)_
 
 **[📄 View full HTML report](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/bounswe/bounswe2026group4/Backend-Generated-Unit-Test-Reports.html)**
 
 ---
 
-**✅ All passed** &nbsp;·&nbsp; 602 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 602 total &nbsp;·&nbsp; 7.84 s
+**✅ All passed** &nbsp;·&nbsp; 638 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 638 total &nbsp;·&nbsp; 8.48 s
 
 <details>
 <summary>Full test list</summary>
@@ -444,6 +444,8 @@ _Auto-generated: 2026-04-18 18:36 UTC — [CI run](https://github.com/bounswe/bo
 | `TestPublicUserProfileSerializer::test_birth_year_hidden_when_flag_false` | ✅ passed | 0 ms |
 | `TestPublicUserProfileSerializer::test_birth_year_returns_integer_year_only` | ✅ passed | 0 ms |
 | `TestPublicUserProfileSerializer::test_no_profile_returns_null_for_optional_fields` | ✅ passed | 0 ms |
+| `TestPublicUserProfileSerializer::test_profile_photo_returns_absolute_url_when_public` | ✅ passed | 0 ms |
+| `TestPublicUserProfileSerializer::test_profile_photo_hidden_when_is_photo_public_false` | ✅ passed | 0 ms |
 | `TestPublicUserProfileSerializer::test_first_name_and_last_name_visible_when_is_name_public_true` | ✅ passed | 0 ms |
 | `TestPublicUserProfileSerializer::test_first_name_and_last_name_hidden_when_is_name_public_false` | ✅ passed | 0 ms |
 | `TestPublicUserProfileSerializer::test_first_name_null_when_no_profile` | ✅ passed | 0 ms |
@@ -454,6 +456,7 @@ _Auto-generated: 2026-04-18 18:36 UTC — [CI run](https://github.com/bounswe/bo
 | `TestCurrentUserSerializer::test_profile_returns_all_privacy_flags_to_owner` | ✅ passed | 0 ms |
 | `TestCurrentUserSerializer::test_profile_birth_date_returned_as_full_date_not_year_only` | ✅ passed | 0 ms |
 | `TestCurrentUserSerializer::test_profile_photo_none_when_not_set` | ✅ passed | 0 ms |
+| `TestCurrentUserSerializer::test_profile_photo_returns_absolute_url_with_request_context` | ✅ passed | 0 ms |
 | `TestCurrentUserSerializer::test_profile_returns_name_fields_to_owner` | ✅ passed | 0 ms |
 | `TestUpdateCurrentUserSerializer::test_valid_new_username_passes` | ✅ passed | 0 ms |
 | `TestUpdateCurrentUserSerializer::test_same_username_as_own_passes` | ✅ passed | 0 ms |
@@ -498,6 +501,17 @@ _Auto-generated: 2026-04-18 18:36 UTC — [CI run](https://github.com/bounswe/bo
 | `TestUpdateOwnProfile::test_empty_fields_returns_user_unchanged` | ✅ passed | 0 ms |
 | `TestUpdateOwnProfile::test_does_not_create_profile_when_profile_fields_empty` | ✅ passed | 0 ms |
 | `TestUpdateOwnProfile::test_persists_profile_privacy_flags` | ✅ passed | 0 ms |
+| `TestUploadProfilePhoto::test_upload_jpeg_succeeds` | ✅ passed | 0 ms |
+| `TestUploadProfilePhoto::test_upload_png_succeeds` | ✅ passed | 0 ms |
+| `TestUploadProfilePhoto::test_wrong_mime_type_raises_validation_error` | ✅ passed | 0 ms |
+| `TestUploadProfilePhoto::test_oversized_file_raises_validation_error` | ✅ passed | 0 ms |
+| `TestUploadProfilePhoto::test_creates_profile_if_not_exists` | ✅ passed | 0 ms |
+| `TestUploadProfilePhoto::test_replace_removes_old_file_from_storage` | ✅ passed | 0 ms |
+| `TestUploadProfilePhoto::test_replace_stores_new_file` | ✅ passed | 0 ms |
+| `TestDeleteProfilePhoto::test_clears_photo_field` | ✅ passed | 0 ms |
+| `TestDeleteProfilePhoto::test_deletes_file_from_storage` | ✅ passed | 0 ms |
+| `TestDeleteProfilePhoto::test_no_op_when_no_profile_exists` | ✅ passed | 0 ms |
+| `TestDeleteProfilePhoto::test_no_op_when_profile_has_no_photo` | ✅ passed | 0 ms |
 | `TestRegisterView::test_register_success` | ✅ passed | 0 ms |
 | `TestRegisterView::test_register_creates_user_in_db` | ✅ passed | 0 ms |
 | `TestRegisterView::test_register_duplicate_email_returns_400` | ✅ passed | 0 ms |
@@ -554,9 +568,27 @@ _Auto-generated: 2026-04-18 18:36 UTC — [CI run](https://github.com/bounswe/bo
 | `TestCurrentUserView::test_patch_duplicate_username_returns_400` | ✅ passed | 0 ms |
 | `TestCurrentUserView::test_patch_empty_body_returns_200` | ✅ passed | 0 ms |
 | `TestCurrentUserView::test_patch_response_has_success_and_data_envelope` | ✅ passed | 0 ms |
+| `TestCurrentUserView::test_patch_profile_photo_is_ignored` | ✅ passed | 0 ms |
 | `TestCurrentUserView::test_patch_name_fields_updates_in_db` | ✅ passed | 0 ms |
 | `TestCurrentUserView::test_patch_is_name_public_updates_in_db` | ✅ passed | 0 ms |
 | `TestCurrentUserView::test_get_profile_includes_name_fields_for_owner` | ✅ passed | 0 ms |
+| `TestProfilePhotoView::test_upload_jpeg_returns_200` | ✅ passed | 0 ms |
+| `TestProfilePhotoView::test_upload_png_returns_200` | ✅ passed | 0 ms |
+| `TestProfilePhotoView::test_upload_response_contains_photo_url` | ✅ passed | 0 ms |
+| `TestProfilePhotoView::test_upload_photo_url_is_absolute` | ✅ passed | 0 ms |
+| `TestProfilePhotoView::test_upload_saves_photo_to_profile` | ✅ passed | 0 ms |
+| `TestProfilePhotoView::test_upload_unsupported_mime_type_returns_400` | ✅ passed | 0 ms |
+| `TestProfilePhotoView::test_upload_unsupported_mime_type_error_references_photo_field` | ✅ passed | 0 ms |
+| `TestProfilePhotoView::test_upload_oversized_file_returns_400` | ✅ passed | 0 ms |
+| `TestProfilePhotoView::test_upload_oversized_file_error_references_photo_field` | ✅ passed | 0 ms |
+| `TestProfilePhotoView::test_upload_without_file_returns_400` | ✅ passed | 0 ms |
+| `TestProfilePhotoView::test_upload_unauthenticated_returns_401` | ✅ passed | 0 ms |
+| `TestProfilePhotoView::test_delete_after_upload_returns_204` | ✅ passed | 0 ms |
+| `TestProfilePhotoView::test_delete_clears_photo_field` | ✅ passed | 0 ms |
+| `TestProfilePhotoView::test_delete_when_no_photo_returns_204` | ✅ passed | 0 ms |
+| `TestProfilePhotoView::test_delete_unauthenticated_returns_401` | ✅ passed | 0 ms |
+| `TestProfilePhotoView::test_photo_hidden_on_public_profile_after_toggling_flag_off` | ✅ passed | 0 ms |
+| `TestProfilePhotoView::test_photo_visible_on_public_profile_after_toggling_flag_back_on` | ✅ passed | 0 ms |
 | `TestCommentCreateSerializer::test_create_serializer_valid` | ✅ passed | 0 ms |
 | `TestCommentCreateSerializer::test_create_serializer_blank_text_fails` | ✅ passed | 0 ms |
 | `TestCommentCreateSerializer::test_create_serializer_missing_text_fails` | ✅ passed | 0 ms |
@@ -587,6 +619,10 @@ _Auto-generated: 2026-04-18 18:36 UTC — [CI run](https://github.com/bounswe/bo
 | `TestLoginSerializer::test_missing_email_fails` | ✅ passed | 0 ms |
 | `TestLoginSerializer::test_missing_password_fails` | ✅ passed | 0 ms |
 | `TestLoginSerializer::test_password_is_write_only` | ✅ passed | 0 ms |
+| `TestProfilePhotoSerializer::test_valid_jpeg_passes` | ✅ passed | 0 ms |
+| `TestProfilePhotoSerializer::test_valid_png_passes` | ✅ passed | 0 ms |
+| `TestProfilePhotoSerializer::test_missing_file_fails` | ✅ passed | 0 ms |
+| `TestProfilePhotoSerializer::test_non_image_file_fails` | ✅ passed | 0 ms |
 | `TestCustomExceptionHandler::test_validation_error_single_field` | ✅ passed | 0 ms |
 | `TestCustomExceptionHandler::test_validation_error_multiple_fields` | ✅ passed | 0 ms |
 | `TestCustomExceptionHandler::test_validation_error_multiple_messages_on_one_field` | ✅ passed | 0 ms |
