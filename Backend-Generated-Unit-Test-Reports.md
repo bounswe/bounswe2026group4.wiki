@@ -1,12 +1,12 @@
 # Backend Generated Unit Test Reports
 
-_Auto-generated: 2026-04-19 10:03 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/24626449240)_
+_Auto-generated: 2026-04-19 12:21 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/24628925098)_
 
 **[📄 View full HTML report](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/bounswe/bounswe2026group4/Backend-Generated-Unit-Test-Reports.html)**
 
 ---
 
-**✅ All passed** &nbsp;·&nbsp; 643 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 643 total &nbsp;·&nbsp; 8.57 s
+**✅ All passed** &nbsp;·&nbsp; 678 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 678 total &nbsp;·&nbsp; 9.06 s
 
 <details>
 <summary>Full test list</summary>
@@ -472,6 +472,15 @@ _Auto-generated: 2026-04-19 10:03 UTC — [CI run](https://github.com/bounswe/bo
 | `TestUpdateCurrentUserSerializer::test_split_validated_data_separates_user_and_profile_fields` | ✅ passed | 0 ms |
 | `TestUpdateCurrentUserSerializer::test_split_validated_data_empty_profile_when_not_provided` | ✅ passed | 0 ms |
 | `TestUpdateCurrentUserSerializer::test_protected_fields_are_silently_ignored` | ✅ passed | 0 ms |
+| `TestDeleteAccountSerializer::test_valid_data_with_hard_delete_true_passes` | ✅ passed | 0 ms |
+| `TestDeleteAccountSerializer::test_valid_data_with_hard_delete_false_passes` | ✅ passed | 0 ms |
+| `TestDeleteAccountSerializer::test_hard_delete_defaults_to_true` | ✅ passed | 0 ms |
+| `TestDeleteAccountSerializer::test_refresh_is_optional` | ✅ passed | 0 ms |
+| `TestDeleteAccountSerializer::test_refresh_with_token_passes` | ✅ passed | 0 ms |
+| `TestDeleteAccountSerializer::test_password_is_write_only` | ✅ passed | 0 ms |
+| `TestDeleteAccountSerializer::test_missing_password_fails` | ✅ passed | 0 ms |
+| `TestDeleteAccountSerializer::test_wrong_password_fails` | ✅ passed | 0 ms |
+| `TestDeleteAccountSerializer::test_wrong_password_error_message_is_clear` | ✅ passed | 0 ms |
 | `TestRegisterUser::test_creates_user` | ✅ passed | 0 ms |
 | `TestRegisterUser::test_password_is_hashed` | ✅ passed | 0 ms |
 | `TestRegisterUser::test_creates_verification_code` | ✅ passed | 0 ms |
@@ -513,6 +522,20 @@ _Auto-generated: 2026-04-19 10:03 UTC — [CI run](https://github.com/bounswe/bo
 | `TestUploadProfilePhoto::test_creates_profile_if_not_exists` | ✅ passed | 0 ms |
 | `TestUploadProfilePhoto::test_replace_removes_old_file_from_storage` | ✅ passed | 0 ms |
 | `TestUploadProfilePhoto::test_replace_stores_new_file` | ✅ passed | 0 ms |
+| `TestDeleteAccount::test_hard_delete_removes_user` | ✅ passed | 0 ms |
+| `TestDeleteAccount::test_hard_delete_removes_stories` | ✅ passed | 0 ms |
+| `TestDeleteAccount::test_hard_delete_deletes_profile_photo_file` | ✅ passed | 0 ms |
+| `TestDeleteAccount::test_hard_delete_with_no_photo_does_not_raise` | ✅ passed | 0 ms |
+| `TestDeleteAccount::test_hard_delete_with_no_stories_does_not_raise` | ✅ passed | 0 ms |
+| `TestDeleteAccount::test_soft_delete_deactivates_user` | ✅ passed | 0 ms |
+| `TestDeleteAccount::test_soft_delete_anonymizes_stories` | ✅ passed | 0 ms |
+| `TestDeleteAccount::test_soft_delete_preserves_story_data` | ✅ passed | 0 ms |
+| `TestDeleteAccount::test_soft_delete_does_not_delete_user_row` | ✅ passed | 0 ms |
+| `TestDeleteAccount::test_blacklists_refresh_token_on_hard_delete` | ✅ passed | 0 ms |
+| `TestDeleteAccount::test_blacklists_refresh_token_on_soft_delete` | ✅ passed | 0 ms |
+| `TestDeleteAccount::test_empty_refresh_token_does_not_raise` | ✅ passed | 0 ms |
+| `TestDeleteAccount::test_already_blacklisted_token_does_not_raise` | ✅ passed | 0 ms |
+| `TestDeleteAccount::test_malformed_refresh_token_does_not_raise` | ✅ passed | 0 ms |
 | `TestDeleteProfilePhoto::test_clears_photo_field` | ✅ passed | 0 ms |
 | `TestDeleteProfilePhoto::test_deletes_file_from_storage` | ✅ passed | 0 ms |
 | `TestDeleteProfilePhoto::test_no_op_when_no_profile_exists` | ✅ passed | 0 ms |
@@ -594,6 +617,18 @@ _Auto-generated: 2026-04-19 10:03 UTC — [CI run](https://github.com/bounswe/bo
 | `TestProfilePhotoView::test_delete_unauthenticated_returns_401` | ✅ passed | 0 ms |
 | `TestProfilePhotoView::test_photo_hidden_on_public_profile_after_toggling_flag_off` | ✅ passed | 0 ms |
 | `TestProfilePhotoView::test_photo_visible_on_public_profile_after_toggling_flag_back_on` | ✅ passed | 0 ms |
+| `TestDeleteAccountView::test_delete_unauthenticated_returns_401` | ✅ passed | 0 ms |
+| `TestDeleteAccountView::test_hard_delete_returns_204` | ✅ passed | 0 ms |
+| `TestDeleteAccountView::test_hard_delete_removes_user_from_db` | ✅ passed | 0 ms |
+| `TestDeleteAccountView::test_hard_delete_removes_stories` | ✅ passed | 0 ms |
+| `TestDeleteAccountView::test_soft_delete_returns_204` | ✅ passed | 0 ms |
+| `TestDeleteAccountView::test_soft_delete_deactivates_user` | ✅ passed | 0 ms |
+| `TestDeleteAccountView::test_soft_delete_anonymizes_stories` | ✅ passed | 0 ms |
+| `TestDeleteAccountView::test_with_refresh_token_blacklists_it` | ✅ passed | 0 ms |
+| `TestDeleteAccountView::test_without_refresh_token_still_returns_204` | ✅ passed | 0 ms |
+| `TestDeleteAccountView::test_wrong_password_returns_400` | ✅ passed | 0 ms |
+| `TestDeleteAccountView::test_wrong_password_error_references_password_field` | ✅ passed | 0 ms |
+| `TestDeleteAccountView::test_missing_password_returns_400` | ✅ passed | 0 ms |
 | `TestCommentCreateSerializer::test_create_serializer_valid` | ✅ passed | 0 ms |
 | `TestCommentCreateSerializer::test_create_serializer_blank_text_fails` | ✅ passed | 0 ms |
 | `TestCommentCreateSerializer::test_create_serializer_missing_text_fails` | ✅ passed | 0 ms |
