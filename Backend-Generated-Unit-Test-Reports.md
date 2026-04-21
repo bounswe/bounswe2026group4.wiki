@@ -1,12 +1,12 @@
 # Backend Generated Unit Test Reports
 
-_Auto-generated: 2026-04-20 19:03 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/24684881568)_
+_Auto-generated: 2026-04-21 19:37 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/24742396351)_
 
 **[📄 View full HTML report](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/bounswe/bounswe2026group4/Backend-Generated-Unit-Test-Reports.html)**
 
 ---
 
-**✅ All passed** &nbsp;·&nbsp; 678 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 678 total &nbsp;·&nbsp; 7.73 s
+**✅ All passed** &nbsp;·&nbsp; 682 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 682 total &nbsp;·&nbsp; 8.12 s
 
 <details>
 <summary>Full test list</summary>
@@ -536,6 +536,10 @@ _Auto-generated: 2026-04-20 19:03 UTC — [CI run](https://github.com/bounswe/bo
 | `TestDeleteAccount::test_empty_refresh_token_does_not_raise` | ✅ passed | 0 ms |
 | `TestDeleteAccount::test_already_blacklisted_token_does_not_raise` | ✅ passed | 0 ms |
 | `TestDeleteAccount::test_malformed_refresh_token_does_not_raise` | ✅ passed | 0 ms |
+| `TestDeleteAccount::test_hard_delete_removes_user_comments_on_other_stories` | ✅ passed | 0 ms |
+| `TestDeleteAccount::test_hard_delete_deletes_story_media_files` | ✅ passed | 0 ms |
+| `TestDeleteAccount::test_hard_delete_with_no_comments_does_not_raise` | ✅ passed | 0 ms |
+| `TestDeleteAccount::test_soft_delete_does_not_remove_user_comments` | ✅ passed | 0 ms |
 | `TestDeleteProfilePhoto::test_clears_photo_field` | ✅ passed | 0 ms |
 | `TestDeleteProfilePhoto::test_deletes_file_from_storage` | ✅ passed | 0 ms |
 | `TestDeleteProfilePhoto::test_no_op_when_no_profile_exists` | ✅ passed | 0 ms |
