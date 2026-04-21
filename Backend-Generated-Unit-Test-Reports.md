@@ -1,12 +1,12 @@
 # Backend Generated Unit Test Reports
 
-_Auto-generated: 2026-04-21 19:47 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/24742840304)_
+_Auto-generated: 2026-04-21 20:32 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/24744864481)_
 
 **[📄 View full HTML report](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/bounswe/bounswe2026group4/Backend-Generated-Unit-Test-Reports.html)**
 
 ---
 
-**✅ All passed** &nbsp;·&nbsp; 682 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 682 total &nbsp;·&nbsp; 8.81 s
+**✅ All passed** &nbsp;·&nbsp; 706 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 706 total &nbsp;·&nbsp; 8.27 s
 
 <details>
 <summary>Full test list</summary>
@@ -427,6 +427,11 @@ _Auto-generated: 2026-04-21 19:47 UTC — [CI run](https://github.com/bounswe/bo
 | `TestEmailVerificationCode::test_code_defaults_to_unused` | ✅ passed | 0 ms |
 | `TestEmailVerificationCode::test_code_is_linked_to_user` | ✅ passed | 0 ms |
 | `TestEmailVerificationCode::test_str_representation` | ✅ passed | 0 ms |
+| `TestFollowModel::test_follow_can_be_created` | ✅ passed | 0 ms |
+| `TestFollowModel::test_str_representation` | ✅ passed | 0 ms |
+| `TestFollowModel::test_unique_constraint_prevents_duplicate` | ✅ passed | 0 ms |
+| `TestFollowModel::test_deleting_follower_cascades` | ✅ passed | 0 ms |
+| `TestFollowModel::test_deleting_followed_cascades` | ✅ passed | 0 ms |
 | `TestRegisterSerializer::test_valid_data_passes` | ✅ passed | 0 ms |
 | `TestRegisterSerializer::test_email_is_lowercased` | ✅ passed | 0 ms |
 | `TestRegisterSerializer::test_duplicate_email_fails` | ✅ passed | 0 ms |
@@ -544,6 +549,15 @@ _Auto-generated: 2026-04-21 19:47 UTC — [CI run](https://github.com/bounswe/bo
 | `TestDeleteProfilePhoto::test_deletes_file_from_storage` | ✅ passed | 0 ms |
 | `TestDeleteProfilePhoto::test_no_op_when_no_profile_exists` | ✅ passed | 0 ms |
 | `TestDeleteProfilePhoto::test_no_op_when_profile_has_no_photo` | ✅ passed | 0 ms |
+| `TestFollowUser::test_creates_follow_record` | ✅ passed | 0 ms |
+| `TestFollowUser::test_returns_follow_instance` | ✅ passed | 0 ms |
+| `TestFollowUser::test_refollow_returns_created_false` | ✅ passed | 0 ms |
+| `TestFollowUser::test_self_follow_raises_validation_error` | ✅ passed | 0 ms |
+| `TestFollowUser::test_unknown_followed_id_raises_404` | ✅ passed | 0 ms |
+| `TestFollowUser::test_inactive_target_raises_404` | ✅ passed | 0 ms |
+| `TestUnfollowUser::test_removes_follow_record` | ✅ passed | 0 ms |
+| `TestUnfollowUser::test_unfollow_non_followed_is_noop` | ✅ passed | 0 ms |
+| `TestUnfollowUser::test_unknown_followed_id_raises_404` | ✅ passed | 0 ms |
 | `TestRegisterView::test_register_success` | ✅ passed | 0 ms |
 | `TestRegisterView::test_register_creates_user_in_db` | ✅ passed | 0 ms |
 | `TestRegisterView::test_register_duplicate_email_returns_400` | ✅ passed | 0 ms |
@@ -633,6 +647,16 @@ _Auto-generated: 2026-04-21 19:47 UTC — [CI run](https://github.com/bounswe/bo
 | `TestDeleteAccountView::test_wrong_password_returns_400` | ✅ passed | 0 ms |
 | `TestDeleteAccountView::test_wrong_password_error_references_password_field` | ✅ passed | 0 ms |
 | `TestDeleteAccountView::test_missing_password_returns_400` | ✅ passed | 0 ms |
+| `TestFollowView::test_first_follow_returns_201` | ✅ passed | 0 ms |
+| `TestFollowView::test_first_follow_response_shape` | ✅ passed | 0 ms |
+| `TestFollowView::test_refollow_returns_200` | ✅ passed | 0 ms |
+| `TestFollowView::test_self_follow_returns_400` | ✅ passed | 0 ms |
+| `TestFollowView::test_unauthenticated_post_returns_401` | ✅ passed | 0 ms |
+| `TestFollowView::test_post_unknown_user_returns_404` | ✅ passed | 0 ms |
+| `TestFollowView::test_unfollow_returns_204` | ✅ passed | 0 ms |
+| `TestFollowView::test_unfollow_idempotent_returns_204` | ✅ passed | 0 ms |
+| `TestFollowView::test_unauthenticated_delete_returns_401` | ✅ passed | 0 ms |
+| `TestFollowView::test_delete_unknown_user_returns_404` | ✅ passed | 0 ms |
 | `TestCommentCreateSerializer::test_create_serializer_valid` | ✅ passed | 0 ms |
 | `TestCommentCreateSerializer::test_create_serializer_blank_text_fails` | ✅ passed | 0 ms |
 | `TestCommentCreateSerializer::test_create_serializer_missing_text_fails` | ✅ passed | 0 ms |
