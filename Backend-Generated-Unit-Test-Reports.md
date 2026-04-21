@@ -1,12 +1,12 @@
 # Backend Generated Unit Test Reports
 
-_Auto-generated: 2026-04-21 20:32 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/24744864481)_
+_Auto-generated: 2026-04-21 21:15 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/24746691130)_
 
 **[📄 View full HTML report](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/bounswe/bounswe2026group4/Backend-Generated-Unit-Test-Reports.html)**
 
 ---
 
-**✅ All passed** &nbsp;·&nbsp; 706 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 706 total &nbsp;·&nbsp; 8.27 s
+**✅ All passed** &nbsp;·&nbsp; 763 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 763 total &nbsp;·&nbsp; 9.88 s
 
 <details>
 <summary>Full test list</summary>
@@ -397,6 +397,56 @@ _Auto-generated: 2026-04-21 20:32 UTC — [CI run](https://github.com/bounswe/bo
 | `TestStoryTag::test_cascade_deletes_when_story_is_deleted` | ✅ passed | 0 ms |
 | `TestStoryTag::test_cascade_deletes_when_tag_is_deleted` | ✅ passed | 0 ms |
 | `TestStoryTag::test_story_can_hold_three_tags` | ✅ passed | 0 ms |
+| `TestTagSerializer::test_valid_slug_format_is_accepted` | ✅ passed | 0 ms |
+| `TestTagSerializer::test_valid_single_word_is_accepted` | ✅ passed | 0 ms |
+| `TestTagSerializer::test_valid_name_with_digits_is_accepted` | ✅ passed | 0 ms |
+| `TestTagSerializer::test_uppercase_is_normalized_to_lowercase` | ✅ passed | 0 ms |
+| `TestTagSerializer::test_spaces_are_converted_to_hyphens` | ✅ passed | 0 ms |
+| `TestTagSerializer::test_underscores_are_converted_to_hyphens` | ✅ passed | 0 ms |
+| `TestTagSerializer::test_mixed_case_spaces_normalized` | ✅ passed | 0 ms |
+| `TestTagSerializer::test_special_characters_are_stripped` | ✅ passed | 0 ms |
+| `TestTagSerializer::test_leading_and_trailing_hyphens_are_stripped` | ✅ passed | 0 ms |
+| `TestTagSerializer::test_consecutive_hyphens_are_collapsed` | ✅ passed | 0 ms |
+| `TestTagSerializer::test_empty_string_is_rejected` | ✅ passed | 0 ms |
+| `TestTagSerializer::test_whitespace_only_is_rejected` | ✅ passed | 0 ms |
+| `TestTagSerializer::test_all_special_chars_is_rejected` | ✅ passed | 0 ms |
+| `TestTagSerializer::test_missing_name_field_is_rejected` | ✅ passed | 0 ms |
+| `TestTagSerializer::test_id_is_read_only` | ✅ passed | 0 ms |
+| `TestTagSerializer::test_is_predefined_is_read_only` | ✅ passed | 0 ms |
+| `TestTagSerializer::test_story_count_is_read_only` | ✅ passed | 0 ms |
+| `TestListTags::test_returns_created_tags` | ✅ passed | 0 ms |
+| `TestListTags::test_filters_predefined_true` | ✅ passed | 0 ms |
+| `TestListTags::test_filters_predefined_false` | ✅ passed | 0 ms |
+| `TestListTags::test_filters_by_q` | ✅ passed | 0 ms |
+| `TestListTags::test_combined_filter_predefined_and_q` | ✅ passed | 0 ms |
+| `TestListTags::test_ordered_by_story_count_desc_then_name` | ✅ passed | 0 ms |
+| `TestListTags::test_q_is_case_insensitive` | ✅ passed | 0 ms |
+| `TestCreateTag::test_creates_new_tag` | ✅ passed | 0 ms |
+| `TestCreateTag::test_duplicate_returns_existing_tag` | ✅ passed | 0 ms |
+| `TestCreateTag::test_normalizes_name_before_lookup` | ✅ passed | 0 ms |
+| `TestCreateTag::test_admin_flag_sets_is_predefined_on_creation` | ✅ passed | 0 ms |
+| `TestCreateTag::test_user_creation_sets_is_predefined_false` | ✅ passed | 0 ms |
+| `TestCreateTag::test_does_not_overwrite_is_predefined_on_existing_tag` | ✅ passed | 0 ms |
+| `TestDeleteTag::test_deletes_tag` | ✅ passed | 0 ms |
+| `TestDeleteTag::test_cascade_deletes_story_tags` | ✅ passed | 0 ms |
+| `TestTagListView::test_unauthenticated_can_list_tags` | ✅ passed | 0 ms |
+| `TestTagListView::test_returns_all_tags_by_default` | ✅ passed | 0 ms |
+| `TestTagListView::test_is_predefined_true_returns_only_predefined` | ✅ passed | 0 ms |
+| `TestTagListView::test_is_predefined_false_returns_only_user_created` | ✅ passed | 0 ms |
+| `TestTagListView::test_q_filters_by_name` | ✅ passed | 0 ms |
+| `TestTagListView::test_combined_is_predefined_and_q_filter` | ✅ passed | 0 ms |
+| `TestTagListView::test_response_contains_expected_fields` | ✅ passed | 0 ms |
+| `TestTagCreateView::test_registered_user_creates_new_tag` | ✅ passed | 0 ms |
+| `TestTagCreateView::test_duplicate_returns_200_with_existing_tag` | ✅ passed | 0 ms |
+| `TestTagCreateView::test_mixed_case_input_normalized_and_matched` | ✅ passed | 0 ms |
+| `TestTagCreateView::test_admin_creates_tag_with_is_predefined_true` | ✅ passed | 0 ms |
+| `TestTagCreateView::test_unauthenticated_cannot_create_tag` | ✅ passed | 0 ms |
+| `TestTagCreateView::test_invalid_name_after_normalization_returns_400` | ✅ passed | 0 ms |
+| `TestTagCreateView::test_is_predefined_field_in_request_is_ignored` | ✅ passed | 0 ms |
+| `TestTagDeleteView::test_admin_deletes_tag` | ✅ passed | 0 ms |
+| `TestTagDeleteView::test_registered_user_cannot_delete_tag` | ✅ passed | 0 ms |
+| `TestTagDeleteView::test_unauthenticated_cannot_delete_tag` | ✅ passed | 0 ms |
+| `TestTagDeleteView::test_delete_unknown_pk_returns_404` | ✅ passed | 0 ms |
 | `TestUserManager::test_create_user_sets_fields_correctly` | ✅ passed | 0 ms |
 | `TestUserManager::test_create_user_hashes_password` | ✅ passed | 0 ms |
 | `TestUserManager::test_create_user_normalizes_email` | ✅ passed | 0 ms |
@@ -679,6 +729,13 @@ _Auto-generated: 2026-04-21 20:32 UTC — [CI run](https://github.com/bounswe/bo
 | `TestSearchQuerySerializer::test_invalid_sort_by_fails` | ✅ passed | 0 ms |
 | `TestSearchQuerySerializer::test_defaults_sort_by_to_recent_when_omitted` | ✅ passed | 0 ms |
 | `TestSearchQuerySerializer::test_filter_params_are_optional` | ✅ passed | 0 ms |
+| `TestNormalizeTagName::test_lowercase` | ✅ passed | 0 ms |
+| `TestNormalizeTagName::test_spaces_to_hyphens` | ✅ passed | 0 ms |
+| `TestNormalizeTagName::test_underscores_to_hyphens` | ✅ passed | 0 ms |
+| `TestNormalizeTagName::test_strips_special_characters` | ✅ passed | 0 ms |
+| `TestNormalizeTagName::test_collapses_consecutive_hyphens` | ✅ passed | 0 ms |
+| `TestNormalizeTagName::test_strips_leading_and_trailing_hyphens` | ✅ passed | 0 ms |
+| `TestNormalizeTagName::test_mixed_input` | ✅ passed | 0 ms |
 | `TestCanManageOwnProfile::test_owner_can_manage_own_profile` | ✅ passed | 0 ms |
 | `TestCanManageOwnProfile::test_admin_can_manage_any_profile` | ✅ passed | 0 ms |
 | `TestCanManageOwnProfile::test_registered_user_cannot_manage_other_profile` | ✅ passed | 0 ms |
