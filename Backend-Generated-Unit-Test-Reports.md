@@ -1,12 +1,12 @@
 # Backend Generated Unit Test Reports
 
-_Auto-generated: 2026-04-22 18:55 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/24796656889)_
+_Auto-generated: 2026-04-22 20:53 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/24802003188)_
 
 **[📄 View full HTML report](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/bounswe/bounswe2026group4/Backend-Generated-Unit-Test-Reports.html)**
 
 ---
 
-**✅ All passed** &nbsp;·&nbsp; 763 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 763 total &nbsp;·&nbsp; 8.68 s
+**✅ All passed** &nbsp;·&nbsp; 791 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 791 total &nbsp;·&nbsp; 9.12 s
 
 <details>
 <summary>Full test list</summary>
@@ -151,6 +151,13 @@ _Auto-generated: 2026-04-22 18:55 UTC — [CI run](https://github.com/bounswe/bo
 | `TestUploadStoryImage::test_file_size_is_stored` | ✅ passed | 0 ms |
 | `TestUploadStoryImage::test_original_filename_is_stored` | ✅ passed | 0 ms |
 | `TestUploadStoryImage::test_returns_media_item_instance` | ✅ passed | 0 ms |
+| `TestUploadStoryMedia::test_creates_media_item` | ✅ passed | 0 ms |
+| `TestUploadStoryMedia::test_audio_media_type_stored` | ✅ passed | 0 ms |
+| `TestUploadStoryMedia::test_video_media_type_stored` | ✅ passed | 0 ms |
+| `TestUploadStoryMedia::test_story_is_set` | ✅ passed | 0 ms |
+| `TestUploadStoryMedia::test_file_size_is_stored` | ✅ passed | 0 ms |
+| `TestUploadStoryMedia::test_original_filename_is_stored` | ✅ passed | 0 ms |
+| `TestUploadStoryMedia::test_returns_media_item_instance` | ✅ passed | 0 ms |
 | `TestStoryImageUpload::test_upload_success` | ✅ passed | 0 ms |
 | `TestStoryImageUpload::test_upload_response_contains_expected_fields` | ✅ passed | 0 ms |
 | `TestStoryImageUpload::test_upload_unauthenticated_returns_401` | ✅ passed | 0 ms |
@@ -162,6 +169,17 @@ _Auto-generated: 2026-04-22 18:55 UTC — [CI run](https://github.com/bounswe/bo
 | `TestStoryImageUpload::test_upload_png_accepted` | ✅ passed | 0 ms |
 | `TestStoryImageUpload::test_upload_stores_correct_metadata` | ✅ passed | 0 ms |
 | `TestStoryImageUpload::test_upload_draft_story_allowed` | ✅ passed | 0 ms |
+| `TestStoryMediaUpload::test_upload_audio_success` | ✅ passed | 0 ms |
+| `TestStoryMediaUpload::test_upload_video_success` | ✅ passed | 0 ms |
+| `TestStoryMediaUpload::test_response_contains_expected_fields` | ✅ passed | 0 ms |
+| `TestStoryMediaUpload::test_audio_media_type_in_response` | ✅ passed | 0 ms |
+| `TestStoryMediaUpload::test_video_media_type_in_response` | ✅ passed | 0 ms |
+| `TestStoryMediaUpload::test_unauthenticated_returns_401` | ✅ passed | 0 ms |
+| `TestStoryMediaUpload::test_non_owner_returns_403` | ✅ passed | 0 ms |
+| `TestStoryMediaUpload::test_story_not_found_returns_404` | ✅ passed | 0 ms |
+| `TestStoryMediaUpload::test_removed_story_returns_404` | ✅ passed | 0 ms |
+| `TestStoryMediaUpload::test_unsupported_type_returns_400` | ✅ passed | 0 ms |
+| `TestStoryMediaUpload::test_upload_stores_correct_metadata` | ✅ passed | 0 ms |
 | `TestNotification::test_notification_can_be_created` | ✅ passed | 0 ms |
 | `TestNotification::test_is_read_defaults_to_false` | ✅ passed | 0 ms |
 | `TestNotification::test_created_at_is_set_automatically` | ✅ passed | 0 ms |
@@ -719,6 +737,16 @@ _Auto-generated: 2026-04-22 18:55 UTC — [CI run](https://github.com/bounswe/bo
 | `TestImageUploadSerializer::test_oversized_file_rejected` | ✅ passed | 0 ms |
 | `TestImageUploadSerializer::test_exactly_2mb_is_accepted` | ✅ passed | 0 ms |
 | `TestImageUploadSerializer::test_error_message_mentions_jpeg_and_png` | ✅ passed | 0 ms |
+| `TestMediaFileUploadSerializer::test_valid_mp3_passes` | ✅ passed | 0 ms |
+| `TestMediaFileUploadSerializer::test_valid_wav_passes` | ✅ passed | 0 ms |
+| `TestMediaFileUploadSerializer::test_valid_mp4_passes` | ✅ passed | 0 ms |
+| `TestMediaFileUploadSerializer::test_valid_webm_passes` | ✅ passed | 0 ms |
+| `TestMediaFileUploadSerializer::test_image_rejected` | ✅ passed | 0 ms |
+| `TestMediaFileUploadSerializer::test_mp3_media_type_is_audio` | ✅ passed | 0 ms |
+| `TestMediaFileUploadSerializer::test_mp4_media_type_is_video` | ✅ passed | 0 ms |
+| `TestMediaFileUploadSerializer::test_oversized_audio_rejected` | ✅ passed | 0 ms |
+| `TestMediaFileUploadSerializer::test_oversized_video_rejected` | ✅ passed | 0 ms |
+| `TestMediaFileUploadSerializer::test_error_message_mentions_accepted_formats` | ✅ passed | 0 ms |
 | `TestSearchQuerySerializer::test_valid_query_passes` | ✅ passed | 0 ms |
 | `TestSearchQuerySerializer::test_missing_q_fails` | ✅ passed | 0 ms |
 | `TestSearchQuerySerializer::test_empty_string_fails` | ✅ passed | 0 ms |
