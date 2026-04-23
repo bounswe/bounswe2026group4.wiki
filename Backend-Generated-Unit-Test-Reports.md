@@ -1,12 +1,12 @@
 # Backend Generated Unit Test Reports
 
-_Auto-generated: 2026-04-23 16:52 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/24847544348)_
+_Auto-generated: 2026-04-23 17:50 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/24850099534)_
 
 **[📄 View full HTML report](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/bounswe/bounswe2026group4/Backend-Generated-Unit-Test-Reports.html)**
 
 ---
 
-**✅ All passed** &nbsp;·&nbsp; 791 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 791 total &nbsp;·&nbsp; 9.04 s
+**✅ All passed** &nbsp;·&nbsp; 792 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 792 total &nbsp;·&nbsp; 10.86 s
 
 <details>
 <summary>Full test list</summary>
@@ -284,6 +284,7 @@ _Auto-generated: 2026-04-23 16:52 UTC — [CI run](https://github.com/bounswe/bo
 | `TestGetStoryFeed::test_excludes_draft_stories` | ✅ passed | 0 ms |
 | `TestGetStoryFeed::test_with_no_filters_returns_all_published` | ✅ passed | 0 ms |
 | `TestGetStoryFeed::test_sorts_by_most_recent` | ✅ passed | 0 ms |
+| `TestGetStoryFeed::test_sorts_by_most_popular` | ✅ passed | 0 ms |
 | `TestGetStoryFeed::test_filters_by_year_from` | ✅ passed | 0 ms |
 | `TestGetStoryFeed::test_filters_by_year_to` | ✅ passed | 0 ms |
 | `TestGetStoryFeed::test_filters_by_year_from_and_year_to` | ✅ passed | 0 ms |
