@@ -1,12 +1,12 @@
 # Backend Generated Unit Test Reports
 
-_Auto-generated: 2026-04-24 20:36 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/24910592501)_
+_Auto-generated: 2026-04-24 20:36 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/24910609764)_
 
 **[📄 View full HTML report](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/bounswe/bounswe2026group4/Backend-Generated-Unit-Test-Reports.html)**
 
 ---
 
-**✅ All passed** &nbsp;·&nbsp; 838 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 838 total &nbsp;·&nbsp; 9.46 s
+**✅ All passed** &nbsp;·&nbsp; 839 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 839 total &nbsp;·&nbsp; 9.28 s
 
 <details>
 <summary>Full test list</summary>
@@ -663,6 +663,7 @@ _Auto-generated: 2026-04-24 20:36 UTC — [CI run](https://github.com/bounswe/bo
 | `TestLoginView::test_login_wrong_email_returns_401` | ✅ passed | 0 ms |
 | `TestLoginView::test_login_wrong_email_and_wrong_password_same_message` | ✅ passed | 0 ms |
 | `TestLoginView::test_response_does_not_contain_password` | ✅ passed | 0 ms |
+| `TestLoginView::test_login_rate_limit_returns_429_after_limit` | ✅ passed | 0 ms |
 | `TestLogoutView::test_logout_success_returns_204` | ✅ passed | 0 ms |
 | `TestLogoutView::test_logout_without_auth_returns_401` | ✅ passed | 0 ms |
 | `TestLogoutView::test_logout_blacklisted_token_returns_400` | ✅ passed | 0 ms |
