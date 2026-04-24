@@ -1,12 +1,12 @@
 # Backend Generated Unit Test Reports
 
-_Auto-generated: 2026-04-23 21:40 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/24860154908)_
+_Auto-generated: 2026-04-24 19:53 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/24908852444)_
 
 **[📄 View full HTML report](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/bounswe/bounswe2026group4/Backend-Generated-Unit-Test-Reports.html)**
 
 ---
 
-**✅ All passed** &nbsp;·&nbsp; 792 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 792 total &nbsp;·&nbsp; 10.24 s
+**✅ All passed** &nbsp;·&nbsp; 809 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 809 total &nbsp;·&nbsp; 9.53 s
 
 <details>
 <summary>Full test list</summary>
@@ -320,6 +320,15 @@ _Auto-generated: 2026-04-23 21:40 UTC — [CI run](https://github.com/bounswe/bo
 | `TestGetStorySearch::test_get_story_search_filters_by_location` | ✅ passed | 0 ms |
 | `TestGetStorySearch::test_get_story_search_excludes_non_matching_location` | ✅ passed | 0 ms |
 | `TestGetStorySearch::test_get_story_search_combined_text_year_and_location` | ✅ passed | 0 ms |
+| `TestGetStoryFeedTagFilter::test_feed_tag_filter_returns_matching_stories` | ✅ passed | 0 ms |
+| `TestGetStoryFeedTagFilter::test_feed_tag_filter_excludes_non_matching_stories` | ✅ passed | 0 ms |
+| `TestGetStoryFeedTagFilter::test_feed_tag_filter_is_case_insensitive` | ✅ passed | 0 ms |
+| `TestGetStoryFeedTagFilter::test_feed_tag_filter_combined_with_year_filter` | ✅ passed | 0 ms |
+| `TestGetStoryFeedTagFilter::test_feed_tag_filter_combined_with_location_filter` | ✅ passed | 0 ms |
+| `TestGetStoryFeedTagFilter::test_feed_tag_filter_does_not_return_duplicates` | ✅ passed | 0 ms |
+| `TestGetStorySearchTagFilter::test_search_tag_param_narrows_results` | ✅ passed | 0 ms |
+| `TestGetStorySearchTagFilter::test_search_tag_param_excludes_untagged` | ✅ passed | 0 ms |
+| `TestGetStorySearchTagFilter::test_search_tag_and_q_both_must_match` | ✅ passed | 0 ms |
 | `TestDeleteStory::test_delete_removes_story_from_db` | ✅ passed | 0 ms |
 | `TestDeleteStory::test_delete_returns_none` | ✅ passed | 0 ms |
 | `TestStoryFeedView::test_returns_200_for_unauthenticated_user` | ✅ passed | 0 ms |
@@ -341,6 +350,9 @@ _Auto-generated: 2026-04-23 21:40 UTC — [CI run](https://github.com/bounswe/bo
 | `TestStoryFeedView::test_returns_400_for_invalid_sort_by` | ✅ passed | 0 ms |
 | `TestStoryFeedView::test_returns_400_for_non_integer_year_from` | ✅ passed | 0 ms |
 | `TestStoryFeedView::test_returns_400_when_year_from_greater_than_year_to` | ✅ passed | 0 ms |
+| `TestStoryFeedView::test_feed_tag_filter_returns_only_tagged_stories` | ✅ passed | 0 ms |
+| `TestStoryFeedView::test_feed_tag_filter_returns_empty_when_no_match` | ✅ passed | 0 ms |
+| `TestStoryFeedView::test_feed_tag_and_location_filter_combined` | ✅ passed | 0 ms |
 | `TestStoryListView::test_guest_can_list_stories` | ✅ passed | 0 ms |
 | `TestStoryListView::test_list_returns_paginated_response_shape` | ✅ passed | 0 ms |
 | `TestStoryListView::test_list_excludes_draft_stories` | ✅ passed | 0 ms |
@@ -368,6 +380,9 @@ _Auto-generated: 2026-04-23 21:40 UTC — [CI run](https://github.com/bounswe/bo
 | `TestStorySearchView::test_search_with_combined_filters` | ✅ passed | 0 ms |
 | `TestStorySearchView::test_search_returns_400_for_invalid_year_range` | ✅ passed | 0 ms |
 | `TestStorySearchView::test_search_returns_400_for_invalid_sort_by` | ✅ passed | 0 ms |
+| `TestStorySearchView::test_search_tag_filter_narrows_results` | ✅ passed | 0 ms |
+| `TestStorySearchView::test_search_tag_filter_returns_empty_when_tag_missing` | ✅ passed | 0 ms |
+| `TestStorySearchView::test_search_tag_and_q_both_must_match` | ✅ passed | 0 ms |
 | `TestStoryMapView::test_returns_200_without_authentication` | ✅ passed | 0 ms |
 | `TestStoryMapView::test_response_is_feature_collection` | ✅ passed | 0 ms |
 | `TestStoryMapView::test_response_is_not_paginated` | ✅ passed | 0 ms |
@@ -381,6 +396,8 @@ _Auto-generated: 2026-04-23 21:40 UTC — [CI run](https://github.com/bounswe/bo
 | `TestStoryMapView::test_location_filter_is_case_insensitive` | ✅ passed | 0 ms |
 | `TestStoryMapView::test_invalid_year_range_returns_400` | ✅ passed | 0 ms |
 | `TestStoryMapView::test_narrative_not_exposed_in_properties` | ✅ passed | 0 ms |
+| `TestStoryMapView::test_map_tag_filter_returns_only_tagged_stories` | ✅ passed | 0 ms |
+| `TestStoryMapView::test_map_tag_filter_returns_empty_when_no_match` | ✅ passed | 0 ms |
 | `TestStoryDetailMediaItems::test_get_story_detail_includes_media_items_field` | ✅ passed | 0 ms |
 | `TestStoryDetailMediaItems::test_get_story_detail_media_items_empty_when_no_media` | ✅ passed | 0 ms |
 | `TestStoryDetailMediaItems::test_get_story_detail_media_items_contains_uploaded_images` | ✅ passed | 0 ms |
