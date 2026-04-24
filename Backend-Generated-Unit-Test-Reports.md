@@ -1,12 +1,12 @@
 # Backend Generated Unit Test Reports
 
-_Auto-generated: 2026-04-24 20:11 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/24909585714)_
+_Auto-generated: 2026-04-24 20:12 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/24909609789)_
 
 **[📄 View full HTML report](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/bounswe/bounswe2026group4/Backend-Generated-Unit-Test-Reports.html)**
 
 ---
 
-**✅ All passed** &nbsp;·&nbsp; 839 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 839 total &nbsp;·&nbsp; 9.99 s
+**✅ All passed** &nbsp;·&nbsp; 868 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 868 total &nbsp;·&nbsp; 11.11 s
 
 <details>
 <summary>Full test list</summary>
@@ -674,6 +674,13 @@ _Auto-generated: 2026-04-24 20:11 UTC — [CI run](https://github.com/bounswe/bo
 | `TestUnfollowUser::test_removes_follow_record` | ✅ passed | 0 ms |
 | `TestUnfollowUser::test_unfollow_non_followed_is_noop` | ✅ passed | 0 ms |
 | `TestUnfollowUser::test_unknown_followed_id_raises_404` | ✅ passed | 0 ms |
+| `TestGetPublicProfileFollowCounts::test_followers_count_is_zero_initially` | ✅ passed | 0 ms |
+| `TestGetPublicProfileFollowCounts::test_following_count_is_zero_initially` | ✅ passed | 0 ms |
+| `TestGetPublicProfileFollowCounts::test_followers_count_increments_after_follow` | ✅ passed | 0 ms |
+| `TestGetPublicProfileFollowCounts::test_following_count_increments_after_follow` | ✅ passed | 0 ms |
+| `TestGetPublicProfileFollowCounts::test_followers_count_decrements_after_unfollow` | ✅ passed | 0 ms |
+| `TestGetPublicProfileFollowCounts::test_followers_count_excludes_inactive_follower` | ✅ passed | 0 ms |
+| `TestGetPublicProfileFollowCounts::test_following_count_excludes_inactive_followed` | ✅ passed | 0 ms |
 | `TestRegisterView::test_register_success` | ✅ passed | 0 ms |
 | `TestRegisterView::test_register_creates_user_in_db` | ✅ passed | 0 ms |
 | `TestRegisterView::test_register_duplicate_email_returns_400` | ✅ passed | 0 ms |
@@ -773,6 +780,28 @@ _Auto-generated: 2026-04-24 20:11 UTC — [CI run](https://github.com/bounswe/bo
 | `TestFollowView::test_unfollow_idempotent_returns_204` | ✅ passed | 0 ms |
 | `TestFollowView::test_unauthenticated_delete_returns_401` | ✅ passed | 0 ms |
 | `TestFollowView::test_delete_unknown_user_returns_404` | ✅ passed | 0 ms |
+| `TestFollowerListView::test_unauthenticated_returns_200` | ✅ passed | 0 ms |
+| `TestFollowerListView::test_unknown_user_returns_404` | ✅ passed | 0 ms |
+| `TestFollowerListView::test_inactive_user_returns_404` | ✅ passed | 0 ms |
+| `TestFollowerListView::test_response_is_paginated` | ✅ passed | 0 ms |
+| `TestFollowerListView::test_lists_correct_followers` | ✅ passed | 0 ms |
+| `TestFollowerListView::test_non_follower_not_in_list` | ✅ passed | 0 ms |
+| `TestFollowerListView::test_inactive_follower_excluded_from_list` | ✅ passed | 0 ms |
+| `TestFollowerListView::test_result_contains_expected_fields` | ✅ passed | 0 ms |
+| `TestFollowingListView::test_unauthenticated_returns_200` | ✅ passed | 0 ms |
+| `TestFollowingListView::test_unknown_user_returns_404` | ✅ passed | 0 ms |
+| `TestFollowingListView::test_inactive_user_returns_404` | ✅ passed | 0 ms |
+| `TestFollowingListView::test_response_is_paginated` | ✅ passed | 0 ms |
+| `TestFollowingListView::test_lists_correct_following` | ✅ passed | 0 ms |
+| `TestFollowingListView::test_not_following_returns_empty` | ✅ passed | 0 ms |
+| `TestFollowingListView::test_inactive_following_excluded_from_list` | ✅ passed | 0 ms |
+| `TestFollowingListView::test_result_contains_expected_fields` | ✅ passed | 0 ms |
+| `TestPublicProfileFollowCounts::test_profile_includes_count_fields` | ✅ passed | 0 ms |
+| `TestPublicProfileFollowCounts::test_counts_are_zero_initially` | ✅ passed | 0 ms |
+| `TestPublicProfileFollowCounts::test_followers_count_reflects_state` | ✅ passed | 0 ms |
+| `TestPublicProfileFollowCounts::test_following_count_reflects_state` | ✅ passed | 0 ms |
+| `TestPublicProfileFollowCounts::test_followers_count_excludes_inactive_follower` | ✅ passed | 0 ms |
+| `TestPublicProfileFollowCounts::test_following_count_excludes_inactive_followed` | ✅ passed | 0 ms |
 | `TestCommentCreateSerializer::test_create_serializer_valid` | ✅ passed | 0 ms |
 | `TestCommentCreateSerializer::test_create_serializer_blank_text_fails` | ✅ passed | 0 ms |
 | `TestCommentCreateSerializer::test_create_serializer_missing_text_fails` | ✅ passed | 0 ms |
