@@ -1,12 +1,12 @@
 # Backend Generated Unit Test Reports
 
-_Auto-generated: 2026-04-24 21:35 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/24912883747)_
+_Auto-generated: 2026-04-25 15:05 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/24933735269)_
 
 **[📄 View full HTML report](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/bounswe/bounswe2026group4/Backend-Generated-Unit-Test-Reports.html)**
 
 ---
 
-**✅ All passed** &nbsp;·&nbsp; 839 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 839 total &nbsp;·&nbsp; 10.64 s
+**✅ All passed** &nbsp;·&nbsp; 880 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 880 total &nbsp;·&nbsp; 10.14 s
 
 <details>
 <summary>Full test list</summary>
@@ -279,6 +279,14 @@ _Auto-generated: 2026-04-24 21:35 UTC — [CI run](https://github.com/bounswe/bo
 | `TestStoryMapGeoJSONSerializer::test_properties_contains_required_fields` | ✅ passed | 0 ms |
 | `TestStoryMapGeoJSONSerializer::test_properties_contains_year_range_fields` | ✅ passed | 0 ms |
 | `TestStoryMapGeoJSONSerializer::test_many_true_returns_list_of_features` | ✅ passed | 0 ms |
+| `TestStorySerializerTags::test_tag_ids_accepted_on_create` | ✅ passed | 0 ms |
+| `TestStorySerializerTags::test_tag_ids_optional_on_create` | ✅ passed | 0 ms |
+| `TestStorySerializerTags::test_tag_ids_max_3_enforced` | ✅ passed | 0 ms |
+| `TestStorySerializerTags::test_tag_ids_duplicate_rejected` | ✅ passed | 0 ms |
+| `TestStorySerializerTags::test_tag_ids_nonexistent_rejected` | ✅ passed | 0 ms |
+| `TestStorySerializerTags::test_tags_read_field_present_in_output` | ✅ passed | 0 ms |
+| `TestStorySerializerTags::test_tag_ids_absent_in_patch_leaves_tags_unchanged` | ✅ passed | 0 ms |
+| `TestStorySerializerTags::test_empty_tag_ids_in_patch_is_valid` | ✅ passed | 0 ms |
 | `TestGetStoryFeed::test_returns_only_published_stories` | ✅ passed | 0 ms |
 | `TestGetStoryFeed::test_excludes_removed_stories` | ✅ passed | 0 ms |
 | `TestGetStoryFeed::test_excludes_draft_stories` | ✅ passed | 0 ms |
@@ -331,6 +339,14 @@ _Auto-generated: 2026-04-24 21:35 UTC — [CI run](https://github.com/bounswe/bo
 | `TestGetStorySearchTagFilter::test_search_tag_and_q_both_must_match` | ✅ passed | 0 ms |
 | `TestDeleteStory::test_delete_removes_story_from_db` | ✅ passed | 0 ms |
 | `TestDeleteStory::test_delete_returns_none` | ✅ passed | 0 ms |
+| `TestCreateStoryWithTags::test_create_story_with_tag_ids_attaches_tags` | ✅ passed | 0 ms |
+| `TestCreateStoryWithTags::test_create_story_with_tag_ids_increments_story_count` | ✅ passed | 0 ms |
+| `TestCreateStoryWithTags::test_create_story_without_tag_ids_creates_no_story_tags` | ✅ passed | 0 ms |
+| `TestCreateStoryWithTags::test_create_story_with_empty_tag_ids_creates_no_story_tags` | ✅ passed | 0 ms |
+| `TestUpdateStoryWithTags::test_update_story_syncs_tags_when_provided` | ✅ passed | 0 ms |
+| `TestUpdateStoryWithTags::test_update_story_leaves_tags_when_tag_ids_not_provided` | ✅ passed | 0 ms |
+| `TestUpdateStoryWithTags::test_update_story_removes_all_tags_when_empty_list_provided` | ✅ passed | 0 ms |
+| `TestUpdateStoryWithTags::test_update_story_decrements_story_count_for_removed_tags` | ✅ passed | 0 ms |
 | `TestStoryFeedView::test_returns_200_for_unauthenticated_user` | ✅ passed | 0 ms |
 | `TestStoryFeedView::test_returns_200_for_authenticated_user` | ✅ passed | 0 ms |
 | `TestStoryFeedView::test_returns_paginated_response_shape` | ✅ passed | 0 ms |
@@ -411,6 +427,17 @@ _Auto-generated: 2026-04-24 21:35 UTC — [CI run](https://github.com/bounswe/bo
 | `TestStoryDelete::test_unauthenticated_cannot_delete_story` | ✅ passed | 0 ms |
 | `TestStoryDelete::test_delete_nonexistent_story_returns_404` | ✅ passed | 0 ms |
 | `TestStoryDelete::test_delete_returns_no_body` | ✅ passed | 0 ms |
+| `TestStoryTagAssignment::test_create_story_with_tag_ids_returns_tags_in_response` | ✅ passed | 0 ms |
+| `TestStoryTagAssignment::test_create_story_increments_tag_story_count` | ✅ passed | 0 ms |
+| `TestStoryTagAssignment::test_create_story_with_too_many_tags_returns_400` | ✅ passed | 0 ms |
+| `TestStoryTagAssignment::test_create_story_with_nonexistent_tag_id_returns_400` | ✅ passed | 0 ms |
+| `TestStoryTagAssignment::test_create_story_with_duplicate_tag_ids_returns_400` | ✅ passed | 0 ms |
+| `TestStoryTagAssignment::test_patch_story_adds_tag` | ✅ passed | 0 ms |
+| `TestStoryTagAssignment::test_patch_story_removes_old_tag_and_adds_new` | ✅ passed | 0 ms |
+| `TestStoryTagAssignment::test_patch_story_without_tag_ids_leaves_existing_tags` | ✅ passed | 0 ms |
+| `TestStoryTagAssignment::test_patch_story_with_empty_tag_ids_removes_all_tags` | ✅ passed | 0 ms |
+| `TestStoryTagAssignment::test_story_list_response_includes_tags_field` | ✅ passed | 0 ms |
+| `TestStoryTagAssignment::test_story_detail_response_includes_tags_field` | ✅ passed | 0 ms |
 | `TestTag::test_tag_can_be_created` | ✅ passed | 0 ms |
 | `TestTag::test_is_predefined_defaults_to_false` | ✅ passed | 0 ms |
 | `TestTag::test_story_count_defaults_to_zero` | ✅ passed | 0 ms |
@@ -465,6 +492,20 @@ _Auto-generated: 2026-04-24 21:35 UTC — [CI run](https://github.com/bounswe/bo
 | `TestCreateTag::test_does_not_overwrite_is_predefined_on_existing_tag` | ✅ passed | 0 ms |
 | `TestDeleteTag::test_deletes_tag` | ✅ passed | 0 ms |
 | `TestDeleteTag::test_cascade_deletes_story_tags` | ✅ passed | 0 ms |
+| `TestAttachTagsToStory::test_creates_story_tag_rows` | ✅ passed | 0 ms |
+| `TestAttachTagsToStory::test_increments_story_count` | ✅ passed | 0 ms |
+| `TestAttachTagsToStory::test_skips_already_linked_tags` | ✅ passed | 0 ms |
+| `TestAttachTagsToStory::test_does_not_double_increment_for_existing_link` | ✅ passed | 0 ms |
+| `TestAttachTagsToStory::test_attach_tags_to_story_handles_integrity_error_gracefully` | ✅ passed | 0 ms |
+| `TestSyncStoryTags::test_adds_new_tags` | ✅ passed | 0 ms |
+| `TestSyncStoryTags::test_increments_story_count_on_add` | ✅ passed | 0 ms |
+| `TestSyncStoryTags::test_removes_old_tags` | ✅ passed | 0 ms |
+| `TestSyncStoryTags::test_decrements_story_count_on_remove` | ✅ passed | 0 ms |
+| `TestSyncStoryTags::test_empty_list_removes_all_tags` | ✅ passed | 0 ms |
+| `TestSyncStoryTags::test_unchanged_tags_not_recreated` | ✅ passed | 0 ms |
+| `TestSyncStoryTags::test_sync_story_tags_handles_integrity_error_gracefully` | ✅ passed | 0 ms |
+| `TestStoryCountSignals::test_story_count_decremented_on_individual_story_delete` | ✅ passed | 0 ms |
+| `TestStoryCountSignals::test_story_count_decremented_on_bulk_story_delete` | ✅ passed | 0 ms |
 | `TestTagListView::test_unauthenticated_can_list_tags` | ✅ passed | 0 ms |
 | `TestTagListView::test_returns_all_tags_by_default` | ✅ passed | 0 ms |
 | `TestTagListView::test_is_predefined_true_returns_only_predefined` | ✅ passed | 0 ms |
