@@ -1,12 +1,12 @@
 # Backend Generated Unit Test Reports
 
-_Auto-generated: 2026-04-26 10:13 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/24954103382)_
+_Auto-generated: 2026-04-26 15:24 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/24960077226)_
 
 **[📄 View full HTML report](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/bounswe/bounswe2026group4/Backend-Generated-Unit-Test-Reports.html)**
 
 ---
 
-**✅ All passed** &nbsp;·&nbsp; 930 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 930 total &nbsp;·&nbsp; 11.55 s
+**✅ All passed** &nbsp;·&nbsp; 1009 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 1009 total &nbsp;·&nbsp; 11.76 s
 
 <details>
 <summary>Full test list</summary>
@@ -379,6 +379,21 @@ _Auto-generated: 2026-04-26 10:13 UTC — [CI run](https://github.com/bounswe/bo
 | `TestUpdateStoryWithTags::test_update_story_leaves_tags_when_tag_ids_not_provided` | ✅ passed | 0 ms |
 | `TestUpdateStoryWithTags::test_update_story_removes_all_tags_when_empty_list_provided` | ✅ passed | 0 ms |
 | `TestUpdateStoryWithTags::test_update_story_decrements_story_count_for_removed_tags` | ✅ passed | 0 ms |
+| `TestGetStoryFeedGeoFilter::test_returns_story_within_radius` | ✅ passed | 0 ms |
+| `TestGetStoryFeedGeoFilter::test_excludes_story_outside_radius` | ✅ passed | 0 ms |
+| `TestGetStoryFeedGeoFilter::test_larger_radius_includes_more_stories` | ✅ passed | 0 ms |
+| `TestGetStoryFeedGeoFilter::test_omitting_geo_params_returns_all_stories` | ✅ passed | 0 ms |
+| `TestGetStoryFeedGeoFilter::test_geo_filter_combined_with_year_filter` | ✅ passed | 0 ms |
+| `TestGetStoryFeedGeoFilter::test_geo_filter_combined_with_tag_filter` | ✅ passed | 0 ms |
+| `TestGetStoryFeedGeoFilter::test_geo_filter_result_is_queryset_compatible_with_annotate` | ✅ passed | 0 ms |
+| `TestGetStoryFeedGeoFilter::test_geo_filter_preserves_sort_by_popular_ordering` | ✅ passed | 0 ms |
+| `TestGetStoryFeedGeoFilter::test_geo_filter_returns_empty_when_no_stories_within_radius` | ✅ passed | 0 ms |
+| `TestGetStoryFeedGeoFilter::test_geo_filter_excludes_draft_stories_within_radius` | ✅ passed | 0 ms |
+| `TestGetStorySearchGeoFilter::test_returns_matching_story_within_radius` | ✅ passed | 0 ms |
+| `TestGetStorySearchGeoFilter::test_excludes_matching_story_outside_radius` | ✅ passed | 0 ms |
+| `TestGetStorySearchGeoFilter::test_geo_filter_does_not_include_non_matching_nearby_story` | ✅ passed | 0 ms |
+| `TestGetStorySearchGeoFilter::test_omitting_geo_params_returns_all_matching_stories` | ✅ passed | 0 ms |
+| `TestGetStorySearchGeoFilter::test_geo_filter_result_is_queryset_compatible_with_annotate` | ✅ passed | 0 ms |
 | `TestStoryFeedView::test_returns_200_for_unauthenticated_user` | ✅ passed | 0 ms |
 | `TestStoryFeedView::test_returns_200_for_authenticated_user` | ✅ passed | 0 ms |
 | `TestStoryFeedView::test_returns_paginated_response_shape` | ✅ passed | 0 ms |
@@ -470,6 +485,28 @@ _Auto-generated: 2026-04-26 10:13 UTC — [CI run](https://github.com/bounswe/bo
 | `TestStoryTagAssignment::test_patch_story_with_empty_tag_ids_removes_all_tags` | ✅ passed | 0 ms |
 | `TestStoryTagAssignment::test_story_list_response_includes_tags_field` | ✅ passed | 0 ms |
 | `TestStoryTagAssignment::test_story_detail_response_includes_tags_field` | ✅ passed | 0 ms |
+| `TestStoryFeedViewGeoFilter::test_geo_filter_returns_only_nearby_stories` | ✅ passed | 0 ms |
+| `TestStoryFeedViewGeoFilter::test_geo_filter_unauthenticated_returns_200` | ✅ passed | 0 ms |
+| `TestStoryFeedViewGeoFilter::test_geo_filter_empty_results_when_no_stories_nearby` | ✅ passed | 0 ms |
+| `TestStoryFeedViewGeoFilter::test_geo_filter_latitude_only_returns_400` | ✅ passed | 0 ms |
+| `TestStoryFeedViewGeoFilter::test_geo_filter_latitude_and_longitude_without_radius_returns_400` | ✅ passed | 0 ms |
+| `TestStoryFeedViewGeoFilter::test_geo_filter_invalid_latitude_returns_400` | ✅ passed | 0 ms |
+| `TestStoryFeedViewGeoFilter::test_geo_filter_invalid_longitude_returns_400` | ✅ passed | 0 ms |
+| `TestStoryFeedViewGeoFilter::test_geo_filter_zero_radius_returns_400` | ✅ passed | 0 ms |
+| `TestStoryFeedViewGeoFilter::test_geo_filter_negative_radius_returns_400` | ✅ passed | 0 ms |
+| `TestStoryFeedViewGeoFilter::test_geo_filter_combined_with_year_filter` | ✅ passed | 0 ms |
+| `TestStoryFeedViewGeoFilter::test_geo_filter_combined_with_tag_filter` | ✅ passed | 0 ms |
+| `TestStoryMapViewGeoFilter::test_geo_filter_returns_only_nearby_features` | ✅ passed | 0 ms |
+| `TestStoryMapViewGeoFilter::test_geo_filter_unauthenticated_returns_200` | ✅ passed | 0 ms |
+| `TestStoryMapViewGeoFilter::test_geo_filter_missing_one_param_returns_400` | ✅ passed | 0 ms |
+| `TestStoryMapViewGeoFilter::test_geo_filter_invalid_latitude_returns_400` | ✅ passed | 0 ms |
+| `TestStoryMapViewGeoFilter::test_geo_filter_empty_results_when_no_stories_nearby` | ✅ passed | 0 ms |
+| `TestStoryMapViewGeoFilter::test_geo_filter_returns_geojson_feature_collection` | ✅ passed | 0 ms |
+| `TestStorySearchViewGeoFilter::test_geo_filter_returns_only_nearby_matching_stories` | ✅ passed | 0 ms |
+| `TestStorySearchViewGeoFilter::test_geo_filter_unauthenticated_returns_200` | ✅ passed | 0 ms |
+| `TestStorySearchViewGeoFilter::test_geo_filter_missing_one_param_returns_400` | ✅ passed | 0 ms |
+| `TestStorySearchViewGeoFilter::test_geo_filter_invalid_latitude_returns_400` | ✅ passed | 0 ms |
+| `TestStorySearchViewGeoFilter::test_geo_filter_empty_results_when_no_matching_stories_nearby` | ✅ passed | 0 ms |
 | `TestTag::test_tag_can_be_created` | ✅ passed | 0 ms |
 | `TestTag::test_is_predefined_defaults_to_false` | ✅ passed | 0 ms |
 | `TestTag::test_story_count_defaults_to_zero` | ✅ passed | 0 ms |
@@ -896,6 +933,31 @@ _Auto-generated: 2026-04-26 10:13 UTC — [CI run](https://github.com/bounswe/bo
 | `TestSearchQuerySerializer::test_invalid_sort_by_fails` | ✅ passed | 0 ms |
 | `TestSearchQuerySerializer::test_defaults_sort_by_to_recent_when_omitted` | ✅ passed | 0 ms |
 | `TestSearchQuerySerializer::test_filter_params_are_optional` | ✅ passed | 0 ms |
+| `TestFeedQuerySerializerGeoValidation::test_all_three_geo_params_is_valid` | ✅ passed | 0 ms |
+| `TestFeedQuerySerializerGeoValidation::test_no_geo_params_is_valid` | ✅ passed | 0 ms |
+| `TestFeedQuerySerializerGeoValidation::test_no_geo_params_with_other_filters_is_valid` | ✅ passed | 0 ms |
+| `TestFeedQuerySerializerGeoValidation::test_radius_km_accepts_common_values` | ✅ passed | 0 ms |
+| `TestFeedQuerySerializerGeoValidation::test_geo_params_combined_with_year_filter_is_valid` | ✅ passed | 0 ms |
+| `TestFeedQuerySerializerGeoValidation::test_geo_params_combined_with_tag_filter_is_valid` | ✅ passed | 0 ms |
+| `TestFeedQuerySerializerGeoValidation::test_latitude_only_is_invalid` | ✅ passed | 0 ms |
+| `TestFeedQuerySerializerGeoValidation::test_longitude_only_is_invalid` | ✅ passed | 0 ms |
+| `TestFeedQuerySerializerGeoValidation::test_radius_km_only_is_invalid` | ✅ passed | 0 ms |
+| `TestFeedQuerySerializerGeoValidation::test_latitude_and_longitude_without_radius_is_invalid` | ✅ passed | 0 ms |
+| `TestFeedQuerySerializerGeoValidation::test_latitude_and_radius_without_longitude_is_invalid` | ✅ passed | 0 ms |
+| `TestFeedQuerySerializerGeoValidation::test_longitude_and_radius_without_latitude_is_invalid` | ✅ passed | 0 ms |
+| `TestFeedQuerySerializerGeoValidation::test_latitude_above_90_is_invalid` | ✅ passed | 0 ms |
+| `TestFeedQuerySerializerGeoValidation::test_latitude_below_minus_90_is_invalid` | ✅ passed | 0 ms |
+| `TestFeedQuerySerializerGeoValidation::test_latitude_at_boundary_values_is_valid` | ✅ passed | 0 ms |
+| `TestFeedQuerySerializerGeoValidation::test_longitude_above_180_is_invalid` | ✅ passed | 0 ms |
+| `TestFeedQuerySerializerGeoValidation::test_longitude_below_minus_180_is_invalid` | ✅ passed | 0 ms |
+| `TestFeedQuerySerializerGeoValidation::test_longitude_at_boundary_values_is_valid` | ✅ passed | 0 ms |
+| `TestFeedQuerySerializerGeoValidation::test_radius_km_of_zero_is_invalid` | ✅ passed | 0 ms |
+| `TestFeedQuerySerializerGeoValidation::test_radius_km_negative_is_invalid` | ✅ passed | 0 ms |
+| `TestFeedQuerySerializerGeoValidation::test_geo_and_year_cross_field_validation_coexist` | ✅ passed | 0 ms |
+| `TestFeedQuerySerializerGeoValidation::test_search_serializer_inherits_geo_validation` | ✅ passed | 0 ms |
+| `TestFeedQuerySerializerGeoValidation::test_search_serializer_accepts_all_three_geo_params` | ✅ passed | 0 ms |
+| `TestFeedQuerySerializerGeoValidation::test_radius_km_at_max_is_valid` | ✅ passed | 0 ms |
+| `TestFeedQuerySerializerGeoValidation::test_radius_km_above_max_is_invalid` | ✅ passed | 0 ms |
 | `TestNormalizeTagName::test_lowercase` | ✅ passed | 0 ms |
 | `TestNormalizeTagName::test_spaces_to_hyphens` | ✅ passed | 0 ms |
 | `TestNormalizeTagName::test_underscores_to_hyphens` | ✅ passed | 0 ms |
@@ -922,6 +984,23 @@ _Auto-generated: 2026-04-26 10:13 UTC — [CI run](https://github.com/bounswe/bo
 | `TestCustomExceptionHandler::test_permission_denied_uses_detail` | ✅ passed | 0 ms |
 | `TestCustomExceptionHandler::test_non_field_errors_as_list` | ✅ passed | 0 ms |
 | `TestCustomExceptionHandler::test_non_drf_exception_returns_none` | ✅ passed | 0 ms |
+| `TestHaversineKm::test_same_point_returns_zero` | ✅ passed | 0 ms |
+| `TestHaversineKm::test_known_distance_istanbul_to_ankara` | ✅ passed | 0 ms |
+| `TestHaversineKm::test_symmetry` | ✅ passed | 0 ms |
+| `TestHaversineKm::test_returns_positive_value_for_distinct_points` | ✅ passed | 0 ms |
+| `TestHaversineKm::test_one_degree_latitude_is_approximately_111km` | ✅ passed | 0 ms |
+| `TestHaversineKm::test_equator_crossing` | ✅ passed | 0 ms |
+| `TestBoundingBox::test_returns_bounding_box_namedtuple` | ✅ passed | 0 ms |
+| `TestBoundingBox::test_lat_min_less_than_lat_max` | ✅ passed | 0 ms |
+| `TestBoundingBox::test_lng_min_less_than_lng_max` | ✅ passed | 0 ms |
+| `TestBoundingBox::test_center_point_is_within_box` | ✅ passed | 0 ms |
+| `TestBoundingBox::test_larger_radius_produces_larger_box` | ✅ passed | 0 ms |
+| `TestBoundingBox::test_near_north_pole_does_not_raise` | ✅ passed | 0 ms |
+| `TestBoundingBox::test_near_south_pole_does_not_raise` | ✅ passed | 0 ms |
+| `TestBoundingBox::test_lat_clamped_to_90` | ✅ passed | 0 ms |
+| `TestBoundingBox::test_lng_clamped_to_180` | ✅ passed | 0 ms |
+| `TestBoundingBox::test_lng_clamped_to_minus_180` | ✅ passed | 0 ms |
+| `TestBoundingBox::test_points_within_radius_are_inside_box` | ✅ passed | 0 ms |
 | `TestIsRegisteredUser::test_registered_user_is_allowed` | ✅ passed | 0 ms |
 | `TestIsRegisteredUser::test_admin_is_allowed` | ✅ passed | 0 ms |
 | `TestIsRegisteredUser::test_unauthenticated_is_denied` | ✅ passed | 0 ms |
