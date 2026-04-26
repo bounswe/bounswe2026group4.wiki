@@ -1,12 +1,12 @@
 # Backend Generated Unit Test Reports
 
-_Auto-generated: 2026-04-26 08:56 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/24952703638)_
+_Auto-generated: 2026-04-26 10:13 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/24954103382)_
 
 **[📄 View full HTML report](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/bounswe/bounswe2026group4/Backend-Generated-Unit-Test-Reports.html)**
 
 ---
 
-**✅ All passed** &nbsp;·&nbsp; 928 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 928 total &nbsp;·&nbsp; 11.52 s
+**✅ All passed** &nbsp;·&nbsp; 930 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 930 total &nbsp;·&nbsp; 11.55 s
 
 <details>
 <summary>Full test list</summary>
@@ -195,6 +195,7 @@ _Auto-generated: 2026-04-26 08:56 UTC — [CI run](https://github.com/bounswe/bo
 | `TestStoryImageUpload::test_upload_story_not_found_returns_404` | ✅ passed | 0 ms |
 | `TestStoryImageUpload::test_upload_to_removed_story_returns_404` | ✅ passed | 0 ms |
 | `TestStoryImageUpload::test_upload_invalid_type_gif_returns_400` | ✅ passed | 0 ms |
+| `TestStoryImageUpload::test_spoofed_extension_returns_400` | ✅ passed | 0 ms |
 | `TestStoryImageUpload::test_upload_oversized_file_returns_400` | ✅ passed | 0 ms |
 | `TestStoryImageUpload::test_upload_png_accepted` | ✅ passed | 0 ms |
 | `TestStoryImageUpload::test_upload_stores_correct_metadata` | ✅ passed | 0 ms |
@@ -209,6 +210,7 @@ _Auto-generated: 2026-04-26 08:56 UTC — [CI run](https://github.com/bounswe/bo
 | `TestStoryMediaUpload::test_story_not_found_returns_404` | ✅ passed | 0 ms |
 | `TestStoryMediaUpload::test_removed_story_returns_404` | ✅ passed | 0 ms |
 | `TestStoryMediaUpload::test_unsupported_type_returns_400` | ✅ passed | 0 ms |
+| `TestStoryMediaUpload::test_spoofed_extension_returns_400` | ✅ passed | 0 ms |
 | `TestStoryMediaUpload::test_upload_stores_correct_metadata` | ✅ passed | 0 ms |
 | `TestNotification::test_notification_can_be_created` | ✅ passed | 0 ms |
 | `TestNotification::test_is_read_defaults_to_false` | ✅ passed | 0 ms |
