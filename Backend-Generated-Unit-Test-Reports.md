@@ -1,12 +1,12 @@
 # Backend Generated Unit Test Reports
 
-_Auto-generated: 2026-04-25 20:03 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/24939431861)_
+_Auto-generated: 2026-04-26 08:44 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/24952478661)_
 
 **[📄 View full HTML report](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/bounswe/bounswe2026group4/Backend-Generated-Unit-Test-Reports.html)**
 
 ---
 
-**✅ All passed** &nbsp;·&nbsp; 880 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 880 total &nbsp;·&nbsp; 10.41 s
+**✅ All passed** &nbsp;·&nbsp; 910 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 910 total &nbsp;·&nbsp; 11.50 s
 
 <details>
 <summary>Full test list</summary>
@@ -97,6 +97,22 @@ _Auto-generated: 2026-04-25 20:03 UTC — [CI run](https://github.com/bounswe/bo
 | `TestRemoveLike::test_not_liked_raises_404` | ✅ passed | 0 ms |
 | `TestRemoveLike::test_nonexistent_story_raises_404` | ✅ passed | 0 ms |
 | `TestRemoveLike::test_removed_story_raises_404` | ✅ passed | 0 ms |
+| `TestAddBookmark::test_creates_saved_story` | ✅ passed | 0 ms |
+| `TestAddBookmark::test_returns_saved_story_instance` | ✅ passed | 0 ms |
+| `TestAddBookmark::test_bookmark_linked_to_correct_story` | ✅ passed | 0 ms |
+| `TestAddBookmark::test_bookmark_linked_to_correct_user` | ✅ passed | 0 ms |
+| `TestAddBookmark::test_increments_save_count` | ✅ passed | 0 ms |
+| `TestAddBookmark::test_duplicate_returns_existing_not_created` | ✅ passed | 0 ms |
+| `TestAddBookmark::test_duplicate_does_not_double_increment_save_count` | ✅ passed | 0 ms |
+| `TestAddBookmark::test_nonexistent_story_raises_404` | ✅ passed | 0 ms |
+| `TestAddBookmark::test_removed_story_raises_404` | ✅ passed | 0 ms |
+| `TestAddBookmark::test_draft_story_raises_404` | ✅ passed | 0 ms |
+| `TestRemoveBookmark::test_deletes_saved_story_row` | ✅ passed | 0 ms |
+| `TestRemoveBookmark::test_decrements_save_count` | ✅ passed | 0 ms |
+| `TestRemoveBookmark::test_not_bookmarked_is_noop` | ✅ passed | 0 ms |
+| `TestRemoveBookmark::test_nonexistent_story_raises_404` | ✅ passed | 0 ms |
+| `TestRemoveBookmark::test_removed_story_can_be_unbookmarked` | ✅ passed | 0 ms |
+| `TestRemoveBookmark::test_draft_story_can_be_unbookmarked` | ✅ passed | 0 ms |
 | `TestStoryCommentCreate::test_create_comment_success` | ✅ passed | 0 ms |
 | `TestStoryCommentCreate::test_create_comment_unauthenticated` | ✅ passed | 0 ms |
 | `TestStoryCommentCreate::test_create_comment_blank_text` | ✅ passed | 0 ms |
@@ -133,6 +149,20 @@ _Auto-generated: 2026-04-25 20:03 UTC — [CI run](https://github.com/bounswe/bo
 | `TestStoryCommentList::test_private_username_author_shows_null_in_list` | ✅ passed | 0 ms |
 | `TestStoryCommentList::test_public_username_author_shows_username_in_list` | ✅ passed | 0 ms |
 | `TestStoryCommentList::test_only_returns_comments_for_requested_story` | ✅ passed | 0 ms |
+| `TestStoryBookmark::test_bookmark_success_returns_201` | ✅ passed | 0 ms |
+| `TestStoryBookmark::test_bookmark_increments_save_count` | ✅ passed | 0 ms |
+| `TestStoryBookmark::test_bookmark_response_contains_expected_fields` | ✅ passed | 0 ms |
+| `TestStoryBookmark::test_duplicate_bookmark_returns_200` | ✅ passed | 0 ms |
+| `TestStoryBookmark::test_duplicate_bookmark_does_not_increment_save_count` | ✅ passed | 0 ms |
+| `TestStoryBookmark::test_bookmark_unauthenticated_returns_401` | ✅ passed | 0 ms |
+| `TestStoryBookmark::test_bookmark_story_not_found_returns_404` | ✅ passed | 0 ms |
+| `TestStoryBookmark::test_bookmark_removed_story_returns_404` | ✅ passed | 0 ms |
+| `TestStoryUnbookmark::test_unbookmark_success_returns_204` | ✅ passed | 0 ms |
+| `TestStoryUnbookmark::test_unbookmark_decrements_save_count` | ✅ passed | 0 ms |
+| `TestStoryUnbookmark::test_unbookmark_not_bookmarked_returns_204` | ✅ passed | 0 ms |
+| `TestStoryUnbookmark::test_unbookmark_unauthenticated_returns_401` | ✅ passed | 0 ms |
+| `TestStoryUnbookmark::test_unbookmark_story_not_found_returns_404` | ✅ passed | 0 ms |
+| `TestStoryUnbookmark::test_unbookmark_removed_story_returns_204` | ✅ passed | 0 ms |
 | `TestMediaItem::test_media_item_can_be_created` | ✅ passed | 0 ms |
 | `TestMediaItem::test_order_defaults_to_zero` | ✅ passed | 0 ms |
 | `TestMediaItem::test_uploaded_at_is_set_automatically` | ✅ passed | 0 ms |
