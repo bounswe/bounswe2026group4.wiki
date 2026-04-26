@@ -1,12 +1,12 @@
 # Backend Generated Unit Test Reports
 
-_Auto-generated: 2026-04-26 08:44 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/24952478661)_
+_Auto-generated: 2026-04-26 08:56 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/24952703638)_
 
 **[📄 View full HTML report](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/bounswe/bounswe2026group4/Backend-Generated-Unit-Test-Reports.html)**
 
 ---
 
-**✅ All passed** &nbsp;·&nbsp; 910 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 910 total &nbsp;·&nbsp; 11.50 s
+**✅ All passed** &nbsp;·&nbsp; 928 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 928 total &nbsp;·&nbsp; 11.52 s
 
 <details>
 <summary>Full test list</summary>
@@ -722,6 +722,14 @@ _Auto-generated: 2026-04-26 08:44 UTC — [CI run](https://github.com/bounswe/bo
 | `TestGetPublicProfileFollowCounts::test_followers_count_decrements_after_unfollow` | ✅ passed | 0 ms |
 | `TestGetPublicProfileFollowCounts::test_followers_count_excludes_inactive_follower` | ✅ passed | 0 ms |
 | `TestGetPublicProfileFollowCounts::test_following_count_excludes_inactive_followed` | ✅ passed | 0 ms |
+| `TestGetUserBookmarks::test_returns_bookmarked_stories` | ✅ passed | 0 ms |
+| `TestGetUserBookmarks::test_returns_only_published_stories` | ✅ passed | 0 ms |
+| `TestGetUserBookmarks::test_empty_when_no_bookmarks` | ✅ passed | 0 ms |
+| `TestGetUserBookmarks::test_ordered_most_recently_saved_first` | ✅ passed | 0 ms |
+| `TestGetUserBookmarks::test_only_returns_own_bookmarks` | ✅ passed | 0 ms |
+| `TestGetUserBookmarks::test_nonexistent_user_raises_404` | ✅ passed | 0 ms |
+| `TestGetUserBookmarks::test_inactive_user_raises_404` | ✅ passed | 0 ms |
+| `TestGetUserBookmarks::test_non_owner_raises_permission_denied` | ✅ passed | 0 ms |
 | `TestRegisterView::test_register_success` | ✅ passed | 0 ms |
 | `TestRegisterView::test_register_creates_user_in_db` | ✅ passed | 0 ms |
 | `TestRegisterView::test_register_duplicate_email_returns_400` | ✅ passed | 0 ms |
@@ -844,6 +852,16 @@ _Auto-generated: 2026-04-26 08:44 UTC — [CI run](https://github.com/bounswe/bo
 | `TestPublicProfileFollowCounts::test_following_count_reflects_state` | ✅ passed | 0 ms |
 | `TestPublicProfileFollowCounts::test_followers_count_excludes_inactive_follower` | ✅ passed | 0 ms |
 | `TestPublicProfileFollowCounts::test_following_count_excludes_inactive_followed` | ✅ passed | 0 ms |
+| `TestUserBookmarksView::test_owner_retrieves_bookmarks_returns_200` | ✅ passed | 0 ms |
+| `TestUserBookmarksView::test_response_is_paginated` | ✅ passed | 0 ms |
+| `TestUserBookmarksView::test_empty_bookmarks_returns_empty_results` | ✅ passed | 0 ms |
+| `TestUserBookmarksView::test_results_ordered_most_recently_saved_first` | ✅ passed | 0 ms |
+| `TestUserBookmarksView::test_removed_stories_excluded` | ✅ passed | 0 ms |
+| `TestUserBookmarksView::test_response_contains_story_feed_fields` | ✅ passed | 0 ms |
+| `TestUserBookmarksView::test_unauthenticated_returns_401` | ✅ passed | 0 ms |
+| `TestUserBookmarksView::test_other_user_returns_403` | ✅ passed | 0 ms |
+| `TestUserBookmarksView::test_user_not_found_returns_404` | ✅ passed | 0 ms |
+| `TestUserBookmarksView::test_inactive_user_returns_404` | ✅ passed | 0 ms |
 | `TestCommentCreateSerializer::test_create_serializer_valid` | ✅ passed | 0 ms |
 | `TestCommentCreateSerializer::test_create_serializer_blank_text_fails` | ✅ passed | 0 ms |
 | `TestCommentCreateSerializer::test_create_serializer_missing_text_fails` | ✅ passed | 0 ms |
