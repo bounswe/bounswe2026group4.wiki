@@ -1,12 +1,12 @@
 # Backend Generated Unit Test Reports
 
-_Auto-generated: 2026-04-28 19:04 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/25072102964)_
+_Auto-generated: 2026-04-28 20:20 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/25075507042)_
 
 **[📄 View full HTML report](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/bounswe/bounswe2026group4/Backend-Generated-Unit-Test-Reports.html)**
 
 ---
 
-**✅ All passed** &nbsp;·&nbsp; 1096 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 1096 total &nbsp;·&nbsp; 13.76 s
+**✅ All passed** &nbsp;·&nbsp; 1110 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 1110 total &nbsp;·&nbsp; 12.66 s
 
 <details>
 <summary>Full test list</summary>
@@ -321,6 +321,9 @@ _Auto-generated: 2026-04-28 19:04 UTC — [CI run](https://github.com/bounswe/bo
 | `TestStoryModel::test_create_story_with_blank_title_fails_validation` | ✅ passed | 0 ms |
 | `TestStoryModel::test_clean_raises_when_year_range_missing_year_end` | ✅ passed | 0 ms |
 | `TestStoryModel::test_clean_raises_when_exact_year_missing_year` | ✅ passed | 0 ms |
+| `TestStoryModel::test_create_story_with_exact_date_only` | ✅ passed | 0 ms |
+| `TestStoryModel::test_create_story_with_exact_date_and_time` | ✅ passed | 0 ms |
+| `TestStoryModel::test_clean_raises_when_exact_date_missing_date_value` | ✅ passed | 0 ms |
 | `TestStoryFeedSerializer::test_returns_all_required_card_fields` | ✅ passed | 0 ms |
 | `TestStoryFeedSerializer::test_returns_preview_text_truncated_to_20_words` | ✅ passed | 0 ms |
 | `TestStoryFeedSerializer::test_returns_full_text_when_narrative_is_shorter_than_20_words` | ✅ passed | 0 ms |
@@ -342,6 +345,9 @@ _Auto-generated: 2026-04-28 19:04 UTC — [CI run](https://github.com/bounswe/bo
 | `TestStorySerializerValidation::test_validate_raises_when_year_range_missing_year_start` | ✅ passed | 0 ms |
 | `TestStorySerializerValidation::test_validate_raises_when_year_range_missing_year_end` | ✅ passed | 0 ms |
 | `TestStorySerializerValidation::test_validate_passes_for_valid_year_range` | ✅ passed | 0 ms |
+| `TestStorySerializerValidation::test_validate_raises_when_exact_date_missing_date_value` | ✅ passed | 0 ms |
+| `TestStorySerializerValidation::test_validate_passes_for_exact_date_without_time` | ✅ passed | 0 ms |
+| `TestStorySerializerValidation::test_validate_passes_for_exact_date_with_time` | ✅ passed | 0 ms |
 | `TestStorySerializerValidation::test_partial_update_validate_uses_existing_instance_values` | ✅ passed | 0 ms |
 | `TestStorySerializerCreate::test_create_persists_story_with_correct_user` | ✅ passed | 0 ms |
 | `TestStorySerializerCreate::test_create_returns_story_instance` | ✅ passed | 0 ms |
@@ -386,6 +392,8 @@ _Auto-generated: 2026-04-28 19:04 UTC — [CI run](https://github.com/bounswe/bo
 | `TestStoryDetailSerializerTemporalCoverage::test_decade` | ✅ passed | 0 ms |
 | `TestStoryDetailSerializerTemporalCoverage::test_year_range` | ✅ passed | 0 ms |
 | `TestStoryDetailSerializerTemporalCoverage::test_fields_are_read_only` | ✅ passed | 0 ms |
+| `TestStoryDetailSerializerTemporalCoverage::test_exact_date_without_time` | ✅ passed | 0 ms |
+| `TestStoryDetailSerializerTemporalCoverage::test_exact_date_with_time` | ✅ passed | 0 ms |
 | `TestGetStoryFeed::test_returns_only_published_stories` | ✅ passed | 0 ms |
 | `TestGetStoryFeed::test_excludes_removed_stories` | ✅ passed | 0 ms |
 | `TestGetStoryFeed::test_excludes_draft_stories` | ✅ passed | 0 ms |
@@ -1035,6 +1043,9 @@ _Auto-generated: 2026-04-28 19:04 UTC — [CI run](https://github.com/bounswe/bo
 | `TestToEdtf::test_negative_decade` | ✅ passed | 0 ms |
 | `TestToEdtf::test_unknown_time_type_raises_value_error` | ✅ passed | 0 ms |
 | `TestToEdtf::test_none_year_raises_value_error_for_exact_year` | ✅ passed | 0 ms |
+| `TestToEdtf::test_exact_date_without_time` | ✅ passed | 0 ms |
+| `TestToEdtf::test_exact_date_with_time` | ✅ passed | 0 ms |
+| `TestToEdtf::test_exact_date_none_date_value_raises` | ✅ passed | 0 ms |
 | `TestToIso8601::test_exact_year` | ✅ passed | 0 ms |
 | `TestToIso8601::test_approximate_year_strips_approximation` | ✅ passed | 0 ms |
 | `TestToIso8601::test_decade` | ✅ passed | 0 ms |
@@ -1045,6 +1056,9 @@ _Auto-generated: 2026-04-28 19:04 UTC — [CI run](https://github.com/bounswe/bo
 | `TestToIso8601::test_negative_decade` | ✅ passed | 0 ms |
 | `TestToIso8601::test_unknown_time_type_raises_value_error` | ✅ passed | 0 ms |
 | `TestToIso8601::test_none_year_raises_value_error_for_exact_year` | ✅ passed | 0 ms |
+| `TestToIso8601::test_exact_date_without_time` | ✅ passed | 0 ms |
+| `TestToIso8601::test_exact_date_with_time` | ✅ passed | 0 ms |
+| `TestToIso8601::test_exact_date_none_date_value_raises` | ✅ passed | 0 ms |
 | `TestNormalizeTagName::test_lowercase` | ✅ passed | 0 ms |
 | `TestNormalizeTagName::test_spaces_to_hyphens` | ✅ passed | 0 ms |
 | `TestNormalizeTagName::test_underscores_to_hyphens` | ✅ passed | 0 ms |
