@@ -1,12 +1,12 @@
 # Backend Generated Unit Test Reports
 
-_Auto-generated: 2026-04-28 15:45 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/25062762639)_
+_Auto-generated: 2026-04-28 19:04 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/25072102964)_
 
 **[📄 View full HTML report](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/bounswe/bounswe2026group4/Backend-Generated-Unit-Test-Reports.html)**
 
 ---
 
-**✅ All passed** &nbsp;·&nbsp; 1070 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 1070 total &nbsp;·&nbsp; 12.28 s
+**✅ All passed** &nbsp;·&nbsp; 1096 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 1096 total &nbsp;·&nbsp; 13.76 s
 
 <details>
 <summary>Full test list</summary>
@@ -380,6 +380,12 @@ _Auto-generated: 2026-04-28 15:45 UTC — [CI run](https://github.com/bounswe/bo
 | `TestStorySerializerTags::test_tags_read_field_present_in_output` | ✅ passed | 0 ms |
 | `TestStorySerializerTags::test_tag_ids_absent_in_patch_leaves_tags_unchanged` | ✅ passed | 0 ms |
 | `TestStorySerializerTags::test_empty_tag_ids_in_patch_is_valid` | ✅ passed | 0 ms |
+| `TestStoryDetailSerializerTemporalCoverage::test_both_fields_present_in_output` | ✅ passed | 0 ms |
+| `TestStoryDetailSerializerTemporalCoverage::test_exact_year` | ✅ passed | 0 ms |
+| `TestStoryDetailSerializerTemporalCoverage::test_approximate_year` | ✅ passed | 0 ms |
+| `TestStoryDetailSerializerTemporalCoverage::test_decade` | ✅ passed | 0 ms |
+| `TestStoryDetailSerializerTemporalCoverage::test_year_range` | ✅ passed | 0 ms |
+| `TestStoryDetailSerializerTemporalCoverage::test_fields_are_read_only` | ✅ passed | 0 ms |
 | `TestGetStoryFeed::test_returns_only_published_stories` | ✅ passed | 0 ms |
 | `TestGetStoryFeed::test_excludes_removed_stories` | ✅ passed | 0 ms |
 | `TestGetStoryFeed::test_excludes_draft_stories` | ✅ passed | 0 ms |
@@ -1019,6 +1025,26 @@ _Auto-generated: 2026-04-28 15:45 UTC — [CI run](https://github.com/bounswe/bo
 | `TestFeedQuerySerializerGeoValidation::test_search_serializer_accepts_all_three_geo_params` | ✅ passed | 0 ms |
 | `TestFeedQuerySerializerGeoValidation::test_radius_km_at_max_is_valid` | ✅ passed | 0 ms |
 | `TestFeedQuerySerializerGeoValidation::test_radius_km_above_max_is_invalid` | ✅ passed | 0 ms |
+| `TestToEdtf::test_exact_year` | ✅ passed | 0 ms |
+| `TestToEdtf::test_approximate_year` | ✅ passed | 0 ms |
+| `TestToEdtf::test_decade` | ✅ passed | 0 ms |
+| `TestToEdtf::test_decade_formula` | ✅ passed | 0 ms |
+| `TestToEdtf::test_year_range` | ✅ passed | 0 ms |
+| `TestToEdtf::test_negative_exact_year` | ✅ passed | 0 ms |
+| `TestToEdtf::test_negative_approximate_year` | ✅ passed | 0 ms |
+| `TestToEdtf::test_negative_decade` | ✅ passed | 0 ms |
+| `TestToEdtf::test_unknown_time_type_raises_value_error` | ✅ passed | 0 ms |
+| `TestToEdtf::test_none_year_raises_value_error_for_exact_year` | ✅ passed | 0 ms |
+| `TestToIso8601::test_exact_year` | ✅ passed | 0 ms |
+| `TestToIso8601::test_approximate_year_strips_approximation` | ✅ passed | 0 ms |
+| `TestToIso8601::test_decade` | ✅ passed | 0 ms |
+| `TestToIso8601::test_decade_formula` | ✅ passed | 0 ms |
+| `TestToIso8601::test_year_range` | ✅ passed | 0 ms |
+| `TestToIso8601::test_negative_exact_year` | ✅ passed | 0 ms |
+| `TestToIso8601::test_negative_approximate_year` | ✅ passed | 0 ms |
+| `TestToIso8601::test_negative_decade` | ✅ passed | 0 ms |
+| `TestToIso8601::test_unknown_time_type_raises_value_error` | ✅ passed | 0 ms |
+| `TestToIso8601::test_none_year_raises_value_error_for_exact_year` | ✅ passed | 0 ms |
 | `TestNormalizeTagName::test_lowercase` | ✅ passed | 0 ms |
 | `TestNormalizeTagName::test_spaces_to_hyphens` | ✅ passed | 0 ms |
 | `TestNormalizeTagName::test_underscores_to_hyphens` | ✅ passed | 0 ms |
