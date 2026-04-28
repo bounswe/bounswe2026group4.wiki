@@ -1,12 +1,12 @@
 # Backend Generated Unit Test Reports
 
-_Auto-generated: 2026-04-26 15:24 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/24960077226)_
+_Auto-generated: 2026-04-28 15:45 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/25062762639)_
 
 **[📄 View full HTML report](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/bounswe/bounswe2026group4/Backend-Generated-Unit-Test-Reports.html)**
 
 ---
 
-**✅ All passed** &nbsp;·&nbsp; 1009 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 1009 total &nbsp;·&nbsp; 11.76 s
+**✅ All passed** &nbsp;·&nbsp; 1070 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 1070 total &nbsp;·&nbsp; 12.28 s
 
 <details>
 <summary>Full test list</summary>
@@ -227,6 +227,67 @@ _Auto-generated: 2026-04-26 15:24 UTC — [CI run](https://github.com/bounswe/bo
 | `TestNotificationPreference::test_duplicate_type_per_user_raises_integrity_error` | ✅ passed | 0 ms |
 | `TestNotificationPreference::test_different_types_for_same_user_are_allowed` | ✅ passed | 0 ms |
 | `TestNotificationPreference::test_preferences_deleted_when_user_is_deleted` | ✅ passed | 0 ms |
+| `TestIsNotificationEnabled::test_enabled_by_default_when_no_preference_row` | ✅ passed | 0 ms |
+| `TestIsNotificationEnabled::test_returns_false_when_preference_disabled` | ✅ passed | 0 ms |
+| `TestIsNotificationEnabled::test_returns_true_when_preference_enabled` | ✅ passed | 0 ms |
+| `TestCreateNotification::test_create_notification_returns_notification` | ✅ passed | 0 ms |
+| `TestCreateNotification::test_create_notification_persists_to_db` | ✅ passed | 0 ms |
+| `TestCreateNotification::test_create_notification_suppressed_when_actor_is_recipient` | ✅ passed | 0 ms |
+| `TestCreateNotification::test_create_notification_suppressed_when_type_disabled` | ✅ passed | 0 ms |
+| `TestCreateNotification::test_create_notification_without_actor_succeeds` | ✅ passed | 0 ms |
+| `TestGetNotifications::test_returns_only_recipient_notifications` | ✅ passed | 0 ms |
+| `TestGetNotifications::test_unread_notifications_come_before_read` | ✅ passed | 0 ms |
+| `TestMarkNotificationRead::test_mark_as_read` | ✅ passed | 0 ms |
+| `TestMarkNotificationRead::test_mark_as_unread` | ✅ passed | 0 ms |
+| `TestDeleteNotification::test_delete_single_notification` | ✅ passed | 0 ms |
+| `TestDeleteNotification::test_delete_does_not_affect_other_notifications` | ✅ passed | 0 ms |
+| `TestDeleteAllNotifications::test_clears_all_user_notifications` | ✅ passed | 0 ms |
+| `TestDeleteAllNotifications::test_does_not_delete_other_users_notifications` | ✅ passed | 0 ms |
+| `TestNewCommentSignal::test_new_comment_creates_notification_for_story_author` | ✅ passed | 0 ms |
+| `TestNewCommentSignal::test_new_comment_sets_actor_and_story_references` | ✅ passed | 0 ms |
+| `TestNewCommentSignal::test_author_commenting_on_own_story_does_not_notify` | ✅ passed | 0 ms |
+| `TestNewCommentSignal::test_private_username_commenter_shows_someone_and_no_actor` | ✅ passed | 0 ms |
+| `TestNewLikeSignal::test_new_like_creates_notification_for_story_author` | ✅ passed | 0 ms |
+| `TestNewLikeSignal::test_new_like_sets_actor_and_story_references` | ✅ passed | 0 ms |
+| `TestNewLikeSignal::test_author_liking_own_story_does_not_notify` | ✅ passed | 0 ms |
+| `TestNewLikeSignal::test_private_username_liker_shows_someone_and_no_actor` | ✅ passed | 0 ms |
+| `TestNewFollowerSignal::test_new_follow_creates_notification_for_followed_user` | ✅ passed | 0 ms |
+| `TestNewFollowerSignal::test_new_follow_sets_actor` | ✅ passed | 0 ms |
+| `TestNewFollowerSignal::test_private_username_follower_shows_someone_and_no_actor` | ✅ passed | 0 ms |
+| `TestBadgeEarnedSignal::test_badge_earned_creates_notification` | ✅ passed | 0 ms |
+| `TestBadgeEarnedSignal::test_badge_earned_has_no_actor` | ✅ passed | 0 ms |
+| `TestNewStoryPublishedSignal::test_new_published_story_notifies_all_followers` | ✅ passed | 0 ms |
+| `TestNewStoryPublishedSignal::test_new_published_story_no_notification_when_no_followers` | ✅ passed | 0 ms |
+| `TestNewStoryPublishedSignal::test_draft_story_does_not_notify_followers` | ✅ passed | 0 ms |
+| `TestNewStoryPublishedSignal::test_private_username_author_shows_someone_and_no_actor` | ✅ passed | 0 ms |
+| `TestStoryRemovedSignal::test_story_removed_creates_notification_for_author` | ✅ passed | 0 ms |
+| `TestStoryRemovedSignal::test_story_removed_sets_story_reference` | ✅ passed | 0 ms |
+| `TestStoryRemovedSignal::test_saving_already_removed_story_does_not_duplicate_notification` | ✅ passed | 0 ms |
+| `TestStoryRemovedSignal::test_status_change_not_to_removed_does_not_notify` | ✅ passed | 0 ms |
+| `TestReportResolvedSignal::test_report_resolved_creates_notification_for_reporter` | ✅ passed | 0 ms |
+| `TestReportResolvedSignal::test_report_dismissed_creates_notification_for_reporter` | ✅ passed | 0 ms |
+| `TestReportResolvedSignal::test_saving_already_resolved_report_does_not_duplicate_notification` | ✅ passed | 0 ms |
+| `TestReportResolvedSignal::test_pending_report_update_does_not_notify` | ✅ passed | 0 ms |
+| `TestNotificationListView::test_list_requires_authentication` | ✅ passed | 0 ms |
+| `TestNotificationListView::test_list_returns_own_notifications` | ✅ passed | 0 ms |
+| `TestNotificationListView::test_list_response_contains_expected_fields` | ✅ passed | 0 ms |
+| `TestNotificationListView::test_list_actor_contains_id_and_username` | ✅ passed | 0 ms |
+| `TestNotificationListView::test_list_unread_notifications_appear_before_read` | ✅ passed | 0 ms |
+| `TestNotificationListView::test_list_empty_inbox_returns_empty_list` | ✅ passed | 0 ms |
+| `TestNotificationListView::test_list_notification_with_null_actor_serializes_correctly` | ✅ passed | 0 ms |
+| `TestNotificationClearAllView::test_clear_all_requires_authentication` | ✅ passed | 0 ms |
+| `TestNotificationClearAllView::test_clear_all_removes_all_user_notifications` | ✅ passed | 0 ms |
+| `TestNotificationClearAllView::test_clear_all_does_not_affect_other_users_notifications` | ✅ passed | 0 ms |
+| `TestNotificationMarkReadView::test_mark_read_requires_authentication` | ✅ passed | 0 ms |
+| `TestNotificationMarkReadView::test_mark_notification_as_read` | ✅ passed | 0 ms |
+| `TestNotificationMarkReadView::test_mark_notification_as_unread` | ✅ passed | 0 ms |
+| `TestNotificationMarkReadView::test_mark_read_on_other_users_notification_returns_404` | ✅ passed | 0 ms |
+| `TestNotificationMarkReadView::test_mark_read_with_missing_body_returns_400` | ✅ passed | 0 ms |
+| `TestNotificationMarkReadView::test_mark_read_nonexistent_notification_returns_404` | ✅ passed | 0 ms |
+| `TestNotificationDetailView::test_delete_requires_authentication` | ✅ passed | 0 ms |
+| `TestNotificationDetailView::test_delete_own_notification` | ✅ passed | 0 ms |
+| `TestNotificationDetailView::test_delete_other_users_notification_returns_404` | ✅ passed | 0 ms |
+| `TestNotificationDetailView::test_delete_nonexistent_notification_returns_404` | ✅ passed | 0 ms |
 | `TestReport::test_report_on_story_can_be_created` | ✅ passed | 0 ms |
 | `TestReport::test_report_on_comment_can_be_created` | ✅ passed | 0 ms |
 | `TestReport::test_status_defaults_to_pending` | ✅ passed | 0 ms |
