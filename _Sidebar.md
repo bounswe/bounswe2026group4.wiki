@@ -125,8 +125,8 @@
 
 - [Frontend Team Meeting 1 - 18.03.2026](https://github.com/bounswe/bounswe2026group4/wiki/Frontend-Team-Meeting-1)
 - [Frontend Team Meeting 2 - 25.03.2026](https://github.com/bounswe/bounswe2026group4/wiki/Frontend-Teem-Meeting-2)
-- [Frontend Team Meeting 3 - 02.03.2026](https://github.com/bounswe/bounswe2026group4/wiki/Frontend-Team-Meeting-3)
-
+- [Frontend Team Meeting 3 - 02.04.2026](https://github.com/bounswe/bounswe2026group4/wiki/Frontend-Team-Meeting-3)
+- [Frontend Team Meeting 4 - 28.04.2026](https://github.com/bounswe/bounswe2026group4/wiki/Frontend-Teem-Meeting-4)
 </details>
 
 --- 
