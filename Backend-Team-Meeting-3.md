@@ -1,8 +1,11 @@
 ## Details
 
 📅 **Date:** 28 / 04 / 2026
+
 📍 **Location:** Google Meet
+
 🕒 **Duration:** 20:40 – 20:55
+
 📝 **Note Taker:** Aysu Keskin
 
 ---
