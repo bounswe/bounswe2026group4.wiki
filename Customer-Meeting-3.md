@@ -48,3 +48,12 @@ Notification > Gamification > Moderation
 
 ## Summary
 Key priorities going forward: **Timeline**, **Geolocation**, and **Standards alignment**.
+
+## Additional Instructor Feedback (Post-Meeting) 
+
+After the main customer meeting, we also briefly discussed some additional points with the instructor/customer.
+
+- Stories may not always belong to a single exact location. In real-life scenarios, a story can cover multiple locations or a broader geographic area rather than one precise coordinate.
+- Similarly, stories may not always refer to a very specific date or time. Users may describe memories through broader life periods, such as “during my childhood” or “when I lived in this neighborhood.”
+- The timeline feature was emphasized again as an important part of the project. It was mentioned that the timeline could be presented in a more visual and engaging way, rather than only as a simple chronological list.
+- Time information should be flexible. In some cases, such as earthquake-related stories or historically important events, users may want to provide very precise time information, including hour and minute. In other cases, users may prefer to provide broader time ranges, such as years, decades, or life periods.
