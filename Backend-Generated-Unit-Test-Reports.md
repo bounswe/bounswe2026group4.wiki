@@ -1,12 +1,12 @@
 # Backend Generated Unit Test Reports
 
-_Auto-generated: 2026-04-28 20:20 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/25075507042)_
+_Auto-generated: 2026-04-29 08:30 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/25098650871)_
 
 **[📄 View full HTML report](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/bounswe/bounswe2026group4/Backend-Generated-Unit-Test-Reports.html)**
 
 ---
 
-**✅ All passed** &nbsp;·&nbsp; 1110 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 1110 total &nbsp;·&nbsp; 12.66 s
+**✅ All passed** &nbsp;·&nbsp; 1133 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 1133 total &nbsp;·&nbsp; 13.88 s
 
 <details>
 <summary>Full test list</summary>
@@ -230,6 +230,8 @@ _Auto-generated: 2026-04-28 20:20 UTC — [CI run](https://github.com/bounswe/bo
 | `TestIsNotificationEnabled::test_enabled_by_default_when_no_preference_row` | ✅ passed | 0 ms |
 | `TestIsNotificationEnabled::test_returns_false_when_preference_disabled` | ✅ passed | 0 ms |
 | `TestIsNotificationEnabled::test_returns_true_when_preference_enabled` | ✅ passed | 0 ms |
+| `TestIsNotificationEnabled::test_returns_false_when_notifications_muted_regardless_of_per_type_pref` | ✅ passed | 0 ms |
+| `TestIsNotificationEnabled::test_returns_false_when_notifications_muted_with_no_preference_row` | ✅ passed | 0 ms |
 | `TestCreateNotification::test_create_notification_returns_notification` | ✅ passed | 0 ms |
 | `TestCreateNotification::test_create_notification_persists_to_db` | ✅ passed | 0 ms |
 | `TestCreateNotification::test_create_notification_suppressed_when_actor_is_recipient` | ✅ passed | 0 ms |
@@ -243,6 +245,16 @@ _Auto-generated: 2026-04-28 20:20 UTC — [CI run](https://github.com/bounswe/bo
 | `TestDeleteNotification::test_delete_does_not_affect_other_notifications` | ✅ passed | 0 ms |
 | `TestDeleteAllNotifications::test_clears_all_user_notifications` | ✅ passed | 0 ms |
 | `TestDeleteAllNotifications::test_does_not_delete_other_users_notifications` | ✅ passed | 0 ms |
+| `TestGetAllPreferences::test_all_types_default_to_true_when_no_rows_exist` | ✅ passed | 0 ms |
+| `TestGetAllPreferences::test_reflects_saved_disabled_preference` | ✅ passed | 0 ms |
+| `TestGetAllPreferences::test_reflects_saved_enabled_preference` | ✅ passed | 0 ms |
+| `TestGetAllPreferences::test_unset_types_remain_true_when_some_rows_exist` | ✅ passed | 0 ms |
+| `TestUpdatePreferences::test_creates_preference_row_for_new_type` | ✅ passed | 0 ms |
+| `TestUpdatePreferences::test_updates_existing_preference_row` | ✅ passed | 0 ms |
+| `TestUpdatePreferences::test_updates_multiple_types_at_once` | ✅ passed | 0 ms |
+| `TestUpdatePreferences::test_sets_notifications_muted_on_user` | ✅ passed | 0 ms |
+| `TestUpdatePreferences::test_unsets_notifications_muted_on_user` | ✅ passed | 0 ms |
+| `TestUpdatePreferences::test_does_not_touch_notifications_muted_when_not_provided` | ✅ passed | 0 ms |
 | `TestNewCommentSignal::test_new_comment_creates_notification_for_story_author` | ✅ passed | 0 ms |
 | `TestNewCommentSignal::test_new_comment_sets_actor_and_story_references` | ✅ passed | 0 ms |
 | `TestNewCommentSignal::test_author_commenting_on_own_story_does_not_notify` | ✅ passed | 0 ms |
@@ -288,6 +300,17 @@ _Auto-generated: 2026-04-28 20:20 UTC — [CI run](https://github.com/bounswe/bo
 | `TestNotificationDetailView::test_delete_own_notification` | ✅ passed | 0 ms |
 | `TestNotificationDetailView::test_delete_other_users_notification_returns_404` | ✅ passed | 0 ms |
 | `TestNotificationDetailView::test_delete_nonexistent_notification_returns_404` | ✅ passed | 0 ms |
+| `TestNotificationPreferenceView::test_get_requires_authentication` | ✅ passed | 0 ms |
+| `TestNotificationPreferenceView::test_patch_requires_authentication` | ✅ passed | 0 ms |
+| `TestNotificationPreferenceView::test_get_returns_all_types_defaulting_to_true` | ✅ passed | 0 ms |
+| `TestNotificationPreferenceView::test_get_includes_notifications_muted_false_by_default` | ✅ passed | 0 ms |
+| `TestNotificationPreferenceView::test_get_reflects_saved_disabled_preference` | ✅ passed | 0 ms |
+| `TestNotificationPreferenceView::test_patch_updates_single_type` | ✅ passed | 0 ms |
+| `TestNotificationPreferenceView::test_patch_updates_multiple_types` | ✅ passed | 0 ms |
+| `TestNotificationPreferenceView::test_patch_sets_notifications_muted` | ✅ passed | 0 ms |
+| `TestNotificationPreferenceView::test_patch_notifications_muted_suppresses_create_notification` | ✅ passed | 0 ms |
+| `TestNotificationPreferenceView::test_patch_with_empty_body_returns_200_and_unchanged_state` | ✅ passed | 0 ms |
+| `TestNotificationPreferenceView::test_patch_with_invalid_field_is_ignored` | ✅ passed | 0 ms |
 | `TestReport::test_report_on_story_can_be_created` | ✅ passed | 0 ms |
 | `TestReport::test_report_on_comment_can_be_created` | ✅ passed | 0 ms |
 | `TestReport::test_status_defaults_to_pending` | ✅ passed | 0 ms |
