@@ -142,9 +142,7 @@ reset behaviour, and empty-result UX against realistic seeded stories.
 
 #### Kemal Mahmutoğulları
 
-* Designed and documented the feature [test case for story interactions:](https://github.com/bounswe/bounswe2026group4/wiki/Test-Case:-Story-Interactions-%E2%80%90-Comment-on-Story) liking and commenting on stories. [#477](https://github.com/bounswe/bounswe2026group4/issues/477)
-
-* Participated in the group discussion about reviewing of our requirements. [#482](https://github.com/bounswe/bounswe2026group4/issues/482)
+* Designed and documented the feature [test case for filtering in feed:](https://github.com/bounswe/bounswe2026group4/wiki/Test-Case-%E2%80%90-Filtering-in-Feed) liking and commenting on stories. [#481](https://github.com/bounswe/bounswe2026group4/issues/481)
 
 * Participated in group discussions about defining out data strategy. [#483](https://github.com/bounswe/bounswe2026group4/issues/483)
 
