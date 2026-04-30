@@ -306,4 +306,4 @@ The `medium` pack's 150 stories should be distributed across dimensions as follo
 
 ### Production-derived metrics
 
-No production deployment exists at this stage. Distributions will be defined by the team based on requirements and realistic usage intuition (as captured in the targets above). If a production environment becomes available before final delivery, anonymized aggregate counts (story count per time type, tag frequency) may be used to recalibrate the distributions — but no individual records or personal data may be imported.
+No large-scale production deployment exists at this stage. Distributions will be defined by the team based on requirements and realistic usage intuition (as captured in the targets above). If a production environment becomes available before final delivery, anonymized aggregate counts (story count per time type, tag frequency) may be used to recalibrate the distributions — but no individual records or personal data may be imported.
