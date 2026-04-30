@@ -82,6 +82,9 @@ reset behaviour, and empty-result UX against realistic seeded stories.
 
 ### Example Acceptance Tests
 
+[Ömer Faruk Çelik - Test - Map Filter](https://github.com/bounswe/bounswe2026group4/wiki/Lab-9-Report-%E2%80%90-Acceptance-Testing-Strategy)
+
+
 ### Individual Contributions
 
 #### Oğuz Semih Arık
