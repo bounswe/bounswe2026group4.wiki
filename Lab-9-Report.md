@@ -1,5 +1,7 @@
 ## Requirements Review
 
+[Requirements Review](https://github.com/bounswe/bounswe2026group4/wiki/Requirements-Coverage-Assessment)
+
 
 ## Acceptance Testing Strategy
 
