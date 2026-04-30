@@ -269,7 +269,9 @@ The first realistic seed pack will focus on **Turkey**, with emphasis on cities 
 
 ### Language scope
 
-Generated story titles and narratives will be **primarily English**, with a dedicated subset of ~10–15 stories using Turkish titles and place names. The Turkish subset is required to exercise character encoding edge cases (İ, Ş, Ğ, Ü, Ö, Ç) that are known to surface backend and frontend rendering bugs. The English majority keeps the dataset readable during code review and QA without a language barrier.
+Generated story titles and narratives will still be **mostly in English**, but the overall distribution will be **close to balanced**, with Turkish also taking a substantial portion of the dataset. English will remain the slight majority so that the dataset stays easy to review during code review, QA, and demos, while Turkish content will be included at a near-equal level to better reflect multilingual usage.
+
+This Turkish portion is important not only for realism, but also for testing character encoding and rendering edge cases involving letters such as **İ, Ş, Ğ, Ü, Ö, Ç**, which can reveal backend and frontend issues.
 
 ### Scale targets
 
