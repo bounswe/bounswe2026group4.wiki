@@ -150,4 +150,19 @@
 
 </details>
 
+---
+<details>
+<summary> Tests</summary>
+
+- [Test Case:Delete Profile](https://github.com/bounswe/bounswe2026group4/wiki/Test-Case:Delete-Profile)
+- [Test Case:2]()
+- [Test Case:3]()
+- [Test Case:4]()
+- [Test Case:5]()
+- [Test Case:6]()
+- [Test Case:7]()
+- [Test Case:8]()
+</details>
+
+
 
