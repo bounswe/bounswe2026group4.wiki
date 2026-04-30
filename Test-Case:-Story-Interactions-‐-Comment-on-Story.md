@@ -1,5 +1,3 @@
-# Test Case: Story Interactions — Like and Comment on Story
-
 ## Test Case Name
 Story Interactions: Like and Comment on Story
 
