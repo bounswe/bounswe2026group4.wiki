@@ -78,7 +78,7 @@
 
 * Participated in the group discussion about reviewing of our requirements. [#482](https://github.com/bounswe/bounswe2026group4/issues/482)
 
-* Participated in group discussions about defining our test data strategy, documented and finalized the decisions in relevant wiki page. [#483](https://github.com/bounswe/bounswe2026group4/issues/483)
+* Participated in group discussions about defining our test data strategy, documented and finalized the decisions in the relevant wiki page. [#483](https://github.com/bounswe/bounswe2026group4/issues/483)
 
 * Participated in group discussions about our acceptance testing strategy. [#485](https://github.com/bounswe/bounswe2026group4/issues/485)
 
