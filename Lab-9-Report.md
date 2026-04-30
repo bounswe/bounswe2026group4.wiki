@@ -148,10 +148,13 @@ reset behaviour, and empty-result UX against realistic seeded stories.
 
 * Participated in group discussions about our acceptance testing strategy. [#485](https://github.com/bounswe/bounswe2026group4/issues/485)
 
+
 #### Osman Yusuf Tosun
 
-* Contributed to the selection of project-specific standards (such as Schema.org or JSON-LD) by identifying relevant terms and structures to integrate into the system architecture. [#367](https://github.com/bounswe/bounswe2026group4/issues/367)
+* Designed and documented the feature [test case for editing profile](https://github.com/bounswe/bounswe2026group4/issues/484).
 
-* Participated in the strategic planning of the final milestone, helping to refine the remaining work plan, open new issues, and break down complex tasks into manageable sub-tasks. [#369](https://github.com/bounswe/bounswe2026group4/issues/369)
+* Participated in the group discussion about reviewing our requirements. [#482](https://github.com/bounswe/bounswe2026group4/issues/482)
 
-* Engaged in the team’s project retrospective by analyzing progress since the beginning of the semester and evaluating the impact of specific managerial decisions on the development lifecycle. [#366](https://github.com/bounswe/bounswe2026group4/issues/366)
+* Participated in group discussions about defining our data strategy. [#483](https://github.com/bounswe/bounswe2026group4/issues/483)
+
+* Participated in group discussions about our acceptance testing strategy. [#485](https://github.com/bounswe/bounswe2026group4/issues/485)
