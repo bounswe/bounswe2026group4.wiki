@@ -95,7 +95,8 @@
 
 #### Osman Yusuf Tosun
 
-* Designed and documented the feature [test case for editing profile](https://github.com/bounswe/bounswe2026group4/issues/484).
+* Designed and documented the feature [test case for editing profile](https://github.com/bounswe/bounswe2026group4/wiki/Test-Case:-Edit-Profile).
+ [#484](https://github.com/bounswe/bounswe2026group4/issues/484)
 
 * Participated in the group discussion about reviewing our requirements. [#482](https://github.com/bounswe/bounswe2026group4/issues/482)
 
