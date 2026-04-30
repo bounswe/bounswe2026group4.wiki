@@ -79,6 +79,8 @@ reset behaviour, and empty-result UX against realistic seeded stories.
 
 ## Data Strategy
 
+[Data Strategy](https://github.com/bounswe/bounswe2026group4/wiki/Test-Data-Strategy)
+
 
 ## Example Acceptance Tests
 
