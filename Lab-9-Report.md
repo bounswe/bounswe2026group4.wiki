@@ -32,11 +32,11 @@
 #### Sezin Doğan
 * Designed and documented the feature [test case for story interactions:](https://github.com/bounswe/bounswe2026group4/wiki/Test-Case:-Story-Interactions-%E2%80%90-Comment-on-Story) liking and commenting on stories. [#477](https://github.com/bounswe/bounswe2026group4/issues/477)
 
-* Participated in the strategic planning of the final milestone, helping to refine the remaining work plan, open new issues, and break down complex tasks into manageable sub-tasks. [#369](https://github.com/bounswe/bounswe2026group4/issues/369)
+* Participated in the group discussion about reviewing of our requirements. [#482](https://github.com/bounswe/bounswe2026group4/issues/482)
 
-* Engaged in the team’s project retrospective by analyzing progress since the beginning of the semester and evaluating the impact of specific managerial decisions on the development lifecycle. [#366](https://github.com/bounswe/bounswe2026group4/issues/366)
+* Participated in group discussions about defining out data strategy. [#483](https://github.com/bounswe/bounswe2026group4/issues/483)
 
-* Created the "Project Retrospective" wiki page and documented the team’s self-reflection regarding successful outcomes and unexpected challenges encountered during the MVP phase. [#366](https://github.com/bounswe/bounswe2026group4/issues/366)
+* Participated in group discussions about our acceptance testing strategy. [#]()
 
 #### Ahmet Çağdaş Girit
 * Contributed to the selection of project-specific standards (such as Schema.org or JSON-LD) by identifying relevant terms and structures to integrate into the system architecture. [#367](https://github.com/bounswe/bounswe2026group4/issues/367)
