@@ -156,7 +156,7 @@
 
 - [Test Case:Delete Profile](https://github.com/bounswe/bounswe2026group4/wiki/Test-Case:Delete-Profile)
 - [Test Case:Map Filter](https://github.com/bounswe/bounswe2026group4/wiki/Lab-9-%E2%80%90-Acceptance-Test-%E2%80%90-Map-Filter)
-- [Test Case:3]()
+- [Test Case:Story Submission](https://github.com/bounswe/bounswe2026group4/wiki/Test-Case:-Story-Submission)
 - [Test Case:4]()
 - [Test Case:5]()
 - [Test Case:6]()
