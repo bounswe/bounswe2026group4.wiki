@@ -81,8 +81,3 @@
 | 2 | User clicks the button named "login"|A page asking for e-mail and passwoord is opened| | |
 | 3 |[whatever is written in "Actions"/"Login"/3]|Nothing| | |
 | 4 | User clicks the button named "sign in"|The user is re-directed to feed page while being logged in| |
-
-
-## Note
-
-Every single action is "Actions" and every single error tpe in "possible error" has been tested and found to be successful.
