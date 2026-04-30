@@ -81,7 +81,9 @@ reset behaviour, and empty-result UX against realistic seeded stories.
 ## Example Acceptance Tests
 
 - [Ömer Faruk Çelik - Test - Map Filter](https://github.com/bounswe/bounswe2026group4/wiki/Lab-9-Report-%E2%80%90-Acceptance-Testing-Strategy)
-- [Sezin Doğan - Story Interactions: Like and Comment](https://github.com/bounswe/bounswe2026group4/wiki/Test-Case:-Story-Interactions-%E2%80%90-Comment-on-Story)
+- [Sezin Doğan - Story Interactions: Like and Comment](https://github.com/bounswe/bounswe2026group4/wiki/Test-Case:-Story-Interactions-%E2%80%90-Comment-on-Story),
+- [Aysu Keskin - Story Submission: Like and Comment](https://github.com/bounswe/bounswe2026group4/wiki/Test-Case:-Story-Submission)
+
 
 
 ### Individual Contributions
