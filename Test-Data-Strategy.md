@@ -255,25 +255,9 @@ The final check is whether the data exercises real product flows:
 - Keep seed data small by default and use larger packs only when the test purpose requires volume.
 - Document any non-obvious generated data rule next to the generator or fixture.
 
-## Required Decisions
 
-The following decisions should be made before the strategy is treated as final:
 
-- Approved source policy: Should we use only manually curated reference data, or can we import from public datasets after license review?
-- Geographic scope: Should the first realistic seed pack focus on Istanbul/Turkey, or should it include multiple countries from the start?
-- Language scope: Should generated narratives be English-only, Turkish-only, or multilingual?
-- Scale targets: What exact record counts should be used for `small`, `medium`, and `large` seed packs?
-- Production-derived metrics: Can anonymized aggregate production metrics be used later to calibrate distributions, without importing production records?
-
-Until these decisions are finalized, the recommended default is:
-
-- Use automated synthetic data generation.
-- Ground stories in a manually curated list of realistic places and historical references.
-- Avoid raw production data.
-- Keep generated data deterministic and easy to reset.
-- Validate realism through automated profiling and tester review.
-
-## Finalized Decisions
+## Decisions
 
 ### Approved source policy
 
