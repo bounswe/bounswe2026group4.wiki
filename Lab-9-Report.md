@@ -16,7 +16,7 @@
 
 - [Ömer Faruk Çelik - Test - Map Filter](https://github.com/bounswe/bounswe2026group4/wiki/Lab-9-Report-%E2%80%90-Acceptance-Testing-Strategy)
 - [Sezin Doğan - Story Interactions: Like and Comment](https://github.com/bounswe/bounswe2026group4/wiki/Test-Case:-Story-Interactions-%E2%80%90-Comment-on-Story),
-- [Aysu Keskin - Story Submission: Like and Comment](https://github.com/bounswe/bounswe2026group4/wiki/Test-Case:-Story-Submission)
+- [Aysu Keskin - Story Submission](https://github.com/bounswe/bounswe2026group4/wiki/Test-Case:-Story-Submission)
 - [Osman Yusuf Tosun - Edit Profile](https://github.com/bounswe/bounswe2026group4/wiki/Test-Case:-Edit-Profile)
 
 
@@ -24,13 +24,11 @@
 ### Individual Contributions
 
 #### Oğuz Semih Arık
-* Designed and documented the feature Test for Story Seletion [Test case for Story Deletion](https://github.com/bounswe/bounswe2026group4/wiki/Test-Case:-Story-Deletion) and the Github Issue : [#486](https://github.com/bounswe/bounswe2026group4/issues/486)
+* Contributed to the selection of project-specific standards (such as Schema.org or JSON-LD) by identifying relevant terms and structures to integrate into the system architecture. [#367](https://github.com/bounswe/bounswe2026group4/issues/367)
 
-* Participated in the group discussion about reviewing of our requirements. [#482](https://github.com/bounswe/bounswe2026group4/issues/482)
+* Participated in the strategic planning of the final milestone, helping to refine the remaining work plan, open new issues, and break down complex tasks into manageable sub-tasks. [#369](https://github.com/bounswe/bounswe2026group4/issues/369)
 
-* Participated in group discussions about defining out data strategy. [#483](https://github.com/bounswe/bounswe2026group4/issues/483)
-
-* Participated in group discussions about our acceptance testing strategy. [#485](https://github.com/bounswe/bounswe2026group4/issues/485)
+* Engaged in the team’s project retrospective by analyzing progress since the beginning of the semester and evaluating the impact of specific managerial decisions on the development lifecycle. [#366](https://github.com/bounswe/bounswe2026group4/issues/366)
 
 
 #### Ömer Faruk Çelik
