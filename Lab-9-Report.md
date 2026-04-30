@@ -1,11 +1,9 @@
-### Requirements Review
+## Requirements Review
 
 
-### Acceptance Testing Strategy
+## Acceptance Testing Strategy
 
-# Acceptance Testing Strategy
-
-## How we structure acceptance tests
+### How we structure acceptance tests
 
 Each acceptance test is documented as a standalone wiki page under the
 **Acceptance Tests** section of the project wiki. Every test follows the
@@ -25,7 +23,7 @@ This shape is uniform across web and mobile features. Each test references
 the deployed application (not internal code paths) so it can be executed by
 any team member or external stakeholder without reading the implementation.
 
-## Strategy
+### Strategy
 
 Our acceptance testing strategy rests on five principles:
 
@@ -49,7 +47,7 @@ Our acceptance testing strategy rests on five principles:
    have separate acceptance tests per platform, even when they share the
    same backend, because the user interaction is genuinely different.
 
-## Acceptance criteria — "the right thing"
+### Acceptance criteria — "the right thing"
 
 We validate that we are building the right product, not just building
 something correctly, by holding every test to four stakeholder-facing
@@ -77,10 +75,10 @@ which exercises year-range filtering, combined filters, invalid input,
 reset behaviour, and empty-result UX against realistic seeded stories.
 
 
-### Data Strategy
+## Data Strategy
 
 
-### Example Acceptance Tests
+## Example Acceptance Tests
 
 - [Ömer Faruk Çelik - Test - Map Filter](https://github.com/bounswe/bounswe2026group4/wiki/Lab-9-Report-%E2%80%90-Acceptance-Testing-Strategy)
 - [Sezin Doğan - Story Interactions: Like and Comment](https://github.com/bounswe/bounswe2026group4/wiki/Test-Case:-Story-Interactions-%E2%80%90-Comment-on-Story)
