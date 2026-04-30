@@ -58,6 +58,11 @@
 #### Ahmet Çağdaş Girit
 * Wrote a test for [register and login](https://github.com/bounswe/bounswe2026group4/wiki/Test-Case-:-Register-and-Login).It includes a test case sequence, expected outcomes and various error modes.[#475](https://github.com/bounswe/bounswe2026group4/issues/475)
 
+* Participated in the group discussion about reviewing of our requirements. [#482](https://github.com/bounswe/bounswe2026group4/issues/482)
+
+* Participated in group discussions about defining out data strategy. [#483](https://github.com/bounswe/bounswe2026group4/issues/483)
+
+* Participated in group discussions about our acceptance testing strategy. [#485](https://github.com/bounswe/bounswe2026group4/issues/485)
 #### Mert Eren Kaplan
 
 * Designed and documented the feature [test case for deleting profile / deleting account](https://github.com/bounswe/bounswe2026group4/wiki/Test-Case:Delete-Profile) validating password confirmation, cancellation, successful deletion, session clearing, and post-deletion access behavior.
