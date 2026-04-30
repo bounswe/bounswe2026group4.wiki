@@ -20,7 +20,7 @@ This acceptance test verifies that a signed-in mobile user can open the profile 
 
 ## Scenario Table
 
-| Instruction | Expectation | Result | Note |
+| Instruction | Expectation | Result (tester fills) | Note (tester fills) |
 |---|---|---|---|
 | 1. Open the signed-in user's profile.<br>a. Sign in with a valid user account.<br>b. Open the Profile tab from the bottom navigation.<br>c. Wait until the profile screen finishes loading. | The profile screen displays the signed-in user's profile information, including the current username, email, story count, points, and any available profile details such as full name, location, birth date, bio, or profile photo. The "Edit Profile" button is visible. |  |  |
 | 2. Open the edit profile form.<br>a. Tap the "Edit Profile" button.<br>b. Review the fields shown in the edit profile form. | The edit profile form opens on the same profile screen. The form shows editable fields for profile photo, username, first name, last name, location, birth date, and bio. Public/private switches are visible for profile photo, username, full name, location, birth date, and bio. The form shows "Save Changes" and the edit header button changes to "Cancel". |  |  |
