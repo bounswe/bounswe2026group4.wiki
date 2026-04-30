@@ -1,4 +1,4 @@
-# Prepare feature test case - Filtering in Feed
+# Test Case : Filtering in Feed
 
 Related issue: [#481](https://github.com/bounswe/bounswe2026group4/issues/481) · Parent task: [#456](https://github.com/bounswe/bounswe2026group4/issues/456)
 
