@@ -163,7 +163,7 @@
 - [Test Case:Story interactions](https://github.com/bounswe/bounswe2026group4/wiki/Test-Case:-Story-Interactions-%E2%80%90-Comment-on-Story)
 - [Test Case: Edit Profile](https://github.com/bounswe/bounswe2026group4/wiki/Test-Case:-Edit-Profile)
 - [Test Case: Register and Login](https://github.com/bounswe/bounswe2026group4/wiki/Test-Case-:-Register-and-Login)
-- [Test Case:8]()
+- [Test Case:Story Deletion](https://github.com/bounswe/bounswe2026group4/wiki/Test-Case:-Story-Deletion)
 </details>
 
 
