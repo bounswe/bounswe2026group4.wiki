@@ -18,6 +18,7 @@
 - [Sezin Doğan - Story Interactions: Like and Comment](https://github.com/bounswe/bounswe2026group4/wiki/Test-Case:-Story-Interactions-%E2%80%90-Comment-on-Story),
 - [Aysu Keskin - Story Submission](https://github.com/bounswe/bounswe2026group4/wiki/Test-Case:-Story-Submission)
 - [Osman Yusuf Tosun - Edit Profile](https://github.com/bounswe/bounswe2026group4/wiki/Test-Case:-Edit-Profile)
+- [Kemal Mahmutoğulları - Filtering in Feed](https://github.com/bounswe/bounswe2026group4/wiki/Test-Case-%E2%80%90-Filtering-in-Feed)
 
 
 
