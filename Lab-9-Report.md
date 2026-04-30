@@ -97,13 +97,13 @@ reset behaviour, and empty-result UX against realistic seeded stories.
 
 #### Ömer Faruk Çelik
 
-* Contributed to the selection of project-specific standards (such as Schema.org or JSON-LD) by identifying relevant terms and structures to integrate into the system architecture. [#367](https://github.com/bounswe/bounswe2026group4/issues/367)
+* Designed and documented the feature Test for Map Filter [Test case for Map Filter](https://github.com/bounswe/bounswe2026group4/wiki/Lab-9-Report-%E2%80%90-Acceptance-Testing-Strategy) and the Github Issue : [#480](https://github.com/bounswe/bounswe2026group4/issues/480)
 
-* Participated in the strategic planning of the final milestone, helping to refine the remaining work plan, open new issues, and break down complex tasks into manageable sub-tasks. [#369](https://github.com/bounswe/bounswe2026group4/issues/369)
+* Participated in the group discussion about reviewing of our requirements. [#482](https://github.com/bounswe/bounswe2026group4/issues/482)
 
-* Engaged in the team’s project retrospective by analyzing progress since the beginning of the semester and evaluating the impact of specific managerial decisions on the development lifecycle. [#366](https://github.com/bounswe/bounswe2026group4/issues/366)
+* Participated in group discussions about defining out data strategy. [#483](https://github.com/bounswe/bounswe2026group4/issues/483)
 
-* Created the "Use of Standards" wiki page and documented the standards, tools, and best practices adopted throughout the project.[#367](https://github.com/bounswe/bounswe2026group4/issues/367)
+* Participated in group discussions about our acceptance testing strategy. [#485](https://github.com/bounswe/bounswe2026group4/issues/485)
 
 #### Sezin Doğan
 * Designed and documented the feature [test case for story interactions:](https://github.com/bounswe/bounswe2026group4/wiki/Test-Case:-Story-Interactions-%E2%80%90-Comment-on-Story) liking and commenting on stories. [#477](https://github.com/bounswe/bounswe2026group4/issues/477)
