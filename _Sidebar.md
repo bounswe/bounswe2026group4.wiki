@@ -161,7 +161,7 @@
 - [Test Case:Story Submission](https://github.com/bounswe/bounswe2026group4/wiki/Test-Case:-Story-Submission)
 - [Test Case:Filtering in Feed](https://github.com/bounswe/bounswe2026group4/wiki/Prepare-feature-test-case---Filtering-in-Feed)
 - [Test Case:Story interactions](https://github.com/bounswe/bounswe2026group4/wiki/Test-Case:-Story-Interactions-%E2%80%90-Comment-on-Story)
-- [Test Case:6]()
+- [Test Case: Edit Profile](https://github.com/bounswe/bounswe2026group4/wiki/Test-Case:-Edit-Profile)
 - [Test Case:7]()
 - [Test Case:8]()
 </details>
