@@ -14,47 +14,100 @@ Filtering in Feed
 
 ## Description
 
-Verifies that the story feed (`GET /stories/feed/`) correctly applies filters and sort options.  
-Covers: tag filter, location filter, year range filter, sort order, geographic radius filter, combined filters, and validation error cases.  
-Both authenticated and unauthenticated access is tested (requirement 1.1.1.6 permits filtering for all users).
+Verifies that a user can filter and sort stories displayed in the feed by tag, location name, time period, sort order, and geographic radius. Also verifies that invalid filter combinations produce clear error feedback. Both guest (unauthenticated) and logged-in flows are covered.
 
 ---
 
 ## Prerequisites
 
-1. The backend server is running and accessible (local or staging).
-2. A REST client is available (e.g. Postman, curl, HTTPie, or the browser address bar for GET requests).
-3. The database contains the following **published** stories (can be created via the admin panel or fixtures):
+1. The application is running and accessible in a browser.
+2. The database contains the following **published** stories:
 
-| Story | Tags | `location_name` | `location_lat` / `location_lng` | Time type | Year range |
+| Label | Title (example) | Tags | Location name | Approx. coordinates | Time period |
 |---|---|---|---|---|---|
-| S1 | `ottoman-era` | İstanbul, Fatih | 41.0082 / 28.9784 | `year_range` | 1800–1900 |
-| S2 | `ottoman-era` | İstanbul, Beyoğlu | 41.0370 / 28.9850 | `year_range` | 1850–1920 |
-| S3 | `byzantine` | İstanbul, Sultanahmet | 41.0054 / 28.9768 | `year_range` | 500–1200 |
-| S4 | `ottoman-era` | Ankara, Ulus | 39.9334 / 32.8597 | `year_range` | 1700–1800 |
-| S5 | *(none)* | Bursa, Osmangazi | 40.1826 / 29.0665 | `year_range` | 1300–1400 |
+| S1 | "The Grand Bazaar" | ottoman-era | İstanbul, Fatih | 41.0082 N, 28.9784 E | 1800–1900 |
+| S2 | "Pera in the 19th Century" | ottoman-era | İstanbul, Beyoğlu | 41.0370 N, 28.9850 E | 1850–1920 |
+| S3 | "Hagia Sophia's Byzantine Era" | byzantine | İstanbul, Sultanahmet | 41.0054 N, 28.9768 E | 500–1200 |
+| S4 | "Ankara Citadel Origins" | ottoman-era | Ankara, Ulus | 39.9334 N, 32.8597 E | 1700–1800 |
+| S5 | "Bursa's First Capital Days" | *(none)* | Bursa, Osmangazi | 40.1826 N, 29.0665 E | 1300–1400 |
 
-4. S1 has the highest `like_count` (≥ 10), S2 second highest (≥ 5); all others have 0 likes.
-5. No authentication token is required for read-only filter scenarios; for authenticated scenarios, a valid registered-user token is available.
-6. The base URL used below is `http://localhost:8000` — replace with the actual host as needed.
+3. S1 has the most likes (≥ 10), S2 second (≥ 5); all others have 0 likes — so sort order by popularity is distinguishable.
+4. For the radius filter scenario, the tester's device location (or mocked location) is set to **41.0082 N, 28.9784 E** (central İstanbul).
+5. One registered user account exists with known credentials (e.g. `testuser` / `Test1234!`). Guest scenarios do **not** require login.
 
 ---
 
-## Scenario Table
+## Scenario Group A — Default Feed
 
 | # | Instruction | Expectation | Result | Note |
 |---|---|---|---|---|
-| 1 | Send `GET /stories/feed/` with no query parameters. | Response is HTTP 200. The `results` array contains all 5 published stories (S1–S5). The default order is by `submitted_at` descending (most recently submitted first). No `tag`, `location`, or time fields are filtered out. | | |
-| 2 | Send `GET /stories/feed/?tag=ottoman-era`. | Response is HTTP 200. `results` contains exactly the stories tagged `ottoman-era` (S1, S2, S4). No story without that tag (S3, S5) appears. The match is case-insensitive (`Ottoman-Era` should produce the same result). | | |
-| 3 | Send `GET /stories/feed/?tag=nonexistent-tag`. | Response is HTTP 200. `results` is an empty list (`[]`). No error is returned. | | |
-| 4 | Send `GET /stories/feed/?location=istanbul`. | Response is HTTP 200. `results` contains only stories whose `location_name` contains "istanbul" (case-insensitive): S1, S2, S3. S4 (Ankara) and S5 (Bursa) are absent. | | |
-| 5 | Send `GET /stories/feed/?year_from=1800&year_to=1900`. | Response is HTTP 200. `results` contains stories whose historical time interval overlaps [1800, 1900]: S1 (1800–1900) and S2 (1850–1920) qualify; S4 (1700–1800) qualifies by overlap at 1800; S3 (500–1200) and S5 (1300–1400) do not overlap and are absent. | | |
-| 6 | Send `GET /stories/feed/?sort_by=popular`. | Response is HTTP 200. `results` are ordered by `like_count` descending: S1 appears first, S2 second; the remaining stories (all with 0 likes) follow in any order. | | |
-| 7 | Send `GET /stories/feed/?sort_by=recent` (explicit default). | Response is HTTP 200. `results` are ordered by `submitted_at` descending — identical behaviour to scenario 1. | | |
-| 8 | Send `GET /stories/feed/?latitude=41.0082&longitude=28.9784&radius_km=5`. | Response is HTTP 200. `results` contains only stories within 5 km of (41.0082, 28.9784): S1, S2, S3 qualify (all in central İstanbul). S4 (Ankara) and S5 (Bursa) are absent. | | |
-| 9 | Send `GET /stories/feed/?tag=ottoman-era&location=istanbul`. | Response is HTTP 200. `results` is the intersection: stories that are both tagged `ottoman-era` **and** have "istanbul" in `location_name`. Only S1 and S2 qualify. S4 (ottoman-era but not İstanbul) is absent. | | |
-| 10 | Send `GET /stories/feed/?tag=ottoman-era&latitude=41.0082&longitude=28.9784&radius_km=5`. | Response is HTTP 200. `results` is the intersection: `ottoman-era` stories within 5 km of the given point. Only S1 and S2 qualify (S4 is in Ankara, outside radius). | | |
-| 11 | Send `GET /stories/feed/?year_from=1900&year_to=1800` (inverted range). | Response is HTTP 400. The response body contains a validation error on the `year_to` field, e.g. `{"year_to": ["year_to must be greater than or equal to year_from."]}`. No stories are returned. | | |
-| 12 | Send `GET /stories/feed/?latitude=41.0082` (missing `longitude` and `radius_km`). | Response is HTTP 400. The response body contains validation errors indicating that `longitude` and `radius_km` are required when performing radius filtering (e.g. `{"longitude": ["Required when performing radius filtering."], "radius_km": ["Required when performing radius filtering."]}`). | | |
-| 13 | Send `GET /stories/feed/?radius_km=600` (radius exceeds maximum of 500 km). | Response is HTTP 400. The response body contains a validation error on `radius_km` indicating the value is out of the allowed range. | | |
-| 14 | Repeat scenario 2 (`?tag=ottoman-era`) **without** an `Authorization` header (unauthenticated request). | Response is HTTP 200 with the correct filtered results. Filtering does not require authentication (requirement 1.1.1.6). | | |
+| A1 | Open the application in the browser without logging in. Navigate to the Feed page. | The feed loads and displays story cards for all 5 published stories (S1–S5). Cards show title, location, time period, and a short preview. No login is required to see the feed. | | |
+| A2 | Scroll down through the feed without applying any filter. | Stories appear in order from most recently submitted to oldest. The page scrolls continuously or shows a "Load more" / pagination control when more than one page of results exists. | | |
+
+---
+
+## Scenario Group B — Filter by Tag
+
+| # | Instruction | Expectation | Result | Note |
+|---|---|---|---|---|
+| B1 | On the Feed page, locate the tag filter input (labelled "Tag" or similar). Type `ottoman-era` and confirm (press Enter or click Apply). | Only story cards tagged with **ottoman-era** are shown: S1, S2, and S4. S3 (byzantine) and S5 (no tag) disappear from the feed. | | |
+| B2 | Clear the tag field and type `OTTOMAN-ERA` (all caps), then confirm. | The same three cards (S1, S2, S4) are shown. Tag matching is case-insensitive. | | |
+| B3 | Type a tag that does not exist, e.g. `unknown-tag`, and confirm. | The feed shows an empty state message (e.g. "No stories found"). No error dialog or crash occurs. | | |
+| B4 | Click the clear / reset button next to the tag filter (or delete the text and confirm). | All 5 story cards reappear. The filter is removed cleanly. | | |
+
+---
+
+## Scenario Group C — Filter by Location Name
+
+| # | Instruction | Expectation | Result | Note |
+|---|---|---|---|---|
+| C1 | In the location filter input, type `istanbul` and confirm. | Only cards whose location contains "İstanbul" appear: S1, S2, S3. S4 (Ankara) and S5 (Bursa) are hidden. | | |
+| C2 | Change the location filter text to `ankara` and confirm. | Only S4 (Ankara, Ulus) is shown. | | |
+| C3 | Clear the location filter. | All 5 cards return. | | |
+
+---
+
+## Scenario Group D — Filter by Time Period
+
+| # | Instruction | Expectation | Result | Note |
+|---|---|---|---|---|
+| D1 | Find the year range inputs (labelled "From year" and "To year" or similar). Enter `1800` in From and `1900` in To, then confirm. | Cards for S1 (1800–1900), S2 (1850–1920), and S4 (1700–1800) are shown — their time intervals overlap the 1800–1900 range. S3 (500–1200) and S5 (1300–1400) are hidden. | | |
+| D2 | Enter `500` in From and `1200` in To, then confirm. | Only S3 (500–1200) is shown. | | |
+| D3 | Enter `1900` in From and `1800` in To (inverted range), then confirm. | An inline validation message appears near the year inputs (e.g. "End year must be greater than or equal to start year"). No stories are fetched and the feed does not update. | | |
+
+---
+
+## Scenario Group E — Sort Order
+
+| # | Instruction | Expectation | Result | Note |
+|---|---|---|---|---|
+| E1 | Open the sort dropdown (labelled "Sort by" or similar) and select **Most Popular**. | Story cards reorder: S1 (most likes) appears first, S2 second, remaining stories follow. | | |
+| E2 | Switch the sort dropdown back to **Most Recent**. | Cards return to submission-date order (same as the default in Scenario A2). | | |
+
+---
+
+## Scenario Group F — Geographic Radius Filter
+
+| # | Instruction | Expectation | Result | Note |
+|---|---|---|---|---|
+| F1 | Find the "Near me" or radius filter option. When prompted, allow the browser to use your location (or confirm the mocked location 41.0082 N, 28.9784 E is active). Set the radius to **5 km** and confirm. | Only S1, S2, and S3 — all in central İstanbul within 5 km of the reference point — are shown. S4 (Ankara) and S5 (Bursa) disappear. | | |
+| F2 | Reduce the radius to **1 km** and confirm. | Only stories whose map pin is within 1 km of the reference point remain. S2 (Beyoğlu, ~3.5 km away) may drop off depending on exact coordinates. | | |
+| F3 | Click the button to remove the radius filter (or toggle "Near me" off). | All 5 cards reappear and no radius restriction is active. | | |
+
+---
+
+## Scenario Group G — Combined Filters
+
+| # | Instruction | Expectation | Result | Note |
+|---|---|---|---|---|
+| G1 | Set tag filter to `ottoman-era` **and** location filter to `istanbul`, then confirm both. | Only S1 and S2 appear — they are the stories that are both tagged ottoman-era **and** located in İstanbul. S4 (ottoman-era but Ankara) is absent. | | |
+| G2 | Keep the `ottoman-era` tag filter active. Also enable the **5 km** radius filter (location: 41.0082 N, 28.9784 E). Confirm. | Only S1 and S2 qualify (ottoman-era and within 5 km of central İstanbul). S4 is excluded by the radius. | | |
+| G3 | Click "Reset all filters" (or clear each filter individually). | All 5 cards return and all filter inputs are empty / reset to default values. | | |
+
+---
+
+## Scenario Group H — Guest Access
+
+| # | Instruction | Expectation | Result | Note |
+|---|---|---|---|---|
+| H1 | Ensure you are **not logged in** (open an incognito window if needed). Navigate to the Feed page and apply the tag filter `ottoman-era`. | The filter works as normal. S1, S2, S4 are shown. No login prompt or "Unauthorised" error appears — filtering is available to guest users. | | |
