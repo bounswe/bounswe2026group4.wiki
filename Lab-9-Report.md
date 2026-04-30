@@ -2,7 +2,7 @@
 
 
 ### Acceptance Testing Strategy
-
+[Acceptance-Testing-Strategy](https://github.com/bounswe/bounswe2026group4/wiki/Lab-9-Report-%E2%80%90-Acceptance-Testing-Strategy)
 
 ### Data Strategy
 
