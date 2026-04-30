@@ -53,7 +53,7 @@
 
 * Participated in group discussions about our acceptance testing strategy. [#485](https://github.com/bounswe/bounswe2026group4/issues/485)
 
-#### Ahmet Çağdaş Girit
+
 #### Ahmet Çağdaş Girit
 * Wrote a test for [register and login](https://github.com/bounswe/bounswe2026group4/wiki/Test-Case-:-Register-and-Login).It includes a test case sequence, expected outcomes and various error modes.[#475](https://github.com/bounswe/bounswe2026group4/issues/475)
 
