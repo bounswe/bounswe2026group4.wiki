@@ -272,3 +272,38 @@ Until these decisions are finalized, the recommended default is:
 - Avoid raw production data.
 - Keep generated data deterministic and easy to reset.
 - Validate realism through automated profiling and tester review.
+
+## Finalized Decisions
+
+### Approved source policy
+
+We will use a **hybrid approach**: a manually curated list of ~50 real Turkish historical places (drawn from OpenStreetMap and Wikidata, both under open licenses) will serve as the location and coordinate foundation. Synthetic story content — titles, narratives, contributor names, interactions, and media state — will be generated around that curated list. Raw production data must not be used. Any new external source must be reviewed for license compatibility before adoption.
+
+### Geographic scope
+
+The first realistic seed pack will focus on **Turkey**, with emphasis on cities that have strong historical significance: Istanbul, Ankara, Izmir, Bursa, and Edirne. This matches the application's primary use case, ensures realistic place-name and coordinate pairings, and gives the feed, map, and timeline views enough geographic spread to be meaningfully testable. Additional countries can be added in later seed pack iterations once the Turkey baseline is stable.
+
+### Language scope
+
+Generated story titles and narratives will be **primarily English**, with a dedicated subset of ~10–15 stories using Turkish titles and place names. The Turkish subset is required to exercise character encoding edge cases (İ, Ş, Ğ, Ü, Ö, Ç) that are known to surface backend and frontend rendering bugs. The English majority keeps the dataset readable during code review and QA without a language barrier.
+
+### Scale targets
+
+| Pack | Story count | Primary use |
+|---|---|---|
+| `small` | 25 | Local development, smoke testing, unit test setup |
+| `medium` | 150 | Feed, search, filtering, map, timeline, and integration testing |
+| `large` | 1 000 | Pagination, sort-order correctness, and performance checks |
+
+All three packs use the same generation rules. The `medium` pack is the default for manual QA and demos.
+
+The `medium` pack's 150 stories should be distributed across dimensions as follows to ensure non-trivial filter and sort results:
+
+- **Time type**: ~45% `year_range`, ~25% `exact_year`, ~20% `decade`, ~10% `exact_date`
+- **Tags**: ~20% no tags, ~40% one tag, ~30% two tags, ~10% three tags
+- **Location**: spread across at least 5 distinct cities; no single city exceeds 40% of stories
+- **Engagement**: ~10% high-liked (≥ 10 likes), ~30% mid-liked (1–9 likes), ~60% zero likes — so `sort_by=popular` produces a clearly distinguishable order
+
+### Production-derived metrics
+
+No production deployment exists at this stage. Distributions will be defined by the team based on requirements and realistic usage intuition (as captured in the targets above). If a production environment becomes available before final delivery, anonymized aggregate counts (story count per time type, tag frequency) may be used to recalibrate the distributions — but no individual records or personal data may be imported.
