@@ -142,10 +142,13 @@ reset behaviour, and empty-result UX against realistic seeded stories.
 
 #### Kemal Mahmutoğulları
 
-* Contributed to the selection of project-specific standards by identifying relevant terms and structures to integrate into the system architecture. [#367](https://github.com/bounswe/bounswe2026group4/issues/367)
-* Identified Security Standards to follow and created the issue for it [#388](https://github.com/bounswe/bounswe2026group4/issues/388) [Use of Standards](https://github.com/bounswe/bounswe2026group4/wiki/Use-of-Standards)
-* Neeted out the notes I took at the Customer meeting today. [Customer Meeting 3](https://github.com/bounswe/bounswe2026group4/wiki/Customer-Meeting-3)
+* Designed and documented the feature [test case for story interactions:](https://github.com/bounswe/bounswe2026group4/wiki/Test-Case:-Story-Interactions-%E2%80%90-Comment-on-Story) liking and commenting on stories. [#477](https://github.com/bounswe/bounswe2026group4/issues/477)
 
+* Participated in the group discussion about reviewing of our requirements. [#482](https://github.com/bounswe/bounswe2026group4/issues/482)
+
+* Participated in group discussions about defining out data strategy. [#483](https://github.com/bounswe/bounswe2026group4/issues/483)
+
+* Participated in group discussions about our acceptance testing strategy. [#485](https://github.com/bounswe/bounswe2026group4/issues/485)
 
 #### Osman Yusuf Tosun
 
