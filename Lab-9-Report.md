@@ -137,11 +137,11 @@ reset behaviour, and empty-result UX against realistic seeded stories.
 * Participated in group discussions about our acceptance testing strategy. [#485](https://github.com/bounswe/bounswe2026group4/issues/485)
 #### Aysu Keskin
 
-* Designed and documented the feature [test case for story submission:]((https://github.com/bounswe/bounswe2026group4/wiki/Test-Case:-Story-Submission)) liking and commenting on stories. [#476](https://github.com/bounswe/bounswe2026group4/issues/476)
+* Designed and documented the feature [test case for story submission:]((https://github.com/bounswe/bounswe2026group4/wiki/Test-Case:-Story-Submission)). [#476](https://github.com/bounswe/bounswe2026group4/issues/476)
 
 * Participated in the group discussion about reviewing of our requirements. [#482](https://github.com/bounswe/bounswe2026group4/issues/482)
 
-* Participated in group discussions about defining out data strategy, documented and finalized the decisions. [#483](https://github.com/bounswe/bounswe2026group4/issues/483)
+* Participated in group discussions about defining our test data strategy, documented and finalized the decisions in relevant wiki page. [#483](https://github.com/bounswe/bounswe2026group4/issues/483)
 
 * Participated in group discussions about our acceptance testing strategy. [#485](https://github.com/bounswe/bounswe2026group4/issues/485)
 
