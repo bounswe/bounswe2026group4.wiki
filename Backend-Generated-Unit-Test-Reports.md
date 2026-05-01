@@ -1,12 +1,12 @@
 # Backend Generated Unit Test Reports
 
-_Auto-generated: 2026-05-01 15:40 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/25220697597)_
+_Auto-generated: 2026-05-01 21:34 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/25234059824)_
 
 **[📄 View full HTML report](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/bounswe/bounswe2026group4/Backend-Generated-Unit-Test-Reports.html)**
 
 ---
 
-**✅ All passed** &nbsp;·&nbsp; 1192 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 1192 total &nbsp;·&nbsp; 14.22 s
+**✅ All passed** &nbsp;·&nbsp; 1210 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 1210 total &nbsp;·&nbsp; 14.18 s
 
 <details>
 <summary>Full test list</summary>
@@ -546,6 +546,14 @@ _Auto-generated: 2026-05-01 15:40 UTC — [CI run](https://github.com/bounswe/bo
 | `TestStoryFeedView::test_feed_tag_filter_returns_only_tagged_stories` | ✅ passed | 0 ms |
 | `TestStoryFeedView::test_feed_tag_filter_returns_empty_when_no_match` | ✅ passed | 0 ms |
 | `TestStoryFeedView::test_feed_tag_and_location_filter_combined` | ✅ passed | 0 ms |
+| `TestStoryFeedView::test_feed_bbox_filtering` | ✅ passed | 0 ms |
+| `TestStoryFeedView::test_bbox_non_numeric_lat_min_returns_400` | ✅ passed | 0 ms |
+| `TestStoryFeedView::test_bbox_non_numeric_lng_max_returns_400` | ✅ passed | 0 ms |
+| `TestStoryFeedView::test_bbox_lat_min_greater_than_lat_max_returns_400` | ✅ passed | 0 ms |
+| `TestStoryFeedView::test_bbox_lng_min_greater_than_lng_max_returns_400` | ✅ passed | 0 ms |
+| `TestStoryFeedView::test_bbox_only_lat_min_does_not_crash` | ✅ passed | 0 ms |
+| `TestStoryFeedView::test_bbox_and_year_filter_combined` | ✅ passed | 0 ms |
+| `TestStoryFeedView::test_bbox_and_location_combined` | ✅ passed | 0 ms |
 | `TestStoryListView::test_guest_can_list_stories` | ✅ passed | 0 ms |
 | `TestStoryListView::test_list_returns_paginated_response_shape` | ✅ passed | 0 ms |
 | `TestStoryListView::test_list_excludes_draft_stories` | ✅ passed | 0 ms |
@@ -576,6 +584,10 @@ _Auto-generated: 2026-05-01 15:40 UTC — [CI run](https://github.com/bounswe/bo
 | `TestStorySearchView::test_search_tag_filter_narrows_results` | ✅ passed | 0 ms |
 | `TestStorySearchView::test_search_tag_filter_returns_empty_when_tag_missing` | ✅ passed | 0 ms |
 | `TestStorySearchView::test_search_tag_and_q_both_must_match` | ✅ passed | 0 ms |
+| `TestStorySearchView::test_search_bbox_filtering` | ✅ passed | 0 ms |
+| `TestStorySearchView::test_search_bbox_non_numeric_lat_min_returns_400` | ✅ passed | 0 ms |
+| `TestStorySearchView::test_search_bbox_lat_min_greater_than_lat_max_returns_400` | ✅ passed | 0 ms |
+| `TestStorySearchView::test_search_bbox_and_year_filter_combined` | ✅ passed | 0 ms |
 | `TestStoryMapView::test_returns_200_without_authentication` | ✅ passed | 0 ms |
 | `TestStoryMapView::test_response_is_feature_collection` | ✅ passed | 0 ms |
 | `TestStoryMapView::test_response_is_not_paginated` | ✅ passed | 0 ms |
@@ -591,6 +603,12 @@ _Auto-generated: 2026-05-01 15:40 UTC — [CI run](https://github.com/bounswe/bo
 | `TestStoryMapView::test_narrative_not_exposed_in_properties` | ✅ passed | 0 ms |
 | `TestStoryMapView::test_map_tag_filter_returns_only_tagged_stories` | ✅ passed | 0 ms |
 | `TestStoryMapView::test_map_tag_filter_returns_empty_when_no_match` | ✅ passed | 0 ms |
+| `TestStoryMapView::test_map_bbox_filtering` | ✅ passed | 0 ms |
+| `TestStoryMapView::test_bbox_non_numeric_lat_min_returns_400` | ✅ passed | 0 ms |
+| `TestStoryMapView::test_bbox_lat_min_greater_than_lat_max_returns_400` | ✅ passed | 0 ms |
+| `TestStoryMapView::test_bbox_only_lng_max_does_not_crash` | ✅ passed | 0 ms |
+| `TestStoryMapView::test_bbox_and_year_filter_combined` | ✅ passed | 0 ms |
+| `TestStoryMapView::test_bbox_and_location_combined` | ✅ passed | 0 ms |
 | `TestStoryDetailMediaItems::test_get_story_detail_includes_media_items_field` | ✅ passed | 0 ms |
 | `TestStoryDetailMediaItems::test_get_story_detail_media_items_empty_when_no_media` | ✅ passed | 0 ms |
 | `TestStoryDetailMediaItems::test_get_story_detail_media_items_contains_uploaded_images` | ✅ passed | 0 ms |
