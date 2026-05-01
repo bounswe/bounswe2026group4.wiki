@@ -47,12 +47,12 @@
 
 | # | Details | Assignee(s) | Deadline |
 |----|---------|-------------|----------|
-| 1 | Finalize the implementation approach for the auto zoom feature | Everyone | Next week |
-| 2 | Implement auto zoom on map and location search (#491) | Oğuz | Next week |
-| 3 | Implement timeline view issue #190 | Osman | Next week |
-| 4 | Implement View Timeline option for map pins (#492) | Osman | Next week |
-| 5 | Implement notification panel issue #195 | Mert | Next week |
-| 6 | Fix the mobile bugs identified during the meeting | Everyone | Next week |
+| 1 | Finalize the implementation approach for the auto zoom feature | Everyone | 02.05.2026 |
+| 2 | Implement auto zoom on map and location search (#491) | Oğuz | 02.05.2026 |
+| 3 | Implement timeline view issue #190 | Osman | 02.05.2026 |
+| 4 | Implement View Timeline option for map pins (#492) | Osman | 02.05.2026 |
+| 5 | Implement notification panel issue #195 | Mert | 02.05.2026 |
+| 6 | Fix the mobile bugs identified during the meeting | Everyone | 02.05.2026 |
 | 7 | Pay special attention to visibility behavior while implementing new story and profile related features | Oğuz, Osman | During implementation |
 | 8 | Run mobile regression tests after the new issues and bug fixes are completed | Everyone | After implementation |
 
