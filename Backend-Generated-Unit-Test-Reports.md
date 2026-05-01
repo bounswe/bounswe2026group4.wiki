@@ -1,12 +1,12 @@
 # Backend Generated Unit Test Reports
 
-_Auto-generated: 2026-04-30 22:38 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/25192708365)_
+_Auto-generated: 2026-05-01 12:42 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/25214566268)_
 
 **[📄 View full HTML report](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/bounswe/bounswe2026group4/Backend-Generated-Unit-Test-Reports.html)**
 
 ---
 
-**✅ All passed** &nbsp;·&nbsp; 1133 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 1133 total &nbsp;·&nbsp; 14.08 s
+**✅ All passed** &nbsp;·&nbsp; 1135 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 1135 total &nbsp;·&nbsp; 13.85 s
 
 <details>
 <summary>Full test list</summary>
@@ -348,6 +348,7 @@ _Auto-generated: 2026-04-30 22:38 UTC — [CI run](https://github.com/bounswe/bo
 | `TestStoryModel::test_create_story_with_exact_date_and_time` | ✅ passed | 0 ms |
 | `TestStoryModel::test_clean_raises_when_exact_date_missing_date_value` | ✅ passed | 0 ms |
 | `TestStoryFeedSerializer::test_returns_all_required_card_fields` | ✅ passed | 0 ms |
+| `TestStoryFeedSerializer::test_returns_interaction_counts` | ✅ passed | 0 ms |
 | `TestStoryFeedSerializer::test_returns_preview_text_truncated_to_20_words` | ✅ passed | 0 ms |
 | `TestStoryFeedSerializer::test_returns_full_text_when_narrative_is_shorter_than_20_words` | ✅ passed | 0 ms |
 | `TestStoryFeedSerializer::test_shows_contributor_name_when_visible` | ✅ passed | 0 ms |
@@ -508,6 +509,7 @@ _Auto-generated: 2026-04-30 22:38 UTC — [CI run](https://github.com/bounswe/bo
 | `TestStoryFeedView::test_returns_empty_list_when_no_stories_match` | ✅ passed | 0 ms |
 | `TestStoryFeedView::test_returns_empty_list_when_no_stories_exist` | ✅ passed | 0 ms |
 | `TestStoryFeedView::test_result_contains_expected_card_fields` | ✅ passed | 0 ms |
+| `TestStoryFeedView::test_feed_result_contains_interaction_counts` | ✅ passed | 0 ms |
 | `TestStoryFeedView::test_returns_400_for_invalid_sort_by` | ✅ passed | 0 ms |
 | `TestStoryFeedView::test_returns_400_for_non_integer_year_from` | ✅ passed | 0 ms |
 | `TestStoryFeedView::test_returns_400_when_year_from_greater_than_year_to` | ✅ passed | 0 ms |
