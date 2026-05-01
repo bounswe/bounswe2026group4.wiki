@@ -52,6 +52,9 @@ This page is an index of all team meeting notes throughout the project.
 |---------|------|
 | [Mobile Team Meeting 1](https://github.com/bounswe/bounswe2026group4/wiki/Mobile-Team-Meeting-1) | 18/03/2026 |
 | [Mobile Team Meeting 2](https://github.com/bounswe/bounswe2026group4/wiki/Mobile-Team-Meeting-2) | 02/04/2026 |
+| [Mobile Team Meeting 3](https://github.com/bounswe/bounswe2026group4/wiki/Mobile-Team-Meeting-3) | 16/04/2026 |
+| [Mobile Team Meeting 4](https://github.com/bounswe/bounswe2026group4/wiki/Mobile-Team-Meeting-4) | 28/04/2026 |
+| [Mobile Team Meeting 5](https://github.com/bounswe/bounswe2026group4/wiki/Mobile-Team-Meeting-5) | 01/05/2026 |
 
 ---
 
