@@ -1,12 +1,12 @@
 # Backend Generated Unit Test Reports
 
-_Auto-generated: 2026-05-01 14:05 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/25217193281)_
+_Auto-generated: 2026-05-01 15:40 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/25220697597)_
 
 **[📄 View full HTML report](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/bounswe/bounswe2026group4/Backend-Generated-Unit-Test-Reports.html)**
 
 ---
 
-**✅ All passed** &nbsp;·&nbsp; 1135 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 1135 total &nbsp;·&nbsp; 14.36 s
+**✅ All passed** &nbsp;·&nbsp; 1192 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 1192 total &nbsp;·&nbsp; 14.22 s
 
 <details>
 <summary>Full test list</summary>
@@ -410,6 +410,14 @@ _Auto-generated: 2026-05-01 14:05 UTC — [CI run](https://github.com/bounswe/bo
 | `TestStorySerializerTags::test_tags_read_field_present_in_output` | ✅ passed | 0 ms |
 | `TestStorySerializerTags::test_tag_ids_absent_in_patch_leaves_tags_unchanged` | ✅ passed | 0 ms |
 | `TestStorySerializerTags::test_empty_tag_ids_in_patch_is_valid` | ✅ passed | 0 ms |
+| `TestTimelineQuerySerializer::test_all_fields_optional` | ✅ passed | 0 ms |
+| `TestTimelineQuerySerializer::test_accepts_valid_year_range` | ✅ passed | 0 ms |
+| `TestTimelineQuerySerializer::test_rejects_year_to_less_than_year_from` | ✅ passed | 0 ms |
+| `TestTimelineQuerySerializer::test_accepts_full_bbox` | ✅ passed | 0 ms |
+| `TestTimelineQuerySerializer::test_rejects_partial_bbox` | ✅ passed | 0 ms |
+| `TestTimelineQuerySerializer::test_accepts_has_image_true` | ✅ passed | 0 ms |
+| `TestTimelineQuerySerializer::test_has_image_defaults_to_none_when_omitted` | ✅ passed | 0 ms |
+| `TestTimelineQuerySerializer::test_has_no_sort_by_field` | ✅ passed | 0 ms |
 | `TestStoryDetailSerializerTemporalCoverage::test_both_fields_present_in_output` | ✅ passed | 0 ms |
 | `TestStoryDetailSerializerTemporalCoverage::test_exact_year` | ✅ passed | 0 ms |
 | `TestStoryDetailSerializerTemporalCoverage::test_approximate_year` | ✅ passed | 0 ms |
@@ -493,6 +501,28 @@ _Auto-generated: 2026-05-01 14:05 UTC — [CI run](https://github.com/bounswe/bo
 | `TestGetStorySearchGeoFilter::test_geo_filter_does_not_include_non_matching_nearby_story` | ✅ passed | 0 ms |
 | `TestGetStorySearchGeoFilter::test_omitting_geo_params_returns_all_matching_stories` | ✅ passed | 0 ms |
 | `TestGetStorySearchGeoFilter::test_geo_filter_result_is_queryset_compatible_with_annotate` | ✅ passed | 0 ms |
+| `TestGetStoryTimeline::test_returns_only_published_stories` | ✅ passed | 0 ms |
+| `TestGetStoryTimeline::test_excludes_removed_stories` | ✅ passed | 0 ms |
+| `TestGetStoryTimeline::test_default_order_is_ascending_by_historical_year` | ✅ passed | 0 ms |
+| `TestGetStoryTimeline::test_decade_story_sorts_by_midpoint_year_plus_five` | ✅ passed | 0 ms |
+| `TestGetStoryTimeline::test_year_range_story_sorts_by_midpoint` | ✅ passed | 0 ms |
+| `TestGetStoryTimeline::test_year_from_filter_excludes_older_exact_stories` | ✅ passed | 0 ms |
+| `TestGetStoryTimeline::test_year_to_filter_excludes_newer_exact_stories` | ✅ passed | 0 ms |
+| `TestGetStoryTimeline::test_year_from_and_year_to_combined` | ✅ passed | 0 ms |
+| `TestGetStoryTimeline::test_decade_included_when_interval_overlaps_year_from` | ✅ passed | 0 ms |
+| `TestGetStoryTimeline::test_decade_excluded_when_interval_ends_before_year_from` | ✅ passed | 0 ms |
+| `TestGetStoryTimeline::test_year_range_included_when_interval_overlaps_year_from` | ✅ passed | 0 ms |
+| `TestGetStoryTimeline::test_year_range_included_when_interval_overlaps_year_to` | ✅ passed | 0 ms |
+| `TestGetStoryTimeline::test_bbox_filter_includes_story_inside_box` | ✅ passed | 0 ms |
+| `TestGetStoryTimeline::test_bbox_filter_excludes_story_outside_box` | ✅ passed | 0 ms |
+| `TestGetStoryTimeline::test_bbox_and_year_from_combined` | ✅ passed | 0 ms |
+| `TestGetStoryTimeline::test_has_image_true_returns_only_stories_with_image_media` | ✅ passed | 0 ms |
+| `TestGetStoryTimeline::test_has_image_none_returns_all_stories` | ✅ passed | 0 ms |
+| `TestGetStoryTimeline::test_exact_date_included_by_year_from_filter` | ✅ passed | 0 ms |
+| `TestGetStoryTimeline::test_exact_date_excluded_by_year_from_filter` | ✅ passed | 0 ms |
+| `TestGetStoryTimeline::test_exact_date_included_by_year_to_filter` | ✅ passed | 0 ms |
+| `TestGetStoryTimeline::test_exact_date_excluded_by_year_to_filter` | ✅ passed | 0 ms |
+| `TestGetStoryTimeline::test_exact_date_sorts_by_calendar_year` | ✅ passed | 0 ms |
 | `TestStoryFeedView::test_returns_200_for_unauthenticated_user` | ✅ passed | 0 ms |
 | `TestStoryFeedView::test_returns_200_for_authenticated_user` | ✅ passed | 0 ms |
 | `TestStoryFeedView::test_returns_paginated_response_shape` | ✅ passed | 0 ms |
@@ -607,6 +637,33 @@ _Auto-generated: 2026-05-01 14:05 UTC — [CI run](https://github.com/bounswe/bo
 | `TestStorySearchViewGeoFilter::test_geo_filter_missing_one_param_returns_400` | ✅ passed | 0 ms |
 | `TestStorySearchViewGeoFilter::test_geo_filter_invalid_latitude_returns_400` | ✅ passed | 0 ms |
 | `TestStorySearchViewGeoFilter::test_geo_filter_empty_results_when_no_matching_stories_nearby` | ✅ passed | 0 ms |
+| `TestStoryTimelineView::test_returns_200_for_unauthenticated_user` | ✅ passed | 0 ms |
+| `TestStoryTimelineView::test_returns_200_for_authenticated_user` | ✅ passed | 0 ms |
+| `TestStoryTimelineView::test_returns_paginated_response_shape` | ✅ passed | 0 ms |
+| `TestStoryTimelineView::test_returns_only_published_stories` | ✅ passed | 0 ms |
+| `TestStoryTimelineView::test_default_order_is_oldest_first` | ✅ passed | 0 ms |
+| `TestStoryTimelineView::test_year_from_filter` | ✅ passed | 0 ms |
+| `TestStoryTimelineView::test_year_to_filter` | ✅ passed | 0 ms |
+| `TestStoryTimelineView::test_invalid_year_range_returns_400` | ✅ passed | 0 ms |
+| `TestStoryTimelineView::test_bbox_filter_includes_story_inside_box` | ✅ passed | 0 ms |
+| `TestStoryTimelineView::test_bbox_filter_excludes_story_outside_box` | ✅ passed | 0 ms |
+| `TestStoryTimelineView::test_partial_bbox_returns_400` | ✅ passed | 0 ms |
+| `TestStoryTimelineView::test_response_card_has_minimal_timeline_fields` | ✅ passed | 0 ms |
+| `TestStoryTimelineView::test_response_card_omits_feed_specific_fields` | ✅ passed | 0 ms |
+| `TestStoryTimelineView::test_photo_url_is_null_when_no_image_attached` | ✅ passed | 0 ms |
+| `TestStoryTimelineView::test_photo_url_is_url_string_when_image_attached` | ✅ passed | 0 ms |
+| `TestStoryTimelineView::test_non_image_media_does_not_set_photo_url` | ✅ passed | 0 ms |
+| `TestStoryTimelineView::test_has_image_true_returns_only_stories_with_image` | ✅ passed | 0 ms |
+| `TestStoryTimelineView::test_has_image_omitted_returns_all_stories` | ✅ passed | 0 ms |
+| `TestStoryTimelineView::test_pagination_returns_10_by_default` | ✅ passed | 0 ms |
+| `TestStoryTimelineView::test_exact_date_story_included_in_timeline` | ✅ passed | 0 ms |
+| `TestStoryTimelineView::test_exact_date_story_temporal_coverage_is_edtf` | ✅ passed | 0 ms |
+| `TestStoryTimelineView::test_exact_date_with_time_value_temporal_coverage_includes_time` | ✅ passed | 0 ms |
+| `TestStoryTimelineView::test_temporal_coverage_for_exact_year_story` | ✅ passed | 0 ms |
+| `TestStoryTimelineView::test_temporal_coverage_for_decade_story` | ✅ passed | 0 ms |
+| `TestStoryTimelineView::test_temporal_coverage_for_year_range_story` | ✅ passed | 0 ms |
+| `TestStoryTimelineView::test_exact_date_year_from_filter` | ✅ passed | 0 ms |
+| `TestStoryTimelineView::test_exact_date_year_to_filter` | ✅ passed | 0 ms |
 | `TestTag::test_tag_can_be_created` | ✅ passed | 0 ms |
 | `TestTag::test_is_predefined_defaults_to_false` | ✅ passed | 0 ms |
 | `TestTag::test_story_count_defaults_to_zero` | ✅ passed | 0 ms |
