@@ -1,12 +1,12 @@
 # Backend Generated Unit Test Reports
 
-_Auto-generated: 2026-05-02 14:10 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/25253709275)_
+_Auto-generated: 2026-05-02 14:49 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/25254479756)_
 
 **[📄 View full HTML report](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/bounswe/bounswe2026group4/Backend-Generated-Unit-Test-Reports.html)**
 
 ---
 
-**✅ All passed** &nbsp;·&nbsp; 1255 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 1255 total &nbsp;·&nbsp; 15.91 s
+**✅ All passed** &nbsp;·&nbsp; 1257 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 1257 total &nbsp;·&nbsp; 14.87 s
 
 <details>
 <summary>Full test list</summary>
@@ -539,6 +539,8 @@ _Auto-generated: 2026-05-02 14:10 UTC — [CI run](https://github.com/bounswe/bo
 | `TestStoryFeedView::test_returns_empty_list_when_no_stories_match` | ✅ passed | 0 ms |
 | `TestStoryFeedView::test_returns_empty_list_when_no_stories_exist` | ✅ passed | 0 ms |
 | `TestStoryFeedView::test_result_contains_expected_card_fields` | ✅ passed | 0 ms |
+| `TestStoryFeedView::test_feed_story_card_includes_tags` | ✅ passed | 0 ms |
+| `TestStoryFeedView::test_feed_story_card_tags_empty_when_no_tags` | ✅ passed | 0 ms |
 | `TestStoryFeedView::test_feed_result_contains_interaction_counts` | ✅ passed | 0 ms |
 | `TestStoryFeedView::test_returns_400_for_invalid_sort_by` | ✅ passed | 0 ms |
 | `TestStoryFeedView::test_returns_400_for_non_integer_year_from` | ✅ passed | 0 ms |
