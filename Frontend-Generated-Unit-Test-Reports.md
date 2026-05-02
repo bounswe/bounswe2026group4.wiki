@@ -1,280 +1,317 @@
 # Frontend Generated Unit Test Reports
 
-_Auto-generated: 2026-05-02 21:01 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/25261730190)_
+_Auto-generated: 2026-05-02 21:05 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/25261809928)_
 
 **[📄 View full HTML report](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/bounswe/bounswe2026group4/Frontend-Generated-Unit-Test-Reports.html)**
 
 ---
 
-**✅ All passed** &nbsp;·&nbsp; 564 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 564 total &nbsp;·&nbsp; 49.98 s
+**✅ All passed** &nbsp;·&nbsp; 601 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 601 total &nbsp;·&nbsp; 56.14 s
 
 <details>
 <summary>Full test list</summary>
 
 | Suite | Test | Status | Duration |
 |-------|------|--------|----------|
-| `ProtectedRoute` | ProtectedRoute renders children when authenticated | ✅ passed | 42 ms |
-| `ProtectedRoute` | ProtectedRoute redirects to /login when unauthenticated | ✅ passed | 6 ms |
-| `ProtectedRoute` | ProtectedRoute redirects to /login with from state preserving the original path | ✅ passed | 7 ms |
-| `AuthContext` | AuthContext starts unauthenticated with no user | ✅ passed | 58 ms |
-| `AuthContext` | AuthContext restores user from localStorage on mount | ✅ passed | 9 ms |
-| `AuthContext` | AuthContext login updates user and authentication state | ✅ passed | 250 ms |
-| `AuthContext` | AuthContext logout clears auth state and tokens | ✅ passed | 90 ms |
-| `AuthContext` | AuthContext login stores user in localStorage | ✅ passed | 54 ms |
-| `AuthContext` | AuthContext logout removes user from localStorage | ✅ passed | 76 ms |
-| `AuthContext` | AuthContext login failure keeps isAuthenticated false and user null | ✅ passed | 30 ms |
-| `AuthContext` | AuthContext clears user when auth:logout event is dispatched | ✅ passed | 37 ms |
-| `useAuth` | useAuth throws when used outside AuthProvider | ✅ passed | 15 ms |
+| `ProtectedRoute` | ProtectedRoute renders children when authenticated | ✅ passed | 47 ms |
+| `ProtectedRoute` | ProtectedRoute redirects to /login when unauthenticated | ✅ passed | 9 ms |
+| `ProtectedRoute` | ProtectedRoute redirects to /login with from state preserving the original path | ✅ passed | 5 ms |
+| `AuthContext` | AuthContext starts unauthenticated with no user | ✅ passed | 48 ms |
+| `AuthContext` | AuthContext restores user from localStorage on mount | ✅ passed | 8 ms |
+| `AuthContext` | AuthContext login updates user and authentication state | ✅ passed | 234 ms |
+| `AuthContext` | AuthContext logout clears auth state and tokens | ✅ passed | 88 ms |
+| `AuthContext` | AuthContext login stores user in localStorage | ✅ passed | 40 ms |
+| `AuthContext` | AuthContext logout removes user from localStorage | ✅ passed | 74 ms |
+| `AuthContext` | AuthContext login failure keeps isAuthenticated false and user null | ✅ passed | 26 ms |
+| `AuthContext` | AuthContext clears user when auth:logout event is dispatched | ✅ passed | 52 ms |
+| `useAuth` | useAuth throws when used outside AuthProvider | ✅ passed | 16 ms |
 | `useAuth` | useAuth returns context value when used inside provider | ✅ passed | 3 ms |
-| `useFilterState` | useFilterState returns default values when URL has no params | ✅ passed | 35 ms |
-| `useFilterState` | useFilterState parses URL params correctly | ✅ passed | 7 ms |
-| `useFilterState` | useFilterState setFilters updates URL params | ✅ passed | 7 ms |
-| `useFilterState` | useFilterState setFilters resets page to 1 when non-page params change | ✅ passed | 3 ms |
-| `useFilterState` | useFilterState setFilters does NOT reset page when only page changes | ✅ passed | 3 ms |
-| `useFilterState` | useFilterState removeFilter removes a single param and resets page | ✅ passed | 3 ms |
+| `useFilterState` | useFilterState returns default values when URL has no params | ✅ passed | 44 ms |
+| `useFilterState` | useFilterState parses URL params correctly | ✅ passed | 4 ms |
+| `useFilterState` | useFilterState setFilters updates URL params | ✅ passed | 6 ms |
+| `useFilterState` | useFilterState setFilters resets page to 1 when non-page params change | ✅ passed | 6 ms |
+| `useFilterState` | useFilterState setFilters does NOT reset page when only page changes | ✅ passed | 4 ms |
+| `useFilterState` | useFilterState removeFilter removes a single param and resets page | ✅ passed | 4 ms |
 | `useFilterState` | useFilterState clearAll removes all params | ✅ passed | 5 ms |
-| `useFilterState` | useFilterState setFilters removes param when value is empty string | ✅ passed | 2 ms |
-| `useFilterState` | useFilterState hasActiveFilters is true when any filter param is set | ✅ passed | 2 ms |
-| `FeedPage` | FeedPage shows loading skeletons while fetching | ✅ passed | 91 ms |
-| `FeedPage` | FeedPage renders story cards after successful fetch | ✅ passed | 75 ms |
-| `FeedPage` | FeedPage shows empty state when results are empty | ✅ passed | 41 ms |
-| `FeedPage` | FeedPage shows 'no results' empty state when filters are active and results are empty | ✅ passed | 48 ms |
-| `FeedPage` | FeedPage shows error state when API throws | ✅ passed | 179 ms |
-| `FeedPage` | FeedPage retry button calls service again after error | ✅ passed | 158 ms |
-| `FeedPage` | FeedPage shows pagination controls when stories are present | ✅ passed | 109 ms |
-| `FeedPage` | FeedPage previous button is disabled on page 1 | ✅ passed | 89 ms |
-| `FeedPage` | FeedPage next button is disabled when next is null | ✅ passed | 79 ms |
-| `FeedPage` | FeedPage next button is enabled when next is not null | ✅ passed | 84 ms |
-| `FeedPage` | FeedPage clicking next button fetches page 2 | ✅ passed | 118 ms |
-| `FeedPage` | FeedPage clicking previous button fetches previous page | ✅ passed | 227 ms |
+| `useFilterState` | useFilterState setFilters removes param when value is empty string | ✅ passed | 3 ms |
+| `useFilterState` | useFilterState hasActiveFilters is true when any filter param is set | ✅ passed | 3 ms |
+| `FeedPage` | FeedPage shows loading skeletons while fetching | ✅ passed | 93 ms |
+| `FeedPage` | FeedPage renders story cards after successful fetch | ✅ passed | 63 ms |
+| `FeedPage` | FeedPage shows empty state when results are empty | ✅ passed | 27 ms |
+| `FeedPage` | FeedPage shows 'no results' empty state when filters are active and results are empty | ✅ passed | 35 ms |
+| `FeedPage` | FeedPage shows error state when API throws | ✅ passed | 196 ms |
+| `FeedPage` | FeedPage retry button calls service again after error | ✅ passed | 152 ms |
+| `FeedPage` | FeedPage shows pagination controls when stories are present | ✅ passed | 111 ms |
+| `FeedPage` | FeedPage previous button is disabled on page 1 | ✅ passed | 108 ms |
+| `FeedPage` | FeedPage next button is disabled when next is null | ✅ passed | 112 ms |
+| `FeedPage` | FeedPage next button is enabled when next is not null | ✅ passed | 80 ms |
+| `FeedPage` | FeedPage clicking next button fetches page 2 | ✅ passed | 143 ms |
+| `FeedPage` | FeedPage clicking previous button fetches previous page | ✅ passed | 228 ms |
 | `FeedPage` | FeedPage displays current page and total pages | ✅ passed | 34 ms |
-| `FeedPage` | FeedPage shows both sort options with 'Most Recent' active by default | ✅ passed | 35 ms |
-| `FeedPage` | FeedPage clicking 'Most Popular' fetches with sort_by=popular | ✅ passed | 77 ms |
-| `FeedPage` | FeedPage shows 'Most Popular' as active when sort_by=popular is in URL | ✅ passed | 31 ms |
-| `FeedPage` | FeedPage calls getStories with sort_by=popular from URL | ✅ passed | 21 ms |
-| `FeedPage` | FeedPage clicking 'Most Recent' when on popular switches back and re-fetches | ✅ passed | 78 ms |
-| `FeedPage` | FeedPage switching sort resets page to 1 | ✅ passed | 93 ms |
-| `FeedPage` | FeedPage renders the page heading | ✅ passed | 24 ms |
+| `FeedPage` | FeedPage shows both sort options with 'Most Recent' active by default | ✅ passed | 44 ms |
+| `FeedPage` | FeedPage clicking 'Most Popular' fetches with sort_by=popular | ✅ passed | 86 ms |
+| `FeedPage` | FeedPage shows 'Most Popular' as active when sort_by=popular is in URL | ✅ passed | 39 ms |
+| `FeedPage` | FeedPage calls getStories with sort_by=popular from URL | ✅ passed | 26 ms |
+| `FeedPage` | FeedPage clicking 'Most Recent' when on popular switches back and re-fetches | ✅ passed | 80 ms |
+| `FeedPage` | FeedPage switching sort resets page to 1 | ✅ passed | 101 ms |
+| `FeedPage` | FeedPage renders the page heading | ✅ passed | 28 ms |
 | `FeedPage` | FeedPage each story card is a link to /stories/:id | ✅ passed | 48 ms |
-| `FeedPage` | FeedPage renders the search bar | ✅ passed | 26 ms |
-| `FeedPage` | FeedPage calls getStories with q param from URL | ✅ passed | 27 ms |
-| `FeedPage` | FeedPage calls getStories with year filter params from URL | ✅ passed | 23 ms |
-| `FeedPage` | FeedPage shows result count when filters are active and stories exist | ✅ passed | 28 ms |
-| `LoginPage` | LoginPage renders login form correctly | ✅ passed | 283 ms |
-| `LoginPage` | LoginPage shows validation error for empty email | ✅ passed | 92 ms |
-| `LoginPage` | LoginPage shows validation error for empty password | ✅ passed | 206 ms |
-| `LoginPage` | LoginPage does not submit when email format is invalid | ✅ passed | 241 ms |
-| `LoginPage` | LoginPage submits form with valid credentials via auth context | ✅ passed | 256 ms |
+| `FeedPage` | FeedPage renders the search bar | ✅ passed | 16 ms |
+| `FeedPage` | FeedPage calls getStories with q param from URL | ✅ passed | 25 ms |
+| `FeedPage` | FeedPage calls getStories with year filter params from URL | ✅ passed | 26 ms |
+| `FeedPage` | FeedPage shows result count when filters are active and stories exist | ✅ passed | 33 ms |
+| `LoginPage` | LoginPage renders login form correctly | ✅ passed | 336 ms |
+| `LoginPage` | LoginPage shows validation error for empty email | ✅ passed | 108 ms |
+| `LoginPage` | LoginPage shows validation error for empty password | ✅ passed | 214 ms |
+| `LoginPage` | LoginPage does not submit when email format is invalid | ✅ passed | 263 ms |
+| `LoginPage` | LoginPage submits form with valid credentials via auth context | ✅ passed | 266 ms |
 | `LoginPage` | LoginPage shows loading state during submission | ✅ passed | 270 ms |
-| `LoginPage` | LoginPage shows API error message on login failure | ✅ passed | 244 ms |
-| `LoginPage` | LoginPage toggles password visibility | ✅ passed | 47 ms |
-| `LoginPage` | LoginPage navigates to home on successful login | ✅ passed | 235 ms |
-| `LoginPage` | LoginPage displays API error with role='alert' for accessibility | ✅ passed | 234 ms |
-| `LoginPage` | LoginPage navigates to redirect path from location state after login | ✅ passed | 234 ms |
-| `LoginPage` | LoginPage has link to registration page | ✅ passed | 19 ms |
-| `LoginPage` | LoginPage shows contextual message when redirected from submit-story | ✅ passed | 9 ms |
-| `LoginPage` | LoginPage navigates to /submit-story after login when redirected from submit-story | ✅ passed | 251 ms |
-| `LoginPage` | LoginPage shows success toast on successful login | ✅ passed | 230 ms |
-| `LoginPage` | LoginPage shows error.response.data.detail when message is absent | ✅ passed | 278 ms |
-| `LoginPage` | LoginPage shows hardcoded fallback when no response data is available | ✅ passed | 240 ms |
-| `LoginPage` | LoginPage redirects away from login page when already authenticated | ✅ passed | 4 ms |
-| `MapPage` | MapPage renders the map container | ✅ passed | 96 ms |
+| `LoginPage` | LoginPage shows API error message on login failure | ✅ passed | 229 ms |
+| `LoginPage` | LoginPage toggles password visibility | ✅ passed | 43 ms |
+| `LoginPage` | LoginPage navigates to home on successful login | ✅ passed | 231 ms |
+| `LoginPage` | LoginPage displays API error with role='alert' for accessibility | ✅ passed | 269 ms |
+| `LoginPage` | LoginPage navigates to redirect path from location state after login | ✅ passed | 216 ms |
+| `LoginPage` | LoginPage has link to registration page | ✅ passed | 24 ms |
+| `LoginPage` | LoginPage shows contextual message when redirected from submit-story | ✅ passed | 6 ms |
+| `LoginPage` | LoginPage navigates to /submit-story after login when redirected from submit-story | ✅ passed | 220 ms |
+| `LoginPage` | LoginPage shows success toast on successful login | ✅ passed | 228 ms |
+| `LoginPage` | LoginPage shows error.response.data.detail when message is absent | ✅ passed | 252 ms |
+| `LoginPage` | LoginPage shows hardcoded fallback when no response data is available | ✅ passed | 230 ms |
+| `LoginPage` | LoginPage redirects away from login page when already authenticated | ✅ passed | 3 ms |
+| `MapPage` | MapPage renders the map container | ✅ passed | 74 ms |
 | `MapPage` | MapPage shows loading state while fetching | ✅ passed | 16 ms |
-| `MapPage` | MapPage renders markers after successful fetch | ✅ passed | 33 ms |
-| `MapPage` | MapPage shows error alert when API fails | ✅ passed | 165 ms |
-| `MapPage` | MapPage retry button refetches after error | ✅ passed | 126 ms |
-| `MapPage` | MapPage shows no markers when API returns an empty FeatureCollection | ✅ passed | 9 ms |
-| `MapPage` | MapPage search status indicator shows story count when filters are active and results exist | ✅ passed | 26 ms |
-| `MapPage` | MapPage search status indicator shows singular 'story' when exactly one result exists | ✅ passed | 22 ms |
-| `MapPage` | MapPage search status indicator shows empty message when filters are active but no results exist | ✅ passed | 28 ms |
-| `MapPage` | MapPage search status indicator shows cap notice when totalCount exceeds 100 with q filter | ✅ passed | 45 ms |
-| `MapPage` | MapPage search status indicator does not show indicator while loading | ✅ passed | 20 ms |
-| `MapPage` | MapPage search status indicator does not show indicator when no filters are active | ✅ passed | 13 ms |
-| `NotFoundPage` | NotFoundPage renders the 404 heading | ✅ passed | 236 ms |
-| `NotFoundPage` | NotFoundPage renders a friendly message | ✅ passed | 40 ms |
+| `MapPage` | MapPage renders markers after successful fetch | ✅ passed | 38 ms |
+| `MapPage` | MapPage shows error alert when API fails | ✅ passed | 151 ms |
+| `MapPage` | MapPage retry button refetches after error | ✅ passed | 155 ms |
+| `MapPage` | MapPage shows no markers when API returns an empty FeatureCollection | ✅ passed | 12 ms |
+| `MapPage` | MapPage search status indicator shows story count when filters are active and results exist | ✅ passed | 28 ms |
+| `MapPage` | MapPage search status indicator shows singular 'story' when exactly one result exists | ✅ passed | 23 ms |
+| `MapPage` | MapPage search status indicator shows empty message when filters are active but no results exist | ✅ passed | 22 ms |
+| `MapPage` | MapPage search status indicator shows cap notice when totalCount exceeds 100 with q filter | ✅ passed | 58 ms |
+| `MapPage` | MapPage search status indicator does not show indicator while loading | ✅ passed | 22 ms |
+| `MapPage` | MapPage search status indicator does not show indicator when no filters are active | ✅ passed | 22 ms |
+| `NotFoundPage` | NotFoundPage renders the 404 heading | ✅ passed | 235 ms |
+| `NotFoundPage` | NotFoundPage renders a friendly message | ✅ passed | 44 ms |
 | `NotFoundPage` | NotFoundPage renders a description paragraph | ✅ passed | 11 ms |
-| `NotFoundPage` | NotFoundPage renders a link back to home | ✅ passed | 24 ms |
-| `NotFoundPage` | NotFoundPage navigates to home when the link is clicked | ✅ passed | 58 ms |
-| `ProfileCompletionPage` | ProfileCompletionPage renders all form fields | ✅ passed | 428 ms |
-| `ProfileCompletionPage` | ProfileCompletionPage renders all privacy toggles | ✅ passed | 86 ms |
-| `ProfileCompletionPage` | ProfileCompletionPage shows the page title and description | ✅ passed | 27 ms |
-| `ProfileCompletionPage` | ProfileCompletionPage shows errors when required fields are empty on submit | ✅ passed | 219 ms |
-| `ProfileCompletionPage` | ProfileCompletionPage shows error when name is empty | ✅ passed | 301 ms |
-| `ProfileCompletionPage` | ProfileCompletionPage shows error when surname is empty | ✅ passed | 235 ms |
-| `ProfileCompletionPage` | ProfileCompletionPage shows error when location exceeds 255 characters | ✅ passed | 2.69 s |
-| `ProfileCompletionPage` | ProfileCompletionPage accepts a valid birth date | ✅ passed | 337 ms |
-| `ProfileCompletionPage` | ProfileCompletionPage shows error when a non-image file is uploaded | ✅ passed | 31 ms |
-| `ProfileCompletionPage` | ProfileCompletionPage accepts a valid image file upload | ✅ passed | 49 ms |
-| `ProfileCompletionPage` | ProfileCompletionPage shows photo preview after valid image upload | ✅ passed | 45 ms |
-| `ProfileCompletionPage` | ProfileCompletionPage remove photo button is not shown before a photo is selected | ✅ passed | 46 ms |
-| `ProfileCompletionPage` | ProfileCompletionPage remove photo button appears after a photo is selected | ✅ passed | 63 ms |
-| `ProfileCompletionPage` | ProfileCompletionPage clicking remove photo clears the preview, filename, and remove button | ✅ passed | 104 ms |
-| `ProfileCompletionPage` | ProfileCompletionPage submits without a photo after removing the selected file | ✅ passed | 307 ms |
+| `NotFoundPage` | NotFoundPage renders a link back to home | ✅ passed | 28 ms |
+| `NotFoundPage` | NotFoundPage navigates to home when the link is clicked | ✅ passed | 54 ms |
+| `ProfileCompletionPage` | ProfileCompletionPage renders all form fields | ✅ passed | 465 ms |
+| `ProfileCompletionPage` | ProfileCompletionPage renders all privacy toggles | ✅ passed | 87 ms |
+| `ProfileCompletionPage` | ProfileCompletionPage shows the page title and description | ✅ passed | 37 ms |
+| `ProfileCompletionPage` | ProfileCompletionPage shows errors when required fields are empty on submit | ✅ passed | 131 ms |
+| `ProfileCompletionPage` | ProfileCompletionPage shows error when name is empty | ✅ passed | 324 ms |
+| `ProfileCompletionPage` | ProfileCompletionPage shows error when surname is empty | ✅ passed | 222 ms |
+| `ProfileCompletionPage` | ProfileCompletionPage shows error when location exceeds 255 characters | ✅ passed | 2.60 s |
+| `ProfileCompletionPage` | ProfileCompletionPage accepts a valid birth date | ✅ passed | 155 ms |
+| `ProfileCompletionPage` | ProfileCompletionPage shows error when a non-image file is uploaded | ✅ passed | 21 ms |
+| `ProfileCompletionPage` | ProfileCompletionPage accepts a valid image file upload | ✅ passed | 46 ms |
+| `ProfileCompletionPage` | ProfileCompletionPage shows photo preview after valid image upload | ✅ passed | 32 ms |
+| `ProfileCompletionPage` | ProfileCompletionPage remove photo button is not shown before a photo is selected | ✅ passed | 41 ms |
+| `ProfileCompletionPage` | ProfileCompletionPage remove photo button appears after a photo is selected | ✅ passed | 60 ms |
+| `ProfileCompletionPage` | ProfileCompletionPage clicking remove photo clears the preview, filename, and remove button | ✅ passed | 102 ms |
+| `ProfileCompletionPage` | ProfileCompletionPage submits without a photo after removing the selected file | ✅ passed | 274 ms |
 | `ProfileCompletionPage` | ProfileCompletionPage calls updateCurrentUser with required fields only | ✅ passed | 222 ms |
-| `ProfileCompletionPage` | ProfileCompletionPage navigates to home after successful submission with no 'from' state | ✅ passed | 219 ms |
-| `ProfileCompletionPage` | ProfileCompletionPage navigates to original destination after successful submission when 'from' state exists | ✅ passed | 214 ms |
-| `ProfileCompletionPage` | ProfileCompletionPage shows success toast on profile completion | ✅ passed | 209 ms |
-| `ProfileCompletionPage` | ProfileCompletionPage includes optional fields when provided | ✅ passed | 413 ms |
-| `ProfileCompletionPage` | ProfileCompletionPage includes profile photo in payload when a valid image is uploaded | ✅ passed | 187 ms |
-| `ProfileCompletionPage` | ProfileCompletionPage sends is_name_public in profile payload | ✅ passed | 195 ms |
-| `ProfileCompletionPage` | ProfileCompletionPage sends is_username_public in userFields payload | ✅ passed | 198 ms |
-| `ProfileCompletionPage` | ProfileCompletionPage sends is_location_public in profile payload when toggled off | ✅ passed | 199 ms |
-| `ProfileCompletionPage` | ProfileCompletionPage shows generic API error on failure | ✅ passed | 199 ms |
-| `ProfileCompletionPage` | ProfileCompletionPage shows backend field errors for profile fields | ✅ passed | 149 ms |
-| `ProfileCompletionPage` | ProfileCompletionPage shows loading state and disables button during submission | ✅ passed | 189 ms |
+| `ProfileCompletionPage` | ProfileCompletionPage navigates to home after successful submission with no 'from' state | ✅ passed | 206 ms |
+| `ProfileCompletionPage` | ProfileCompletionPage navigates to original destination after successful submission when 'from' state exists | ✅ passed | 188 ms |
+| `ProfileCompletionPage` | ProfileCompletionPage shows success toast on profile completion | ✅ passed | 178 ms |
+| `ProfileCompletionPage` | ProfileCompletionPage includes optional fields when provided | ✅ passed | 507 ms |
+| `ProfileCompletionPage` | ProfileCompletionPage includes profile photo in payload when a valid image is uploaded | ✅ passed | 175 ms |
+| `ProfileCompletionPage` | ProfileCompletionPage sends is_name_public in profile payload | ✅ passed | 229 ms |
+| `ProfileCompletionPage` | ProfileCompletionPage sends is_username_public in userFields payload | ✅ passed | 226 ms |
+| `ProfileCompletionPage` | ProfileCompletionPage sends is_location_public in profile payload when toggled off | ✅ passed | 223 ms |
+| `ProfileCompletionPage` | ProfileCompletionPage shows generic API error on failure | ✅ passed | 186 ms |
+| `ProfileCompletionPage` | ProfileCompletionPage shows backend field errors for profile fields | ✅ passed | 151 ms |
+| `ProfileCompletionPage` | ProfileCompletionPage shows loading state and disables button during submission | ✅ passed | 140 ms |
 | `ProfileCompletionPage` | ProfileCompletionPage clears name error when user starts typing | ✅ passed | 91 ms |
-| `ProfileCompletionPage` | ProfileCompletionPage clears surname error when user starts typing | ✅ passed | 85 ms |
+| `ProfileCompletionPage` | ProfileCompletionPage clears surname error when user starts typing | ✅ passed | 106 ms |
 | `ProfileCompletionPage` | ProfileCompletionPage skip link points to home when no 'from' state | ✅ passed | 24 ms |
-| `ProfileCompletionPage` | ProfileCompletionPage skip link points to original destination when 'from' state exists | ✅ passed | 25 ms |
-| `ProfilePage` | ProfilePage shows loading skeleton while fetching | ✅ passed | 73 ms |
-| `ProfilePage` | ProfilePage displays user info after successful fetch | ✅ passed | 133 ms |
-| `ProfilePage` | ProfilePage shows story listing coming soon message | ✅ passed | 35 ms |
-| `ProfilePage` | ProfilePage shows error state on API failure | ✅ passed | 214 ms |
-| `ProfilePage` | ProfilePage retry button re-fetches data after error | ✅ passed | 120 ms |
-| `ProfilePage` | ProfilePage displays story count matching published_story_count | ✅ passed | 26 ms |
-| `ProfilePage` | ProfilePage displays singular 'story' when published_story_count is 1 | ✅ passed | 38 ms |
-| `ProfilePage` | ProfilePage hides bio when not present | ✅ passed | 30 ms |
-| `ProfilePage` | ProfilePage hides total_points when zero | ✅ passed | 41 ms |
-| `ProfilePage` | ProfilePage follow integration does NOT render the follow button on the user's own profile | ✅ passed | 74 ms |
-| `ProfilePage` | ProfilePage follow integration renders the follow button on someone else's profile with initial state | ✅ passed | 39 ms |
-| `ProfilePage` | ProfilePage follow integration displays follower and following counts from the profile payload | ✅ passed | 141 ms |
-| `ProfilePage` | ProfilePage follow integration uses singular 'follower' when count is 1 | ✅ passed | 70 ms |
-| `ProfilePage` | ProfilePage follow integration opens the followers sheet when the followers count is clicked | ✅ passed | 114 ms |
-| `ProfilePage` | ProfilePage follow integration opens the following sheet when the following count is clicked | ✅ passed | 150 ms |
-| `ProfilePage` | ProfilePage follow integration optimistically updates the follower count when follow toggles | ✅ passed | 151 ms |
-| `ProfilePage` | ProfilePage follow integration defaults follower/following counts to zero when missing from payload | ✅ passed | 84 ms |
-| `ProfilePage` | ProfilePage edit profile shows Edit Profile button on own profile | ✅ passed | 69 ms |
-| `ProfilePage` | ProfilePage edit profile does NOT show Edit Profile button on another user's profile | ✅ passed | 55 ms |
-| `ProfilePage` | ProfilePage edit profile renders EditProfileForm when Edit Profile is clicked | ✅ passed | 156 ms |
-| `ProfilePage` | ProfilePage edit profile hides EditProfileForm, re-fetches public and own profile when onSave is called | ✅ passed | 179 ms |
-| `ProfilePage` | ProfilePage edit profile hides EditProfileForm without re-fetching when onCancel is called | ✅ passed | 140 ms |
-| `ProfilePage` | ProfilePage public profile fields renders profile photo when profile_photo is present | ✅ passed | 15 ms |
-| `ProfilePage` | ProfilePage public profile fields renders first and last name when present | ✅ passed | 20 ms |
-| `ProfilePage` | ProfilePage public profile fields renders full birth date when birth_date is present | ✅ passed | 34 ms |
-| `ProfilePage` | ProfilePage public profile fields falls back to birth_year when only birth_year is present | ✅ passed | 17 ms |
-| `ProfilePage` | ProfilePage public profile fields does not render birth info when both absent | ✅ passed | 22 ms |
-| `ProfilePage` | ProfilePage own profile — birthday fallback when ownProfileData.birth_date is null falls back to profile.birth_year when own profile has no birth_date set but public | ✅ passed | 21 ms |
-| `ProfilePage` | ProfilePage own profile — private field visibility shows private location on own profile | ✅ passed | 45 ms |
-| `ProfilePage` | ProfilePage own profile — private field visibility shows Private badge next to private location | ✅ passed | 41 ms |
-| `ProfilePage` | ProfilePage own profile — private field visibility shows private bio on own profile | ✅ passed | 39 ms |
-| `ProfilePage` | ProfilePage own profile — private field visibility shows private birth date on own profile | ✅ passed | 45 ms |
-| `ProfilePage` | ProfilePage own profile — private field visibility shows private name on own profile with Private badge | ✅ passed | 42 ms |
-| `ProfilePage` | ProfilePage own profile — private field visibility does NOT show private fields on another user's profile | ✅ passed | 28 ms |
-| `RegisterPage` | RegisterPage renders registration form with all required fields | ✅ passed | 358 ms |
-| `RegisterPage` | RegisterPage shows error when username is empty | ✅ passed | 591 ms |
-| `RegisterPage` | RegisterPage shows error when email is empty | ✅ passed | 397 ms |
-| `RegisterPage` | RegisterPage shows error for invalid email format | ✅ passed | 402 ms |
-| `RegisterPage` | RegisterPage shows error when password is empty | ✅ passed | 376 ms |
-| `RegisterPage` | RegisterPage shows error when password is too short | ✅ passed | 382 ms |
-| `RegisterPage` | RegisterPage shows error when password lacks uppercase letter | ✅ passed | 416 ms |
-| `RegisterPage` | RegisterPage shows error when password lacks lowercase letter | ✅ passed | 468 ms |
-| `RegisterPage` | RegisterPage shows error when password lacks a number | ✅ passed | 465 ms |
-| `RegisterPage` | RegisterPage shows error when confirm password is empty | ✅ passed | 415 ms |
-| `RegisterPage` | RegisterPage shows error when passwords do not match | ✅ passed | 509 ms |
-| `RegisterPage` | RegisterPage calls register with correct arguments on valid submission | ✅ passed | 518 ms |
-| `RegisterPage` | RegisterPage calls login with email and password after successful registration | ✅ passed | 495 ms |
-| `RegisterPage` | RegisterPage navigates to /complete-profile after successful registration and auto-login | ✅ passed | 477 ms |
-| `RegisterPage` | RegisterPage passes the original destination in state when navigating to /complete-profile | ✅ passed | 527 ms |
-| `RegisterPage` | RegisterPage preserves URL search params in state when navigating to /complete-profile | ✅ passed | 496 ms |
-| `RegisterPage` | RegisterPage shows welcome toast on successful registration and auto-login | ✅ passed | 490 ms |
-| `RegisterPage` | RegisterPage navigates to /login with from state when auto-login fails | ✅ passed | 511 ms |
-| `RegisterPage` | RegisterPage shows a sign-in guidance toast when auto-login fails | ✅ passed | 469 ms |
-| `RegisterPage` | RegisterPage shows loading state and disables button during submission | ✅ passed | 456 ms |
-| `RegisterPage` | RegisterPage shows generic API error on failure | ✅ passed | 477 ms |
-| `RegisterPage` | RegisterPage shows API error with role='alert' for accessibility | ✅ passed | 361 ms |
-| `RegisterPage` | RegisterPage displays backend field error for duplicate email | ✅ passed | 381 ms |
-| `RegisterPage` | RegisterPage displays backend field error for duplicate username | ✅ passed | 407 ms |
-| `RegisterPage` | RegisterPage clears field error when user starts typing in that field | ✅ passed | 62 ms |
-| `RegisterPage` | RegisterPage toggles password visibility | ✅ passed | 53 ms |
-| `RegisterPage` | RegisterPage toggles confirm password visibility | ✅ passed | 39 ms |
-| `RegisterPage` | RegisterPage has a link to the login page | ✅ passed | 16 ms |
-| `StoryDetailPage` | StoryDetailPage shows loading skeleton while fetching | ✅ passed | 85 ms |
-| `StoryDetailPage` | StoryDetailPage renders story title after successful fetch | ✅ passed | 265 ms |
-| `StoryDetailPage` | StoryDetailPage renders location name | ✅ passed | 31 ms |
-| `StoryDetailPage` | StoryDetailPage renders formatted time period | ✅ passed | 34 ms |
-| `StoryDetailPage` | StoryDetailPage renders submitted date with 'Date added' label | ✅ passed | 25 ms |
-| `StoryDetailPage` | StoryDetailPage renders each narrative paragraph separately | ✅ passed | 21 ms |
-| `StoryDetailPage` | StoryDetailPage shows not-found state on 404 response | ✅ passed | 21 ms |
-| `StoryDetailPage` | StoryDetailPage shows error state on non-404 API failure | ✅ passed | 50 ms |
-| `StoryDetailPage` | StoryDetailPage shows API error detail message when provided | ✅ passed | 24 ms |
-| `StoryDetailPage` | StoryDetailPage retry button re-fetches the story after error | ✅ passed | 177 ms |
-| `StoryDetailPage` | StoryDetailPage stories link is present in loaded state | ✅ passed | 54 ms |
-| `StoryDetailPage` | StoryDetailPage stories link is present in not-found state | ✅ passed | 43 ms |
-| `StoryDetailPage` | StoryDetailPage stories link is present in error state | ✅ passed | 92 ms |
-| `StoryDetailPage` | StoryDetailPage renders contributor name as a link to their profile | ✅ passed | 83 ms |
-| `StoryDetailPage` | StoryDetailPage omits contributor name when absent | ✅ passed | 65 ms |
-| `StoryDetailPage` | StoryDetailPage renders images from media_items when present | ✅ passed | 44 ms |
-| `StoryDetailPage` | StoryDetailPage does not render image section when media_items are absent | ✅ passed | 32 ms |
-| `StoryDetailPage` | StoryDetailPage only renders image media_type items, not audio or video | ✅ passed | 63 ms |
-| `StoryDetailPage` | StoryDetailPage renders map when coordinates are present | ✅ passed | 18 ms |
-| `StoryDetailPage` | StoryDetailPage does not render map when coordinates are absent | ✅ passed | 31 ms |
-| `StoryDetailPage` | StoryDetailPage omits location when location_name is absent | ✅ passed | 60 ms |
-| `StoryDetailPage` | StoryDetailPage omits date when submitted_at is absent | ✅ passed | 44 ms |
-| `StoryDetailPage` | StoryDetailPage calls getStoryById with the correct id from the URL | ✅ passed | 13 ms |
-| `StoryDetailPage` | StoryDetailPage renders decade time period correctly | ✅ passed | 29 ms |
-| `StoryDetailPage` | StoryDetailPage renders LikeButton with story like data | ✅ passed | 29 ms |
-| `StoryDetailPage` | StoryDetailPage renders comment count from CommentSection next to like button | ✅ passed | 39 ms |
-| `StoryDetailPage` | StoryDetailPage renders CommentSection with story id | ✅ passed | 21 ms |
-| `StoryDetailPage` | StoryDetailPage renders year range time period correctly | ✅ passed | 41 ms |
-| `StoryDetailPage` | StoryDetailPage back button navigates to map when navigated from map view | ✅ passed | 68 ms |
-| `StoryDetailPage` | StoryDetailPage back button navigates to feed when no from state | ✅ passed | 84 ms |
-| `StoryDetailPage` | StoryDetailPage delete story does not show delete button when user is not authenticated | ✅ passed | 53 ms |
-| `StoryDetailPage` | StoryDetailPage delete story does not show delete button when user is not the owner or admin | ✅ passed | 36 ms |
-| `StoryDetailPage` | StoryDetailPage delete story shows delete button when user is the story owner | ✅ passed | 116 ms |
-| `StoryDetailPage` | StoryDetailPage delete story shows delete button when user is admin | ✅ passed | 64 ms |
-| `StoryDetailPage` | StoryDetailPage delete story does not delete when confirmation is cancelled | ✅ passed | 182 ms |
-| `StoryDetailPage` | StoryDetailPage delete story deletes story and navigates to feed on success | ✅ passed | 179 ms |
-| `StoryDetailPage` | StoryDetailPage delete story shows error toast on delete failure | ✅ passed | 200 ms |
-| `SubmitStoryPage` | SubmitStoryPage renders all form fields | ✅ passed | 309 ms |
-| `SubmitStoryPage` | SubmitStoryPage shows validation errors when submitting empty form | ✅ passed | 118 ms |
-| `SubmitStoryPage` | SubmitStoryPage shows year input for exact_year time type | ✅ passed | 15 ms |
-| `SubmitStoryPage` | SubmitStoryPage shows year range inputs when year_range is selected | ✅ passed | 75 ms |
-| `SubmitStoryPage` | SubmitStoryPage validates year range - start must be before end | ✅ passed | 566 ms |
-| `SubmitStoryPage` | SubmitStoryPage validates year range - both years required | ✅ passed | 116 ms |
-| `SubmitStoryPage` | SubmitStoryPage rejects image files that are not JPG/PNG | ✅ passed | 19 ms |
-| `SubmitStoryPage` | SubmitStoryPage rejects images larger than 2MB | ✅ passed | 17 ms |
-| `SubmitStoryPage` | SubmitStoryPage shows image preview for valid image | ✅ passed | 39 ms |
-| `SubmitStoryPage` | SubmitStoryPage submits form successfully and navigates | ✅ passed | 397 ms |
-| `SubmitStoryPage` | SubmitStoryPage shows API error message on submission failure | ✅ passed | 415 ms |
-| `SubmitStoryPage` | SubmitStoryPage renders the Add tag button | ✅ passed | 30 ms |
-| `SubmitStoryPage` | SubmitStoryPage uploads image after story creation when image is selected | ✅ passed | 443 ms |
-| `SubmitStoryPage` | SubmitStoryPage navigates and shows error toast when image upload fails after story creation | ✅ passed | 359 ms |
-| `SubmitStoryPage` | SubmitStoryPage does not call uploadStoryImage when no image is selected | ✅ passed | 322 ms |
-| `TagPage` | TagPage renders the tag heading from slug | ✅ passed | 257 ms |
-| `TagPage` | TagPage shows story cards when stories exist | ✅ passed | 57 ms |
+| `ProfileCompletionPage` | ProfileCompletionPage skip link points to original destination when 'from' state exists | ✅ passed | 30 ms |
+| `ProfilePage` | ProfilePage shows loading skeleton while fetching | ✅ passed | 95 ms |
+| `ProfilePage` | ProfilePage displays user info after successful fetch | ✅ passed | 98 ms |
+| `ProfilePage` | ProfilePage shows story listing coming soon message | ✅ passed | 23 ms |
+| `ProfilePage` | ProfilePage shows error state on API failure | ✅ passed | 165 ms |
+| `ProfilePage` | ProfilePage retry button re-fetches data after error | ✅ passed | 116 ms |
+| `ProfilePage` | ProfilePage displays story count matching published_story_count | ✅ passed | 23 ms |
+| `ProfilePage` | ProfilePage displays singular 'story' when published_story_count is 1 | ✅ passed | 35 ms |
+| `ProfilePage` | ProfilePage hides bio when not present | ✅ passed | 25 ms |
+| `ProfilePage` | ProfilePage hides total_points when zero | ✅ passed | 29 ms |
+| `ProfilePage` | ProfilePage follow integration does NOT render the follow button on the user's own profile | ✅ passed | 29 ms |
+| `ProfilePage` | ProfilePage follow integration renders the follow button on someone else's profile with initial state | ✅ passed | 20 ms |
+| `ProfilePage` | ProfilePage follow integration displays follower and following counts from the profile payload | ✅ passed | 82 ms |
+| `ProfilePage` | ProfilePage follow integration uses singular 'follower' when count is 1 | ✅ passed | 54 ms |
+| `ProfilePage` | ProfilePage follow integration opens the followers sheet when the followers count is clicked | ✅ passed | 82 ms |
+| `ProfilePage` | ProfilePage follow integration opens the following sheet when the following count is clicked | ✅ passed | 95 ms |
+| `ProfilePage` | ProfilePage follow integration optimistically updates the follower count when follow toggles | ✅ passed | 80 ms |
+| `ProfilePage` | ProfilePage follow integration defaults follower/following counts to zero when missing from payload | ✅ passed | 43 ms |
+| `ProfilePage` | ProfilePage edit profile shows Edit Profile button on own profile | ✅ passed | 47 ms |
+| `ProfilePage` | ProfilePage edit profile does NOT show Edit Profile button on another user's profile | ✅ passed | 42 ms |
+| `ProfilePage` | ProfilePage edit profile renders EditProfileForm when Edit Profile is clicked | ✅ passed | 86 ms |
+| `ProfilePage` | ProfilePage edit profile hides EditProfileForm, re-fetches public and own profile when onSave is called | ✅ passed | 130 ms |
+| `ProfilePage` | ProfilePage edit profile hides EditProfileForm without re-fetching when onCancel is called | ✅ passed | 101 ms |
+| `ProfilePage` | ProfilePage public profile fields renders profile photo when profile_photo is present | ✅ passed | 16 ms |
+| `ProfilePage` | ProfilePage public profile fields renders first and last name when present | ✅ passed | 24 ms |
+| `ProfilePage` | ProfilePage public profile fields renders full birth date when birth_date is present | ✅ passed | 23 ms |
+| `ProfilePage` | ProfilePage public profile fields falls back to birth_year when only birth_year is present | ✅ passed | 18 ms |
+| `ProfilePage` | ProfilePage public profile fields does not render birth info when both absent | ✅ passed | 16 ms |
+| `ProfilePage` | ProfilePage own profile — birthday fallback when ownProfileData.birth_date is null falls back to profile.birth_year when own profile has no birth_date set but public | ✅ passed | 19 ms |
+| `ProfilePage` | ProfilePage own profile — private field visibility shows private location on own profile | ✅ passed | 27 ms |
+| `ProfilePage` | ProfilePage own profile — private field visibility shows Private badge next to private location | ✅ passed | 27 ms |
+| `ProfilePage` | ProfilePage own profile — private field visibility shows private bio on own profile | ✅ passed | 28 ms |
+| `ProfilePage` | ProfilePage own profile — private field visibility shows private birth date on own profile | ✅ passed | 31 ms |
+| `ProfilePage` | ProfilePage own profile — private field visibility shows private name on own profile with Private badge | ✅ passed | 38 ms |
+| `ProfilePage` | ProfilePage own profile — private field visibility does NOT show private fields on another user's profile | ✅ passed | 15 ms |
+| `RegisterPage` | RegisterPage renders registration form with all required fields | ✅ passed | 336 ms |
+| `RegisterPage` | RegisterPage shows error when username is empty | ✅ passed | 661 ms |
+| `RegisterPage` | RegisterPage shows error when email is empty | ✅ passed | 420 ms |
+| `RegisterPage` | RegisterPage shows error for invalid email format | ✅ passed | 568 ms |
+| `RegisterPage` | RegisterPage shows error when password is empty | ✅ passed | 408 ms |
+| `RegisterPage` | RegisterPage shows error when password is too short | ✅ passed | 395 ms |
+| `RegisterPage` | RegisterPage shows error when password lacks uppercase letter | ✅ passed | 518 ms |
+| `RegisterPage` | RegisterPage shows error when password lacks lowercase letter | ✅ passed | 551 ms |
+| `RegisterPage` | RegisterPage shows error when password lacks a number | ✅ passed | 530 ms |
+| `RegisterPage` | RegisterPage shows error when confirm password is empty | ✅ passed | 357 ms |
+| `RegisterPage` | RegisterPage shows error when passwords do not match | ✅ passed | 489 ms |
+| `RegisterPage` | RegisterPage calls register with correct arguments on valid submission | ✅ passed | 554 ms |
+| `RegisterPage` | RegisterPage calls login with email and password after successful registration | ✅ passed | 606 ms |
+| `RegisterPage` | RegisterPage navigates to /complete-profile after successful registration and auto-login | ✅ passed | 521 ms |
+| `RegisterPage` | RegisterPage passes the original destination in state when navigating to /complete-profile | ✅ passed | 511 ms |
+| `RegisterPage` | RegisterPage preserves URL search params in state when navigating to /complete-profile | ✅ passed | 457 ms |
+| `RegisterPage` | RegisterPage shows welcome toast on successful registration and auto-login | ✅ passed | 395 ms |
+| `RegisterPage` | RegisterPage navigates to /login with from state when auto-login fails | ✅ passed | 391 ms |
+| `RegisterPage` | RegisterPage shows a sign-in guidance toast when auto-login fails | ✅ passed | 399 ms |
+| `RegisterPage` | RegisterPage shows loading state and disables button during submission | ✅ passed | 390 ms |
+| `RegisterPage` | RegisterPage shows generic API error on failure | ✅ passed | 460 ms |
+| `RegisterPage` | RegisterPage shows API error with role='alert' for accessibility | ✅ passed | 434 ms |
+| `RegisterPage` | RegisterPage displays backend field error for duplicate email | ✅ passed | 380 ms |
+| `RegisterPage` | RegisterPage displays backend field error for duplicate username | ✅ passed | 416 ms |
+| `RegisterPage` | RegisterPage clears field error when user starts typing in that field | ✅ passed | 98 ms |
+| `RegisterPage` | RegisterPage toggles password visibility | ✅ passed | 52 ms |
+| `RegisterPage` | RegisterPage toggles confirm password visibility | ✅ passed | 54 ms |
+| `RegisterPage` | RegisterPage has a link to the login page | ✅ passed | 20 ms |
+| `StoryDetailPage` | StoryDetailPage shows loading skeleton while fetching | ✅ passed | 117 ms |
+| `StoryDetailPage` | StoryDetailPage renders story title after successful fetch | ✅ passed | 315 ms |
+| `StoryDetailPage` | StoryDetailPage renders location name | ✅ passed | 71 ms |
+| `StoryDetailPage` | StoryDetailPage renders formatted time period | ✅ passed | 72 ms |
+| `StoryDetailPage` | StoryDetailPage renders submitted date with 'Date added' label | ✅ passed | 38 ms |
+| `StoryDetailPage` | StoryDetailPage renders each narrative paragraph separately | ✅ passed | 38 ms |
+| `StoryDetailPage` | StoryDetailPage shows not-found state on 404 response | ✅ passed | 18 ms |
+| `StoryDetailPage` | StoryDetailPage shows error state on non-404 API failure | ✅ passed | 62 ms |
+| `StoryDetailPage` | StoryDetailPage shows API error detail message when provided | ✅ passed | 22 ms |
+| `StoryDetailPage` | StoryDetailPage retry button re-fetches the story after error | ✅ passed | 153 ms |
+| `StoryDetailPage` | StoryDetailPage stories link is present in loaded state | ✅ passed | 81 ms |
+| `StoryDetailPage` | StoryDetailPage stories link is present in not-found state | ✅ passed | 49 ms |
+| `StoryDetailPage` | StoryDetailPage stories link is present in error state | ✅ passed | 33 ms |
+| `StoryDetailPage` | StoryDetailPage renders contributor name as a link to their profile | ✅ passed | 44 ms |
+| `StoryDetailPage` | StoryDetailPage omits contributor name when absent | ✅ passed | 57 ms |
+| `StoryDetailPage` | StoryDetailPage renders images from media_items when present | ✅ passed | 49 ms |
+| `StoryDetailPage` | StoryDetailPage does not render image section when media_items are absent | ✅ passed | 46 ms |
+| `StoryDetailPage` | StoryDetailPage renders image, video, and audio sections when all media types present | ✅ passed | 74 ms |
+| `StoryDetailPage` | StoryDetailPage renders video player for stories with video attachments | ✅ passed | 26 ms |
+| `StoryDetailPage` | StoryDetailPage renders audio player for stories with audio attachments | ✅ passed | 41 ms |
+| `StoryDetailPage` | StoryDetailPage renders multiple video items | ✅ passed | 30 ms |
+| `StoryDetailPage` | StoryDetailPage renders multiple audio items | ✅ passed | 25 ms |
+| `StoryDetailPage` | StoryDetailPage renders media sections in order: images then videos then audio | ✅ passed | 41 ms |
+| `StoryDetailPage` | StoryDetailPage does not render video section when no video media items | ✅ passed | 43 ms |
+| `StoryDetailPage` | StoryDetailPage does not render audio section when no audio media items | ✅ passed | 34 ms |
+| `StoryDetailPage` | StoryDetailPage shows fallback when video fails to load | ✅ passed | 50 ms |
+| `StoryDetailPage` | StoryDetailPage shows fallback when audio fails to load | ✅ passed | 42 ms |
+| `StoryDetailPage` | StoryDetailPage shows fallback when image fails to load | ✅ passed | 77 ms |
+| `StoryDetailPage` | StoryDetailPage renders map when coordinates are present | ✅ passed | 31 ms |
+| `StoryDetailPage` | StoryDetailPage does not render map when coordinates are absent | ✅ passed | 36 ms |
+| `StoryDetailPage` | StoryDetailPage omits location when location_name is absent | ✅ passed | 36 ms |
+| `StoryDetailPage` | StoryDetailPage omits date when submitted_at is absent | ✅ passed | 30 ms |
+| `StoryDetailPage` | StoryDetailPage calls getStoryById with the correct id from the URL | ✅ passed | 11 ms |
+| `StoryDetailPage` | StoryDetailPage renders decade time period correctly | ✅ passed | 21 ms |
+| `StoryDetailPage` | StoryDetailPage renders LikeButton with story like data | ✅ passed | 16 ms |
+| `StoryDetailPage` | StoryDetailPage renders comment count from CommentSection next to like button | ✅ passed | 20 ms |
+| `StoryDetailPage` | StoryDetailPage renders CommentSection with story id | ✅ passed | 15 ms |
+| `StoryDetailPage` | StoryDetailPage renders year range time period correctly | ✅ passed | 14 ms |
+| `StoryDetailPage` | StoryDetailPage back button navigates to map when navigated from map view | ✅ passed | 53 ms |
+| `StoryDetailPage` | StoryDetailPage back button navigates to feed when no from state | ✅ passed | 60 ms |
+| `StoryDetailPage` | StoryDetailPage delete story does not show delete button when user is not authenticated | ✅ passed | 30 ms |
+| `StoryDetailPage` | StoryDetailPage delete story does not show delete button when user is not the owner or admin | ✅ passed | 31 ms |
+| `StoryDetailPage` | StoryDetailPage delete story shows delete button when user is the story owner | ✅ passed | 42 ms |
+| `StoryDetailPage` | StoryDetailPage delete story shows delete button when user is admin | ✅ passed | 47 ms |
+| `StoryDetailPage` | StoryDetailPage delete story does not delete when confirmation is cancelled | ✅ passed | 204 ms |
+| `StoryDetailPage` | StoryDetailPage delete story deletes story and navigates to feed on success | ✅ passed | 184 ms |
+| `StoryDetailPage` | StoryDetailPage delete story shows error toast on delete failure | ✅ passed | 172 ms |
+| `SubmitStoryPage` | SubmitStoryPage renders all form fields | ✅ passed | 356 ms |
+| `SubmitStoryPage` | SubmitStoryPage shows validation errors when submitting empty form | ✅ passed | 177 ms |
+| `SubmitStoryPage` | SubmitStoryPage shows year input for exact_year time type | ✅ passed | 28 ms |
+| `SubmitStoryPage` | SubmitStoryPage shows year range inputs when year_range is selected | ✅ passed | 110 ms |
+| `SubmitStoryPage` | SubmitStoryPage validates year range - start must be before end | ✅ passed | 1.04 s |
+| `SubmitStoryPage` | SubmitStoryPage validates year range - both years required | ✅ passed | 178 ms |
+| `SubmitStoryPage` | SubmitStoryPage rejects image files that are not JPG/PNG | ✅ passed | 32 ms |
+| `SubmitStoryPage` | SubmitStoryPage rejects images larger than 2MB | ✅ passed | 35 ms |
+| `SubmitStoryPage` | SubmitStoryPage shows image preview for valid image | ✅ passed | 54 ms |
+| `SubmitStoryPage` | SubmitStoryPage shows previews for multiple valid images | ✅ passed | 69 ms |
+| `SubmitStoryPage` | SubmitStoryPage caps image selection at 3 | ✅ passed | 66 ms |
+| `SubmitStoryPage` | SubmitStoryPage shows error when trying to add more than 3 images | ✅ passed | 52 ms |
+| `SubmitStoryPage` | SubmitStoryPage removes an image when the remove button is clicked | ✅ passed | 107 ms |
+| `SubmitStoryPage` | SubmitStoryPage submits form successfully and navigates | ✅ passed | 542 ms |
+| `SubmitStoryPage` | SubmitStoryPage shows API error message on submission failure | ✅ passed | 460 ms |
+| `SubmitStoryPage` | SubmitStoryPage renders the Add tag button | ✅ passed | 37 ms |
+| `SubmitStoryPage` | SubmitStoryPage uploads image after story creation when image is selected | ✅ passed | 465 ms |
+| `SubmitStoryPage` | SubmitStoryPage navigates and shows error toast when image upload fails after story creation | ✅ passed | 499 ms |
+| `SubmitStoryPage` | SubmitStoryPage does not call uploadStoryImage when no image is selected | ✅ passed | 396 ms |
+| `SubmitStoryPage` | SubmitStoryPage renders video and audio file inputs | ✅ passed | 14 ms |
+| `SubmitStoryPage` | SubmitStoryPage rejects video files that are not MP4 or WebM | ✅ passed | 23 ms |
+| `SubmitStoryPage` | SubmitStoryPage rejects videos larger than 50MB | ✅ passed | 56 ms |
+| `SubmitStoryPage` | SubmitStoryPage rejects audio files that are not MP3, WAV, or OGG | ✅ passed | 32 ms |
+| `SubmitStoryPage` | SubmitStoryPage rejects audio files larger than 10MB | ✅ passed | 35 ms |
+| `SubmitStoryPage` | SubmitStoryPage uploads video after story creation when video is selected | ✅ passed | 398 ms |
+| `SubmitStoryPage` | SubmitStoryPage uploads audio after story creation when audio is selected | ✅ passed | 482 ms |
+| `SubmitStoryPage` | SubmitStoryPage shows error toast when video upload fails after story creation | ✅ passed | 407 ms |
+| `SubmitStoryPage` | SubmitStoryPage shows error toast when audio upload fails after story creation | ✅ passed | 453 ms |
+| `SubmitStoryPage` | SubmitStoryPage shows generic error toast when multiple media uploads fail | ✅ passed | 424 ms |
+| `SubmitStoryPage` | SubmitStoryPage does not call uploadStoryMedia when no video or audio is selected | ✅ passed | 385 ms |
+| `SubmitStoryPage` | SubmitStoryPage shows selected video filename after a valid video is added | ✅ passed | 47 ms |
+| `SubmitStoryPage` | SubmitStoryPage shows selected audio filename after a valid audio is added | ✅ passed | 41 ms |
+| `SubmitStoryPage` | SubmitStoryPage allows adding multiple videos up to the limit | ✅ passed | 44 ms |
+| `SubmitStoryPage` | SubmitStoryPage allows adding multiple audios up to the limit | ✅ passed | 45 ms |
+| `SubmitStoryPage` | SubmitStoryPage caps video selection at 3 and disables input | ✅ passed | 45 ms |
+| `SubmitStoryPage` | SubmitStoryPage shows error when trying to add more than 3 videos | ✅ passed | 60 ms |
+| `SubmitStoryPage` | SubmitStoryPage caps audio selection at 3 and disables input | ✅ passed | 39 ms |
+| `SubmitStoryPage` | SubmitStoryPage shows error when trying to add more than 3 audio files | ✅ passed | 50 ms |
+| `SubmitStoryPage` | SubmitStoryPage removes a video when the remove button is clicked | ✅ passed | 103 ms |
+| `SubmitStoryPage` | SubmitStoryPage removes an audio when the remove button is clicked | ✅ passed | 106 ms |
+| `SubmitStoryPage` | SubmitStoryPage uploads all selected videos after story creation | ✅ passed | 428 ms |
+| `SubmitStoryPage` | SubmitStoryPage uploads all selected audio files after story creation | ✅ passed | 475 ms |
+| `TagPage` | TagPage renders the tag heading from slug | ✅ passed | 298 ms |
+| `TagPage` | TagPage shows story cards when stories exist | ✅ passed | 40 ms |
 | `TagPage` | TagPage shows empty state when no stories match the tag | ✅ passed | 21 ms |
-| `TagPage` | TagPage shows story count | ✅ passed | 21 ms |
-| `TagPage` | TagPage shows error state on fetch failure | ✅ passed | 12 ms |
-| `TagPage` | TagPage disables previous button on first page | ✅ passed | 43 ms |
-| `TagPage` | TagPage enables next button when more pages exist | ✅ passed | 54 ms |
-| `TagPage` | TagPage fetches next page when Next is clicked | ✅ passed | 100 ms |
-| `TagPage` | TagPage calls getTagStories with the correct slug | ✅ passed | 10 ms |
-| `api` | api service attaches Authorization header when access token exists | ✅ passed | 11 ms |
+| `TagPage` | TagPage shows story count | ✅ passed | 25 ms |
+| `TagPage` | TagPage shows error state on fetch failure | ✅ passed | 21 ms |
+| `TagPage` | TagPage disables previous button on first page | ✅ passed | 63 ms |
+| `TagPage` | TagPage enables next button when more pages exist | ✅ passed | 63 ms |
+| `TagPage` | TagPage fetches next page when Next is clicked | ✅ passed | 82 ms |
+| `TagPage` | TagPage calls getTagStories with the correct slug | ✅ passed | 14 ms |
+| `api` | api service attaches Authorization header when access token exists | ✅ passed | 8 ms |
 | `api` | api service does not attach Authorization header when no token exists | ✅ passed | 1 ms |
-| `api` | api service clears tokens and navigates to /login on 401 when no refresh token | ✅ passed | 13 ms |
+| `api` | api service clears tokens and navigates to /login on 401 when no refresh token | ✅ passed | 9 ms |
 | `api` | api service does not crash when navigationRef.navigate is null on 401 | ✅ passed | 2 ms |
 | `api` | api service refreshes token and retries original request on 401 | ✅ passed | 2 ms |
 | `api` | api service clears tokens and redirects when refresh fails | ✅ passed | 5 ms |
-| `api` | api service does not attempt refresh for auth endpoints | ✅ passed | 2 ms |
-| `api` | api service does not retry infinitely if retried request also returns 401 | ✅ passed | 1 ms |
-| `api` | api service only makes one refresh request for concurrent 401s | ✅ passed | 1 ms |
+| `api` | api service does not attempt refresh for auth endpoints | ✅ passed | 5 ms |
+| `api` | api service does not retry infinitely if retried request also returns 401 | ✅ passed | 3 ms |
+| `api` | api service only makes one refresh request for concurrent 401s | ✅ passed | 3 ms |
 | `authService` | authService login calls API and stores tokens via tokenStore | ✅ passed | 5 ms |
-| `authService` | authService login does not store tokens on failure | ✅ passed | 2 ms |
+| `authService` | authService login does not store tokens on failure | ✅ passed | 1 ms |
 | `authService` | authService register calls register endpoint and returns data | ✅ passed | 0 ms |
 | `authService` | authService logout calls API with refresh token and clears tokenStore | ✅ passed | 0 ms |
-| `authService` | authService logout always resolves even if API call fails | ✅ passed | 1 ms |
+| `authService` | authService logout always resolves even if API call fails | ✅ passed | 0 ms |
 | `authService` | authService logout clears tokenStore even when API fails | ✅ passed | 0 ms |
-| `followService` | followService followUser POSTs to /users/<id>/follow/ and returns response data | ✅ passed | 3 ms |
-| `followService` | followService followUser propagates API errors | ✅ passed | 1 ms |
+| `followService` | followService followUser POSTs to /users/<id>/follow/ and returns response data | ✅ passed | 5 ms |
+| `followService` | followService followUser propagates API errors | ✅ passed | 2 ms |
 | `followService` | followService unfollowUser DELETEs /users/<id>/follow/ | ✅ passed | 0 ms |
 | `followService` | followService unfollowUser propagates API errors | ✅ passed | 0 ms |
-| `followService` | followService getFollowers GETs /users/<id>/followers/ with default pagination | ✅ passed | 0 ms |
+| `followService` | followService getFollowers GETs /users/<id>/followers/ with default pagination | ✅ passed | 1 ms |
 | `followService` | followService getFollowers passes custom page and pageSize | ✅ passed | 0 ms |
 | `followService` | followService getFollowers propagates API errors | ✅ passed | 0 ms |
 | `followService` | followService getFollowing GETs /users/<id>/following/ with default pagination | ✅ passed | 0 ms |
 | `followService` | followService getFollowing passes custom page and pageSize | ✅ passed | 0 ms |
 | `followService` | followService getFollowing propagates API errors | ✅ passed | 0 ms |
-| `storyService` | storyService getStories returns paginated response from API | ✅ passed | 3 ms |
+| `storyService` | storyService getStories returns paginated response from API | ✅ passed | 2 ms |
 | `storyService` | storyService getStories calls GET /stories/feed/ with default params when no q is provided | ✅ passed | 1 ms |
 | `storyService` | storyService getStories passes custom page param to feed API | ✅ passed | 0 ms |
 | `storyService` | storyService getStories passes custom pageSize to feed API | ✅ passed | 0 ms |
@@ -293,7 +330,7 @@ _Auto-generated: 2026-05-02 21:01 UTC — [CI run](https://github.com/bounswe/bo
 | `storyService` | storyService getMapStories throws on API error | ✅ passed | 0 ms |
 | `storyService` | storyService deleteStory calls api.delete with correct URL | ✅ passed | 0 ms |
 | `storyService` | storyService deleteStory throws on API error | ✅ passed | 0 ms |
-| `tokenStore` | tokenStore stores and retrieves access token | ✅ passed | 2 ms |
+| `tokenStore` | tokenStore stores and retrieves access token | ✅ passed | 4 ms |
 | `tokenStore` | tokenStore stores and retrieves refresh token | ✅ passed | 0 ms |
 | `tokenStore` | tokenStore clear() resets both tokens to null | ✅ passed | 0 ms |
 | `tokenStore` | tokenStore clear() dispatches auth:logout event on window | ✅ passed | 1 ms |
@@ -305,7 +342,7 @@ _Auto-generated: 2026-05-02 21:01 UTC — [CI run](https://github.com/bounswe/bo
 | `userService` | userService getPublicProfile propagates API errors | ✅ passed | 2 ms |
 | `userService` | userService getProfile (alias) is the same function as getPublicProfile | ✅ passed | 0 ms |
 | `userService` | userService getOwnProfile calls GET /users/me/ and returns the unwrapped user object | ✅ passed | 0 ms |
-| `userService` | userService updateProfile sends PATCH /users/me/ with only user fields when no profile fields given | ✅ passed | 0 ms |
+| `userService` | userService updateProfile sends PATCH /users/me/ with only user fields when no profile fields given | ✅ passed | 1 ms |
 | `userService` | userService updateProfile nests profile fields under 'profile' key | ✅ passed | 0 ms |
 | `userService` | userService updateProfile omits 'profile' key when profileFields is empty | ✅ passed | 0 ms |
 | `userService` | userService updateProfile returns response data | ✅ passed | 0 ms |
@@ -314,120 +351,170 @@ _Auto-generated: 2026-05-02 21:01 UTC — [CI run](https://github.com/bounswe/bo
 | `userService` | userService uploadProfilePhoto propagates API errors | ✅ passed | 0 ms |
 | `userService` | userService removeProfilePhoto sends DELETE /users/me/photo/ | ✅ passed | 0 ms |
 | `userService` | userService removeProfilePhoto propagates API errors | ✅ passed | 0 ms |
-| `FollowButton` | FollowButton unauthenticated visitor renders a login link instead of a toggle button | ✅ passed | 241 ms |
-| `FollowButton` | FollowButton unauthenticated visitor does not call follow APIs | ✅ passed | 48 ms |
-| `FollowButton` | FollowButton authenticated user, not yet following renders 'Follow' label | ✅ passed | 38 ms |
-| `FollowButton` | FollowButton authenticated user, not yet following optimistically switches to 'Following' on click and calls followUser | ✅ passed | 64 ms |
-| `FollowButton` | FollowButton authenticated user, not yet following invokes onChange with the new following state | ✅ passed | 26 ms |
-| `FollowButton` | FollowButton authenticated user, not yet following reverts to 'Follow' and calls onChange(false) when followUser rejects | ✅ passed | 55 ms |
-| `FollowButton` | FollowButton authenticated user, already following renders 'Following' label | ✅ passed | 20 ms |
-| `FollowButton` | FollowButton authenticated user, already following optimistically switches to 'Follow' on click and calls unfollowUser | ✅ passed | 34 ms |
-| `FollowButton` | FollowButton authenticated user, already following reverts to 'Following' when unfollowUser rejects | ✅ passed | 32 ms |
-| `FollowListSheet` | FollowListSheet loads followers on open and renders them | ✅ passed | 422 ms |
-| `FollowListSheet` | FollowListSheet appends the second page when 'Load more' is clicked | ✅ passed | 160 ms |
-| `FollowListSheet` | FollowListSheet shows an ErrorState with retry when the initial load fails | ✅ passed | 78 ms |
-| `FollowListSheet` | FollowListSheet shows an EmptyState when there are no followers | ✅ passed | 108 ms |
-| `FollowListSheet` | FollowListSheet closes the sheet when a user link is clicked | ✅ passed | 105 ms |
-| `FollowListSheet` | FollowListSheet uses the following endpoint in following mode and renders its empty copy | ✅ passed | 42 ms |
-| `FollowListSheet` | FollowListSheet treats malformed payloads as an empty list | ✅ passed | 33 ms |
-| `AppLayout` | AppLayout renders navbar with public links | ✅ passed | 104 ms |
-| `AppLayout` | AppLayout shows Login and Register buttons when unauthenticated | ✅ passed | 21 ms |
-| `AppLayout` | AppLayout shows Submit Story link for unauthenticated users | ✅ passed | 13 ms |
-| `AppLayout` | AppLayout shows username linking to profile, Logout, and Submit Story when authenticated | ✅ passed | 272 ms |
-| `AppLayout` | AppLayout highlights active route | ✅ passed | 20 ms |
-| `AppLayout` | AppLayout calls logout and navigates to / on logout click | ✅ passed | 77 ms |
-| `AppLayout` | AppLayout renders page content via Outlet | ✅ passed | 11 ms |
-| `AppLayout` | AppLayout Map link carries current search params when on the Feed page | ✅ passed | 70 ms |
-| `AppLayout` | AppLayout Feed link carries current search params when on the Map page | ✅ passed | 59 ms |
-| `AppLayout` | AppLayout Map and Feed links use bare paths when on a non-filter page | ✅ passed | 75 ms |
+| `AppLayout` | AppLayout renders navbar with public links | ✅ passed | 110 ms |
+| `AppLayout` | AppLayout shows Login and Register buttons when unauthenticated | ✅ passed | 25 ms |
+| `AppLayout` | AppLayout shows Submit Story link for unauthenticated users | ✅ passed | 17 ms |
+| `AppLayout` | AppLayout shows username linking to profile, Logout, and Submit Story when authenticated | ✅ passed | 337 ms |
+| `AppLayout` | AppLayout highlights active route | ✅ passed | 16 ms |
+| `AppLayout` | AppLayout calls logout and navigates to / on logout click | ✅ passed | 69 ms |
+| `AppLayout` | AppLayout renders page content via Outlet | ✅ passed | 7 ms |
+| `AppLayout` | AppLayout Map link carries current search params when on the Feed page | ✅ passed | 84 ms |
+| `AppLayout` | AppLayout Feed link carries current search params when on the Map page | ✅ passed | 49 ms |
+| `AppLayout` | AppLayout Map and Feed links use bare paths when on a non-filter page | ✅ passed | 65 ms |
 | `AppLayout` | AppLayout Map and Feed links use bare paths when there are no active filters | ✅ passed | 41 ms |
-| `AppLayout` | AppLayout Map link is still highlighted when filters are active on /map | ✅ passed | 17 ms |
-| `AppLayout` | AppLayout Feed link is still highlighted when filters are active on / | ✅ passed | 11 ms |
-| `AppLayout` | AppLayout renders mobile hamburger button | ✅ passed | 12 ms |
-| `AppLayout` | AppLayout mobile drawer Login button navigates to /login | ✅ passed | 226 ms |
-| `AppLayout` | AppLayout mobile drawer Register button navigates to /register | ✅ passed | 176 ms |
-| `CommentSection` | CommentSection loading and error states shows loading indicator while fetching | ✅ passed | 59 ms |
-| `CommentSection` | CommentSection loading and error states shows error message when fetch fails | ✅ passed | 173 ms |
-| `CommentSection` | CommentSection comment list rendering shows empty state when no comments | ✅ passed | 10 ms |
-| `CommentSection` | CommentSection comment list rendering renders a list of comments with author and text | ✅ passed | 33 ms |
-| `CommentSection` | CommentSection comment list rendering displays comments in reverse chronological order (most recent first) | ✅ passed | 62 ms |
-| `CommentSection` | CommentSection comment list rendering shows the comment count in the heading | ✅ passed | 60 ms |
-| `CommentSection` | CommentSection comment list rendering renders 'Anonymous' for comments without an author username | ✅ passed | 13 ms |
-| `CommentSection` | CommentSection unauthenticated user shows a login prompt instead of the comment form | ✅ passed | 25 ms |
-| `CommentSection` | CommentSection unauthenticated user login prompt links to /login | ✅ passed | 29 ms |
-| `CommentSection` | CommentSection authenticated user shows the comment input form | ✅ passed | 60 ms |
-| `CommentSection` | CommentSection authenticated user submits a new comment and shows it at the top | ✅ passed | 221 ms |
-| `CommentSection` | CommentSection authenticated user disables submit button and shows loading state during submission | ✅ passed | 119 ms |
-| `CommentSection` | CommentSection authenticated user clears the input after successful submission | ✅ passed | 114 ms |
-| `CommentSection` | CommentSection authenticated user shows an error message when comment submission fails | ✅ passed | 93 ms |
-| `CommentSection` | CommentSection authenticated user disables submit when text is empty | ✅ passed | 17 ms |
-| `CommentSection` | CommentSection authenticated user shows delete button only on own comments | ✅ passed | 27 ms |
-| `CommentSection` | CommentSection authenticated user clicking delete shows inline confirmation with Delete and Cancel buttons | ✅ passed | 75 ms |
-| `CommentSection` | CommentSection authenticated user hides the trash icon while inline confirmation is open | ✅ passed | 71 ms |
-| `CommentSection` | CommentSection authenticated user deletes own comment after inline confirmation | ✅ passed | 97 ms |
-| `CommentSection` | CommentSection authenticated user cancelling inline confirmation keeps the comment and restores the trash icon | ✅ passed | 95 ms |
-| `CommentSection` | CommentSection authenticated user shows an error message when delete fails | ✅ passed | 82 ms |
-| `CommentSection` | CommentSection onUserCommentedChange callback calls onUserCommentedChange(false) when the current user has no comments | ✅ passed | 5 ms |
-| `CommentSection` | CommentSection onUserCommentedChange callback calls onUserCommentedChange(true) when the current user has a comment | ✅ passed | 55 ms |
+| `AppLayout` | AppLayout Map link is still highlighted when filters are active on /map | ✅ passed | 11 ms |
+| `AppLayout` | AppLayout Feed link is still highlighted when filters are active on / | ✅ passed | 9 ms |
+| `AppLayout` | AppLayout renders mobile hamburger button | ✅ passed | 10 ms |
+| `AppLayout` | AppLayout mobile drawer Login button navigates to /login | ✅ passed | 217 ms |
+| `AppLayout` | AppLayout mobile drawer Register button navigates to /register | ✅ passed | 204 ms |
+| `FollowButton` | FollowButton unauthenticated visitor renders a login link instead of a toggle button | ✅ passed | 249 ms |
+| `FollowButton` | FollowButton unauthenticated visitor does not call follow APIs | ✅ passed | 51 ms |
+| `FollowButton` | FollowButton authenticated user, not yet following renders 'Follow' label | ✅ passed | 29 ms |
+| `FollowButton` | FollowButton authenticated user, not yet following optimistically switches to 'Following' on click and calls followUser | ✅ passed | 43 ms |
+| `FollowButton` | FollowButton authenticated user, not yet following invokes onChange with the new following state | ✅ passed | 24 ms |
+| `FollowButton` | FollowButton authenticated user, not yet following reverts to 'Follow' and calls onChange(false) when followUser rejects | ✅ passed | 49 ms |
+| `FollowButton` | FollowButton authenticated user, already following renders 'Following' label | ✅ passed | 27 ms |
+| `FollowButton` | FollowButton authenticated user, already following optimistically switches to 'Follow' on click and calls unfollowUser | ✅ passed | 67 ms |
+| `FollowButton` | FollowButton authenticated user, already following reverts to 'Following' when unfollowUser rejects | ✅ passed | 35 ms |
+| `FollowListSheet` | FollowListSheet loads followers on open and renders them | ✅ passed | 429 ms |
+| `FollowListSheet` | FollowListSheet appends the second page when 'Load more' is clicked | ✅ passed | 185 ms |
+| `FollowListSheet` | FollowListSheet shows an ErrorState with retry when the initial load fails | ✅ passed | 93 ms |
+| `FollowListSheet` | FollowListSheet shows an EmptyState when there are no followers | ✅ passed | 72 ms |
+| `FollowListSheet` | FollowListSheet closes the sheet when a user link is clicked | ✅ passed | 79 ms |
+| `FollowListSheet` | FollowListSheet uses the following endpoint in following mode and renders its empty copy | ✅ passed | 51 ms |
+| `FollowListSheet` | FollowListSheet treats malformed payloads as an empty list | ✅ passed | 61 ms |
+| `CommentSection` | CommentSection loading and error states shows loading indicator while fetching | ✅ passed | 49 ms |
+| `CommentSection` | CommentSection loading and error states shows error message when fetch fails | ✅ passed | 192 ms |
+| `CommentSection` | CommentSection comment list rendering shows empty state when no comments | ✅ passed | 16 ms |
+| `CommentSection` | CommentSection comment list rendering renders a list of comments with author and text | ✅ passed | 38 ms |
+| `CommentSection` | CommentSection comment list rendering displays comments in reverse chronological order (most recent first) | ✅ passed | 64 ms |
+| `CommentSection` | CommentSection comment list rendering shows the comment count in the heading | ✅ passed | 64 ms |
+| `CommentSection` | CommentSection comment list rendering renders 'Anonymous' for comments without an author username | ✅ passed | 11 ms |
+| `CommentSection` | CommentSection unauthenticated user shows a login prompt instead of the comment form | ✅ passed | 26 ms |
+| `CommentSection` | CommentSection unauthenticated user login prompt links to /login | ✅ passed | 36 ms |
+| `CommentSection` | CommentSection authenticated user shows the comment input form | ✅ passed | 62 ms |
+| `CommentSection` | CommentSection authenticated user submits a new comment and shows it at the top | ✅ passed | 217 ms |
+| `CommentSection` | CommentSection authenticated user disables submit button and shows loading state during submission | ✅ passed | 109 ms |
+| `CommentSection` | CommentSection authenticated user clears the input after successful submission | ✅ passed | 120 ms |
+| `CommentSection` | CommentSection authenticated user shows an error message when comment submission fails | ✅ passed | 95 ms |
+| `CommentSection` | CommentSection authenticated user disables submit when text is empty | ✅ passed | 19 ms |
+| `CommentSection` | CommentSection authenticated user shows delete button only on own comments | ✅ passed | 30 ms |
+| `CommentSection` | CommentSection authenticated user clicking delete shows inline confirmation with Delete and Cancel buttons | ✅ passed | 82 ms |
+| `CommentSection` | CommentSection authenticated user hides the trash icon while inline confirmation is open | ✅ passed | 103 ms |
+| `CommentSection` | CommentSection authenticated user deletes own comment after inline confirmation | ✅ passed | 78 ms |
+| `CommentSection` | CommentSection authenticated user cancelling inline confirmation keeps the comment and restores the trash icon | ✅ passed | 117 ms |
+| `CommentSection` | CommentSection authenticated user shows an error message when delete fails | ✅ passed | 97 ms |
+| `CommentSection` | CommentSection onUserCommentedChange callback calls onUserCommentedChange(false) when the current user has no comments | ✅ passed | 7 ms |
+| `CommentSection` | CommentSection onUserCommentedChange callback calls onUserCommentedChange(true) when the current user has a comment | ✅ passed | 54 ms |
 | `CommentSection` | CommentSection onUserCommentedChange callback calls onUserCommentedChange(false) when user is unauthenticated | ✅ passed | 5 ms |
-| `CommentSection` | CommentSection onUserCommentedChange callback calls onUserCommentedChange(true) after the user posts a new comment | ✅ passed | 103 ms |
-| `LikeButton` | LikeButton unauthenticated user displays the like count | ✅ passed | 60 ms |
-| `LikeButton` | LikeButton unauthenticated user shows a login prompt instead of a toggle button | ✅ passed | 200 ms |
-| `LikeButton` | LikeButton unauthenticated user login prompt links to /login | ✅ passed | 38 ms |
-| `LikeButton` | LikeButton authenticated user renders a like button with the current count | ✅ passed | 57 ms |
-| `LikeButton` | LikeButton authenticated user shows 'Unlike story' label when already liked | ✅ passed | 25 ms |
-| `LikeButton` | LikeButton authenticated user optimistically increments count and calls likeStory on click | ✅ passed | 73 ms |
-| `LikeButton` | LikeButton authenticated user optimistically decrements count and calls unlikeStory when unliking | ✅ passed | 25 ms |
-| `LikeButton` | LikeButton authenticated user reverts like on API error | ✅ passed | 47 ms |
-| `LikeButton` | LikeButton authenticated user reverts unlike on API error | ✅ passed | 62 ms |
-| `MapPicker` | MapPicker renders the map container | ✅ passed | 25 ms |
-| `MapPicker` | MapPicker does not show marker when value is null | ✅ passed | 3 ms |
-| `MapPicker` | MapPicker shows marker when value is provided | ✅ passed | 4 ms |
-| `MapPicker` | MapPicker displays coordinates when value is provided | ✅ passed | 9 ms |
+| `CommentSection` | CommentSection onUserCommentedChange callback calls onUserCommentedChange(true) after the user posts a new comment | ✅ passed | 118 ms |
+| `LikeButton` | LikeButton unauthenticated user displays the like count | ✅ passed | 68 ms |
+| `LikeButton` | LikeButton unauthenticated user shows a login prompt instead of a toggle button | ✅ passed | 231 ms |
+| `LikeButton` | LikeButton unauthenticated user login prompt links to /login | ✅ passed | 20 ms |
+| `LikeButton` | LikeButton authenticated user renders a like button with the current count | ✅ passed | 41 ms |
+| `LikeButton` | LikeButton authenticated user shows 'Unlike story' label when already liked | ✅ passed | 13 ms |
+| `LikeButton` | LikeButton authenticated user optimistically increments count and calls likeStory on click | ✅ passed | 75 ms |
+| `LikeButton` | LikeButton authenticated user optimistically decrements count and calls unlikeStory when unliking | ✅ passed | 31 ms |
+| `LikeButton` | LikeButton authenticated user reverts like on API error | ✅ passed | 61 ms |
+| `LikeButton` | LikeButton authenticated user reverts unlike on API error | ✅ passed | 35 ms |
+| `MapPicker` | MapPicker renders the map container | ✅ passed | 35 ms |
+| `MapPicker` | MapPicker does not show marker when value is null | ✅ passed | 5 ms |
+| `MapPicker` | MapPicker shows marker when value is provided | ✅ passed | 5 ms |
+| `MapPicker` | MapPicker displays coordinates when value is provided | ✅ passed | 10 ms |
 | `MapPicker` | MapPicker shows instruction text when no location selected | ✅ passed | 5 ms |
-| `MapPicker` | MapPicker calls onChange when map is clicked | ✅ passed | 5 ms |
-| `MapView` | MapView renders the map container | ✅ passed | 32 ms |
-| `MapView` | MapView renders a marker for each feature in the FeatureCollection | ✅ passed | 13 ms |
-| `MapView` | MapView passes the FeatureCollection as-is to the GeoJSON layer | ✅ passed | 4 ms |
-| `MapView` | MapView does not render a GeoJSON layer when the FeatureCollection is empty | ✅ passed | 3 ms |
-| `MapView` | MapView handles a missing featureCollection prop without crashing | ✅ passed | 2 ms |
-| `MapView` | MapView shows loading overlay when loading is true | ✅ passed | 141 ms |
+| `MapPicker` | MapPicker calls onChange when map is clicked | ✅ passed | 6 ms |
+| `MapView` | MapView renders the map container | ✅ passed | 45 ms |
+| `MapView` | MapView renders a marker for each feature in the FeatureCollection | ✅ passed | 32 ms |
+| `MapView` | MapView passes the FeatureCollection as-is to the GeoJSON layer | ✅ passed | 7 ms |
+| `MapView` | MapView does not render a GeoJSON layer when the FeatureCollection is empty | ✅ passed | 4 ms |
+| `MapView` | MapView handles a missing featureCollection prop without crashing | ✅ passed | 3 ms |
+| `MapView` | MapView shows loading overlay when loading is true | ✅ passed | 147 ms |
 | `MapView` | MapView hides loading overlay when loading is false | ✅ passed | 4 ms |
 | `MapView` | MapView exposes the feature title in the marker element | ✅ passed | 6 ms |
-| `MapView` | onEachFeature binds a popup whose HTML contains title, location, time period, and a Read more link | ✅ passed | 1 ms |
+| `MapView` | onEachFeature binds a popup whose HTML contains title, location, time period, and a Read more link | ✅ passed | 2 ms |
 | `MapView` | onEachFeature omits the location line when location_name is missing | ✅ passed | 0 ms |
-| `MapView` | StoryLinkInterceptor intercepts clicks on /stories/ anchors inside the map and navigates via react-router | ✅ passed | 112 ms |
-| `StoryPopup` | StoryPopup renders title, location, and time period | ✅ passed | 34 ms |
+| `MapView` | StoryLinkInterceptor intercepts clicks on /stories/ anchors inside the map and navigates via react-router | ✅ passed | 118 ms |
+| `StoryPopup` | StoryPopup renders title, location, and time period | ✅ passed | 33 ms |
 | `StoryPopup` | StoryPopup handles missing location_name | ✅ passed | 4 ms |
 | `StoryPopup` | StoryPopup 'Read more' links to the correct story URL | ✅ passed | 4 ms |
 | `EditProfileForm` | EditProfileForm field pre-population pre-populates username | ✅ passed | 109 ms |
-| `EditProfileForm` | EditProfileForm field pre-population pre-populates first name and last name from own profile | ✅ passed | 24 ms |
-| `EditProfileForm` | EditProfileForm field pre-population pre-populates location and bio | ✅ passed | 22 ms |
-| `EditProfileForm` | EditProfileForm field pre-population pre-populates birth date | ✅ passed | 14 ms |
-| `EditProfileForm` | EditProfileForm field pre-population reflects privacy flags from profile — birth date switch is off (Private) | ✅ passed | 219 ms |
-| `EditProfileForm` | EditProfileForm field pre-population handles missing profile gracefully with empty defaults | ✅ passed | 13 ms |
-| `EditProfileForm` | EditProfileForm visibility toggles location toggle is on (Public) when is_location_public is true | ✅ passed | 68 ms |
-| `EditProfileForm` | EditProfileForm visibility toggles toggles location from Public to Private on click | ✅ passed | 158 ms |
-| `EditProfileForm` | EditProfileForm visibility toggles toggles name visibility and sends updated value on save | ✅ passed | 113 ms |
-| `EditProfileForm` | EditProfileForm photo upload shows error for unsupported file type | ✅ passed | 26 ms |
-| `EditProfileForm` | EditProfileForm photo upload shows error when file exceeds 2 MB | ✅ passed | 23 ms |
-| `EditProfileForm` | EditProfileForm photo upload shows preview image when a valid file is selected | ✅ passed | 23 ms |
-| `EditProfileForm` | EditProfileForm photo upload clears preview when Remove photo is clicked | ✅ passed | 74 ms |
-| `EditProfileForm` | EditProfileForm bio displays character counter | ✅ passed | 14 ms |
-| `EditProfileForm` | EditProfileForm bio updates counter as user types | ✅ passed | 69 ms |
-| `EditProfileForm` | EditProfileForm bio shows validation error on submit when bio exceeds 500 chars | ✅ passed | 88 ms |
-| `EditProfileForm` | EditProfileForm birth date validation shows error when birth date is in the future | ✅ passed | 69 ms |
-| `EditProfileForm` | EditProfileForm birth date validation shows error when birth date is before 1900 | ✅ passed | 67 ms |
-| `EditProfileForm` | EditProfileForm cancel calls onCancel when Cancel button is clicked | ✅ passed | 52 ms |
-| `EditProfileForm` | EditProfileForm username validation shows error and blocks save when username is empty | ✅ passed | 83 ms |
-| `EditProfileForm` | EditProfileForm username validation clears username error when user starts typing | ✅ passed | 95 ms |
-| `EditProfileForm` | EditProfileForm save flow sends all profile fields to updateProfile | ✅ passed | 46 ms |
-| `EditProfileForm` | EditProfileForm save flow calls uploadProfilePhoto before updateProfile when new photo selected | ✅ passed | 62 ms |
-| `EditProfileForm` | EditProfileForm save flow calls removeProfilePhoto before updateProfile when photo removed | ✅ passed | 110 ms |
-| `EditProfileForm` | EditProfileForm save flow does not call uploadProfilePhoto or removeProfilePhoto when photo unchanged | ✅ passed | 45 ms |
-| `EditProfileForm` | EditProfileForm save flow shows success toast and calls onSave after successful save | ✅ passed | 39 ms |
-| `EditProfileForm` | EditProfileForm save flow shows error toast when updateProfile fails | ✅ passed | 43 ms |
-| `EditProfileForm` | EditProfileForm save flow disables Cancel during save | ✅ passed | 73 ms |
+| `EditProfileForm` | EditProfileForm field pre-population pre-populates first name and last name from own profile | ✅ passed | 23 ms |
+| `EditProfileForm` | EditProfileForm field pre-population pre-populates location and bio | ✅ passed | 21 ms |
+| `EditProfileForm` | EditProfileForm field pre-population pre-populates birth date | ✅ passed | 15 ms |
+| `EditProfileForm` | EditProfileForm field pre-population reflects privacy flags from profile — birth date switch is off (Private) | ✅ passed | 237 ms |
+| `EditProfileForm` | EditProfileForm field pre-population handles missing profile gracefully with empty defaults | ✅ passed | 23 ms |
+| `EditProfileForm` | EditProfileForm visibility toggles location toggle is on (Public) when is_location_public is true | ✅ passed | 58 ms |
+| `EditProfileForm` | EditProfileForm visibility toggles toggles location from Public to Private on click | ✅ passed | 110 ms |
+| `EditProfileForm` | EditProfileForm visibility toggles toggles name visibility and sends updated value on save | ✅ passed | 142 ms |
+| `EditProfileForm` | EditProfileForm photo upload shows error for unsupported file type | ✅ passed | 39 ms |
+| `EditProfileForm` | EditProfileForm photo upload shows error when file exceeds 2 MB | ✅ passed | 44 ms |
+| `EditProfileForm` | EditProfileForm photo upload shows preview image when a valid file is selected | ✅ passed | 21 ms |
+| `EditProfileForm` | EditProfileForm photo upload clears preview when Remove photo is clicked | ✅ passed | 65 ms |
+| `EditProfileForm` | EditProfileForm bio displays character counter | ✅ passed | 15 ms |
+| `EditProfileForm` | EditProfileForm bio updates counter as user types | ✅ passed | 65 ms |
+| `EditProfileForm` | EditProfileForm bio shows validation error on submit when bio exceeds 500 chars | ✅ passed | 61 ms |
+| `EditProfileForm` | EditProfileForm birth date validation shows error when birth date is in the future | ✅ passed | 60 ms |
+| `EditProfileForm` | EditProfileForm birth date validation shows error when birth date is before 1900 | ✅ passed | 69 ms |
+| `EditProfileForm` | EditProfileForm cancel calls onCancel when Cancel button is clicked | ✅ passed | 61 ms |
+| `EditProfileForm` | EditProfileForm username validation shows error and blocks save when username is empty | ✅ passed | 65 ms |
+| `EditProfileForm` | EditProfileForm username validation clears username error when user starts typing | ✅ passed | 124 ms |
+| `EditProfileForm` | EditProfileForm save flow sends all profile fields to updateProfile | ✅ passed | 52 ms |
+| `EditProfileForm` | EditProfileForm save flow calls uploadProfilePhoto before updateProfile when new photo selected | ✅ passed | 64 ms |
+| `EditProfileForm` | EditProfileForm save flow calls removeProfilePhoto before updateProfile when photo removed | ✅ passed | 109 ms |
+| `EditProfileForm` | EditProfileForm save flow does not call uploadProfilePhoto or removeProfilePhoto when photo unchanged | ✅ passed | 64 ms |
+| `EditProfileForm` | EditProfileForm save flow shows success toast and calls onSave after successful save | ✅ passed | 45 ms |
+| `EditProfileForm` | EditProfileForm save flow shows error toast when updateProfile fails | ✅ passed | 51 ms |
+| `EditProfileForm` | EditProfileForm save flow disables Cancel during save | ✅ passed | 78 ms |
+| `ActiveFilters` | ActiveFilters renders nothing when no filters are active | ✅ passed | 39 ms |
+| `ActiveFilters` | ActiveFilters shows a chip for the search query | ✅ passed | 71 ms |
+| `ActiveFilters` | ActiveFilters shows a combined year range chip when both yearFrom and yearTo are set | ✅ passed | 8 ms |
+| `ActiveFilters` | ActiveFilters shows 'From N' chip when only yearFrom is set | ✅ passed | 11 ms |
+| `ActiveFilters` | ActiveFilters shows 'To N' chip when only yearTo is set | ✅ passed | 7 ms |
+| `ActiveFilters` | ActiveFilters shows a location chip | ✅ passed | 6 ms |
+| `ActiveFilters` | ActiveFilters shows multiple chips simultaneously | ✅ passed | 15 ms |
+| `ActiveFilters` | ActiveFilters shows a Clear all button when any filter is active | ✅ passed | 182 ms |
+| `ActiveFilters` | ActiveFilters calls onRemove('q') when search chip X is clicked | ✅ passed | 68 ms |
+| `ActiveFilters` | ActiveFilters calls onRemove('year_range') when combined year chip X is clicked | ✅ passed | 41 ms |
+| `ActiveFilters` | ActiveFilters calls onRemove('year_from') when From chip X is clicked | ✅ passed | 36 ms |
+| `ActiveFilters` | ActiveFilters calls onRemove('location') when location chip X is clicked | ✅ passed | 42 ms |
+| `ActiveFilters` | ActiveFilters calls onClearAll when Clear all button is clicked | ✅ passed | 26 ms |
+| `FilterPanel` | FilterPanel renders a Filters toggle button | ✅ passed | 262 ms |
+| `FilterPanel` | FilterPanel shows active filter count badge when activeCount > 0 | ✅ passed | 41 ms |
+| `FilterPanel` | FilterPanel panel is initially hidden | ✅ passed | 10 ms |
+| `FilterPanel` | FilterPanel opens the panel when toggle button is clicked | ✅ passed | 86 ms |
+| `FilterPanel` | FilterPanel closes the panel after clicking Apply | ✅ passed | 97 ms |
+| `FilterPanel` | FilterPanel calls onApply with entered values when Apply is clicked | ✅ passed | 322 ms |
+| `FilterPanel` | FilterPanel shows validation error when yearFrom > yearTo | ✅ passed | 230 ms |
+| `FilterPanel` | FilterPanel resets form and calls onApply with empty values when Reset filters is clicked | ✅ passed | 82 ms |
+| `FilterPanel` | FilterPanel initialises form fields from props on mount | ✅ passed | 39 ms |
+| `FilterPanel` | FilterPanel year fields are empty on first open (placeholder visible) | ✅ passed | 27 ms |
+| `FilterPanel` | FilterPanel both inputs have min=1000 and max=2030 | ✅ passed | 22 ms |
+| `FilterPanel` | FilterPanel ArrowUp on empty From year sets it to 1980 | ✅ passed | 72 ms |
+| `FilterPanel` | FilterPanel ArrowUp on empty To year sets it to 2026 | ✅ passed | 79 ms |
+| `FilterPanel` | FilterPanel shows validation error when year is below 1000 | ✅ passed | 127 ms |
+| `FilterPanel` | FilterPanel clamps typed year above 2030 to 2030 on From year field | ✅ passed | 88 ms |
+| `FilterPanel` | FilterPanel clamps typed year above 2030 to 2030 on To year field | ✅ passed | 77 ms |
+| `FilterPanel` | FilterPanel does not clamp years within valid range | ✅ passed | 81 ms |
+| `SearchBar` | SearchBar renders a search input | ✅ passed | 241 ms |
+| `SearchBar` | SearchBar shows the defaultValue in the input | ✅ passed | 36 ms |
+| `SearchBar` | SearchBar shows a clear button only when input has a value | ✅ passed | 110 ms |
+| `SearchBar` | SearchBar calls onSearch with empty string when clear button is clicked | ✅ passed | 53 ms |
+| `SearchBar` | SearchBar syncs input value when defaultValue prop changes | ✅ passed | 67 ms |
+| `SearchBar` | SearchBar debounce behaviour (fake timers) does not call onSearch immediately after input changes | ✅ passed | 30 ms |
+| `SearchBar` | SearchBar debounce behaviour (fake timers) calls onSearch after the 300 ms debounce window | ✅ passed | 17 ms |
+| `SearchBar` | SearchBar debounce behaviour (fake timers) does not call onSearch on initial mount | ✅ passed | 4 ms |
+| `SearchBar` | SearchBar debounce behaviour (fake timers) calls onSearch with the latest value after the user pauses typing | ✅ passed | 17 ms |
+| `SearchFilter` | SearchFilter renders search bar and filters button | ✅ passed | 293 ms |
+| `SearchFilter` | SearchFilter does not show active filters section when no filters are set | ✅ passed | 12 ms |
+| `SearchFilter` | SearchFilter pre-populates search input from URL param q | ✅ passed | 51 ms |
+| `SearchFilter` | SearchFilter pre-shows active filter chips from URL params | ✅ passed | 21 ms |
+| `SearchFilter` | SearchFilter pre-shows search chip from URL param q | ✅ passed | 12 ms |
+| `SearchFilter` | SearchFilter removing a chip removes it from the active filters | ✅ passed | 149 ms |
+| `SearchFilter` | SearchFilter Clear all removes all active filters | ✅ passed | 109 ms |
+| `SearchFilter` | SearchFilter shows year range chip after applying year filters via panel | ✅ passed | 250 ms |
+| `SearchFilter` | SearchFilter shows location chip after applying location filter via panel | ✅ passed | 158 ms |
+| `SearchFilter` | SearchFilter shows filter count badge on the Filters button when filters are active | ✅ passed | 25 ms |
+| `SearchFilter` | SearchFilter removing the year range chip removes it and clears search input value updates | ✅ passed | 56 ms |
 | `StoryCard` | truncateAtWord returns the original text when within the limit | ✅ passed | 2 ms |
 | `StoryCard` | truncateAtWord truncates at a word boundary and appends ellipsis | ✅ passed | 0 ms |
 | `StoryCard` | truncateAtWord does not cut mid-word when a space exists before the limit | ✅ passed | 0 ms |
@@ -437,146 +524,96 @@ _Auto-generated: 2026-05-02 21:01 UTC — [CI run](https://github.com/bounswe/bo
 | `StoryCard` | formatTimePeriod formats decade | ✅ passed | 0 ms |
 | `StoryCard` | formatTimePeriod formats year_range | ✅ passed | 0 ms |
 | `StoryCard` | formatTimePeriod returns empty string for unknown time_type | ✅ passed | 0 ms |
-| `StoryCard` | StoryCard renders the story title | ✅ passed | 96 ms |
-| `StoryCard` | StoryCard renders the location name | ✅ passed | 12 ms |
-| `StoryCard` | StoryCard renders the formatted time period | ✅ passed | 10 ms |
-| `StoryCard` | StoryCard renders preview_text with a trailing ellipsis | ✅ passed | 11 ms |
-| `StoryCard` | StoryCard renders nothing for preview when preview_text is absent | ✅ passed | 10 ms |
-| `StoryCard` | StoryCard renders the contributor name | ✅ passed | 12 ms |
-| `StoryCard` | StoryCard does not render contributor name when absent | ✅ passed | 6 ms |
-| `StoryCard` | StoryCard card link points to /stories/:id | ✅ passed | 163 ms |
-| `StoryCard` | StoryCard renders year_range time period | ✅ passed | 12 ms |
-| `StoryCard` | StoryCard renders approximate_year time period | ✅ passed | 8 ms |
-| `StoryCard` | StoryCard renders decade time period | ✅ passed | 8 ms |
-| `StoryCard` | StoryCard renders heart as not liked by default | ✅ passed | 8 ms |
-| `StoryCard` | StoryCard renders heart as liked when user_has_liked is true | ✅ passed | 6 ms |
+| `StoryCard` | StoryCard renders the story title | ✅ passed | 81 ms |
+| `StoryCard` | StoryCard renders the location name | ✅ passed | 14 ms |
+| `StoryCard` | StoryCard renders the formatted time period | ✅ passed | 13 ms |
+| `StoryCard` | StoryCard renders preview_text with a trailing ellipsis | ✅ passed | 12 ms |
+| `StoryCard` | StoryCard renders nothing for preview when preview_text is absent | ✅ passed | 9 ms |
+| `StoryCard` | StoryCard renders the contributor name | ✅ passed | 20 ms |
+| `StoryCard` | StoryCard does not render contributor name when absent | ✅ passed | 9 ms |
+| `StoryCard` | StoryCard card link points to /stories/:id | ✅ passed | 181 ms |
+| `StoryCard` | StoryCard renders year_range time period | ✅ passed | 22 ms |
+| `StoryCard` | StoryCard renders approximate_year time period | ✅ passed | 21 ms |
+| `StoryCard` | StoryCard renders decade time period | ✅ passed | 12 ms |
+| `StoryCard` | StoryCard renders heart as not liked by default | ✅ passed | 10 ms |
+| `StoryCard` | StoryCard renders heart as liked when user_has_liked is true | ✅ passed | 8 ms |
 | `StoryDetailMap` | StoryDetailMap renders the map container | ✅ passed | 38 ms |
 | `StoryDetailMap` | StoryDetailMap centers the map on the provided coordinates | ✅ passed | 5 ms |
-| `StoryDetailMap` | StoryDetailMap renders a marker at the provided coordinates | ✅ passed | 3 ms |
-| `StoryDetailMap` | StoryDetailMap uses zoom level 14 | ✅ passed | 3 ms |
-| `ActiveFilters` | ActiveFilters renders nothing when no filters are active | ✅ passed | 20 ms |
-| `ActiveFilters` | ActiveFilters shows a chip for the search query | ✅ passed | 45 ms |
-| `ActiveFilters` | ActiveFilters shows a combined year range chip when both yearFrom and yearTo are set | ✅ passed | 9 ms |
-| `ActiveFilters` | ActiveFilters shows 'From N' chip when only yearFrom is set | ✅ passed | 6 ms |
-| `ActiveFilters` | ActiveFilters shows 'To N' chip when only yearTo is set | ✅ passed | 6 ms |
-| `ActiveFilters` | ActiveFilters shows a location chip | ✅ passed | 7 ms |
-| `ActiveFilters` | ActiveFilters shows multiple chips simultaneously | ✅ passed | 14 ms |
-| `ActiveFilters` | ActiveFilters shows a Clear all button when any filter is active | ✅ passed | 199 ms |
-| `ActiveFilters` | ActiveFilters calls onRemove('q') when search chip X is clicked | ✅ passed | 76 ms |
-| `ActiveFilters` | ActiveFilters calls onRemove('year_range') when combined year chip X is clicked | ✅ passed | 50 ms |
-| `ActiveFilters` | ActiveFilters calls onRemove('year_from') when From chip X is clicked | ✅ passed | 39 ms |
-| `ActiveFilters` | ActiveFilters calls onRemove('location') when location chip X is clicked | ✅ passed | 42 ms |
-| `ActiveFilters` | ActiveFilters calls onClearAll when Clear all button is clicked | ✅ passed | 47 ms |
-| `FilterPanel` | FilterPanel renders a Filters toggle button | ✅ passed | 236 ms |
-| `FilterPanel` | FilterPanel shows active filter count badge when activeCount > 0 | ✅ passed | 43 ms |
-| `FilterPanel` | FilterPanel panel is initially hidden | ✅ passed | 6 ms |
-| `FilterPanel` | FilterPanel opens the panel when toggle button is clicked | ✅ passed | 97 ms |
-| `FilterPanel` | FilterPanel closes the panel after clicking Apply | ✅ passed | 121 ms |
-| `FilterPanel` | FilterPanel calls onApply with entered values when Apply is clicked | ✅ passed | 364 ms |
-| `FilterPanel` | FilterPanel shows validation error when yearFrom > yearTo | ✅ passed | 265 ms |
-| `FilterPanel` | FilterPanel resets form and calls onApply with empty values when Reset filters is clicked | ✅ passed | 68 ms |
-| `FilterPanel` | FilterPanel initialises form fields from props on mount | ✅ passed | 30 ms |
-| `FilterPanel` | FilterPanel year fields are empty on first open (placeholder visible) | ✅ passed | 34 ms |
-| `FilterPanel` | FilterPanel both inputs have min=1000 and max=2030 | ✅ passed | 33 ms |
-| `FilterPanel` | FilterPanel ArrowUp on empty From year sets it to 1980 | ✅ passed | 74 ms |
-| `FilterPanel` | FilterPanel ArrowUp on empty To year sets it to 2026 | ✅ passed | 69 ms |
-| `FilterPanel` | FilterPanel shows validation error when year is below 1000 | ✅ passed | 112 ms |
-| `FilterPanel` | FilterPanel clamps typed year above 2030 to 2030 on From year field | ✅ passed | 70 ms |
-| `FilterPanel` | FilterPanel clamps typed year above 2030 to 2030 on To year field | ✅ passed | 60 ms |
-| `FilterPanel` | FilterPanel does not clamp years within valid range | ✅ passed | 72 ms |
-| `SearchBar` | SearchBar renders a search input | ✅ passed | 207 ms |
-| `SearchBar` | SearchBar shows the defaultValue in the input | ✅ passed | 40 ms |
-| `SearchBar` | SearchBar shows a clear button only when input has a value | ✅ passed | 134 ms |
-| `SearchBar` | SearchBar calls onSearch with empty string when clear button is clicked | ✅ passed | 33 ms |
-| `SearchBar` | SearchBar syncs input value when defaultValue prop changes | ✅ passed | 45 ms |
-| `SearchBar` | SearchBar debounce behaviour (fake timers) does not call onSearch immediately after input changes | ✅ passed | 19 ms |
-| `SearchBar` | SearchBar debounce behaviour (fake timers) calls onSearch after the 300 ms debounce window | ✅ passed | 13 ms |
-| `SearchBar` | SearchBar debounce behaviour (fake timers) does not call onSearch on initial mount | ✅ passed | 4 ms |
-| `SearchBar` | SearchBar debounce behaviour (fake timers) calls onSearch with the latest value after the user pauses typing | ✅ passed | 14 ms |
-| `SearchFilter` | SearchFilter renders search bar and filters button | ✅ passed | 272 ms |
-| `SearchFilter` | SearchFilter does not show active filters section when no filters are set | ✅ passed | 14 ms |
-| `SearchFilter` | SearchFilter pre-populates search input from URL param q | ✅ passed | 40 ms |
-| `SearchFilter` | SearchFilter pre-shows active filter chips from URL params | ✅ passed | 21 ms |
-| `SearchFilter` | SearchFilter pre-shows search chip from URL param q | ✅ passed | 15 ms |
-| `SearchFilter` | SearchFilter removing a chip removes it from the active filters | ✅ passed | 131 ms |
-| `SearchFilter` | SearchFilter Clear all removes all active filters | ✅ passed | 83 ms |
-| `SearchFilter` | SearchFilter shows year range chip after applying year filters via panel | ✅ passed | 282 ms |
-| `SearchFilter` | SearchFilter shows location chip after applying location filter via panel | ✅ passed | 164 ms |
-| `SearchFilter` | SearchFilter shows filter count badge on the Filters button when filters are active | ✅ passed | 30 ms |
-| `SearchFilter` | SearchFilter removing the year range chip removes it and clears search input value updates | ✅ passed | 55 ms |
-| `TagChip` | TagChip renders the tag name | ✅ passed | 64 ms |
-| `TagChip` | TagChip renders as a link to /tags/:slug when no onRemove | ✅ passed | 167 ms |
-| `TagChip` | TagChip renders a remove button when onRemove is provided | ✅ passed | 39 ms |
-| `TagChip` | TagChip calls onRemove with the tag when X is clicked | ✅ passed | 50 ms |
+| `StoryDetailMap` | StoryDetailMap renders a marker at the provided coordinates | ✅ passed | 4 ms |
+| `StoryDetailMap` | StoryDetailMap uses zoom level 14 | ✅ passed | 4 ms |
+| `StructuredData` | StructuredData renders a <script type='application/ld+json'> tag | ✅ passed | 42 ms |
+| `StructuredData` | StructuredData returns null when neither story nor user is provided | ✅ passed | 2 ms |
+| `StructuredData` | StructuredData escapes </script> sequences in user-supplied content | ✅ passed | 4 ms |
+| `StructuredData` | StructuredData story mapping includes author.name when contributor_name is present | ✅ passed | 5 ms |
+| `StructuredData` | StructuredData story mapping omits author entirely when contributor_name is null (anonymous story) | ✅ passed | 3 ms |
+| `StructuredData` | StructuredData story mapping does not emit image/audio/video keys when there are no media items | ✅ passed | 6 ms |
+| `StructuredData` | StructuredData story mapping does not emit keywords when tags are absent or empty | ✅ passed | 6 ms |
+| `StructuredData` | StructuredData story mapping emits keywords when tags are provided | ✅ passed | 5 ms |
+| `StructuredData` | StructuredData story mapping splits mixed media items into image/audio/video arrays | ✅ passed | 4 ms |
+| `StructuredData` | StructuredData story mapping temporal coverage derivation exact_year yields the year as a string | ✅ passed | 4 ms |
+| `StructuredData` | StructuredData story mapping temporal coverage derivation approximate_year yields the year as a string | ✅ passed | 4 ms |
+| `StructuredData` | StructuredData story mapping temporal coverage derivation decade yields start/end of the decade | ✅ passed | 3 ms |
+| `StructuredData` | StructuredData story mapping temporal coverage derivation year_range yields start/end | ✅ passed | 4 ms |
+| `StructuredData` | StructuredData story mapping temporal coverage derivation prefers temporal_coverage_iso8601 from the API over derivation | ✅ passed | 3 ms |
+| `StructuredData` | StructuredData user mapping emits Person with name and the canonical @id | ✅ passed | 3 ms |
+| `StructuredData` | StructuredData user mapping omits name when username is null (privacy) | ✅ passed | 2 ms |
+| `TagChip` | TagChip renders the tag name | ✅ passed | 90 ms |
+| `TagChip` | TagChip renders as a link to /tags/:slug when no onRemove | ✅ passed | 172 ms |
+| `TagChip` | TagChip renders a remove button when onRemove is provided | ✅ passed | 46 ms |
+| `TagChip` | TagChip calls onRemove with the tag when X is clicked | ✅ passed | 71 ms |
 | `TagInput` | toSlug lowercases text | ✅ passed | 2 ms |
 | `TagInput` | toSlug replaces spaces with hyphens | ✅ passed | 0 ms |
-| `TagInput` | toSlug removes non-alphanumeric characters | ✅ passed | 0 ms |
+| `TagInput` | toSlug removes non-alphanumeric characters | ✅ passed | 1 ms |
 | `TagInput` | toSlug collapses multiple hyphens | ✅ passed | 0 ms |
 | `TagInput` | toSlug strips leading/trailing hyphens | ✅ passed | 0 ms |
 | `TagInput` | getTagColorClass returns a non-empty class string | ✅ passed | 0 ms |
 | `TagInput` | getTagColorClass returns the same color for the same tag name | ✅ passed | 0 ms |
-| `TagInput` | TagInput renders the Add tag button when fewer than 3 tags are selected | ✅ passed | 254 ms |
-| `TagInput` | TagInput hides the Add tag button when 3 tags are selected | ✅ passed | 81 ms |
-| `TagInput` | TagInput opens the panel and focuses the search input when Add tag is clicked | ✅ passed | 104 ms |
-| `TagInput` | TagInput fetches all tags immediately when the panel opens | ✅ passed | 94 ms |
-| `TagInput` | TagInput filters the list as the user types | ✅ passed | 448 ms |
-| `TagInput` | TagInput calls onChange with the selected tag when an option is clicked | ✅ passed | 76 ms |
-| `TagInput` | TagInput shows a Create option for text with no exact match | ✅ passed | 114 ms |
-| `TagInput` | TagInput auto-formats to slug and calls createOrGetTag when Create is clicked | ✅ passed | 130 ms |
-| `TagInput` | TagInput closes the panel after the 3rd tag is added | ✅ passed | 81 ms |
-| `TagInput` | TagInput renders selected tags as chips with a remove button | ✅ passed | 26 ms |
-| `TagInput` | TagInput calls onChange without the removed tag when X is clicked | ✅ passed | 32 ms |
+| `TagInput` | TagInput renders the Add tag button when fewer than 3 tags are selected | ✅ passed | 212 ms |
+| `TagInput` | TagInput hides the Add tag button when 3 tags are selected | ✅ passed | 85 ms |
+| `TagInput` | TagInput opens the panel and focuses the search input when Add tag is clicked | ✅ passed | 113 ms |
+| `TagInput` | TagInput fetches all tags immediately when the panel opens | ✅ passed | 78 ms |
+| `TagInput` | TagInput filters the list as the user types | ✅ passed | 429 ms |
+| `TagInput` | TagInput calls onChange with the selected tag when an option is clicked | ✅ passed | 73 ms |
+| `TagInput` | TagInput shows a Create option for text with no exact match | ✅ passed | 112 ms |
+| `TagInput` | TagInput auto-formats to slug and calls createOrGetTag when Create is clicked | ✅ passed | 135 ms |
+| `TagInput` | TagInput closes the panel after the 3rd tag is added | ✅ passed | 80 ms |
+| `TagInput` | TagInput renders selected tags as chips with a remove button | ✅ passed | 35 ms |
+| `TagInput` | TagInput calls onChange without the removed tag when X is clicked | ✅ passed | 58 ms |
 | `TagInput` | TagInput excludes already-selected tags from the suggestion list | ✅ passed | 58 ms |
-| `StructuredData` | StructuredData renders a <script type='application/ld+json'> tag | ✅ passed | 33 ms |
-| `StructuredData` | StructuredData returns null when neither story nor user is provided | ✅ passed | 1 ms |
-| `StructuredData` | StructuredData escapes </script> sequences in user-supplied content | ✅ passed | 4 ms |
-| `StructuredData` | StructuredData story mapping includes author.name when contributor_name is present | ✅ passed | 5 ms |
-| `StructuredData` | StructuredData story mapping omits author entirely when contributor_name is null (anonymous story) | ✅ passed | 3 ms |
-| `StructuredData` | StructuredData story mapping does not emit image/audio/video keys when there are no media items | ✅ passed | 4 ms |
-| `StructuredData` | StructuredData story mapping does not emit keywords when tags are absent or empty | ✅ passed | 7 ms |
-| `StructuredData` | StructuredData story mapping emits keywords when tags are provided | ✅ passed | 3 ms |
-| `StructuredData` | StructuredData story mapping splits mixed media items into image/audio/video arrays | ✅ passed | 4 ms |
-| `StructuredData` | StructuredData story mapping temporal coverage derivation exact_year yields the year as a string | ✅ passed | 4 ms |
-| `StructuredData` | StructuredData story mapping temporal coverage derivation approximate_year yields the year as a string | ✅ passed | 3 ms |
-| `StructuredData` | StructuredData story mapping temporal coverage derivation decade yields start/end of the decade | ✅ passed | 4 ms |
-| `StructuredData` | StructuredData story mapping temporal coverage derivation year_range yields start/end | ✅ passed | 2 ms |
-| `StructuredData` | StructuredData story mapping temporal coverage derivation prefers temporal_coverage_iso8601 from the API over derivation | ✅ passed | 1 ms |
-| `StructuredData` | StructuredData user mapping emits Person with name and the canonical @id | ✅ passed | 1 ms |
-| `StructuredData` | StructuredData user mapping omits name when username is null (privacy) | ✅ passed | 1 ms |
-| `EmptyState` | EmptyState renders with default props | ✅ passed | 61 ms |
-| `EmptyState` | EmptyState displays a custom title | ✅ passed | 7 ms |
-| `EmptyState` | EmptyState displays a custom message | ✅ passed | 20 ms |
-| `EmptyState` | EmptyState does not render CTA button when actionLabel/onAction are not provided | ✅ passed | 17 ms |
-| `EmptyState` | EmptyState renders CTA button when actionLabel and onAction are provided | ✅ passed | 196 ms |
-| `EmptyState` | EmptyState calls onAction when CTA button is clicked | ✅ passed | 50 ms |
-| `EmptyState` | EmptyState accepts a custom icon component | ✅ passed | 3 ms |
-| `EmptyState` | EmptyState does not render CTA if only actionLabel is given without onAction | ✅ passed | 3 ms |
-| `ErrorState` | ErrorState renders with default props | ✅ passed | 225 ms |
-| `ErrorState` | ErrorState displays a custom title | ✅ passed | 5 ms |
-| `ErrorState` | ErrorState displays a custom message | ✅ passed | 3 ms |
-| `ErrorState` | ErrorState does not render retry button when onRetry is not provided | ✅ passed | 4 ms |
-| `ErrorState` | ErrorState renders retry button when onRetry is provided | ✅ passed | 35 ms |
-| `ErrorState` | ErrorState calls onRetry when retry button is clicked | ✅ passed | 56 ms |
-| `ErrorState` | ErrorState displays a custom retry label | ✅ passed | 21 ms |
-| `ErrorState` | ErrorState has role=alert for accessibility | ✅ passed | 23 ms |
+| `EmptyState` | EmptyState renders with default props | ✅ passed | 68 ms |
+| `EmptyState` | EmptyState displays a custom title | ✅ passed | 8 ms |
+| `EmptyState` | EmptyState displays a custom message | ✅ passed | 6 ms |
+| `EmptyState` | EmptyState does not render CTA button when actionLabel/onAction are not provided | ✅ passed | 13 ms |
+| `EmptyState` | EmptyState renders CTA button when actionLabel and onAction are provided | ✅ passed | 199 ms |
+| `EmptyState` | EmptyState calls onAction when CTA button is clicked | ✅ passed | 78 ms |
+| `EmptyState` | EmptyState accepts a custom icon component | ✅ passed | 11 ms |
+| `EmptyState` | EmptyState does not render CTA if only actionLabel is given without onAction | ✅ passed | 7 ms |
+| `ErrorState` | ErrorState renders with default props | ✅ passed | 239 ms |
+| `ErrorState` | ErrorState displays a custom title | ✅ passed | 9 ms |
+| `ErrorState` | ErrorState displays a custom message | ✅ passed | 6 ms |
+| `ErrorState` | ErrorState does not render retry button when onRetry is not provided | ✅ passed | 10 ms |
+| `ErrorState` | ErrorState renders retry button when onRetry is provided | ✅ passed | 41 ms |
+| `ErrorState` | ErrorState calls onRetry when retry button is clicked | ✅ passed | 61 ms |
+| `ErrorState` | ErrorState displays a custom retry label | ✅ passed | 22 ms |
+| `ErrorState` | ErrorState has role=alert for accessibility | ✅ passed | 15 ms |
 | `LoadingSkeleton` | Skeleton renders without crashing | ✅ passed | 57 ms |
 | `LoadingSkeleton` | Skeleton has animate-pulse class | ✅ passed | 3 ms |
-| `LoadingSkeleton` | Skeleton merges custom className | ✅ passed | 3 ms |
-| `LoadingSkeleton` | SkeletonCard renders multiple skeleton blocks | ✅ passed | 6 ms |
-| `LoadingSkeleton` | SkeletonPage renders without crashing | ✅ passed | 10 ms |
-| `LoadingSpinner` | LoadingSpinner renders with default props | ✅ passed | 208 ms |
-| `LoadingSpinner` | LoadingSpinner displays a custom message | ✅ passed | 7 ms |
-| `LoadingSpinner` | LoadingSpinner renders screen-reader text when no message is provided | ✅ passed | 3 ms |
-| `LoadingSpinner` | LoadingSpinner applies fullPage class when fullPage prop is true | ✅ passed | 3 ms |
-| `LoadingSpinner` | LoadingSpinner does not apply fullPage class by default | ✅ passed | 2 ms |
-| `LoadingSpinner` | LoadingSpinner merges custom className | ✅ passed | 2 ms |
-| `Toaster` | Toaster renders nothing when there are no toasts | ✅ passed | 27 ms |
-| `Toaster` | Toaster shows a success toast | ✅ passed | 272 ms |
-| `Toaster` | Toaster shows an error toast | ✅ passed | 64 ms |
-| `Toaster` | Toaster shows an info toast | ✅ passed | 44 ms |
-| `Toaster` | Toaster dismisses a toast when the dismiss button is clicked | ✅ passed | 92 ms |
-| `Toaster` | Toaster auto-dismisses after the specified duration | ✅ passed | 13 ms |
-| `Toaster` | useToast throws when used outside ToastProvider | ✅ passed | 8 ms |
+| `LoadingSkeleton` | Skeleton merges custom className | ✅ passed | 5 ms |
+| `LoadingSkeleton` | SkeletonCard renders multiple skeleton blocks | ✅ passed | 8 ms |
+| `LoadingSkeleton` | SkeletonPage renders without crashing | ✅ passed | 25 ms |
+| `LoadingSpinner` | LoadingSpinner renders with default props | ✅ passed | 246 ms |
+| `LoadingSpinner` | LoadingSpinner displays a custom message | ✅ passed | 10 ms |
+| `LoadingSpinner` | LoadingSpinner renders screen-reader text when no message is provided | ✅ passed | 5 ms |
+| `LoadingSpinner` | LoadingSpinner applies fullPage class when fullPage prop is true | ✅ passed | 5 ms |
+| `LoadingSpinner` | LoadingSpinner does not apply fullPage class by default | ✅ passed | 4 ms |
+| `LoadingSpinner` | LoadingSpinner merges custom className | ✅ passed | 3 ms |
+| `Toaster` | Toaster renders nothing when there are no toasts | ✅ passed | 37 ms |
+| `Toaster` | Toaster shows a success toast | ✅ passed | 257 ms |
+| `Toaster` | Toaster shows an error toast | ✅ passed | 63 ms |
+| `Toaster` | Toaster shows an info toast | ✅ passed | 71 ms |
+| `Toaster` | Toaster dismisses a toast when the dismiss button is clicked | ✅ passed | 110 ms |
+| `Toaster` | Toaster auto-dismisses after the specified duration | ✅ passed | 15 ms |
+| `Toaster` | useToast throws when used outside ToastProvider | ✅ passed | 9 ms |
 
 </details>
 
