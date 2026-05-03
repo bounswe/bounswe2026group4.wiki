@@ -1,12 +1,12 @@
 # Backend Generated Unit Test Reports
 
-_Auto-generated: 2026-05-03 18:11 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/25286777192)_
+_Auto-generated: 2026-05-03 19:56 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/25289175359)_
 
 **[📄 View full HTML report](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/bounswe/bounswe2026group4/Backend-Generated-Unit-Test-Reports.html)**
 
 ---
 
-**✅ All passed** &nbsp;·&nbsp; 1343 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 1343 total &nbsp;·&nbsp; 16.99 s
+**✅ All passed** &nbsp;·&nbsp; 1371 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 1371 total &nbsp;·&nbsp; 24.43 s
 
 <details>
 <summary>Full test list</summary>
@@ -958,7 +958,7 @@ _Auto-generated: 2026-05-03 18:11 UTC — [CI run](https://github.com/bounswe/bo
 | `TestRegisterUser::test_creates_user` | ✅ passed | 0 ms |
 | `TestRegisterUser::test_password_is_hashed` | ✅ passed | 0 ms |
 | `TestRegisterUser::test_creates_verification_code` | ✅ passed | 0 ms |
-| `TestRegisterUser::test_user_is_active_on_registration` | ✅ passed | 0 ms |
+| `TestRegisterUser::test_user_is_inactive_on_registration` | ✅ passed | 0 ms |
 | `TestRegisterUser::test_email_is_not_verified_on_registration` | ✅ passed | 0 ms |
 | `TestRegisterUser::test_register_user_awards_registration_badge_when_seeded` | ✅ passed | 0 ms |
 | `TestRegisterUser::test_register_user_does_not_fail_without_registration_badge_seeded` | ✅ passed | 0 ms |
@@ -1062,12 +1062,21 @@ _Auto-generated: 2026-05-03 18:11 UTC — [CI run](https://github.com/bounswe/bo
 | `TestResetPassword::test_expired_token_raises_validation_error` | ✅ passed | 0 ms |
 | `TestResetPassword::test_used_token_cannot_be_reused` | ✅ passed | 0 ms |
 | `TestResetPassword::test_blacklists_outstanding_jwt_tokens` | ✅ passed | 0 ms |
+| `TestResendVerification::test_creates_new_code_for_unverified_user` | ✅ passed | 0 ms |
+| `TestResendVerification::test_sends_verification_email` | ✅ passed | 0 ms |
+| `TestResendVerification::test_invalidates_old_unused_codes_before_creating_new` | ✅ passed | 0 ms |
+| `TestResendVerification::test_only_latest_code_is_valid_after_resend` | ✅ passed | 0 ms |
+| `TestResendVerification::test_noop_for_unknown_email` | ✅ passed | 0 ms |
+| `TestResendVerification::test_noop_for_already_active_user` | ✅ passed | 0 ms |
+| `TestResendVerification::test_noop_for_already_verified_user` | ✅ passed | 0 ms |
 | `TestRegisterView::test_register_success` | ✅ passed | 0 ms |
 | `TestRegisterView::test_register_creates_user_in_db` | ✅ passed | 0 ms |
 | `TestRegisterView::test_register_duplicate_email_returns_400` | ✅ passed | 0 ms |
 | `TestRegisterView::test_register_weak_password_returns_400` | ✅ passed | 0 ms |
 | `TestRegisterView::test_register_mismatched_passwords_returns_400` | ✅ passed | 0 ms |
 | `TestRegisterView::test_response_does_not_contain_password` | ✅ passed | 0 ms |
+| `TestRegisterView::test_register_creates_user_as_inactive` | ✅ passed | 0 ms |
+| `TestRegisterView::test_registered_user_cannot_login_before_verification` | ✅ passed | 0 ms |
 | `TestLoginView::test_login_success_returns_tokens` | ✅ passed | 0 ms |
 | `TestLoginView::test_login_returns_user_info` | ✅ passed | 0 ms |
 | `TestLoginView::test_login_wrong_password_returns_401` | ✅ passed | 0 ms |
@@ -1207,6 +1216,25 @@ _Auto-generated: 2026-05-03 18:11 UTC — [CI run](https://github.com/bounswe/bo
 | `TestPasswordResetConfirmView::test_mismatched_passwords_returns_400` | ✅ passed | 0 ms |
 | `TestPasswordResetConfirmView::test_missing_token_returns_400` | ✅ passed | 0 ms |
 | `TestPasswordResetConfirmView::test_weak_password_returns_400` | ✅ passed | 0 ms |
+| `TestVerifyEmailView::test_valid_code_returns_200` | ✅ passed | 0 ms |
+| `TestVerifyEmailView::test_valid_code_activates_user` | ✅ passed | 0 ms |
+| `TestVerifyEmailView::test_valid_code_sets_is_email_verified` | ✅ passed | 0 ms |
+| `TestVerifyEmailView::test_valid_code_marks_code_as_used` | ✅ passed | 0 ms |
+| `TestVerifyEmailView::test_user_can_login_after_verification` | ✅ passed | 0 ms |
+| `TestVerifyEmailView::test_wrong_code_returns_400` | ✅ passed | 0 ms |
+| `TestVerifyEmailView::test_unknown_email_returns_400` | ✅ passed | 0 ms |
+| `TestVerifyEmailView::test_expired_code_returns_400` | ✅ passed | 0 ms |
+| `TestVerifyEmailView::test_used_code_cannot_be_reused` | ✅ passed | 0 ms |
+| `TestVerifyEmailView::test_missing_email_returns_400` | ✅ passed | 0 ms |
+| `TestVerifyEmailView::test_missing_code_returns_400` | ✅ passed | 0 ms |
+| `TestVerifyEmailView::test_code_wrong_length_returns_400` | ✅ passed | 0 ms |
+| `TestResendVerificationView::test_returns_200_for_unverified_email` | ✅ passed | 0 ms |
+| `TestResendVerificationView::test_creates_new_verification_code_and_invalidates_old` | ✅ passed | 0 ms |
+| `TestResendVerificationView::test_sends_email` | ✅ passed | 0 ms |
+| `TestResendVerificationView::test_returns_200_for_unknown_email` | ✅ passed | 0 ms |
+| `TestResendVerificationView::test_returns_200_for_already_verified_email` | ✅ passed | 0 ms |
+| `TestResendVerificationView::test_does_not_create_code_for_already_verified_email` | ✅ passed | 0 ms |
+| `TestResendVerificationView::test_missing_email_returns_400` | ✅ passed | 0 ms |
 | `TestCommentCreateSerializer::test_create_serializer_valid` | ✅ passed | 0 ms |
 | `TestCommentCreateSerializer::test_create_serializer_blank_text_fails` | ✅ passed | 0 ms |
 | `TestCommentCreateSerializer::test_create_serializer_missing_text_fails` | ✅ passed | 0 ms |
