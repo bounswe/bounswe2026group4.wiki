@@ -1,12 +1,12 @@
 # Backend Generated Unit Test Reports
 
-_Auto-generated: 2026-05-03 11:31 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/25277900313)_
+_Auto-generated: 2026-05-03 11:47 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/25278245681)_
 
 **[📄 View full HTML report](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/bounswe/bounswe2026group4/Backend-Generated-Unit-Test-Reports.html)**
 
 ---
 
-**✅ All passed** &nbsp;·&nbsp; 1267 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 1267 total &nbsp;·&nbsp; 15.50 s
+**✅ All passed** &nbsp;·&nbsp; 1270 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 1270 total &nbsp;·&nbsp; 15.16 s
 
 <details>
 <summary>Full test list</summary>
@@ -467,6 +467,9 @@ _Auto-generated: 2026-05-03 11:31 UTC — [CI run](https://github.com/bounswe/bo
 | `TestGetStorySearch::test_get_story_search_filters_by_location` | ✅ passed | 0 ms |
 | `TestGetStorySearch::test_get_story_search_excludes_non_matching_location` | ✅ passed | 0 ms |
 | `TestGetStorySearch::test_get_story_search_combined_text_year_and_location` | ✅ passed | 0 ms |
+| `TestGetStorySearch::test_get_story_search_sorts_by_most_recent` | ✅ passed | 0 ms |
+| `TestGetStorySearch::test_get_story_search_sorts_by_most_popular` | ✅ passed | 0 ms |
+| `TestGetStorySearch::test_get_story_search_sorts_by_most_recent_with_same_number_of_likes_when_sorted_by_popularity` | ✅ passed | 0 ms |
 | `TestGetStoryFeedTagFilter::test_feed_tag_filter_returns_matching_stories` | ✅ passed | 0 ms |
 | `TestGetStoryFeedTagFilter::test_feed_tag_filter_excludes_non_matching_stories` | ✅ passed | 0 ms |
 | `TestGetStoryFeedTagFilter::test_feed_tag_filter_is_case_insensitive` | ✅ passed | 0 ms |

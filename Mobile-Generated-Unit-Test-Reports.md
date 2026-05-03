@@ -1,173 +1,173 @@
 # Mobile Generated Unit Test Reports
 
-_Auto-generated: 2026-05-03 11:31 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/25277900313)_
+_Auto-generated: 2026-05-03 11:47 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/25278245681)_
 
 **[📄 View full HTML report](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/bounswe/bounswe2026group4/Mobile-Generated-Unit-Test-Reports.html)**
 
 ---
 
-**✅ All passed** &nbsp;·&nbsp; 285 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 285 total &nbsp;·&nbsp; 37.91 s
+**✅ All passed** &nbsp;·&nbsp; 285 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 285 total &nbsp;·&nbsp; 37.78 s
 
 <details>
 <summary>Full test list</summary>
 
 | Suite | Test | Status | Duration |
 |-------|------|--------|----------|
-| `ProfileScreen` | ProfileScreen renders a loading state while profile data is being fetched | ✅ passed | 2.34 s |
-| `ProfileScreen` | ProfileScreen opens the edit profile form with photo actions and privacy toggles | ✅ passed | 1.39 s |
-| `ProfileScreen` | ProfileScreen shows the saved full name on the profile header when available | ✅ passed | 60 ms |
-| `ProfileScreen` | ProfileScreen shows the saved birth date on the signed-in user profile | ✅ passed | 56 ms |
-| `ProfileScreen` | ProfileScreen renders saved stories on the signed-in user profile | ✅ passed | 127 ms |
-| `ProfileScreen` | ProfileScreen scrolls to the saved stories section when the saved stat is pressed | ✅ passed | 69 ms |
-| `ProfileScreen` | ProfileScreen opens a saved story from the profile saved list | ✅ passed | 121 ms |
-| `ProfileScreen` | ProfileScreen removes a saved story with an optimistic update and confirmation toast | ✅ passed | 174 ms |
-| `ProfileScreen` | ProfileScreen restores a saved story when removing the bookmark fails | ✅ passed | 180 ms |
+| `ProfileScreen` | ProfileScreen renders a loading state while profile data is being fetched | ✅ passed | 2.29 s |
+| `ProfileScreen` | ProfileScreen opens the edit profile form with photo actions and privacy toggles | ✅ passed | 1.38 s |
+| `ProfileScreen` | ProfileScreen shows the saved full name on the profile header when available | ✅ passed | 59 ms |
+| `ProfileScreen` | ProfileScreen shows the saved birth date on the signed-in user profile | ✅ passed | 57 ms |
+| `ProfileScreen` | ProfileScreen renders saved stories on the signed-in user profile | ✅ passed | 122 ms |
+| `ProfileScreen` | ProfileScreen scrolls to the saved stories section when the saved stat is pressed | ✅ passed | 70 ms |
+| `ProfileScreen` | ProfileScreen opens a saved story from the profile saved list | ✅ passed | 118 ms |
+| `ProfileScreen` | ProfileScreen removes a saved story with an optimistic update and confirmation toast | ✅ passed | 175 ms |
+| `ProfileScreen` | ProfileScreen restores a saved story when removing the bookmark fails | ✅ passed | 174 ms |
 | `ProfileScreen` | ProfileScreen shows the saved stories empty state and browse action | ✅ passed | 116 ms |
-| `ProfileScreen` | ProfileScreen loads more saved stories when more bookmark pages exist | ✅ passed | 173 ms |
-| `ProfileScreen` | ProfileScreen falls back to the public birth year on the signed-in user profile when the full date is unavailable | ✅ passed | 57 ms |
-| `ProfileScreen` | ProfileScreen shows a photo preview after selecting a valid image and can remove it before saving | ✅ passed | 113 ms |
+| `ProfileScreen` | ProfileScreen loads more saved stories when more bookmark pages exist | ✅ passed | 169 ms |
+| `ProfileScreen` | ProfileScreen falls back to the public birth year on the signed-in user profile when the full date is unavailable | ✅ passed | 56 ms |
+| `ProfileScreen` | ProfileScreen shows a photo preview after selecting a valid image and can remove it before saving | ✅ passed | 110 ms |
 | `ProfileScreen` | ProfileScreen validates selected photo type and size before save | ✅ passed | 197 ms |
-| `ProfileScreen` | ProfileScreen validates bio length and birth date range before saving | ✅ passed | 104 ms |
-| `ProfileScreen` | ProfileScreen saves profile changes, uploads the photo, and updates auth user state | ✅ passed | 225 ms |
-| `ProfileScreen` | ProfileScreen renders public profile fields returned by the API and falls back to anonymous user when username is hidden | ✅ passed | 110 ms |
-| `ProfileScreen` | ProfileScreen does not render a follow button on the user own profile | ✅ passed | 55 ms |
-| `ProfileScreen` | ProfileScreen renders authenticated not-following state and optimistically follows | ✅ passed | 66 ms |
-| `ProfileScreen` | ProfileScreen keeps the following state after leaving and returning when the profile response omits it | ✅ passed | 118 ms |
-| `ProfileScreen` | ProfileScreen infers following state from followers when the profile response omits it | ✅ passed | 55 ms |
-| `ProfileScreen` | ProfileScreen renders authenticated following state and rolls back when unfollow fails | ✅ passed | 112 ms |
-| `ProfileScreen` | ProfileScreen renders unauthenticated follow state as a login prompt | ✅ passed | 56 ms |
+| `ProfileScreen` | ProfileScreen validates bio length and birth date range before saving | ✅ passed | 98 ms |
+| `ProfileScreen` | ProfileScreen saves profile changes, uploads the photo, and updates auth user state | ✅ passed | 212 ms |
+| `ProfileScreen` | ProfileScreen renders public profile fields returned by the API and falls back to anonymous user when username is hidden | ✅ passed | 109 ms |
+| `ProfileScreen` | ProfileScreen does not render a follow button on the user own profile | ✅ passed | 54 ms |
+| `ProfileScreen` | ProfileScreen renders authenticated not-following state and optimistically follows | ✅ passed | 65 ms |
+| `ProfileScreen` | ProfileScreen keeps the following state after leaving and returning when the profile response omits it | ✅ passed | 121 ms |
+| `ProfileScreen` | ProfileScreen infers following state from followers when the profile response omits it | ✅ passed | 54 ms |
+| `ProfileScreen` | ProfileScreen renders authenticated following state and rolls back when unfollow fails | ✅ passed | 110 ms |
+| `ProfileScreen` | ProfileScreen renders unauthenticated follow state as a login prompt | ✅ passed | 57 ms |
 | `ProfileScreen` | ProfileScreen opens followers list and navigates from a list entry | ✅ passed | 118 ms |
-| `ProfileScreen` | ProfileScreen does not navigate when a follower row is dragged like a scroll gesture | ✅ passed | 113 ms |
-| `ProfileScreen` | ProfileScreen shows the signed-in follower with the local username and You label when public username is hidden | ✅ passed | 69 ms |
-| `ProfileScreen` | ProfileScreen shows the bio privacy pending note in the edit form | ✅ passed | 69 ms |
-| `ProfileScreen` | ProfileScreen shows an error state when profile loading fails | ✅ passed | 55 ms |
-| `ProfileScreen` | ProfileScreen renders delete account action and requires password before deletion | ✅ passed | 77 ms |
-| `ProfileScreen` | ProfileScreen can dismiss the delete account modal without triggering deletion | ✅ passed | 68 ms |
-| `StoryScreen` | StoryScreen renders loading state while fetching the story | ✅ passed | 9 ms |
-| `StoryScreen` | StoryScreen renders the full narrative, metadata, media, and comments | ✅ passed | 68 ms |
-| `StoryScreen` | StoryScreen renders audio and video media on story detail | ✅ passed | 55 ms |
+| `ProfileScreen` | ProfileScreen does not navigate when a follower row is dragged like a scroll gesture | ✅ passed | 114 ms |
+| `ProfileScreen` | ProfileScreen shows the signed-in follower with the local username and You label when public username is hidden | ✅ passed | 67 ms |
+| `ProfileScreen` | ProfileScreen shows the bio privacy pending note in the edit form | ✅ passed | 70 ms |
+| `ProfileScreen` | ProfileScreen shows an error state when profile loading fails | ✅ passed | 56 ms |
+| `ProfileScreen` | ProfileScreen renders delete account action and requires password before deletion | ✅ passed | 70 ms |
+| `ProfileScreen` | ProfileScreen can dismiss the delete account modal without triggering deletion | ✅ passed | 73 ms |
+| `StoryScreen` | StoryScreen renders loading state while fetching the story | ✅ passed | 12 ms |
+| `StoryScreen` | StoryScreen renders the full narrative, metadata, media, and comments | ✅ passed | 70 ms |
+| `StoryScreen` | StoryScreen renders audio and video media on story detail | ✅ passed | 59 ms |
 | `StoryScreen` | StoryScreen opens the contributor profile when the contributor name is pressed | ✅ passed | 54 ms |
-| `StoryScreen` | StoryScreen opens a tag from story detail | ✅ passed | 53 ms |
-| `StoryScreen` | StoryScreen shows the contributor profile photo when public profile metadata includes one | ✅ passed | 55 ms |
-| `StoryScreen` | StoryScreen keeps the profile action for anonymous contributor fallbacks | ✅ passed | 54 ms |
-| `StoryScreen` | StoryScreen shows deleted user when the story belongs to a deleted account | ✅ passed | 60 ms |
-| `StoryScreen` | StoryScreen uses backend temporal coverage metadata when present | ✅ passed | 63 ms |
-| `StoryScreen` | StoryScreen shows anonymous contributor label for anonymous stories without profile action | ✅ passed | 56 ms |
-| `StoryScreen` | StoryScreen renders safely without optional media and tags | ✅ passed | 53 ms |
+| `StoryScreen` | StoryScreen opens a tag from story detail | ✅ passed | 55 ms |
+| `StoryScreen` | StoryScreen shows the contributor profile photo when public profile metadata includes one | ✅ passed | 54 ms |
+| `StoryScreen` | StoryScreen keeps the profile action for anonymous contributor fallbacks | ✅ passed | 55 ms |
+| `StoryScreen` | StoryScreen shows deleted user when the story belongs to a deleted account | ✅ passed | 54 ms |
+| `StoryScreen` | StoryScreen uses backend temporal coverage metadata when present | ✅ passed | 54 ms |
+| `StoryScreen` | StoryScreen shows anonymous contributor label for anonymous stories without profile action | ✅ passed | 59 ms |
+| `StoryScreen` | StoryScreen renders safely without optional media and tags | ✅ passed | 52 ms |
 | `StoryScreen` | StoryScreen shows deleted account for anonymized comments from deleted users | ✅ passed | 54 ms |
-| `StoryScreen` | StoryScreen marks the signed-in user on their own story even if their username is private | ✅ passed | 56 ms |
-| `StoryScreen` | StoryScreen uses the contributor public profile to hide private usernames | ✅ passed | 54 ms |
-| `StoryScreen` | StoryScreen shows an image fallback message when the media fails to load | ✅ passed | 65 ms |
-| `StoryScreen` | StoryScreen toggles likes for authenticated users | ✅ passed | 79 ms |
-| `StoryScreen` | StoryScreen prompts unauthenticated users to log in before liking | ✅ passed | 67 ms |
-| `StoryScreen` | StoryScreen reverts optimistic likes when the API request fails | ✅ passed | 120 ms |
-| `StoryScreen` | StoryScreen bookmarks stories for authenticated users with an optimistic update | ✅ passed | 83 ms |
-| `StoryScreen` | StoryScreen removes bookmarks for authenticated users with an optimistic update | ✅ passed | 79 ms |
-| `StoryScreen` | StoryScreen prompts unauthenticated users to log in before bookmarking | ✅ passed | 64 ms |
+| `StoryScreen` | StoryScreen marks the signed-in user on their own story even if their username is private | ✅ passed | 55 ms |
+| `StoryScreen` | StoryScreen uses the contributor public profile to hide private usernames | ✅ passed | 55 ms |
+| `StoryScreen` | StoryScreen shows an image fallback message when the media fails to load | ✅ passed | 66 ms |
+| `StoryScreen` | StoryScreen toggles likes for authenticated users | ✅ passed | 73 ms |
+| `StoryScreen` | StoryScreen prompts unauthenticated users to log in before liking | ✅ passed | 68 ms |
+| `StoryScreen` | StoryScreen reverts optimistic likes when the API request fails | ✅ passed | 118 ms |
+| `StoryScreen` | StoryScreen bookmarks stories for authenticated users with an optimistic update | ✅ passed | 75 ms |
+| `StoryScreen` | StoryScreen removes bookmarks for authenticated users with an optimistic update | ✅ passed | 77 ms |
+| `StoryScreen` | StoryScreen prompts unauthenticated users to log in before bookmarking | ✅ passed | 62 ms |
 | `StoryScreen` | StoryScreen reverts optimistic bookmarks when the API request fails | ✅ passed | 115 ms |
-| `StoryScreen` | StoryScreen renders comments in most recent first order | ✅ passed | 54 ms |
-| `StoryScreen` | StoryScreen submits a new comment and shows it at the top | ✅ passed | 120 ms |
-| `StoryScreen` | StoryScreen shows delete controls only for the user’s own comments and deletes after confirmation | ✅ passed | 80 ms |
-| `StoryScreen` | StoryScreen marks the signed-in user on their own comments even when private | ✅ passed | 54 ms |
-| `StoryScreen` | StoryScreen shows the delete story action only to the owner or an admin | ✅ passed | 176 ms |
-| `StoryScreen` | StoryScreen confirms and deletes the story for authorized users | ✅ passed | 100 ms |
+| `StoryScreen` | StoryScreen renders comments in most recent first order | ✅ passed | 53 ms |
+| `StoryScreen` | StoryScreen submits a new comment and shows it at the top | ✅ passed | 123 ms |
+| `StoryScreen` | StoryScreen shows delete controls only for the user’s own comments and deletes after confirmation | ✅ passed | 79 ms |
+| `StoryScreen` | StoryScreen marks the signed-in user on their own comments even when private | ✅ passed | 53 ms |
+| `StoryScreen` | StoryScreen shows the delete story action only to the owner or an admin | ✅ passed | 179 ms |
+| `StoryScreen` | StoryScreen confirms and deletes the story for authorized users | ✅ passed | 108 ms |
 | `StoryScreen` | StoryScreen shows a meaningful error when story deletion fails | ✅ passed | 63 ms |
-| `StoryScreen` | StoryScreen collapses long narratives and expands them on request | ✅ passed | 71 ms |
-| `StoryScreen` | StoryScreen prompts unauthenticated users when they try to comment | ✅ passed | 65 ms |
-| `StoryScreen` | StoryScreen renders the 404 state when the story does not exist | ✅ passed | 52 ms |
-| `RootNavigator` | RootNavigator auth flow shows a message instead of redirecting unauthenticated users for protected screens | ✅ passed | 796 ms |
+| `StoryScreen` | StoryScreen collapses long narratives and expands them on request | ✅ passed | 76 ms |
+| `StoryScreen` | StoryScreen prompts unauthenticated users when they try to comment | ✅ passed | 64 ms |
+| `StoryScreen` | StoryScreen renders the 404 state when the story does not exist | ✅ passed | 51 ms |
+| `RootNavigator` | RootNavigator auth flow shows a message instead of redirecting unauthenticated users for protected screens | ✅ passed | 806 ms |
 | `RootNavigator` | RootNavigator auth flow opens the main pager on the feed tab by default | ✅ passed | 54 ms |
-| `RootNavigator` | RootNavigator auth flow shows only the StoryMap brand in the main header | ✅ passed | 60 ms |
-| `RootNavigator` | RootNavigator auth flow allows access to protected screens after login and returns to a public route on logout | ✅ passed | 324 ms |
-| `RootNavigator` | RootNavigator auth flow shows notification entry point for authenticated users and opens notifications | ✅ passed | 140 ms |
-| `RootNavigator` | RootNavigator auth flow opens profile completion after registration and persists the session | ✅ passed | 139 ms |
-| `RootNavigator` | RootNavigator auth flow returns to the feed after profile completion is submitted | ✅ passed | 217 ms |
-| `RootNavigator` | RootNavigator auth flow falls back to manual sign-in when auto-login after registration fails | ✅ passed | 181 ms |
-| `RootNavigator` | RootNavigator auth flow persists search and filter state between feed and map views | ✅ passed | 756 ms |
+| `RootNavigator` | RootNavigator auth flow shows only the StoryMap brand in the main header | ✅ passed | 56 ms |
+| `RootNavigator` | RootNavigator auth flow allows access to protected screens after login and returns to a public route on logout | ✅ passed | 327 ms |
+| `RootNavigator` | RootNavigator auth flow shows notification entry point for authenticated users and opens notifications | ✅ passed | 138 ms |
+| `RootNavigator` | RootNavigator auth flow opens profile completion after registration and persists the session | ✅ passed | 143 ms |
+| `RootNavigator` | RootNavigator auth flow returns to the feed after profile completion is submitted | ✅ passed | 225 ms |
+| `RootNavigator` | RootNavigator auth flow falls back to manual sign-in when auto-login after registration fails | ✅ passed | 178 ms |
+| `RootNavigator` | RootNavigator auth flow persists search and filter state between feed and map views | ✅ passed | 755 ms |
 | `RootNavigator` | RootNavigator auth flow opens a protected screen after login and returns with the back button | ✅ passed | 186 ms |
-| `RootNavigator` | RootNavigator auth flow returns from story detail to the previous route when back is pressed | ✅ passed | 191 ms |
-| `RootNavigator` | RootNavigator auth flow keeps the selected feed sort after returning from story detail | ✅ passed | 173 ms |
-| `RootNavigator` | RootNavigator auth flow opens a public profile from the contributor name on story detail | ✅ passed | 346 ms |
-| `RootNavigator` | RootNavigator auth flow opens the signed-in user profile when the contributor is the current user | ✅ passed | 233 ms |
-| `SubmissionScreen` | SubmissionScreen shows inline validation errors when required fields are missing | ✅ passed | 64 ms |
+| `RootNavigator` | RootNavigator auth flow returns from story detail to the previous route when back is pressed | ✅ passed | 189 ms |
+| `RootNavigator` | RootNavigator auth flow keeps the selected feed sort after returning from story detail | ✅ passed | 168 ms |
+| `RootNavigator` | RootNavigator auth flow opens a public profile from the contributor name on story detail | ✅ passed | 393 ms |
+| `RootNavigator` | RootNavigator auth flow opens the signed-in user profile when the contributor is the current user | ✅ passed | 254 ms |
+| `SubmissionScreen` | SubmissionScreen shows inline validation errors when required fields are missing | ✅ passed | 63 ms |
 | `SubmissionScreen` | SubmissionScreen renders compact time type options without horizontal scrolling | ✅ passed | 33 ms |
-| `SubmissionScreen` | SubmissionScreen marks blank required inputs with red outer borders | ✅ passed | 44 ms |
-| `SubmissionScreen` | SubmissionScreen scrolls to the topmost missing required field on failed submit | ✅ passed | 55 ms |
+| `SubmissionScreen` | SubmissionScreen marks blank required inputs with red outer borders | ✅ passed | 43 ms |
+| `SubmissionScreen` | SubmissionScreen scrolls to the topmost missing required field on failed submit | ✅ passed | 51 ms |
 | `SubmissionScreen` | SubmissionScreen scrolls to the year field when only year is missing | ✅ passed | 78 ms |
-| `SubmissionScreen` | SubmissionScreen caps future year input values at 2026 | ✅ passed | 89 ms |
-| `SubmissionScreen` | SubmissionScreen submits the story payload and returns the user to the feed on success | ✅ passed | 187 ms |
-| `SubmissionScreen` | SubmissionScreen opens a searchable tag picker and selects suggested tags | ✅ passed | 79 ms |
-| `SubmissionScreen` | SubmissionScreen offers to create a slugged tag from the tag picker search | ✅ passed | 48 ms |
-| `SubmissionScreen` | SubmissionScreen scrolls the tag picker into view when the search input is focused | ✅ passed | 36 ms |
-| `SubmissionScreen` | SubmissionScreen submits specific date stories with optional time and EDTF temporal coverage | ✅ passed | 62 ms |
+| `SubmissionScreen` | SubmissionScreen caps future year input values at 2026 | ✅ passed | 90 ms |
+| `SubmissionScreen` | SubmissionScreen submits the story payload and returns the user to the feed on success | ✅ passed | 190 ms |
+| `SubmissionScreen` | SubmissionScreen opens a searchable tag picker and selects suggested tags | ✅ passed | 80 ms |
+| `SubmissionScreen` | SubmissionScreen offers to create a slugged tag from the tag picker search | ✅ passed | 45 ms |
+| `SubmissionScreen` | SubmissionScreen scrolls the tag picker into view when the search input is focused | ✅ passed | 38 ms |
+| `SubmissionScreen` | SubmissionScreen submits specific date stories with optional time and EDTF temporal coverage | ✅ passed | 59 ms |
 | `SubmissionScreen` | SubmissionScreen validates specific date and optional time inputs | ✅ passed | 54 ms |
-| `SubmissionScreen` | SubmissionScreen marks both year range inputs when start year is not earlier than end year | ✅ passed | 47 ms |
-| `SubmissionScreen` | SubmissionScreen debounces story location search API calls by 300ms | ✅ passed | 22 ms |
-| `SubmissionScreen` | SubmissionScreen updates submission coordinates and map marker when a location suggestion is selected | ✅ passed | 48 ms |
-| `SubmissionScreen` | SubmissionScreen shows suggestions again when a selected location query is focused | ✅ passed | 24 ms |
-| `SubmissionScreen` | SubmissionScreen shows a graceful no results state for location autocomplete | ✅ passed | 17 ms |
-| `SubmissionScreen` | SubmissionScreen handles location search errors while leaving manual map picking usable | ✅ passed | 68 ms |
-| `SubmissionScreen` | SubmissionScreen shows an inline image validation error for oversized uploads | ✅ passed | 73 ms |
-| `SubmissionScreen` | SubmissionScreen accepts audio and video files with previews and submits them together | ✅ passed | 209 ms |
-| `SubmissionScreen` | SubmissionScreen shows inline validation errors for invalid audio and oversized video files | ✅ passed | 125 ms |
-| `SubmissionScreen` | SubmissionScreen lets the contributor visibility toggle submit anonymous stories | ✅ passed | 92 ms |
-| `FeedScreen` | FeedScreen shows loading skeletons while fetching | ✅ passed | 63 ms |
-| `FeedScreen` | FeedScreen renders story cards after a successful fetch | ✅ passed | 59 ms |
-| `FeedScreen` | FeedScreen opens a tag from a feed card | ✅ passed | 57 ms |
+| `SubmissionScreen` | SubmissionScreen marks both year range inputs when start year is not earlier than end year | ✅ passed | 52 ms |
+| `SubmissionScreen` | SubmissionScreen debounces story location search API calls by 300ms | ✅ passed | 19 ms |
+| `SubmissionScreen` | SubmissionScreen updates submission coordinates and map marker when a location suggestion is selected | ✅ passed | 43 ms |
+| `SubmissionScreen` | SubmissionScreen shows suggestions again when a selected location query is focused | ✅ passed | 27 ms |
+| `SubmissionScreen` | SubmissionScreen shows a graceful no results state for location autocomplete | ✅ passed | 18 ms |
+| `SubmissionScreen` | SubmissionScreen handles location search errors while leaving manual map picking usable | ✅ passed | 60 ms |
+| `SubmissionScreen` | SubmissionScreen shows an inline image validation error for oversized uploads | ✅ passed | 72 ms |
+| `SubmissionScreen` | SubmissionScreen accepts audio and video files with previews and submits them together | ✅ passed | 205 ms |
+| `SubmissionScreen` | SubmissionScreen shows inline validation errors for invalid audio and oversized video files | ✅ passed | 126 ms |
+| `SubmissionScreen` | SubmissionScreen lets the contributor visibility toggle submit anonymous stories | ✅ passed | 91 ms |
+| `FeedScreen` | FeedScreen shows loading skeletons while fetching | ✅ passed | 67 ms |
+| `FeedScreen` | FeedScreen renders story cards after a successful fetch | ✅ passed | 62 ms |
+| `FeedScreen` | FeedScreen opens a tag from a feed card | ✅ passed | 54 ms |
 | `FeedScreen` | FeedScreen keeps sort controls visible when search controls are disabled | ✅ passed | 56 ms |
-| `FeedScreen` | FeedScreen shows an empty state when no stories are returned | ✅ passed | 92 ms |
-| `FeedScreen` | FeedScreen shows a filtered empty state when search is active and no stories match | ✅ passed | 54 ms |
-| `FeedScreen` | FeedScreen loads the next page when the list reaches the end | ✅ passed | 80 ms |
+| `FeedScreen` | FeedScreen shows an empty state when no stories are returned | ✅ passed | 52 ms |
+| `FeedScreen` | FeedScreen shows a filtered empty state when search is active and no stories match | ✅ passed | 55 ms |
+| `FeedScreen` | FeedScreen loads the next page when the list reaches the end | ✅ passed | 128 ms |
 | `FeedScreen` | FeedScreen uses Most Recent as the default sort request | ✅ passed | 53 ms |
-| `FeedScreen` | FeedScreen uses the provided initial sort for the first feed request | ✅ passed | 53 ms |
-| `FeedScreen` | FeedScreen switches to Most Popular and persists the selected sort in state | ✅ passed | 80 ms |
-| `FeedScreen` | FeedScreen applies story interaction updates to visible feed cards | ✅ passed | 65 ms |
-| `FeedScreen` | FeedScreen bookmarks stories from the feed with an optimistic update | ✅ passed | 68 ms |
-| `FeedScreen` | FeedScreen removes feed bookmarks with an optimistic update | ✅ passed | 65 ms |
-| `FeedScreen` | FeedScreen reverts feed bookmark updates when the request fails | ✅ passed | 109 ms |
+| `FeedScreen` | FeedScreen uses the provided initial sort for the first feed request | ✅ passed | 54 ms |
+| `FeedScreen` | FeedScreen switches to Most Popular and persists the selected sort in state | ✅ passed | 74 ms |
+| `FeedScreen` | FeedScreen applies story interaction updates to visible feed cards | ✅ passed | 67 ms |
+| `FeedScreen` | FeedScreen bookmarks stories from the feed with an optimistic update | ✅ passed | 67 ms |
+| `FeedScreen` | FeedScreen removes feed bookmarks with an optimistic update | ✅ passed | 64 ms |
+| `FeedScreen` | FeedScreen reverts feed bookmark updates when the request fails | ✅ passed | 110 ms |
 | `FeedScreen` | FeedScreen prompts guests before bookmarking from the feed | ✅ passed | 54 ms |
-| `FeedScreen` | FeedScreen updates search query filters after debounce | ✅ passed | 84 ms |
-| `FeedScreen` | FeedScreen applies search when the search button is pressed | ✅ passed | 95 ms |
-| `FeedScreen` | FeedScreen updates advanced filters in feed requests | ✅ passed | 645 ms |
-| `FeedScreen` | FeedScreen shows location suggestions and applies the selected place | ✅ passed | 679 ms |
-| `FeedScreen` | FeedScreen does not apply placeholder year filters when submitted unchanged | ✅ passed | 93 ms |
-| `FeedScreen` | FeedScreen applies proximity filters with current coordinates | ✅ passed | 162 ms |
-| `FeedScreen` | FeedScreen shows loading feedback while current location is fetched | ✅ passed | 88 ms |
-| `FeedScreen` | FeedScreen shows an error when location permission is denied | ✅ passed | 131 ms |
-| `FeedScreen` | FeedScreen clears proximity filter state when the filter form is reset | ✅ passed | 178 ms |
-| `FeedScreen` | FeedScreen closes the filter panel when tapping outside of it | ✅ passed | 74 ms |
-| `FeedScreen` | FeedScreen resets only filter fields and preserves the search query | ✅ passed | 690 ms |
-| `FeedScreen` | FeedScreen syncs draft filters from incoming initial filters | ✅ passed | 110 ms |
-| `FeedScreen` | FeedScreen opens story details when a card is pressed | ✅ passed | 53 ms |
+| `FeedScreen` | FeedScreen updates search query filters after debounce | ✅ passed | 88 ms |
+| `FeedScreen` | FeedScreen applies search when the search button is pressed | ✅ passed | 94 ms |
+| `FeedScreen` | FeedScreen updates advanced filters in feed requests | ✅ passed | 639 ms |
+| `FeedScreen` | FeedScreen shows location suggestions and applies the selected place | ✅ passed | 680 ms |
+| `FeedScreen` | FeedScreen does not apply placeholder year filters when submitted unchanged | ✅ passed | 95 ms |
+| `FeedScreen` | FeedScreen applies proximity filters with current coordinates | ✅ passed | 158 ms |
+| `FeedScreen` | FeedScreen shows loading feedback while current location is fetched | ✅ passed | 82 ms |
+| `FeedScreen` | FeedScreen shows an error when location permission is denied | ✅ passed | 127 ms |
+| `FeedScreen` | FeedScreen clears proximity filter state when the filter form is reset | ✅ passed | 173 ms |
+| `FeedScreen` | FeedScreen closes the filter panel when tapping outside of it | ✅ passed | 76 ms |
+| `FeedScreen` | FeedScreen resets only filter fields and preserves the search query | ✅ passed | 688 ms |
+| `FeedScreen` | FeedScreen syncs draft filters from incoming initial filters | ✅ passed | 111 ms |
+| `FeedScreen` | FeedScreen opens story details when a card is pressed | ✅ passed | 54 ms |
 | `userService` | userService fetches the authenticated profile from /users/me/ | ✅ passed | 1 ms |
-| `userService` | userService fetches a public profile from /users/:id | ✅ passed | 3 ms |
-| `userService` | userService preserves an unknown follow state when the public profile omits it | ✅ passed | 0 ms |
+| `userService` | userService fetches a public profile from /users/:id | ✅ passed | 0 ms |
+| `userService` | userService preserves an unknown follow state when the public profile omits it | ✅ passed | 1 ms |
 | `userService` | userService follows and unfollows users with the expected endpoints | ✅ passed | 1 ms |
 | `userService` | userService loads followers and following lists with pagination | ✅ passed | 3 ms |
-| `userService` | userService loads saved stories from the profile bookmarks endpoint | ✅ passed | 0 ms |
-| `userService` | userService updates the authenticated profile via PATCH /users/me/ | ✅ passed | 1 ms |
+| `userService` | userService loads saved stories from the profile bookmarks endpoint | ✅ passed | 1 ms |
+| `userService` | userService updates the authenticated profile via PATCH /users/me/ | ✅ passed | 0 ms |
 | `userService` | userService supports profile completion updates without sending username fields | ✅ passed | 1 ms |
-| `userService` | userService uploads a profile photo via POST /users/me/photo/ | ✅ passed | 1 ms |
-| `userService` | userService removes a profile photo via DELETE /users/me/photo/ | ✅ passed | 0 ms |
-| `userService` | userService deletes the authenticated account via DELETE /users/me/ | ✅ passed | 1 ms |
-| `MapScreen` | MapScreen renders the map and fetched markers | ✅ passed | 95 ms |
+| `userService` | userService uploads a profile photo via POST /users/me/photo/ | ✅ passed | 2 ms |
+| `userService` | userService removes a profile photo via DELETE /users/me/photo/ | ✅ passed | 1 ms |
+| `userService` | userService deletes the authenticated account via DELETE /users/me/ | ✅ passed | 0 ms |
+| `MapScreen` | MapScreen renders the map and fetched markers | ✅ passed | 96 ms |
 | `MapScreen` | MapScreen shows the selected marker preview and navigates to story detail | ✅ passed | 66 ms |
-| `MapScreen` | MapScreen shows nearby stories when a clustered marker is pressed | ✅ passed | 71 ms |
-| `MapScreen` | MapScreen requests scrolling to the preview when a marker is pressed | ✅ passed | 74 ms |
-| `MapScreen` | MapScreen refetches markers when filters change | ✅ passed | 82 ms |
-| `MapScreen` | MapScreen shows a floating status badge after a search returns results | ✅ passed | 122 ms |
-| `MapScreen` | MapScreen fits the map to all matched stories after a search | ✅ passed | 78 ms |
-| `MapScreen` | MapScreen keeps unapplied location filters disabled when the place cannot be found | ✅ passed | 610 ms |
-| `MapScreen` | MapScreen does not apply placeholder year filters when submitted unchanged | ✅ passed | 92 ms |
-| `MapScreen` | MapScreen hides the badge when the active search is cleared | ✅ passed | 138 ms |
-| `MapScreen` | MapScreen updates the badge when the visible map area changes | ✅ passed | 66 ms |
+| `MapScreen` | MapScreen shows nearby stories when a clustered marker is pressed | ✅ passed | 67 ms |
+| `MapScreen` | MapScreen requests scrolling to the preview when a marker is pressed | ✅ passed | 77 ms |
+| `MapScreen` | MapScreen refetches markers when filters change | ✅ passed | 73 ms |
+| `MapScreen` | MapScreen shows a floating status badge after a search returns results | ✅ passed | 118 ms |
+| `MapScreen` | MapScreen fits the map to all matched stories after a search | ✅ passed | 75 ms |
+| `MapScreen` | MapScreen keeps unapplied location filters disabled when the place cannot be found | ✅ passed | 604 ms |
+| `MapScreen` | MapScreen does not apply placeholder year filters when submitted unchanged | ✅ passed | 93 ms |
+| `MapScreen` | MapScreen hides the badge when the active search is cleared | ✅ passed | 135 ms |
+| `MapScreen` | MapScreen updates the badge when the visible map area changes | ✅ passed | 71 ms |
 | `MapScreen` | MapScreen shows the user location marker when proximity filters are active | ✅ passed | 58 ms |
-| `MapScreen` | MapScreen hides the user location marker when proximity filter is anywhere even if old coordinates remain | ✅ passed | 57 ms |
-| `MapScreen` | MapScreen refetches all markers when a chip filter is removed | ✅ passed | 670 ms |
+| `MapScreen` | MapScreen hides the user location marker when proximity filter is anywhere even if old coordinates remain | ✅ passed | 58 ms |
+| `MapScreen` | MapScreen refetches all markers when a chip filter is removed | ✅ passed | 664 ms |
 | `MapScreen` | MapScreen refetches all markers when clear all filters is pressed | ✅ passed | 669 ms |
 | `MapScreen` | MapScreen keeps the map visible and shows an error overlay when loading fails | ✅ passed | 60 ms |
-| `storiesRemoteSource` | storiesRemoteSource attaches preview text to GeoJSON features when the map endpoint omits it | ✅ passed | 4 ms |
-| `storiesRemoteSource` | storiesRemoteSource normalizes the legacy map response shape without an extra enrichment request | ✅ passed | 1 ms |
+| `storiesRemoteSource` | storiesRemoteSource attaches preview text to GeoJSON features when the map endpoint omits it | ✅ passed | 3 ms |
+| `storiesRemoteSource` | storiesRemoteSource normalizes the legacy map response shape without an extra enrichment request | ✅ passed | 5 ms |
 | `storiesRemoteSource` | storiesRemoteSource passes geocoded location bounds to the map endpoint | ✅ passed | 0 ms |
 | `storiesRemoteSource` | storiesRemoteSource passes proximity params to the map endpoint | ✅ passed | 1 ms |
 | `storiesRemoteSource` | storiesRemoteSource passes the first selected tag to the map endpoint using the backend tag parameter | ✅ passed | 0 ms |
@@ -176,53 +176,53 @@ _Auto-generated: 2026-05-03 11:31 UTC — [CI run](https://github.com/bounswe/bo
 | `storiesRemoteSource` | storiesRemoteSource keeps text search results only when the query matches title or place | ✅ passed | 1 ms |
 | `storiesRemoteSource` | storiesRemoteSource filters map features by geocoded bounds when the backend ignores bbox params | ✅ passed | 0 ms |
 | `storiesRemoteSource` | storiesRemoteSource filters map features by radius when the backend ignores proximity params | ✅ passed | 1 ms |
-| `AuthContext` | AuthProvider restores a persisted session on app launch | ✅ passed | 65 ms |
-| `AuthContext` | AuthProvider handles login and logout with persistent storage | ✅ passed | 109 ms |
+| `AuthContext` | AuthProvider restores a persisted session on app launch | ✅ passed | 64 ms |
+| `AuthContext` | AuthProvider handles login and logout with persistent storage | ✅ passed | 114 ms |
 | `AuthContext` | AuthProvider clears auth state even when the logout request fails | ✅ passed | 109 ms |
-| `AuthContext` | AuthProvider refreshes the session and retries the request after an expired access token | ✅ passed | 108 ms |
-| `AuthContext` | AuthProvider clears auth state when token refresh fails | ✅ passed | 109 ms |
-| `AuthContext` | AuthProvider updates the stored auth user when profile data changes | ✅ passed | 111 ms |
+| `AuthContext` | AuthProvider refreshes the session and retries the request after an expired access token | ✅ passed | 109 ms |
+| `AuthContext` | AuthProvider clears auth state when token refresh fails | ✅ passed | 112 ms |
+| `AuthContext` | AuthProvider updates the stored auth user when profile data changes | ✅ passed | 109 ms |
 | `AuthContext` | AuthProvider registers without creating a persisted session | ✅ passed | 59 ms |
-| `AuthContext` | AuthProvider attaches the bearer token to outgoing API requests | ✅ passed | 106 ms |
-| `AuthContext` | AuthProvider clears auth state when the API returns 401 | ✅ passed | 108 ms |
-| `AuthContext` | AuthProvider resets loading when login fails | ✅ passed | 57 ms |
-| `feedRemoteSource` | feedRemoteSource uses the search endpoint when a text query is provided | ✅ passed | 2 ms |
+| `AuthContext` | AuthProvider attaches the bearer token to outgoing API requests | ✅ passed | 109 ms |
+| `AuthContext` | AuthProvider clears auth state when the API returns 401 | ✅ passed | 109 ms |
+| `AuthContext` | AuthProvider resets loading when login fails | ✅ passed | 58 ms |
+| `feedRemoteSource` | feedRemoteSource uses the search endpoint when a text query is provided | ✅ passed | 3 ms |
 | `feedRemoteSource` | feedRemoteSource sends popular sorting to the feed endpoint | ✅ passed | 0 ms |
 | `feedRemoteSource` | feedRemoteSource uses the feed endpoint when no text query is provided | ✅ passed | 1 ms |
-| `feedRemoteSource` | feedRemoteSource hydrates missing feed interaction metadata from story detail | ✅ passed | 0 ms |
-| `feedRemoteSource` | feedRemoteSource does not hydrate interaction metadata when the feed already includes counts | ✅ passed | 5 ms |
-| `feedRemoteSource` | feedRemoteSource sends bounding box params instead of text location when location was geocoded | ✅ passed | 0 ms |
-| `feedRemoteSource` | feedRemoteSource sends proximity params when radius filtering is active | ✅ passed | 1 ms |
-| `feedRemoteSource` | feedRemoteSource sends the first selected tag using the backend tag parameter | ✅ passed | 0 ms |
-| `feedRemoteSource` | feedRemoteSource filters by the first selected tag when the backend ignores tag but returns tag fields | ✅ passed | 1 ms |
+| `feedRemoteSource` | feedRemoteSource hydrates missing feed interaction metadata from story detail | ✅ passed | 1 ms |
+| `feedRemoteSource` | feedRemoteSource does not hydrate interaction metadata when the feed already includes counts | ✅ passed | 0 ms |
+| `feedRemoteSource` | feedRemoteSource sends bounding box params instead of text location when location was geocoded | ✅ passed | 1 ms |
+| `feedRemoteSource` | feedRemoteSource sends proximity params when radius filtering is active | ✅ passed | 0 ms |
+| `feedRemoteSource` | feedRemoteSource sends the first selected tag using the backend tag parameter | ✅ passed | 1 ms |
+| `feedRemoteSource` | feedRemoteSource filters by the first selected tag when the backend ignores tag but returns tag fields | ✅ passed | 0 ms |
 | `feedRemoteSource` | feedRemoteSource fetches all feed pages before local tag filtering when the backend ignores paginated tag requests | ✅ passed | 1 ms |
-| `feedRemoteSource` | feedRemoteSource does not drop tag-filtered feed results when the backend omits tag fields | ✅ passed | 0 ms |
-| `feedRemoteSource` | feedRemoteSource refines extra selected tags when feed results include tag fields | ✅ passed | 1 ms |
+| `feedRemoteSource` | feedRemoteSource does not drop tag-filtered feed results when the backend omits tag fields | ✅ passed | 1 ms |
+| `feedRemoteSource` | feedRemoteSource refines extra selected tags when feed results include tag fields | ✅ passed | 0 ms |
 | `feedRemoteSource` | feedRemoteSource filters feed results by geocoded bounds when the backend ignores bbox params | ✅ passed | 0 ms |
-| `feedRemoteSource` | feedRemoteSource filters feed results by radius when the backend ignores proximity params | ✅ passed | 0 ms |
-| `FilterPanel` | FilterPanel forwards location and valid year filter updates | ✅ passed | 24 ms |
+| `feedRemoteSource` | feedRemoteSource filters feed results by radius when the backend ignores proximity params | ✅ passed | 1 ms |
+| `FilterPanel` | FilterPanel forwards location and valid year filter updates | ✅ passed | 25 ms |
 | `FilterPanel` | FilterPanel shows the default years as placeholders until selected | ✅ passed | 11 ms |
 | `FilterPanel` | FilterPanel accepts only positive four-digit-or-shorter numeric years | ✅ passed | 12 ms |
-| `FilterPanel` | FilterPanel clamps manual year entries to the supported bounds on blur | ✅ passed | 11 ms |
-| `FilterPanel` | FilterPanel disables increment once the maximum year is reached | ✅ passed | 14 ms |
+| `FilterPanel` | FilterPanel clamps manual year entries to the supported bounds on blur | ✅ passed | 16 ms |
+| `FilterPanel` | FilterPanel disables increment once the maximum year is reached | ✅ passed | 9 ms |
 | `FilterPanel` | FilterPanel increments and decrements year values with the step buttons | ✅ passed | 10 ms |
-| `FilterPanel` | FilterPanel activates placeholder years when step buttons are pressed from an empty value | ✅ passed | 10 ms |
-| `FilterPanel` | FilterPanel allows entering an end year even before the start year and shows the range warning | ✅ passed | 27 ms |
-| `FilterPanel` | FilterPanel resets the filter form | ✅ passed | 11 ms |
-| `FilterPanel` | FilterPanel supports tag search, selection, and chip removal | ✅ passed | 45 ms |
-| `storyMappers` | story mappers maps the backend story detail payload into the mobile story entity | ✅ passed | 1 ms |
+| `FilterPanel` | FilterPanel activates placeholder years when step buttons are pressed from an empty value | ✅ passed | 12 ms |
+| `FilterPanel` | FilterPanel allows entering an end year even before the start year and shows the range warning | ✅ passed | 34 ms |
+| `FilterPanel` | FilterPanel resets the filter form | ✅ passed | 14 ms |
+| `FilterPanel` | FilterPanel supports tag search, selection, and chip removal | ✅ passed | 41 ms |
+| `storyMappers` | story mappers maps the backend story detail payload into the mobile story entity | ✅ passed | 2 ms |
 | `storyMappers` | story mappers keeps anonymous fallback when a contributor exists but their public name is hidden | ✅ passed | 1 ms |
 | `storyMappers` | story mappers maps image, audio, and video media items in display order | ✅ passed | 0 ms |
-| `storyMappers` | story mappers maps exact date stories to a readable time period | ✅ passed | 1 ms |
+| `storyMappers` | story mappers maps exact date stories to a readable time period | ✅ passed | 0 ms |
 | `storyMappers` | story mappers maps normalized anonymous stories with the anonymous contributor label | ✅ passed | 0 ms |
-| `storyMappers` | story mappers treats contributor visibility off as anonymous profile-hidden story | ✅ passed | 1 ms |
+| `storyMappers` | story mappers treats contributor visibility off as anonymous profile-hidden story | ✅ passed | 4 ms |
 | `storyMappers` | story mappers maps backend comments into the mobile comment shape | ✅ passed | 0 ms |
-| `storyMappers` | story mappers maps a GeoJSON feature into the mobile story map pin shape | ✅ passed | 0 ms |
-| `storyMappers` | story mappers maps normalized tags and temporal coverage for GeoJSON features | ✅ passed | 1 ms |
+| `storyMappers` | story mappers maps a GeoJSON feature into the mobile story map pin shape | ✅ passed | 1 ms |
+| `storyMappers` | story mappers maps normalized tags and temporal coverage for GeoJSON features | ✅ passed | 0 ms |
 | `ProfileCompletionScreen` | ProfileCompletionScreen validates required fields before allowing submission | ✅ passed | 44 ms |
 | `ProfileCompletionScreen` | ProfileCompletionScreen moves through optional steps one by one with continue | ✅ passed | 33 ms |
 | `ProfileCompletionScreen` | ProfileCompletionScreen submits with only required fields when optional steps are left blank | ✅ passed | 46 ms |
-| `ProfileCompletionScreen` | ProfileCompletionScreen uploads a selected photo after saving the profile payload | ✅ passed | 147 ms |
+| `ProfileCompletionScreen` | ProfileCompletionScreen uploads a selected photo after saving the profile payload | ✅ passed | 149 ms |
 | `submissionsService` | submissionsService creates a story with contributor visibility and uploads image, audio, and video files | ✅ passed | 2 ms |
 | `submissionsService` | submissionsService creates exact date stories with date, optional time, and EDTF temporal coverage fields | ✅ passed | 1 ms |
 | `notificationService` | notificationService loads and maps notifications | ✅ passed | 3 ms |
@@ -230,73 +230,73 @@ _Auto-generated: 2026-05-03 11:31 UTC — [CI run](https://github.com/bounswe/bo
 | `notificationService` | notificationService marks all unread notifications as read | ✅ passed | 1 ms |
 | `notificationService` | notificationService loads and updates notification preferences | ✅ passed | 1 ms |
 | `StoryRepository` | StoryRepositoryImpl fetches a story detail record and merges mapped comments | ✅ passed | 1 ms |
-| `StoryRepository` | StoryRepositoryImpl returns null when the story is not found | ✅ passed | 0 ms |
-| `StoryRepository` | StoryRepositoryImpl deletes a story through the remote source | ✅ passed | 0 ms |
-| `StoryRepository` | StoryRepositoryImpl maps a GeoJSON FeatureCollection into mobile story pins | ✅ passed | 1 ms |
-| `StoryRepository` | StoryRepositoryImpl returns an empty list when the GeoJSON FeatureCollection is empty | ✅ passed | 0 ms |
-| `NotificationScreen` | NotificationScreen renders notifications newest first with unread count and event labels | ✅ passed | 61 ms |
+| `StoryRepository` | StoryRepositoryImpl returns null when the story is not found | ✅ passed | 4 ms |
+| `StoryRepository` | StoryRepositoryImpl deletes a story through the remote source | ✅ passed | 1 ms |
+| `StoryRepository` | StoryRepositoryImpl maps a GeoJSON FeatureCollection into mobile story pins | ✅ passed | 0 ms |
+| `StoryRepository` | StoryRepositoryImpl returns an empty list when the GeoJSON FeatureCollection is empty | ✅ passed | 1 ms |
+| `NotificationScreen` | NotificationScreen renders notifications newest first with unread count and event labels | ✅ passed | 60 ms |
 | `NotificationScreen` | NotificationScreen marks an individual notification as read and navigates to related story | ✅ passed | 106 ms |
-| `NotificationScreen` | NotificationScreen marks all notifications as read | ✅ passed | 109 ms |
+| `NotificationScreen` | NotificationScreen marks all notifications as read | ✅ passed | 108 ms |
 | `NotificationScreen` | NotificationScreen shows an empty state when there are no notifications | ✅ passed | 52 ms |
-| `NotificationPreferencesSection` | NotificationPreferencesSection renders all supported notification type toggles and saves changes | ✅ passed | 125 ms |
-| `NotificationPreferencesSection` | NotificationPreferencesSection supports the global stop all notifications toggle | ✅ passed | 74 ms |
+| `NotificationPreferencesSection` | NotificationPreferencesSection renders all supported notification type toggles and saves changes | ✅ passed | 127 ms |
+| `NotificationPreferencesSection` | NotificationPreferencesSection supports the global stop all notifications toggle | ✅ passed | 69 ms |
 | `NotificationPreferencesSection` | NotificationPreferencesSection collapses preferences when closed | ✅ passed | 56 ms |
-| `FeedCard` | FeedCard renders the story fields and media indicator | ✅ passed | 17 ms |
+| `FeedCard` | FeedCard renders the story fields and media indicator | ✅ passed | 18 ms |
 | `FeedCard` | FeedCard navigates when the card is pressed | ✅ passed | 5 ms |
 | `FeedCard` | FeedCard opens a tag from the card without opening the story | ✅ passed | 5 ms |
 | `FeedCard` | FeedCard hides the media indicator when the story has no media | ✅ passed | 4 ms |
-| `FeedCard` | FeedCard renders the filled bookmark indicator for saved stories | ✅ passed | 4 ms |
-| `FeedCard` | FeedCard calls the bookmark handler from the card bookmark button | ✅ passed | 6 ms |
-| `profileMappers` | profile mappers maps older public profile payloads | ✅ passed | 5 ms |
+| `FeedCard` | FeedCard renders the filled bookmark indicator for saved stories | ✅ passed | 5 ms |
+| `FeedCard` | FeedCard calls the bookmark handler from the card bookmark button | ✅ passed | 5 ms |
+| `profileMappers` | profile mappers maps older public profile payloads | ✅ passed | 1 ms |
 | `profileMappers` | profile mappers maps normalized public profile payloads without breaking privacy fields | ✅ passed | 1 ms |
 | `profileMappers` | profile mappers maps normalized current profile payloads | ✅ passed | 0 ms |
 | `profileMappers` | profile mappers merges normalized public summary fields into the current profile | ✅ passed | 0 ms |
-| `profileMappers` | profile mappers keeps existing published story count when public summary omits it | ✅ passed | 1 ms |
-| `feedMappers` | feed mappers maps backend feed card interaction metadata | ✅ passed | 1 ms |
-| `feedMappers` | feed mappers maps paginated feed responses | ✅ passed | 0 ms |
-| `feedMappers` | feed mappers maps exact date feed card time periods without changing year-based formatting | ✅ passed | 1 ms |
+| `profileMappers` | profile mappers keeps existing published story count when public summary omits it | ✅ passed | 0 ms |
+| `feedMappers` | feed mappers maps backend feed card interaction metadata | ✅ passed | 0 ms |
+| `feedMappers` | feed mappers maps paginated feed responses | ✅ passed | 1 ms |
+| `feedMappers` | feed mappers maps exact date feed card time periods without changing year-based formatting | ✅ passed | 0 ms |
 | `feedMappers` | feed mappers maps legacy like count aliases from feed payloads | ✅ passed | 0 ms |
-| `AuthFormCard` | AuthFormCard toggles password visibility on sign in | ✅ passed | 29 ms |
-| `AuthFormCard` | AuthFormCard toggles confirm password visibility on registration | ✅ passed | 10 ms |
+| `AuthFormCard` | AuthFormCard toggles password visibility on sign in | ✅ passed | 26 ms |
+| `AuthFormCard` | AuthFormCard toggles confirm password visibility on registration | ✅ passed | 9 ms |
 | `storyService` | storyService delegates getStories to the repository with filters | ✅ passed | 1 ms |
-| `storyService` | storyService delegates getMapPins to the repository with filters | ✅ passed | 5 ms |
+| `storyService` | storyService delegates getMapPins to the repository with filters | ✅ passed | 0 ms |
 | `storyService` | storyService delegates deleteStory to the repository | ✅ passed | 0 ms |
 | `storyService` | storyService delegates getFeed to the feed service | ✅ passed | 0 ms |
 | `geocodingService` | geocodingService geocodes a place name into backend-ready bounds | ✅ passed | 3 ms |
 | `geocodingService` | geocodingService returns null when Nominatim has no usable result so callers can fall back to text search | ✅ passed | 0 ms |
-| `geocodingService` | geocodingService rejects invalid bounding boxes | ✅ passed | 0 ms |
-| `temporal` | submission temporal EDTF helpers formats supported year-based time types as EDTF strings | ✅ passed | 1 ms |
+| `geocodingService` | geocodingService rejects invalid bounding boxes | ✅ passed | 1 ms |
+| `temporal` | submission temporal EDTF helpers formats supported year-based time types as EDTF strings | ✅ passed | 0 ms |
 | `temporal` | submission temporal EDTF helpers formats specific dates and optional times as EDTF strings | ✅ passed | 1 ms |
 | `temporal` | submission temporal EDTF helpers rejects invalid calendar dates and malformed times | ✅ passed | 1 ms |
 | `MapRepository` | MapRepositoryImpl returns one marker per story pin without clustering | ✅ passed | 1 ms |
 | `Toast` | Toast shows a success toast | ✅ passed | 21 ms |
 | `Toast` | Toast dismisses a toast | ✅ passed | 6 ms |
 | `useDebounce` | useDebounce returns the latest value only after the delay elapses | ✅ passed | 13 ms |
-| `SearchFiltersContext` | toSearchParams uses text location when geocoding did not return bounds | ✅ passed | 0 ms |
-| `SearchFiltersContext` | toSearchParams keeps geocoded bounds with the location label for API normalization | ✅ passed | 0 ms |
-| `EmptyState` | EmptyState renders default content | ✅ passed | 13 ms |
-| `EmptyState` | EmptyState renders custom content | ✅ passed | 2 ms |
-| `EmptyState` | EmptyState triggers action callback | ✅ passed | 7 ms |
-| `linking` | linking defines the profile and story route patterns | ✅ passed | 1 ms |
-| `linking` | linking builds and parses profile and story paths | ✅ passed | 1 ms |
-| `ErrorState` | ErrorState renders default content | ✅ passed | 19 ms |
+| `SearchFiltersContext` | toSearchParams uses text location when geocoding did not return bounds | ✅ passed | 1 ms |
+| `SearchFiltersContext` | toSearchParams keeps geocoded bounds with the location label for API normalization | ✅ passed | 1 ms |
+| `EmptyState` | EmptyState renders default content | ✅ passed | 12 ms |
+| `EmptyState` | EmptyState renders custom content | ✅ passed | 1 ms |
+| `EmptyState` | EmptyState triggers action callback | ✅ passed | 6 ms |
+| `linking` | linking defines the profile and story route patterns | ✅ passed | 0 ms |
+| `linking` | linking builds and parses profile and story paths | ✅ passed | 0 ms |
+| `ErrorState` | ErrorState renders default content | ✅ passed | 18 ms |
 | `ErrorState` | ErrorState renders custom content | ✅ passed | 1 ms |
 | `ErrorState` | ErrorState triggers retry callback | ✅ passed | 3 ms |
 | `FilterChips` | FilterChips removes a single active filter chip | ✅ passed | 7 ms |
-| `FilterChips` | FilterChips clears all active filters | ✅ passed | 3 ms |
-| `NotFoundPage` | NotFoundPage renders default content | ✅ passed | 17 ms |
+| `FilterChips` | FilterChips clears all active filters | ✅ passed | 2 ms |
+| `NotFoundPage` | NotFoundPage renders default content | ✅ passed | 16 ms |
 | `NotFoundPage` | NotFoundPage renders custom content | ✅ passed | 2 ms |
 | `NotFoundPage` | NotFoundPage triggers go back callback | ✅ passed | 3 ms |
-| `SearchInput` | SearchInput renders the current query and forwards text changes | ✅ passed | 18 ms |
+| `SearchInput` | SearchInput renders the current query and forwards text changes | ✅ passed | 17 ms |
 | `SearchInput` | SearchInput runs the explicit search action from the button | ✅ passed | 3 ms |
-| `interactionsRemoteSource` | interactionsRemoteSource bookmarks a story through the bookmark endpoint | ✅ passed | 0 ms |
+| `interactionsRemoteSource` | interactionsRemoteSource bookmarks a story through the bookmark endpoint | ✅ passed | 1 ms |
 | `interactionsRemoteSource` | interactionsRemoteSource removes a bookmark through the bookmark endpoint | ✅ passed | 0 ms |
-| `feedService` | feedService delegates getFeed to the repository | ✅ passed | 1 ms |
-| `LoadingSkeleton` | LoadingSkeleton renders Skeleton without crashing | ✅ passed | 26 ms |
-| `LoadingSkeleton` | LoadingSkeleton renders SkeletonCard without crashing | ✅ passed | 4 ms |
+| `feedService` | feedService delegates getFeed to the repository | ✅ passed | 0 ms |
+| `LoadingSkeleton` | LoadingSkeleton renders Skeleton without crashing | ✅ passed | 25 ms |
+| `LoadingSkeleton` | LoadingSkeleton renders SkeletonCard without crashing | ✅ passed | 5 ms |
 | `LoadingSkeleton` | LoadingSkeleton renders SkeletonPage without crashing | ✅ passed | 11 ms |
-| `client` | apiClient returns a helpful error when the transport fails before receiving a response | ✅ passed | 8 ms |
-| `Loader` | Loader renders the default loading message | ✅ passed | 19 ms |
+| `client` | apiClient returns a helpful error when the transport fails before receiving a response | ✅ passed | 11 ms |
+| `Loader` | Loader renders the default loading message | ✅ passed | 17 ms |
 | `Loader` | Loader renders a custom message | ✅ passed | 1 ms |
 
 </details>
