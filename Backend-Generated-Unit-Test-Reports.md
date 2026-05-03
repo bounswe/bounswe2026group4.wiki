@@ -1,12 +1,12 @@
 # Backend Generated Unit Test Reports
 
-_Auto-generated: 2026-05-03 19:56 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/25289175359)_
+_Auto-generated: 2026-05-03 20:46 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/25290301924)_
 
 **[📄 View full HTML report](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/bounswe/bounswe2026group4/Backend-Generated-Unit-Test-Reports.html)**
 
 ---
 
-**✅ All passed** &nbsp;·&nbsp; 1371 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 1371 total &nbsp;·&nbsp; 24.43 s
+**✅ All passed** &nbsp;·&nbsp; 1429 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 1429 total &nbsp;·&nbsp; 18.06 s
 
 <details>
 <summary>Full test list</summary>
@@ -35,6 +35,35 @@ _Auto-generated: 2026-05-03 19:56 UTC — [CI run](https://github.com/bounswe/bo
 | `TestPointTransaction::test_user_can_have_multiple_transactions` | ✅ passed | 0 ms |
 | `TestPointTransaction::test_point_values_match_requirements` | ✅ passed | 0 ms |
 | `TestPointTransaction::test_str_contains_sign_amount_and_event_type` | ✅ passed | 0 ms |
+| `TestBadgeCatalogSerializer::test_badge_catalog_serializer_contains_expected_fields` | ✅ passed | 0 ms |
+| `TestBadgeCatalogSerializer::test_badge_catalog_serializer_field_values_match_model` | ✅ passed | 0 ms |
+| `TestUserBadgeSerializer::test_user_badge_serializer_contains_expected_fields` | ✅ passed | 0 ms |
+| `TestUserBadgeSerializer::test_user_badge_serializer_badge_is_nested_dict` | ✅ passed | 0 ms |
+| `TestUserBadgeSerializer::test_user_badge_serializer_badge_values_match` | ✅ passed | 0 ms |
+| `TestUserBadgeSerializer::test_user_badge_serializer_awarded_at_is_not_null` | ✅ passed | 0 ms |
+| `TestPointTransactionSerializer::test_point_transaction_serializer_contains_expected_fields` | ✅ passed | 0 ms |
+| `TestPointTransactionSerializer::test_point_transaction_serializer_story_id_is_null_when_no_story` | ✅ passed | 0 ms |
+| `TestPointTransactionSerializer::test_point_transaction_serializer_story_id_matches_when_story_set` | ✅ passed | 0 ms |
+| `TestPointTransactionSerializer::test_point_transaction_serializer_negative_amount` | ✅ passed | 0 ms |
+| `TestGetUserPoints::test_get_user_points_returns_user_id_and_total_points` | ✅ passed | 0 ms |
+| `TestGetUserPoints::test_get_user_points_returns_zero_when_no_points` | ✅ passed | 0 ms |
+| `TestGetUserPoints::test_get_user_points_nonexistent_user_raises_404` | ✅ passed | 0 ms |
+| `TestGetUserPoints::test_get_user_points_inactive_user_raises_404` | ✅ passed | 0 ms |
+| `TestGetUserBadges::test_get_user_badges_returns_empty_queryset_when_none_earned` | ✅ passed | 0 ms |
+| `TestGetUserBadges::test_get_user_badges_returns_all_earned_badges` | ✅ passed | 0 ms |
+| `TestGetUserBadges::test_get_user_badges_ordered_by_awarded_at_ascending` | ✅ passed | 0 ms |
+| `TestGetUserBadges::test_get_user_badges_does_not_return_other_users_badges` | ✅ passed | 0 ms |
+| `TestGetUserBadges::test_get_user_badges_nonexistent_user_raises_404` | ✅ passed | 0 ms |
+| `TestGetUserBadges::test_get_user_badges_inactive_user_raises_404` | ✅ passed | 0 ms |
+| `TestGetUserPointHistory::test_get_user_point_history_returns_empty_when_none` | ✅ passed | 0 ms |
+| `TestGetUserPointHistory::test_get_user_point_history_returns_all_transactions` | ✅ passed | 0 ms |
+| `TestGetUserPointHistory::test_get_user_point_history_ordered_newest_first` | ✅ passed | 0 ms |
+| `TestGetUserPointHistory::test_get_user_point_history_does_not_return_other_users_transactions` | ✅ passed | 0 ms |
+| `TestGetUserPointHistory::test_get_user_point_history_nonexistent_user_raises_404` | ✅ passed | 0 ms |
+| `TestGetUserPointHistory::test_get_user_point_history_inactive_user_raises_404` | ✅ passed | 0 ms |
+| `TestGetBadgeCatalog::test_get_badge_catalog_returns_seeded_badges` | ✅ passed | 0 ms |
+| `TestGetBadgeCatalog::test_get_badge_catalog_adding_badge_increments_count` | ✅ passed | 0 ms |
+| `TestGetBadgeCatalog::test_get_badge_catalog_ordered_by_id_ascending` | ✅ passed | 0 ms |
 | `TestAwardPoints::test_award_points_creates_transaction` | ✅ passed | 0 ms |
 | `TestAwardPoints::test_award_points_stores_correct_amount` | ✅ passed | 0 ms |
 | `TestAwardPoints::test_award_points_increments_total_points` | ✅ passed | 0 ms |
@@ -68,6 +97,31 @@ _Auto-generated: 2026-05-03 19:56 UTC — [CI run](https://github.com/bounswe/bo
 | `TestGetPublishedStoryCount::test_excludes_removed_stories` | ✅ passed | 0 ms |
 | `TestGetPublishedStoryCount::test_counts_only_own_stories` | ✅ passed | 0 ms |
 | `TestGetPublishedStoryCount::test_mixed_statuses_counted_correctly` | ✅ passed | 0 ms |
+| `TestUserPointsView::test_get_user_points_returns_200_and_correct_shape` | ✅ passed | 0 ms |
+| `TestUserPointsView::test_get_user_points_is_public_no_auth_required` | ✅ passed | 0 ms |
+| `TestUserPointsView::test_get_user_points_nonexistent_user_returns_404` | ✅ passed | 0 ms |
+| `TestUserPointsView::test_get_user_points_inactive_user_returns_404` | ✅ passed | 0 ms |
+| `TestUserBadgesView::test_get_user_badges_returns_200_and_paginated_response` | ✅ passed | 0 ms |
+| `TestUserBadgesView::test_get_user_badges_response_item_shape` | ✅ passed | 0 ms |
+| `TestUserBadgesView::test_get_user_badges_is_public_no_auth_required` | ✅ passed | 0 ms |
+| `TestUserBadgesView::test_get_user_badges_empty_list_when_no_badges_earned` | ✅ passed | 0 ms |
+| `TestUserBadgesView::test_get_user_badges_nonexistent_user_returns_404` | ✅ passed | 0 ms |
+| `TestUserBadgesView::test_get_user_badges_inactive_user_returns_404` | ✅ passed | 0 ms |
+| `TestUserBadgesView::test_get_user_badges_does_not_include_other_users_badges` | ✅ passed | 0 ms |
+| `TestUserPointHistoryView::test_get_point_history_owner_can_access` | ✅ passed | 0 ms |
+| `TestUserPointHistoryView::test_get_point_history_admin_can_access` | ✅ passed | 0 ms |
+| `TestUserPointHistoryView::test_get_point_history_unauthenticated_returns_401` | ✅ passed | 0 ms |
+| `TestUserPointHistoryView::test_get_point_history_other_user_returns_403` | ✅ passed | 0 ms |
+| `TestUserPointHistoryView::test_get_point_history_returns_paginated_transactions` | ✅ passed | 0 ms |
+| `TestUserPointHistoryView::test_get_point_history_response_item_shape` | ✅ passed | 0 ms |
+| `TestUserPointHistoryView::test_get_point_history_ordered_newest_first` | ✅ passed | 0 ms |
+| `TestUserPointHistoryView::test_get_point_history_nonexistent_user_returns_404` | ✅ passed | 0 ms |
+| `TestUserPointHistoryView::test_get_point_history_inactive_user_returns_404` | ✅ passed | 0 ms |
+| `TestBadgeCatalogView::test_get_badge_catalog_returns_200_and_paginated_response` | ✅ passed | 0 ms |
+| `TestBadgeCatalogView::test_get_badge_catalog_is_public_no_auth_required` | ✅ passed | 0 ms |
+| `TestBadgeCatalogView::test_get_badge_catalog_adding_badge_increments_count` | ✅ passed | 0 ms |
+| `TestBadgeCatalogView::test_get_badge_catalog_response_item_shape` | ✅ passed | 0 ms |
+| `TestBadgeCatalogView::test_get_badge_catalog_new_badges_appear_at_end_ordered_by_id` | ✅ passed | 0 ms |
 | `TestComment::test_comment_can_be_created` | ✅ passed | 0 ms |
 | `TestComment::test_is_anonymized_defaults_to_false` | ✅ passed | 0 ms |
 | `TestComment::test_created_at_is_set_automatically` | ✅ passed | 0 ms |
@@ -325,6 +379,7 @@ _Auto-generated: 2026-05-03 19:56 UTC — [CI run](https://github.com/bounswe/bo
 | `TestNewFollowerSignal::test_private_username_follower_shows_someone_and_no_actor` | ✅ passed | 0 ms |
 | `TestBadgeEarnedSignal::test_badge_earned_creates_notification` | ✅ passed | 0 ms |
 | `TestBadgeEarnedSignal::test_badge_earned_has_no_actor` | ✅ passed | 0 ms |
+| `TestBadgeEarnedSignal::test_resaving_user_badge_does_not_duplicate_notification` | ✅ passed | 0 ms |
 | `TestNewStoryPublishedSignal::test_new_published_story_notifies_all_followers` | ✅ passed | 0 ms |
 | `TestNewStoryPublishedSignal::test_new_published_story_no_notification_when_no_followers` | ✅ passed | 0 ms |
 | `TestNewStoryPublishedSignal::test_draft_story_does_not_notify_followers` | ✅ passed | 0 ms |
@@ -1235,6 +1290,9 @@ _Auto-generated: 2026-05-03 19:56 UTC — [CI run](https://github.com/bounswe/bo
 | `TestResendVerificationView::test_returns_200_for_already_verified_email` | ✅ passed | 0 ms |
 | `TestResendVerificationView::test_does_not_create_code_for_already_verified_email` | ✅ passed | 0 ms |
 | `TestResendVerificationView::test_missing_email_returns_400` | ✅ passed | 0 ms |
+| `TestPointSummarySerializer::test_point_summary_serializer_contains_expected_fields` | ✅ passed | 0 ms |
+| `TestPointSummarySerializer::test_point_summary_serializer_values_match_input` | ✅ passed | 0 ms |
+| `TestPointSummarySerializer::test_point_summary_serializer_zero_points` | ✅ passed | 0 ms |
 | `TestCommentCreateSerializer::test_create_serializer_valid` | ✅ passed | 0 ms |
 | `TestCommentCreateSerializer::test_create_serializer_blank_text_fails` | ✅ passed | 0 ms |
 | `TestCommentCreateSerializer::test_create_serializer_missing_text_fails` | ✅ passed | 0 ms |
