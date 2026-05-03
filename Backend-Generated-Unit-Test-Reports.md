@@ -1,12 +1,12 @@
 # Backend Generated Unit Test Reports
 
-_Auto-generated: 2026-05-03 13:37 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/25280602322)_
+_Auto-generated: 2026-05-03 15:46 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/25283501292)_
 
 **[📄 View full HTML report](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/bounswe/bounswe2026group4/Backend-Generated-Unit-Test-Reports.html)**
 
 ---
 
-**✅ All passed** &nbsp;·&nbsp; 1270 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 1270 total &nbsp;·&nbsp; 14.67 s
+**✅ All passed** &nbsp;·&nbsp; 1343 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 1343 total &nbsp;·&nbsp; 17.20 s
 
 <details>
 <summary>Full test list</summary>
@@ -35,6 +35,39 @@ _Auto-generated: 2026-05-03 13:37 UTC — [CI run](https://github.com/bounswe/bo
 | `TestPointTransaction::test_user_can_have_multiple_transactions` | ✅ passed | 0 ms |
 | `TestPointTransaction::test_point_values_match_requirements` | ✅ passed | 0 ms |
 | `TestPointTransaction::test_str_contains_sign_amount_and_event_type` | ✅ passed | 0 ms |
+| `TestAwardPoints::test_award_points_creates_transaction` | ✅ passed | 0 ms |
+| `TestAwardPoints::test_award_points_stores_correct_amount` | ✅ passed | 0 ms |
+| `TestAwardPoints::test_award_points_increments_total_points` | ✅ passed | 0 ms |
+| `TestAwardPoints::test_multiple_events_accumulate_points` | ✅ passed | 0 ms |
+| `TestAwardPoints::test_deduction_decreases_total_points` | ✅ passed | 0 ms |
+| `TestAwardPoints::test_floor_prevents_points_going_below_zero` | ✅ passed | 0 ms |
+| `TestAwardPoints::test_floor_clamps_partial_deduction_at_zero` | ✅ passed | 0 ms |
+| `TestAwardPoints::test_award_points_links_story_to_transaction` | ✅ passed | 0 ms |
+| `TestAwardPoints::test_award_points_without_story_is_valid` | ✅ passed | 0 ms |
+| `TestAwardPoints::test_award_points_updates_user_instance_in_place` | ✅ passed | 0 ms |
+| `TestAwardPoints::test_award_points_triggers_badge_check` | ✅ passed | 0 ms |
+| `TestAwardPoints::test_award_points_does_not_award_badge_below_threshold` | ✅ passed | 0 ms |
+| `TestAwardPoints::test_unknown_event_type_raises_key_error` | ✅ passed | 0 ms |
+| `TestCheckAndAwardBadges::test_awards_stories_badge_at_exact_threshold` | ✅ passed | 0 ms |
+| `TestCheckAndAwardBadges::test_does_not_award_stories_badge_below_threshold` | ✅ passed | 0 ms |
+| `TestCheckAndAwardBadges::test_awards_points_badge_when_threshold_met` | ✅ passed | 0 ms |
+| `TestCheckAndAwardBadges::test_does_not_award_points_badge_below_threshold` | ✅ passed | 0 ms |
+| `TestCheckAndAwardBadges::test_awards_multiple_badges_in_one_check` | ✅ passed | 0 ms |
+| `TestCheckAndAwardBadges::test_idempotent_does_not_duplicate_badge` | ✅ passed | 0 ms |
+| `TestCheckAndAwardBadges::test_skips_registration_badges` | ✅ passed | 0 ms |
+| `TestCheckAndAwardBadges::test_draft_stories_do_not_count_toward_story_badge` | ✅ passed | 0 ms |
+| `TestCheckAndAwardBadges::test_removed_stories_do_not_count_toward_story_badge` | ✅ passed | 0 ms |
+| `TestCheckAndAwardBadges::test_no_badges_seeded_is_a_no_op` | ✅ passed | 0 ms |
+| `TestAwardRegistrationBadge::test_awards_registration_badge` | ✅ passed | 0 ms |
+| `TestAwardRegistrationBadge::test_idempotent_does_not_duplicate_badge` | ✅ passed | 0 ms |
+| `TestAwardRegistrationBadge::test_no_error_when_registration_badge_not_seeded` | ✅ passed | 0 ms |
+| `TestAwardRegistrationBadge::test_does_not_award_non_registration_badges` | ✅ passed | 0 ms |
+| `TestGetPublishedStoryCount::test_returns_zero_for_user_with_no_stories` | ✅ passed | 0 ms |
+| `TestGetPublishedStoryCount::test_counts_published_stories` | ✅ passed | 0 ms |
+| `TestGetPublishedStoryCount::test_excludes_draft_stories` | ✅ passed | 0 ms |
+| `TestGetPublishedStoryCount::test_excludes_removed_stories` | ✅ passed | 0 ms |
+| `TestGetPublishedStoryCount::test_counts_only_own_stories` | ✅ passed | 0 ms |
+| `TestGetPublishedStoryCount::test_mixed_statuses_counted_correctly` | ✅ passed | 0 ms |
 | `TestComment::test_comment_can_be_created` | ✅ passed | 0 ms |
 | `TestComment::test_is_anonymized_defaults_to_false` | ✅ passed | 0 ms |
 | `TestComment::test_created_at_is_set_automatically` | ✅ passed | 0 ms |
@@ -85,7 +118,16 @@ _Auto-generated: 2026-05-03 13:37 UTC — [CI run](https://github.com/bounswe/bo
 | `TestCreateComment::test_create_comment_on_removed_story_raises_404` | ✅ passed | 0 ms |
 | `TestCreateComment::test_create_comment_on_nonexistent_story_raises_404` | ✅ passed | 0 ms |
 | `TestCreateComment::test_create_comment_persists_to_db` | ✅ passed | 0 ms |
+| `TestCreateComment::test_create_comment_awards_points_to_story_author` | ✅ passed | 0 ms |
+| `TestCreateComment::test_create_comment_awards_points_to_commenter` | ✅ passed | 0 ms |
+| `TestCreateComment::test_create_comment_skips_points_when_story_has_no_author` | ✅ passed | 0 ms |
+| `TestCreateComment::test_create_comment_commenter_still_gets_points_when_story_has_no_author` | ✅ passed | 0 ms |
 | `TestDeleteComment::test_delete_comment_removes_from_db` | ✅ passed | 0 ms |
+| `TestDeleteComment::test_delete_comment_deducts_points_from_story_author` | ✅ passed | 0 ms |
+| `TestDeleteComment::test_delete_comment_deducts_points_from_commenter` | ✅ passed | 0 ms |
+| `TestDeleteComment::test_delete_comment_skips_points_when_story_has_no_author` | ✅ passed | 0 ms |
+| `TestDeleteComment::test_delete_comment_commenter_still_loses_points_when_story_has_no_author` | ✅ passed | 0 ms |
+| `TestDeleteComment::test_delete_comment_skips_commenter_deduction_when_author_is_anonymous` | ✅ passed | 0 ms |
 | `TestAddLike::test_creates_like` | ✅ passed | 0 ms |
 | `TestAddLike::test_returns_like_instance` | ✅ passed | 0 ms |
 | `TestAddLike::test_like_linked_to_correct_story` | ✅ passed | 0 ms |
@@ -93,10 +135,19 @@ _Auto-generated: 2026-05-03 13:37 UTC — [CI run](https://github.com/bounswe/bo
 | `TestAddLike::test_nonexistent_story_raises_404` | ✅ passed | 0 ms |
 | `TestAddLike::test_removed_story_raises_404` | ✅ passed | 0 ms |
 | `TestAddLike::test_duplicate_like_raises_validation_error` | ✅ passed | 0 ms |
+| `TestAddLike::test_add_like_awards_points_to_story_author` | ✅ passed | 0 ms |
+| `TestAddLike::test_add_like_awards_points_to_liker` | ✅ passed | 0 ms |
+| `TestAddLike::test_add_like_skips_points_when_story_has_no_author` | ✅ passed | 0 ms |
+| `TestAddLike::test_add_like_liker_still_gets_points_when_story_has_no_author` | ✅ passed | 0 ms |
 | `TestRemoveLike::test_removes_like_from_db` | ✅ passed | 0 ms |
 | `TestRemoveLike::test_not_liked_raises_404` | ✅ passed | 0 ms |
 | `TestRemoveLike::test_nonexistent_story_raises_404` | ✅ passed | 0 ms |
-| `TestRemoveLike::test_removed_story_raises_404` | ✅ passed | 0 ms |
+| `TestRemoveLike::test_removed_story_can_be_unliked` | ✅ passed | 0 ms |
+| `TestRemoveLike::test_removed_story_without_existing_like_raises_404` | ✅ passed | 0 ms |
+| `TestRemoveLike::test_remove_like_deducts_points_from_story_author` | ✅ passed | 0 ms |
+| `TestRemoveLike::test_remove_like_deducts_points_from_liker` | ✅ passed | 0 ms |
+| `TestRemoveLike::test_remove_like_skips_points_when_story_has_no_author` | ✅ passed | 0 ms |
+| `TestRemoveLike::test_remove_like_liker_still_loses_points_when_story_has_no_author` | ✅ passed | 0 ms |
 | `TestAddBookmark::test_creates_saved_story` | ✅ passed | 0 ms |
 | `TestAddBookmark::test_returns_saved_story_instance` | ✅ passed | 0 ms |
 | `TestAddBookmark::test_bookmark_linked_to_correct_story` | ✅ passed | 0 ms |
@@ -107,12 +158,18 @@ _Auto-generated: 2026-05-03 13:37 UTC — [CI run](https://github.com/bounswe/bo
 | `TestAddBookmark::test_nonexistent_story_raises_404` | ✅ passed | 0 ms |
 | `TestAddBookmark::test_removed_story_raises_404` | ✅ passed | 0 ms |
 | `TestAddBookmark::test_draft_story_raises_404` | ✅ passed | 0 ms |
+| `TestAddBookmark::test_add_bookmark_awards_points_to_story_author` | ✅ passed | 0 ms |
+| `TestAddBookmark::test_add_bookmark_duplicate_does_not_award_points_again` | ✅ passed | 0 ms |
+| `TestAddBookmark::test_add_bookmark_skips_points_when_story_has_no_author` | ✅ passed | 0 ms |
 | `TestRemoveBookmark::test_deletes_saved_story_row` | ✅ passed | 0 ms |
 | `TestRemoveBookmark::test_decrements_save_count` | ✅ passed | 0 ms |
 | `TestRemoveBookmark::test_not_bookmarked_is_noop` | ✅ passed | 0 ms |
 | `TestRemoveBookmark::test_nonexistent_story_raises_404` | ✅ passed | 0 ms |
 | `TestRemoveBookmark::test_removed_story_can_be_unbookmarked` | ✅ passed | 0 ms |
 | `TestRemoveBookmark::test_draft_story_can_be_unbookmarked` | ✅ passed | 0 ms |
+| `TestRemoveBookmark::test_remove_bookmark_deducts_points_from_story_author` | ✅ passed | 0 ms |
+| `TestRemoveBookmark::test_remove_bookmark_does_not_deduct_when_not_bookmarked` | ✅ passed | 0 ms |
+| `TestRemoveBookmark::test_remove_bookmark_skips_points_when_story_has_no_author` | ✅ passed | 0 ms |
 | `TestStoryCommentCreate::test_create_comment_success` | ✅ passed | 0 ms |
 | `TestStoryCommentCreate::test_create_comment_unauthenticated` | ✅ passed | 0 ms |
 | `TestStoryCommentCreate::test_create_comment_blank_text` | ✅ passed | 0 ms |
@@ -530,6 +587,20 @@ _Auto-generated: 2026-05-03 13:37 UTC — [CI run](https://github.com/bounswe/bo
 | `TestGetStoryTimeline::test_exact_date_included_by_year_to_filter` | ✅ passed | 0 ms |
 | `TestGetStoryTimeline::test_exact_date_excluded_by_year_to_filter` | ✅ passed | 0 ms |
 | `TestGetStoryTimeline::test_exact_date_sorts_by_calendar_year` | ✅ passed | 0 ms |
+| `TestCreateStoryPoints::test_published_story_awards_50_points` | ✅ passed | 0 ms |
+| `TestCreateStoryPoints::test_draft_story_does_not_award_points` | ✅ passed | 0 ms |
+| `TestCreateStoryPoints::test_anonymous_story_does_not_award_points` | ✅ passed | 0 ms |
+| `TestDeleteStoryPoints::test_deleting_published_story_deducts_50_points` | ✅ passed | 0 ms |
+| `TestDeleteStoryPoints::test_deleting_draft_story_does_not_deduct_points` | ✅ passed | 0 ms |
+| `TestDeleteStoryPoints::test_deleting_story_with_null_user_does_not_raise` | ✅ passed | 0 ms |
+| `TestDeleteStoryPoints::test_points_floor_at_zero_when_deducting_on_delete` | ✅ passed | 0 ms |
+| `TestUpdateStoryPoints::test_status_change_to_removed_deducts_50_points` | ✅ passed | 0 ms |
+| `TestUpdateStoryPoints::test_status_change_from_draft_to_removed_does_not_deduct` | ✅ passed | 0 ms |
+| `TestUpdateStoryPoints::test_other_field_update_does_not_change_points` | ✅ passed | 0 ms |
+| `TestUpdateStoryPoints::test_status_change_to_removed_with_null_user_does_not_raise` | ✅ passed | 0 ms |
+| `TestUpdateStoryPoints::test_draft_promoted_to_published_awards_50_points` | ✅ passed | 0 ms |
+| `TestUpdateStoryPoints::test_published_to_published_does_not_double_award` | ✅ passed | 0 ms |
+| `TestUpdateStoryPoints::test_draft_promoted_to_published_with_null_user_does_not_raise` | ✅ passed | 0 ms |
 | `TestStoryFeedView::test_returns_200_for_unauthenticated_user` | ✅ passed | 0 ms |
 | `TestStoryFeedView::test_returns_200_for_authenticated_user` | ✅ passed | 0 ms |
 | `TestStoryFeedView::test_returns_paginated_response_shape` | ✅ passed | 0 ms |
@@ -889,6 +960,8 @@ _Auto-generated: 2026-05-03 13:37 UTC — [CI run](https://github.com/bounswe/bo
 | `TestRegisterUser::test_creates_verification_code` | ✅ passed | 0 ms |
 | `TestRegisterUser::test_user_is_active_on_registration` | ✅ passed | 0 ms |
 | `TestRegisterUser::test_email_is_not_verified_on_registration` | ✅ passed | 0 ms |
+| `TestRegisterUser::test_register_user_awards_registration_badge_when_seeded` | ✅ passed | 0 ms |
+| `TestRegisterUser::test_register_user_does_not_fail_without_registration_badge_seeded` | ✅ passed | 0 ms |
 | `TestLoginUser::test_returns_tokens_on_valid_credentials` | ✅ passed | 0 ms |
 | `TestLoginUser::test_returns_user_info` | ✅ passed | 0 ms |
 | `TestLoginUser::test_wrong_password_raises_auth_failed` | ✅ passed | 0 ms |
