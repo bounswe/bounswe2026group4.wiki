@@ -1,12 +1,12 @@
 # Backend Generated Unit Test Reports
 
-_Auto-generated: 2026-05-04 12:55 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/25320074054)_
+_Auto-generated: 2026-05-04 18:40 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/25336482370)_
 
 **[📄 View full HTML report](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/bounswe/bounswe2026group4/Backend-Generated-Unit-Test-Reports.html)**
 
 ---
 
-**✅ All passed** &nbsp;·&nbsp; 1429 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 1429 total &nbsp;·&nbsp; 16.79 s
+**✅ All passed** &nbsp;·&nbsp; 1443 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 1443 total &nbsp;·&nbsp; 18.07 s
 
 <details>
 <summary>Full test list</summary>
@@ -122,6 +122,11 @@ _Auto-generated: 2026-05-04 12:55 UTC — [CI run](https://github.com/bounswe/bo
 | `TestBadgeCatalogView::test_get_badge_catalog_adding_badge_increments_count` | ✅ passed | 0 ms |
 | `TestBadgeCatalogView::test_get_badge_catalog_response_item_shape` | ✅ passed | 0 ms |
 | `TestBadgeCatalogView::test_get_badge_catalog_new_badges_appear_at_end_ordered_by_id` | ✅ passed | 0 ms |
+| `TestAdminCommentRemoval::test_admin_delete_comment_returns_204` | ✅ passed | 0 ms |
+| `TestAdminCommentRemoval::test_comment_is_hard_deleted` | ✅ passed | 0 ms |
+| `TestAdminCommentRemoval::test_non_admin_gets_403` | ✅ passed | 0 ms |
+| `TestAdminCommentRemoval::test_unauthenticated_gets_401` | ✅ passed | 0 ms |
+| `TestAdminCommentRemoval::test_nonexistent_comment_gets_404` | ✅ passed | 0 ms |
 | `TestComment::test_comment_can_be_created` | ✅ passed | 0 ms |
 | `TestComment::test_is_anonymized_defaults_to_false` | ✅ passed | 0 ms |
 | `TestComment::test_created_at_is_set_automatically` | ✅ passed | 0 ms |
@@ -438,6 +443,15 @@ _Auto-generated: 2026-05-04 12:55 UTC — [CI run](https://github.com/bounswe/bo
 | `TestReport::test_different_users_can_report_same_story` | ✅ passed | 0 ms |
 | `TestReport::test_same_user_can_report_story_and_comment_separately` | ✅ passed | 0 ms |
 | `TestReport::test_str_contains_pk_and_reason` | ✅ passed | 0 ms |
+| `TestAdminStoryRemoval::test_admin_remove_story_returns_204` | ✅ passed | 0 ms |
+| `TestAdminStoryRemoval::test_remove_sets_status_to_removed` | ✅ passed | 0 ms |
+| `TestAdminStoryRemoval::test_remove_stores_moderation_reason` | ✅ passed | 0 ms |
+| `TestAdminStoryRemoval::test_moderation_reason_is_required` | ✅ passed | 0 ms |
+| `TestAdminStoryRemoval::test_blank_moderation_reason_is_rejected` | ✅ passed | 0 ms |
+| `TestAdminStoryRemoval::test_non_admin_gets_403` | ✅ passed | 0 ms |
+| `TestAdminStoryRemoval::test_unauthenticated_gets_401` | ✅ passed | 0 ms |
+| `TestAdminStoryRemoval::test_nonexistent_story_gets_404` | ✅ passed | 0 ms |
+| `TestAdminStoryRemoval::test_already_removed_story_is_idempotent` | ✅ passed | 0 ms |
 | `TestStoryModel::test_create_story_with_required_fields_succeeds` | ✅ passed | 0 ms |
 | `TestStoryModel::test_create_story_without_user_succeeds` | ✅ passed | 0 ms |
 | `TestStoryModel::test_create_story_defaults_to_published_status` | ✅ passed | 0 ms |
