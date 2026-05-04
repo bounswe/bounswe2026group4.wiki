@@ -1,12 +1,12 @@
 # Backend Generated Unit Test Reports
 
-_Auto-generated: 2026-05-04 18:42 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/25336581108)_
+_Auto-generated: 2026-05-04 18:47 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/25336808458)_
 
 **[📄 View full HTML report](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/bounswe/bounswe2026group4/Backend-Generated-Unit-Test-Reports.html)**
 
 ---
 
-**✅ All passed** &nbsp;·&nbsp; 1443 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 1443 total &nbsp;·&nbsp; 18.32 s
+**✅ All passed** &nbsp;·&nbsp; 1446 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 1446 total &nbsp;·&nbsp; 19.19 s
 
 <details>
 <summary>Full test list</summary>
@@ -1285,6 +1285,9 @@ _Auto-generated: 2026-05-04 18:42 UTC — [CI run](https://github.com/bounswe/bo
 | `TestPasswordResetConfirmView::test_mismatched_passwords_returns_400` | ✅ passed | 0 ms |
 | `TestPasswordResetConfirmView::test_missing_token_returns_400` | ✅ passed | 0 ms |
 | `TestPasswordResetConfirmView::test_weak_password_returns_400` | ✅ passed | 0 ms |
+| `TestPasswordResetConfirmView::test_common_but_complex_password_is_accepted` | ✅ passed | 0 ms |
+| `TestPasswordValidationConsistency::test_common_password_accepted_by_both_flows` | ✅ passed | 0 ms |
+| `TestPasswordValidationConsistency::test_weak_password_rejected_by_both_flows` | ✅ passed | 0 ms |
 | `TestVerifyEmailView::test_valid_code_returns_200` | ✅ passed | 0 ms |
 | `TestVerifyEmailView::test_valid_code_activates_user` | ✅ passed | 0 ms |
 | `TestVerifyEmailView::test_valid_code_sets_is_email_verified` | ✅ passed | 0 ms |
