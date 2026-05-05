@@ -1,12 +1,12 @@
 # Backend Generated Unit Test Reports
 
-_Auto-generated: 2026-05-04 18:47 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/25336808458)_
+_Auto-generated: 2026-05-05 15:45 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/25386436339)_
 
 **[📄 View full HTML report](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/bounswe/bounswe2026group4/Backend-Generated-Unit-Test-Reports.html)**
 
 ---
 
-**✅ All passed** &nbsp;·&nbsp; 1446 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 1446 total &nbsp;·&nbsp; 19.19 s
+**✅ All passed** &nbsp;·&nbsp; 1477 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 1477 total &nbsp;·&nbsp; 18.00 s
 
 <details>
 <summary>Full test list</summary>
@@ -443,6 +443,37 @@ _Auto-generated: 2026-05-04 18:47 UTC — [CI run](https://github.com/bounswe/bo
 | `TestReport::test_different_users_can_report_same_story` | ✅ passed | 0 ms |
 | `TestReport::test_same_user_can_report_story_and_comment_separately` | ✅ passed | 0 ms |
 | `TestReport::test_str_contains_pk_and_reason` | ✅ passed | 0 ms |
+| `TestReportListSerializer::test_story_report_serializes_all_fields` | ✅ passed | 0 ms |
+| `TestReportListSerializer::test_comment_report_has_correct_target_type` | ✅ passed | 0 ms |
+| `TestReportListSerializer::test_null_reporter_is_handled` | ✅ passed | 0 ms |
+| `TestReportListSerializer::test_resolved_by_is_included_after_resolution` | ✅ passed | 0 ms |
+| `TestReportListSerializer::test_null_resolved_by_is_handled` | ✅ passed | 0 ms |
+| `TestReportResolveSerializer::test_accepts_blank_resolution_note` | ✅ passed | 0 ms |
+| `TestReportResolveSerializer::test_accepts_non_blank_resolution_note` | ✅ passed | 0 ms |
+| `TestReportResolveSerializer::test_accepts_explicit_empty_string` | ✅ passed | 0 ms |
+| `TestListReports::test_returns_all_reports_when_no_status_filter` | ✅ passed | 0 ms |
+| `TestListReports::test_returns_only_pending_when_filtered` | ✅ passed | 0 ms |
+| `TestListReports::test_returns_only_resolved_when_filtered` | ✅ passed | 0 ms |
+| `TestListReports::test_returns_only_dismissed_when_filtered` | ✅ passed | 0 ms |
+| `TestListReports::test_ordered_by_newest_first` | ✅ passed | 0 ms |
+| `TestResolveReport::test_sets_status_resolved_and_records_admin` | ✅ passed | 0 ms |
+| `TestResolveReport::test_blank_note_leaves_resolution_outcome_empty` | ✅ passed | 0 ms |
+| `TestResolveReport::test_persists_changes_to_db` | ✅ passed | 0 ms |
+| `TestResolveReport::test_raises_404_for_nonexistent_report` | ✅ passed | 0 ms |
+| `TestAdminReportListView::test_unauthenticated_returns_401` | ✅ passed | 0 ms |
+| `TestAdminReportListView::test_regular_user_returns_403` | ✅ passed | 0 ms |
+| `TestAdminReportListView::test_admin_returns_200_with_paginated_results` | ✅ passed | 0 ms |
+| `TestAdminReportListView::test_filter_by_pending_returns_only_pending` | ✅ passed | 0 ms |
+| `TestAdminReportListView::test_filter_by_resolved_returns_only_resolved` | ✅ passed | 0 ms |
+| `TestAdminReportListView::test_filter_by_dismissed_returns_only_dismissed` | ✅ passed | 0 ms |
+| `TestAdminReportListView::test_invalid_status_returns_400` | ✅ passed | 0 ms |
+| `TestAdminReportListView::test_response_includes_reporter_and_target_fields` | ✅ passed | 0 ms |
+| `TestAdminReportResolveView::test_unauthenticated_returns_401` | ✅ passed | 0 ms |
+| `TestAdminReportResolveView::test_regular_user_returns_403` | ✅ passed | 0 ms |
+| `TestAdminReportResolveView::test_admin_resolves_report_and_returns_200` | ✅ passed | 0 ms |
+| `TestAdminReportResolveView::test_resolution_note_is_stored` | ✅ passed | 0 ms |
+| `TestAdminReportResolveView::test_empty_body_uses_blank_note` | ✅ passed | 0 ms |
+| `TestAdminReportResolveView::test_nonexistent_report_returns_404` | ✅ passed | 0 ms |
 | `TestAdminStoryRemoval::test_admin_remove_story_returns_204` | ✅ passed | 0 ms |
 | `TestAdminStoryRemoval::test_remove_sets_status_to_removed` | ✅ passed | 0 ms |
 | `TestAdminStoryRemoval::test_remove_stores_moderation_reason` | ✅ passed | 0 ms |
