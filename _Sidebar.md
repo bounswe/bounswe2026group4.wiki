@@ -121,6 +121,7 @@
 - [Mobile Team Meeting 3 - 16.04.2026](https://github.com/bounswe/bounswe2026group4/wiki/Mobile-Team-Meeting-3)
 - [Mobile Team Meeting 4 - 28.04.2026](https://github.com/bounswe/bounswe2026group4/wiki/Mobile-Team-Meeting-4)
 - [Mobile Team Meeting 5 - 01.05.2026](https://github.com/bounswe/bounswe2026group4/wiki/Mobile-Team-Meeting-5)
+- [Mobile Team Meeting 6 - 06.05.2026](https://github.com/bounswe/bounswe2026group4/wiki/Mobile-Team-Meeting-6)
 
 </details>
 
