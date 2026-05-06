@@ -1,12 +1,12 @@
 # Backend Generated Unit Test Reports
 
-_Auto-generated: 2026-05-06 22:13 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/25463971973)_
+_Auto-generated: 2026-05-06 22:15 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/25464004958)_
 
 **[📄 View full HTML report](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/bounswe/bounswe2026group4/Backend-Generated-Unit-Test-Reports.html)**
 
 ---
 
-**✅ All passed** &nbsp;·&nbsp; 1581 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 1581 total &nbsp;·&nbsp; 19.57 s
+**✅ All passed** &nbsp;·&nbsp; 1641 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 1641 total &nbsp;·&nbsp; 52.51 s
 
 <details>
 <summary>Full test list</summary>
@@ -1217,6 +1217,7 @@ _Auto-generated: 2026-05-06 22:13 UTC — [CI run](https://github.com/bounswe/bo
 | `TestRegisterUserSendsEmail::test_sends_verification_email` | ✅ passed | 0 ms |
 | `TestRegisterUserSendsEmail::test_email_body_contains_verification_code` | ✅ passed | 0 ms |
 | `TestRegisterUserSendsEmail::test_email_failure_does_not_prevent_account_creation` | ✅ passed | 0 ms |
+| `TestRegisterUserSendsEmail::test_returns_email_sent_true_on_success` | ✅ passed | 0 ms |
 | `TestRequestPasswordReset::test_sends_email_to_existing_user` | ✅ passed | 0 ms |
 | `TestRequestPasswordReset::test_creates_reset_token` | ✅ passed | 0 ms |
 | `TestRequestPasswordReset::test_email_contains_token_in_link` | ✅ passed | 0 ms |
@@ -1396,6 +1397,9 @@ _Auto-generated: 2026-05-06 22:13 UTC — [CI run](https://github.com/bounswe/bo
 | `TestUserStoriesView::test_empty_when_no_stories` | ✅ passed | 0 ms |
 | `TestUserStoriesView::test_response_contains_story_feed_fields` | ✅ passed | 0 ms |
 | `TestRegisterViewSendsEmail::test_register_sends_verification_email` | ✅ passed | 0 ms |
+| `TestRegisterViewSendsEmail::test_response_includes_email_sent_true_on_success` | ✅ passed | 0 ms |
+| `TestRegisterViewSendsEmail::test_response_includes_email_sent_false_when_delivery_fails` | ✅ passed | 0 ms |
+| `TestRegisterViewSendsEmail::test_message_mentions_resend_when_delivery_fails` | ✅ passed | 0 ms |
 | `TestPasswordResetRequestView::test_returns_200_for_existing_user` | ✅ passed | 0 ms |
 | `TestPasswordResetRequestView::test_returns_200_for_nonexistent_email` | ✅ passed | 0 ms |
 | `TestPasswordResetRequestView::test_sends_email_for_existing_user` | ✅ passed | 0 ms |
@@ -1433,6 +1437,62 @@ _Auto-generated: 2026-05-06 22:13 UTC — [CI run](https://github.com/bounswe/bo
 | `TestPointSummarySerializer::test_point_summary_serializer_contains_expected_fields` | ✅ passed | 0 ms |
 | `TestPointSummarySerializer::test_point_summary_serializer_values_match_input` | ✅ passed | 0 ms |
 | `TestPointSummarySerializer::test_point_summary_serializer_zero_points` | ✅ passed | 0 ms |
+| `TestParseBbox::test_returns_correct_dict` | ✅ passed | 0 ms |
+| `TestParseBbox::test_normalises_swapped_min_max` | ✅ passed | 0 ms |
+| `TestParseBbox::test_returns_none_for_short_list` | ✅ passed | 0 ms |
+| `TestParseBbox::test_returns_none_for_non_numeric_values` | ✅ passed | 0 ms |
+| `TestParseBbox::test_returns_none_for_none` | ✅ passed | 0 ms |
+| `TestParseBbox::test_returns_none_for_non_sequence` | ✅ passed | 0 ms |
+| `TestGeocodeSearch::test_returns_none_for_empty_query` | ✅ passed | 0 ms |
+| `TestGeocodeSearch::test_returns_none_for_blank_query` | ✅ passed | 0 ms |
+| `TestGeocodeSearch::test_returns_bbox_for_valid_result` | ✅ passed | 0 ms |
+| `TestGeocodeSearch::test_returns_none_when_nominatim_returns_empty_list` | ✅ passed | 0 ms |
+| `TestGeocodeSearch::test_caches_result_on_second_call` | ✅ passed | 0 ms |
+| `TestGeocodeSearch::test_caches_none_result_as_sentinel` | ✅ passed | 0 ms |
+| `TestGeocodeSearch::test_lowercases_query_for_cache_key` | ✅ passed | 0 ms |
+| `TestGeocodeSearch::test_does_not_request_addressdetails` | ✅ passed | 0 ms |
+| `TestGeocodeSuggestions::test_returns_empty_for_short_query` | ✅ passed | 0 ms |
+| `TestGeocodeSuggestions::test_returns_empty_for_empty_query` | ✅ passed | 0 ms |
+| `TestGeocodeSuggestions::test_returns_suggestion_with_correct_shape` | ✅ passed | 0 ms |
+| `TestGeocodeSuggestions::test_title_falls_back_to_first_display_name_part` | ✅ passed | 0 ms |
+| `TestGeocodeSuggestions::test_skips_items_with_no_resolvable_title` | ✅ passed | 0 ms |
+| `TestGeocodeSuggestions::test_caches_result_on_second_call` | ✅ passed | 0 ms |
+| `TestGeocodeSuggestions::test_raises_nominatim_unavailable_on_connection_error` | ✅ passed | 0 ms |
+| `TestGeocodeReverse::test_returns_none_for_none_lat` | ✅ passed | 0 ms |
+| `TestGeocodeReverse::test_returns_none_for_none_lng` | ✅ passed | 0 ms |
+| `TestGeocodeReverse::test_returns_none_for_non_numeric_coords` | ✅ passed | 0 ms |
+| `TestGeocodeReverse::test_returns_none_for_out_of_range_lat` | ✅ passed | 0 ms |
+| `TestGeocodeReverse::test_returns_none_for_out_of_range_lng` | ✅ passed | 0 ms |
+| `TestGeocodeReverse::test_returns_place_name_for_valid_coords` | ✅ passed | 0 ms |
+| `TestGeocodeReverse::test_returns_none_for_empty_display_name` | ✅ passed | 0 ms |
+| `TestGeocodeReverse::test_caches_result_on_second_call` | ✅ passed | 0 ms |
+| `TestGeocodeReverse::test_normalises_coordinates_for_cache_key` | ✅ passed | 0 ms |
+| `TestGeocodeReverse::test_raises_nominatim_unavailable_on_connection_error` | ✅ passed | 0 ms |
+| `TestGeocodeView::test_returns_bbox_for_known_place` | ✅ passed | 0 ms |
+| `TestGeocodeView::test_returns_null_when_nominatim_returns_empty` | ✅ passed | 0 ms |
+| `TestGeocodeView::test_returns_null_for_missing_query_param` | ✅ passed | 0 ms |
+| `TestGeocodeView::test_returns_null_for_blank_query` | ✅ passed | 0 ms |
+| `TestGeocodeView::test_proxies_with_correct_user_agent` | ✅ passed | 0 ms |
+| `TestGeocodeView::test_second_identical_query_uses_cache` | ✅ passed | 0 ms |
+| `TestGeocodeView::test_normalises_bbox_so_min_is_smaller` | ✅ passed | 0 ms |
+| `TestGeocodeView::test_returns_503_when_nominatim_connection_fails` | ✅ passed | 0 ms |
+| `TestGeocodeView::test_returns_503_when_nominatim_returns_server_error` | ✅ passed | 0 ms |
+| `TestGeocodeView::test_query_is_case_insensitive_for_cache` | ✅ passed | 0 ms |
+| `TestSuggestionsView::test_returns_suggestion_list` | ✅ passed | 0 ms |
+| `TestSuggestionsView::test_suggestion_bbox_has_correct_shape` | ✅ passed | 0 ms |
+| `TestSuggestionsView::test_returns_empty_list_for_query_shorter_than_3_chars` | ✅ passed | 0 ms |
+| `TestSuggestionsView::test_returns_empty_list_for_missing_query` | ✅ passed | 0 ms |
+| `TestSuggestionsView::test_passes_limit_5_to_nominatim_and_caps_results` | ✅ passed | 0 ms |
+| `TestSuggestionsView::test_returns_503_when_nominatim_connection_fails` | ✅ passed | 0 ms |
+| `TestSuggestionsView::test_second_identical_query_uses_cache` | ✅ passed | 0 ms |
+| `TestReverseView::test_returns_place_name_for_valid_coordinates` | ✅ passed | 0 ms |
+| `TestReverseView::test_returns_null_place_name_when_nominatim_returns_no_display_name` | ✅ passed | 0 ms |
+| `TestReverseView::test_returns_null_place_name_for_missing_params` | ✅ passed | 0 ms |
+| `TestReverseView::test_proxies_correct_lat_lon_to_nominatim` | ✅ passed | 0 ms |
+| `TestReverseView::test_second_identical_query_uses_cache` | ✅ passed | 0 ms |
+| `TestReverseView::test_returns_null_for_non_numeric_coordinates` | ✅ passed | 0 ms |
+| `TestReverseView::test_returns_null_for_out_of_range_coordinates` | ✅ passed | 0 ms |
+| `TestReverseView::test_returns_503_when_nominatim_connection_fails` | ✅ passed | 0 ms |
 | `TestCommentCreateSerializer::test_create_serializer_valid` | ✅ passed | 0 ms |
 | `TestCommentCreateSerializer::test_create_serializer_blank_text_fails` | ✅ passed | 0 ms |
 | `TestCommentCreateSerializer::test_create_serializer_missing_text_fails` | ✅ passed | 0 ms |
