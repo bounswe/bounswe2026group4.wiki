@@ -1,12 +1,12 @@
 # Backend Generated Unit Test Reports
 
-_Auto-generated: 2026-05-06 17:37 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/25451006049)_
+_Auto-generated: 2026-05-06 22:06 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/25463641272)_
 
 **[📄 View full HTML report](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/bounswe/bounswe2026group4/Backend-Generated-Unit-Test-Reports.html)**
 
 ---
 
-**✅ All passed** &nbsp;·&nbsp; 1533 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 1533 total &nbsp;·&nbsp; 19.64 s
+**✅ All passed** &nbsp;·&nbsp; 1549 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 1549 total &nbsp;·&nbsp; 18.56 s
 
 <details>
 <summary>Full test list</summary>
@@ -1188,6 +1188,13 @@ _Auto-generated: 2026-05-06 17:37 UTC — [CI run](https://github.com/bounswe/bo
 | `TestGetUserBookmarks::test_nonexistent_user_raises_404` | ✅ passed | 0 ms |
 | `TestGetUserBookmarks::test_inactive_user_raises_404` | ✅ passed | 0 ms |
 | `TestGetUserBookmarks::test_non_owner_raises_permission_denied` | ✅ passed | 0 ms |
+| `TestGetUserPublishedStories::test_returns_published_stories` | ✅ passed | 0 ms |
+| `TestGetUserPublishedStories::test_excludes_draft_stories` | ✅ passed | 0 ms |
+| `TestGetUserPublishedStories::test_excludes_removed_stories` | ✅ passed | 0 ms |
+| `TestGetUserPublishedStories::test_ordered_most_recent_first` | ✅ passed | 0 ms |
+| `TestGetUserPublishedStories::test_nonexistent_user_raises_404` | ✅ passed | 0 ms |
+| `TestGetUserPublishedStories::test_inactive_user_raises_404` | ✅ passed | 0 ms |
+| `TestGetUserPublishedStories::test_does_not_return_other_users_stories` | ✅ passed | 0 ms |
 | `TestRegisterUserSendsEmail::test_sends_verification_email` | ✅ passed | 0 ms |
 | `TestRegisterUserSendsEmail::test_email_body_contains_verification_code` | ✅ passed | 0 ms |
 | `TestRegisterUserSendsEmail::test_email_failure_does_not_prevent_account_creation` | ✅ passed | 0 ms |
@@ -1347,6 +1354,15 @@ _Auto-generated: 2026-05-06 17:37 UTC — [CI run](https://github.com/bounswe/bo
 | `TestUserBookmarksView::test_other_user_returns_403` | ✅ passed | 0 ms |
 | `TestUserBookmarksView::test_user_not_found_returns_404` | ✅ passed | 0 ms |
 | `TestUserBookmarksView::test_inactive_user_returns_404` | ✅ passed | 0 ms |
+| `TestUserStoriesView::test_unauthenticated_returns_200` | ✅ passed | 0 ms |
+| `TestUserStoriesView::test_returns_only_published_stories` | ✅ passed | 0 ms |
+| `TestUserStoriesView::test_response_is_paginated` | ✅ passed | 0 ms |
+| `TestUserStoriesView::test_unauthenticated_interaction_flags_are_false` | ✅ passed | 0 ms |
+| `TestUserStoriesView::test_authenticated_user_has_liked_flag_is_true` | ✅ passed | 0 ms |
+| `TestUserStoriesView::test_inactive_user_returns_404` | ✅ passed | 0 ms |
+| `TestUserStoriesView::test_nonexistent_user_returns_404` | ✅ passed | 0 ms |
+| `TestUserStoriesView::test_empty_when_no_stories` | ✅ passed | 0 ms |
+| `TestUserStoriesView::test_response_contains_story_feed_fields` | ✅ passed | 0 ms |
 | `TestRegisterViewSendsEmail::test_register_sends_verification_email` | ✅ passed | 0 ms |
 | `TestPasswordResetRequestView::test_returns_200_for_existing_user` | ✅ passed | 0 ms |
 | `TestPasswordResetRequestView::test_returns_200_for_nonexistent_email` | ✅ passed | 0 ms |
