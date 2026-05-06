@@ -51,11 +51,11 @@
 
 | # | Details | Assignee(s) | Deadline |
 |----|---------|-------------|----------|
-| 1 | Decide and implement the behavior of old stories when a user changes their profile from public to anonymous. | Relevant subgroup | 10.05.2026 |
+| 1 | Decide and implement the behavior of old stories when a user changes their profile from public to anonymous. | Backend, Frontend, Mobile | 10.05.2026 |
 | 2 | Complete all remaining implementation, testing, and documentation tasks before the final deadline. | Everyone | 10.05.2026 |
-| 3 | Improve and polish the mobile UI. | Mobile subgroup | 10.05.2026 |
-| 4 | Organize a review session to compare mobile and web versions side by side and identify inconsistencies. | Everyone | 10.05.2026 |
-| 5 | Review and resolve open pull requests and issues. | Everyone | 10.05.2026 |
-| 6 | Prepare approximately 200 stories using AI-generated content or content collected from the internet. | Relevant subgroup | 10.05.2026 |
-| 7 | Clarify and finalize the admin role, including its permissions and responsibilities. | Relevant subgroup | 10.05.2026 |
+| 3 | Improve and polish the mobile UI. | Mobile | 10.05.2026 |
+| 4 | Organize a review session to compare mobile and web versions side by side and identify inconsistencies. | Frontend, Mobile | 10.05.2026 |
+| 5 | Review and resolve open pull requests and issues. | Frontend, Backend, Mobile | 10.05.2026 |
+| 6 | Prepare approximately 200 stories using AI-generated content or content collected from the internet. | Backend, Frontend | 10.05.2026 |
+| 7 | Clarify and finalize the admin role, including its permissions and responsibilities. | Backend, Frontend | 10.05.2026 |
 | 8 | Hold a follow-up meeting on Sunday evening to check the final project status. | Everyone | 10.05.2026 |
