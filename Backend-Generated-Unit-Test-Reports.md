@@ -1,12 +1,12 @@
 # Backend Generated Unit Test Reports
 
-_Auto-generated: 2026-05-06 22:06 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/25463641272)_
+_Auto-generated: 2026-05-06 22:09 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/25463796015)_
 
 **[📄 View full HTML report](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/bounswe/bounswe2026group4/Backend-Generated-Unit-Test-Reports.html)**
 
 ---
 
-**✅ All passed** &nbsp;·&nbsp; 1549 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 1549 total &nbsp;·&nbsp; 18.56 s
+**✅ All passed** &nbsp;·&nbsp; 1559 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 1559 total &nbsp;·&nbsp; 20.41 s
 
 <details>
 <summary>Full test list</summary>
@@ -162,6 +162,11 @@ _Auto-generated: 2026-05-06 22:06 UTC — [CI run](https://github.com/bounswe/bo
 | `TestCommentResponseSerializer::test_response_serializer_includes_required_fields` | ✅ passed | 0 ms |
 | `TestCommentResponseSerializer::test_response_serializer_hides_username_when_private` | ✅ passed | 0 ms |
 | `TestCommentResponseSerializer::test_response_serializer_shows_username_when_public` | ✅ passed | 0 ms |
+| `TestCommentResponseSerializer::test_get_is_own_comment_returns_true_for_author` | ✅ passed | 0 ms |
+| `TestCommentResponseSerializer::test_get_is_own_comment_returns_false_for_other_user` | ✅ passed | 0 ms |
+| `TestCommentResponseSerializer::test_get_is_own_comment_returns_false_when_no_request_context` | ✅ passed | 0 ms |
+| `TestCommentResponseSerializer::test_get_is_own_comment_returns_false_for_unauthenticated` | ✅ passed | 0 ms |
+| `TestCommentResponseSerializer::test_get_is_own_comment_true_when_author_username_is_null` | ✅ passed | 0 ms |
 | `TestLikeResponseSerializer::test_contains_expected_fields` | ✅ passed | 0 ms |
 | `TestLikeResponseSerializer::test_story_id_matches` | ✅ passed | 0 ms |
 | `TestLikeResponseSerializer::test_id_matches` | ✅ passed | 0 ms |
@@ -235,6 +240,7 @@ _Auto-generated: 2026-05-06 22:06 UTC — [CI run](https://github.com/bounswe/bo
 | `TestStoryCommentCreate::test_create_comment_story_not_found` | ✅ passed | 0 ms |
 | `TestStoryCommentCreate::test_create_comment_removed_story` | ✅ passed | 0 ms |
 | `TestStoryCommentCreate::test_create_comment_response_contains_expected_fields` | ✅ passed | 0 ms |
+| `TestStoryCommentCreate::test_create_comment_response_is_own_comment_true` | ✅ passed | 0 ms |
 | `TestCommentDelete::test_delete_comment_by_author` | ✅ passed | 0 ms |
 | `TestCommentDelete::test_delete_comment_by_admin` | ✅ passed | 0 ms |
 | `TestCommentDelete::test_delete_comment_by_other_user` | ✅ passed | 0 ms |
@@ -265,6 +271,10 @@ _Auto-generated: 2026-05-06 22:06 UTC — [CI run](https://github.com/bounswe/bo
 | `TestStoryCommentList::test_private_username_author_shows_null_in_list` | ✅ passed | 0 ms |
 | `TestStoryCommentList::test_public_username_author_shows_username_in_list` | ✅ passed | 0 ms |
 | `TestStoryCommentList::test_only_returns_comments_for_requested_story` | ✅ passed | 0 ms |
+| `TestStoryCommentList::test_list_comments_is_own_comment_true_for_authenticated_author` | ✅ passed | 0 ms |
+| `TestStoryCommentList::test_list_comments_is_own_comment_false_for_other_user` | ✅ passed | 0 ms |
+| `TestStoryCommentList::test_list_comments_is_own_comment_false_for_unauthenticated` | ✅ passed | 0 ms |
+| `TestStoryCommentList::test_list_comments_is_own_comment_true_when_author_username_is_null` | ✅ passed | 0 ms |
 | `TestStoryBookmark::test_bookmark_success_returns_201` | ✅ passed | 0 ms |
 | `TestStoryBookmark::test_bookmark_increments_save_count` | ✅ passed | 0 ms |
 | `TestStoryBookmark::test_bookmark_response_contains_expected_fields` | ✅ passed | 0 ms |
