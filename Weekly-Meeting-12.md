@@ -4,7 +4,7 @@
 
 📍 **Location:** Google-meets  
 
-🕒 **Duration:** 20:00 – 20:15  
+🕒 **Duration:** 20:00 – 20:20
 
 📝 **Note Taker:** Ömer Faruk Çelik  
 
