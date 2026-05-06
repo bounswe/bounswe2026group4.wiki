@@ -8,7 +8,7 @@
 🕒 **Duration:** 20:00 – 20:15 
 
 
-📝 **Note Taker:** Aysu Keskin  
+📝 **Note Taker:** Ahmet Çağdaş Girit
 
 ---
 
