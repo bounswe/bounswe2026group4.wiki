@@ -1,12 +1,12 @@
 # Backend Generated Unit Test Reports
 
-_Auto-generated: 2026-05-06 07:24 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/25421930451)_
+_Auto-generated: 2026-05-06 07:48 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/25422830247)_
 
 **[📄 View full HTML report](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/bounswe/bounswe2026group4/Backend-Generated-Unit-Test-Reports.html)**
 
 ---
 
-**✅ All passed** &nbsp;·&nbsp; 1477 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 1477 total &nbsp;·&nbsp; 20.21 s
+**✅ All passed** &nbsp;·&nbsp; 1533 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 1533 total &nbsp;·&nbsp; 20.43 s
 
 <details>
 <summary>Full test list</summary>
@@ -443,6 +443,12 @@ _Auto-generated: 2026-05-06 07:24 UTC — [CI run](https://github.com/bounswe/bo
 | `TestReport::test_different_users_can_report_same_story` | ✅ passed | 0 ms |
 | `TestReport::test_same_user_can_report_story_and_comment_separately` | ✅ passed | 0 ms |
 | `TestReport::test_str_contains_pk_and_reason` | ✅ passed | 0 ms |
+| `TestReportResponseSerializer::test_get_target_id_returns_story_id_for_story_report` | ✅ passed | 0 ms |
+| `TestReportResponseSerializer::test_get_target_type_returns_story_for_story_report` | ✅ passed | 0 ms |
+| `TestReportResponseSerializer::test_get_target_id_returns_comment_id_for_comment_report` | ✅ passed | 0 ms |
+| `TestReportResponseSerializer::test_get_target_type_returns_comment_for_comment_report` | ✅ passed | 0 ms |
+| `TestReportResponseSerializer::test_response_contains_all_expected_fields` | ✅ passed | 0 ms |
+| `TestReportResponseSerializer::test_status_field_is_pending_by_default` | ✅ passed | 0 ms |
 | `TestReportListSerializer::test_story_report_serializes_all_fields` | ✅ passed | 0 ms |
 | `TestReportListSerializer::test_comment_report_has_correct_target_type` | ✅ passed | 0 ms |
 | `TestReportListSerializer::test_null_reporter_is_handled` | ✅ passed | 0 ms |
@@ -451,6 +457,20 @@ _Auto-generated: 2026-05-06 07:24 UTC — [CI run](https://github.com/bounswe/bo
 | `TestReportResolveSerializer::test_accepts_blank_resolution_note` | ✅ passed | 0 ms |
 | `TestReportResolveSerializer::test_accepts_non_blank_resolution_note` | ✅ passed | 0 ms |
 | `TestReportResolveSerializer::test_accepts_explicit_empty_string` | ✅ passed | 0 ms |
+| `TestSubmitReport::test_returns_report_instance_for_story` | ✅ passed | 0 ms |
+| `TestSubmitReport::test_story_report_fields_saved_correctly` | ✅ passed | 0 ms |
+| `TestSubmitReport::test_returns_report_instance_for_comment` | ✅ passed | 0 ms |
+| `TestSubmitReport::test_comment_report_fields_saved_correctly` | ✅ passed | 0 ms |
+| `TestSubmitReport::test_description_defaults_to_empty_string` | ✅ passed | 0 ms |
+| `TestSubmitReport::test_status_defaults_to_pending` | ✅ passed | 0 ms |
+| `TestSubmitReport::test_nonexistent_story_raises_404` | ✅ passed | 0 ms |
+| `TestSubmitReport::test_nonexistent_comment_raises_404` | ✅ passed | 0 ms |
+| `TestSubmitReport::test_draft_story_raises_validation_error` | ✅ passed | 0 ms |
+| `TestSubmitReport::test_removed_story_raises_validation_error` | ✅ passed | 0 ms |
+| `TestSubmitReport::test_reporting_own_story_raises_validation_error` | ✅ passed | 0 ms |
+| `TestSubmitReport::test_reporting_own_comment_raises_validation_error` | ✅ passed | 0 ms |
+| `TestSubmitReport::test_duplicate_story_report_raises_validation_error` | ✅ passed | 0 ms |
+| `TestSubmitReport::test_duplicate_comment_report_raises_validation_error` | ✅ passed | 0 ms |
 | `TestListReports::test_returns_all_reports_when_no_status_filter` | ✅ passed | 0 ms |
 | `TestListReports::test_returns_only_pending_when_filtered` | ✅ passed | 0 ms |
 | `TestListReports::test_returns_only_resolved_when_filtered` | ✅ passed | 0 ms |
@@ -460,6 +480,30 @@ _Auto-generated: 2026-05-06 07:24 UTC — [CI run](https://github.com/bounswe/bo
 | `TestResolveReport::test_blank_note_leaves_resolution_outcome_empty` | ✅ passed | 0 ms |
 | `TestResolveReport::test_persists_changes_to_db` | ✅ passed | 0 ms |
 | `TestResolveReport::test_raises_404_for_nonexistent_report` | ✅ passed | 0 ms |
+| `TestReportCreate::test_report_story_returns_201` | ✅ passed | 0 ms |
+| `TestReportCreate::test_report_comment_returns_201` | ✅ passed | 0 ms |
+| `TestReportCreate::test_report_story_creates_db_record` | ✅ passed | 0 ms |
+| `TestReportCreate::test_report_comment_creates_db_record` | ✅ passed | 0 ms |
+| `TestReportCreate::test_report_status_is_pending` | ✅ passed | 0 ms |
+| `TestReportCreate::test_response_contains_expected_fields` | ✅ passed | 0 ms |
+| `TestReportCreate::test_response_target_type_and_id_match_story` | ✅ passed | 0 ms |
+| `TestReportCreate::test_response_target_type_and_id_match_comment` | ✅ passed | 0 ms |
+| `TestReportCreate::test_description_is_optional` | ✅ passed | 0 ms |
+| `TestReportCreate::test_all_valid_reasons_accepted` | ✅ passed | 0 ms |
+| `TestReportCreate::test_unauthenticated_returns_401` | ✅ passed | 0 ms |
+| `TestReportCreate::test_missing_target_type_returns_400` | ✅ passed | 0 ms |
+| `TestReportCreate::test_missing_target_id_returns_400` | ✅ passed | 0 ms |
+| `TestReportCreate::test_missing_reason_returns_400` | ✅ passed | 0 ms |
+| `TestReportCreate::test_invalid_target_type_returns_400` | ✅ passed | 0 ms |
+| `TestReportCreate::test_invalid_reason_returns_400` | ✅ passed | 0 ms |
+| `TestReportCreate::test_nonexistent_story_returns_404` | ✅ passed | 0 ms |
+| `TestReportCreate::test_nonexistent_comment_returns_404` | ✅ passed | 0 ms |
+| `TestReportCreate::test_removed_story_returns_400` | ✅ passed | 0 ms |
+| `TestReportCreate::test_draft_story_returns_400` | ✅ passed | 0 ms |
+| `TestReportCreate::test_duplicate_story_report_returns_400` | ✅ passed | 0 ms |
+| `TestReportCreate::test_duplicate_comment_report_returns_400` | ✅ passed | 0 ms |
+| `TestReportCreate::test_reporting_own_story_returns_400` | ✅ passed | 0 ms |
+| `TestReportCreate::test_reporting_own_comment_returns_400` | ✅ passed | 0 ms |
 | `TestAdminReportListView::test_unauthenticated_returns_401` | ✅ passed | 0 ms |
 | `TestAdminReportListView::test_regular_user_returns_403` | ✅ passed | 0 ms |
 | `TestAdminReportListView::test_admin_returns_200_with_paginated_results` | ✅ passed | 0 ms |
@@ -1363,6 +1407,18 @@ _Auto-generated: 2026-05-06 07:24 UTC — [CI run](https://github.com/bounswe/bo
 | `TestMediaFileUploadSerializer::test_oversized_audio_rejected` | ✅ passed | 0 ms |
 | `TestMediaFileUploadSerializer::test_oversized_video_rejected` | ✅ passed | 0 ms |
 | `TestMediaFileUploadSerializer::test_error_message_mentions_accepted_formats` | ✅ passed | 0 ms |
+| `TestReportCreateSerializer::test_valid_story_payload_is_valid` | ✅ passed | 0 ms |
+| `TestReportCreateSerializer::test_valid_comment_payload_is_valid` | ✅ passed | 0 ms |
+| `TestReportCreateSerializer::test_description_defaults_to_empty_string` | ✅ passed | 0 ms |
+| `TestReportCreateSerializer::test_description_is_optional` | ✅ passed | 0 ms |
+| `TestReportCreateSerializer::test_description_blank_is_allowed` | ✅ passed | 0 ms |
+| `TestReportCreateSerializer::test_invalid_target_type_fails` | ✅ passed | 0 ms |
+| `TestReportCreateSerializer::test_invalid_reason_fails` | ✅ passed | 0 ms |
+| `TestReportCreateSerializer::test_missing_target_type_fails` | ✅ passed | 0 ms |
+| `TestReportCreateSerializer::test_missing_target_id_fails` | ✅ passed | 0 ms |
+| `TestReportCreateSerializer::test_missing_reason_fails` | ✅ passed | 0 ms |
+| `TestReportCreateSerializer::test_target_id_zero_fails` | ✅ passed | 0 ms |
+| `TestReportCreateSerializer::test_all_valid_reasons_accepted` | ✅ passed | 0 ms |
 | `TestSearchQuerySerializer::test_valid_query_passes` | ✅ passed | 0 ms |
 | `TestSearchQuerySerializer::test_missing_q_fails` | ✅ passed | 0 ms |
 | `TestSearchQuerySerializer::test_empty_string_fails` | ✅ passed | 0 ms |
