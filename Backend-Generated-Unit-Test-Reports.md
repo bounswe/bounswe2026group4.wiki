@@ -1,12 +1,12 @@
 # Backend Generated Unit Test Reports
 
-_Auto-generated: 2026-05-06 22:09 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/25463796015)_
+_Auto-generated: 2026-05-06 22:13 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/25463971973)_
 
 **[📄 View full HTML report](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/bounswe/bounswe2026group4/Backend-Generated-Unit-Test-Reports.html)**
 
 ---
 
-**✅ All passed** &nbsp;·&nbsp; 1559 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 1559 total &nbsp;·&nbsp; 20.41 s
+**✅ All passed** &nbsp;·&nbsp; 1581 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 1581 total &nbsp;·&nbsp; 19.57 s
 
 <details>
 <summary>Full test list</summary>
@@ -973,7 +973,10 @@ _Auto-generated: 2026-05-06 22:09 UTC — [CI run](https://github.com/bounswe/bo
 | `TestCreateTag::test_user_creation_sets_is_predefined_false` | ✅ passed | 0 ms |
 | `TestCreateTag::test_does_not_overwrite_is_predefined_on_existing_tag` | ✅ passed | 0 ms |
 | `TestDeleteTag::test_deletes_tag` | ✅ passed | 0 ms |
-| `TestDeleteTag::test_cascade_deletes_story_tags` | ✅ passed | 0 ms |
+| `TestDeleteTag::test_removes_story_tag_associations` | ✅ passed | 0 ms |
+| `TestDeleteTag::test_decrements_story_count_via_signals` | ✅ passed | 0 ms |
+| `TestDeleteTag::test_delete_tag_with_no_associations_does_not_raise` | ✅ passed | 0 ms |
+| `TestDeleteTag::test_delete_tag_removes_multiple_associations` | ✅ passed | 0 ms |
 | `TestAttachTagsToStory::test_creates_story_tag_rows` | ✅ passed | 0 ms |
 | `TestAttachTagsToStory::test_increments_story_count` | ✅ passed | 0 ms |
 | `TestAttachTagsToStory::test_skips_already_linked_tags` | ✅ passed | 0 ms |
@@ -1006,6 +1009,12 @@ _Auto-generated: 2026-05-06 22:09 UTC — [CI run](https://github.com/bounswe/bo
 | `TestTagDeleteView::test_registered_user_cannot_delete_tag` | ✅ passed | 0 ms |
 | `TestTagDeleteView::test_unauthenticated_cannot_delete_tag` | ✅ passed | 0 ms |
 | `TestTagDeleteView::test_delete_unknown_pk_returns_404` | ✅ passed | 0 ms |
+| `TestAdminTagDeleteView::test_admin_deletes_tag_returns_204` | ✅ passed | 0 ms |
+| `TestAdminTagDeleteView::test_admin_deletes_tag_removes_from_db` | ✅ passed | 0 ms |
+| `TestAdminTagDeleteView::test_delete_removes_story_tag_associations` | ✅ passed | 0 ms |
+| `TestAdminTagDeleteView::test_registered_user_gets_403` | ✅ passed | 0 ms |
+| `TestAdminTagDeleteView::test_guest_gets_401` | ✅ passed | 0 ms |
+| `TestAdminTagDeleteView::test_nonexistent_tag_returns_404` | ✅ passed | 0 ms |
 | `TestSendVerificationEmail::test_sends_to_recipient` | ✅ passed | 0 ms |
 | `TestSendVerificationEmail::test_body_contains_code` | ✅ passed | 0 ms |
 | `TestSendVerificationEmail::test_subject_mentions_verify` | ✅ passed | 0 ms |
@@ -1230,6 +1239,11 @@ _Auto-generated: 2026-05-06 22:09 UTC — [CI run](https://github.com/bounswe/bo
 | `TestResendVerification::test_noop_for_unknown_email` | ✅ passed | 0 ms |
 | `TestResendVerification::test_noop_for_already_active_user` | ✅ passed | 0 ms |
 | `TestResendVerification::test_noop_for_already_verified_user` | ✅ passed | 0 ms |
+| `TestBanUser::test_ban_user_sets_is_active_false` | ✅ passed | 0 ms |
+| `TestBanUser::test_ban_user_returns_updated_user` | ✅ passed | 0 ms |
+| `TestBanUser::test_ban_user_is_idempotent_when_already_banned` | ✅ passed | 0 ms |
+| `TestBanUser::test_ban_user_preserves_account` | ✅ passed | 0 ms |
+| `TestBanUser::test_ban_user_preserves_stories` | ✅ passed | 0 ms |
 | `TestRegisterView::test_register_success` | ✅ passed | 0 ms |
 | `TestRegisterView::test_register_creates_user_in_db` | ✅ passed | 0 ms |
 | `TestRegisterView::test_register_duplicate_email_returns_400` | ✅ passed | 0 ms |
@@ -1311,6 +1325,7 @@ _Auto-generated: 2026-05-06 22:09 UTC — [CI run](https://github.com/bounswe/bo
 | `TestProfilePhotoView::test_photo_hidden_on_public_profile_after_toggling_flag_off` | ✅ passed | 0 ms |
 | `TestProfilePhotoView::test_photo_visible_on_public_profile_after_toggling_flag_back_on` | ✅ passed | 0 ms |
 | `TestDeleteAccountView::test_delete_unauthenticated_returns_401` | ✅ passed | 0 ms |
+| `TestDeleteAccountView::test_missing_password_returns_400` | ✅ passed | 0 ms |
 | `TestDeleteAccountView::test_hard_delete_returns_204` | ✅ passed | 0 ms |
 | `TestDeleteAccountView::test_hard_delete_removes_user_from_db` | ✅ passed | 0 ms |
 | `TestDeleteAccountView::test_hard_delete_removes_stories` | ✅ passed | 0 ms |
@@ -1321,7 +1336,14 @@ _Auto-generated: 2026-05-06 22:09 UTC — [CI run](https://github.com/bounswe/bo
 | `TestDeleteAccountView::test_without_refresh_token_still_returns_204` | ✅ passed | 0 ms |
 | `TestDeleteAccountView::test_wrong_password_returns_400` | ✅ passed | 0 ms |
 | `TestDeleteAccountView::test_wrong_password_error_references_password_field` | ✅ passed | 0 ms |
-| `TestDeleteAccountView::test_missing_password_returns_400` | ✅ passed | 0 ms |
+| `TestAdminUserBanView::test_ban_user_returns_200` | ✅ passed | 0 ms |
+| `TestAdminUserBanView::test_ban_user_response_contains_expected_fields` | ✅ passed | 0 ms |
+| `TestAdminUserBanView::test_ban_user_response_shows_is_active_false` | ✅ passed | 0 ms |
+| `TestAdminUserBanView::test_ban_user_persists_in_db` | ✅ passed | 0 ms |
+| `TestAdminUserBanView::test_ban_already_banned_user_returns_200` | ✅ passed | 0 ms |
+| `TestAdminUserBanView::test_ban_user_returns_404_for_nonexistent_user` | ✅ passed | 0 ms |
+| `TestAdminUserBanView::test_ban_user_returns_403_for_registered_user` | ✅ passed | 0 ms |
+| `TestAdminUserBanView::test_ban_user_returns_401_for_guest` | ✅ passed | 0 ms |
 | `TestFollowView::test_first_follow_returns_201` | ✅ passed | 0 ms |
 | `TestFollowView::test_first_follow_response_shape` | ✅ passed | 0 ms |
 | `TestFollowView::test_refollow_returns_200` | ✅ passed | 0 ms |
