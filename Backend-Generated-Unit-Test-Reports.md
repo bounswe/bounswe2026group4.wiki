@@ -1,12 +1,12 @@
 # Backend Generated Unit Test Reports
 
-_Auto-generated: 2026-05-06 07:48 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/25422830247)_
+_Auto-generated: 2026-05-06 12:17 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/25434576872)_
 
 **[📄 View full HTML report](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/bounswe/bounswe2026group4/Backend-Generated-Unit-Test-Reports.html)**
 
 ---
 
-**✅ All passed** &nbsp;·&nbsp; 1533 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 1533 total &nbsp;·&nbsp; 20.43 s
+**✅ All passed** &nbsp;·&nbsp; 1533 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 1533 total &nbsp;·&nbsp; 18.97 s
 
 <details>
 <summary>Full test list</summary>
