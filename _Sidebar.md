@@ -71,6 +71,7 @@
 - [Lab 7 Report (02.04.2026)](https://github.com/bounswe/bounswe2026group4/wiki/Lab-Report-7)
 - [Lab 8 Report (16.04.2026)](https://github.com/bounswe/bounswe2026group4/wiki/Lab-8-Report)
 - [Lab 9 Report (30.04.2026)](https://github.com/bounswe/bounswe2026group4/wiki/Lab-9-Report)
+- [Lab 10 Report (07.05.2026)](https://github.com/bounswe/bounswe2026group4/wiki/Lab-10-Report)
 
 
 
