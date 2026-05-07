@@ -86,13 +86,13 @@ Finally, the demo returns to mobile. Aylin Hanım receives a notification that h
  
 | Segment | Time | Presenter | Platform | Purpose |
 | --- | ---: | --- | --- | --- |
-| Opening and Context | 0:00-0:30 | [Name] | - | Introduce the final demo as a cross-platform user journey around Istanbul Airport memories |
+| Opening and Context | 0:00-0:30 | Narrator | - | Introduce the final demo as a cross-platform user journey around Istanbul Airport memories |
 | Mobile Contribution Flow | 0:30-2:20 | Aylin Hanım | Mobile | Show Aylin Hanım creating a media-rich, location-based childhood story |
 | Badge Notification and Profile | 2:20-3:00 | Aylin Hanım | Mobile | Show `Storyteller` badge notification and profile state |
 | Web Map Discovery | 3:00-4:10 | Ayça | Web | Show Ayça discovering Istanbul Airport stories through the map |
 | Web Timeline and Like | 4:10-5:40 | Ayça | Web | Show location/time filtering and liking Aylin Hanım's story |
 | Mobile Notification, Feed, Save | 5:40-7:20 | Aylin Hanım | Mobile | Show like notification, feed filtering, saving another story, and saved story visibility |
-| Wrap-up | 7:20-8:00 | [Name] | - | Summarize contribution, discovery, interaction, and final product value |
+| Wrap-up | 7:20-8:00 | Narrator | - | Summarize contribution, discovery, interaction, and final product value |
  
 ## 5. User Scenarios
  
@@ -264,8 +264,8 @@ The final demo will highlight the following final milestone features through the
  
 | Time | Speaker | Live Action | Talking Points |
 | --- | --- | --- | --- |
-| 0:00-0:20 | [Name] | Start with deployed app context | "Today we will demonstrate our final milestone through one end-to-end journey across mobile and web." |
-| 0:20-0:30 | [Name] | Briefly introduce Istanbul Airport scenario | "Our story focuses on a place that changed identity over time: from Aylin Hanım's childhood village memory to today's Istanbul Airport." |
+| 0:00-0:20 | Narrator | Start with deployed app context | "Today we will demonstrate our final milestone through one end-to-end journey across mobile and web." |
+| 0:20-0:30 | Narrator | Briefly introduce Istanbul Airport scenario | "Our story focuses on a place that changed identity over time: from Aylin Hanım's childhood village memory to today's Istanbul Airport." |
 | 0:30-0:50 | Aylin Hanım | Mobile app is ready as Aylin Hanım | "Aylin Hanım is an existing user. She has already shared local memories before, and now she wants to preserve another one." |
 | 0:50-1:15 | Aylin Hanım | Open story submission and select location | "She attaches the memory to the Istanbul Airport area because the platform treats location as the entry point for memory discovery." |
 | 1:15-1:45 | Aylin Hanım | Fill title, place name, and time period | "The story is not only text. It also carries where and when the memory belongs." |
@@ -285,7 +285,7 @@ The final demo will highlight the following final milestone features through the
 | 6:20-6:50 | Aylin Hanım | Open feed and apply location/time/tag filters | "She now explores more stories connected to the same area and theme." |
 | 6:50-7:10 | Aylin Hanım | Open or preview another related story and save it | "Saving lets users return to meaningful memories later." |
 | 7:10-7:20 | Aylin Hanım | Open profile and show Saved Stories | "The saved story is now visible from her profile." |
-| 7:20-8:00 | [Name] | End on profile, saved story, or map/timeline | "Overall, the final version connects contribution, discovery, interaction, gamification, and return visits around local memory." |
+| 7:20-8:00 | Narrator | End on profile, saved story, or map/timeline | "Overall, the final version connects contribution, discovery, interaction, gamification, and return visits around local memory." |
  
 ## 7. Demo Data Strategy
  
