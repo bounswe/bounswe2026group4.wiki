@@ -372,7 +372,7 @@ The data supports a single coherent journey rather than random feature testing. 
 | Mobile Scenario Narrator | Kemal Mahmutoğulları| Explains the emotional and contextual meaning throughout the demo |
 | Web Demo Driver | Ömer Faruk Çelik | Performs the map-based discovery flow on the web |
 | Web Scenario Narrator | Sezin Doğan | Explains the emotional and contextual meaning throughout the demo |
-| Timekeeper | Aysu Keskin  | Ensures the demo stays within 8 minutes |
+| Timekeeper/ Narroter | Aysu Keskin  | Ensures the demo stays within 8 minutes |
 | Note Taker | Osman Yusuf Tosun  | Takes notes of evaluator reactions and feedback |
 | Observer  | Ahmet Çağdaş Girit | Records evaluator reactions and feedback |
 | Observer  | Oğuz Semih | Records evaluator reactions and feedback |
