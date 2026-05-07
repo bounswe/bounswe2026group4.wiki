@@ -367,17 +367,16 @@ The data supports a single coherent journey rather than random feature testing. 
 ## 8. Role Assignments
  
 | Responsibility | Team Member | Description |
-| --- | --- | --- |
-| Opening Presenter | [Name] | Introduces the demo goal and Istanbul Airport narrative |
-| Mobile Demo Driver | [Name] | Performs Aylin Hanım's mobile actions |
-| Mobile Narrator | [Name] | Explains contribution, badge, notification, feed, and save flows |
-| Web Demo Driver | [Name] | Performs map, timeline, story detail, and like actions on web as Ayça |
-| Web Narrator | [Name] | Explains discovery through place and time |
-| Data Owner | [Name] | Verifies users, stories, tags, media, and notifications before demo |
-| Timekeeper | [Name] | Keeps the demo within 8 minutes |
-| Note Taker | [Name] | Records evaluator feedback |
-| Backup Technical Support | [Name] | Handles backup tabs, reloads, screen recordings, and screenshots |
- 
+|---|---|---|
+| Mobile Demo Driver | Mert Eren Kaplan | Performs Ayşe’s story creation flow |
+| Mobile Scenario Narrator | Kemal Mahmutoğulları| Explains the emotional and contextual meaning throughout the demo |
+| Web Demo Driver | Ömer Faruk Çelik | Performs the map-based discovery flow on the web |
+| Web Scenario Narrator | Sezin Doğan | Explains the emotional and contextual meaning throughout the demo |
+| Timekeeper | Aysu Keskin  | Ensures the demo stays within 8 minutes |
+| Note Taker | Osman Yusuf Tosun  | Takes notes of evaluator reactions and feedback |
+| Observer  | Ahmet Çağdaş Girit | Records evaluator reactions and feedback |
+| Observer  | Oğuz Semih | Records evaluator reactions and feedback |
+
 ## 9. Rehearsal Plan
  
 The team will rehearse the full demo at least once before the final presentation, ideally using the same deployment, devices, accounts, and media files planned for the actual demo.
