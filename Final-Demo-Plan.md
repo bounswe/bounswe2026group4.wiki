@@ -34,7 +34,7 @@ The final demo will highlight:
 ### 2.1 Deployment Status
 
 * **Web Application URL HTTPS:**
-  storymap.page
+  [storymap.page](https://www.storymap.page/stories/56)
 
 ### 2.2 Presentation Setup
 
