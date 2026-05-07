@@ -1,10 +1,10 @@
 # Generated Unit Test Reports
 
-_Auto-generated: 2026-05-07 12:50 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/25496613257)_
+_Auto-generated: 2026-05-07 13:37 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/25499065310)_
 
 | Suite | HTML | Result |
 |-------|------|--------|
-| 🐍 [Backend](https://github.com/bounswe/bounswe2026group4/wiki/Backend-Generated-Unit-Test-Reports) | [📄 HTML](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/bounswe/bounswe2026group4/Backend-Generated-Unit-Test-Reports.html) | **✅ All passed** &nbsp;·&nbsp; 1641 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 1641 total &nbsp;·&nbsp; 54.46 s |
-| ⚛️ [Frontend](https://github.com/bounswe/bounswe2026group4/wiki/Frontend-Generated-Unit-Test-Reports) | [📄 HTML](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/bounswe/bounswe2026group4/Frontend-Generated-Unit-Test-Reports.html) | **✅ All passed** &nbsp;·&nbsp; 826 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 826 total &nbsp;·&nbsp; 73.94 s |
-| 📱 [Mobile](https://github.com/bounswe/bounswe2026group4/wiki/Mobile-Generated-Unit-Test-Reports) | [📄 HTML](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/bounswe/bounswe2026group4/Mobile-Generated-Unit-Test-Reports.html) | **✅ All passed** &nbsp;·&nbsp; 334 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 334 total &nbsp;·&nbsp; 47.79 s |
+| 🐍 [Backend](https://github.com/bounswe/bounswe2026group4/wiki/Backend-Generated-Unit-Test-Reports) | [📄 HTML](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/bounswe/bounswe2026group4/Backend-Generated-Unit-Test-Reports.html) | **✅ All passed** &nbsp;·&nbsp; 1641 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 1641 total &nbsp;·&nbsp; 53.72 s |
+| ⚛️ [Frontend](https://github.com/bounswe/bounswe2026group4/wiki/Frontend-Generated-Unit-Test-Reports) | [📄 HTML](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/bounswe/bounswe2026group4/Frontend-Generated-Unit-Test-Reports.html) | **✅ All passed** &nbsp;·&nbsp; 826 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 826 total &nbsp;·&nbsp; 65.72 s |
+| 📱 [Mobile](https://github.com/bounswe/bounswe2026group4/wiki/Mobile-Generated-Unit-Test-Reports) | [📄 HTML](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/bounswe/bounswe2026group4/Mobile-Generated-Unit-Test-Reports.html) | **✅ All passed** &nbsp;·&nbsp; 335 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 335 total &nbsp;·&nbsp; 48.13 s |
 
