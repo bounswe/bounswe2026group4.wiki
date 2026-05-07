@@ -34,16 +34,7 @@ The final demo will highlight:
 ### 2.1 Deployment Status
 
 * **Web Application URL HTTPS:**
-  [deployed secure public URL]
-
-* **Mobile Application Demo Method:**
-  [physical device / emulator / screen recording backup]
-
-* **Backend/API Status:**
-  [deployed and connected to both web and mobile]
-
-* **Database Status:**
-  [pre-populated with realistic demo data]
+  storymap.page
 
 ### 2.2 Presentation Setup
 
