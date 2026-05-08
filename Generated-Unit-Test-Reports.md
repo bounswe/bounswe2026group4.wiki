@@ -1,10 +1,10 @@
 # Generated Unit Test Reports
 
-_Auto-generated: 2026-05-08 10:52 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/25551501916)_
+_Auto-generated: 2026-05-08 10:59 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/25551766823)_
 
 | Suite | HTML | Result |
 |-------|------|--------|
 | 🐍 [Backend](https://github.com/bounswe/bounswe2026group4/wiki/Backend-Generated-Unit-Test-Reports) | [📄 HTML](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/bounswe/bounswe2026group4/Backend-Generated-Unit-Test-Reports.html) | _pending_ |
-| ⚛️ [Frontend](https://github.com/bounswe/bounswe2026group4/wiki/Frontend-Generated-Unit-Test-Reports) | [📄 HTML](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/bounswe/bounswe2026group4/Frontend-Generated-Unit-Test-Reports.html) | **✅ All passed** &nbsp;·&nbsp; 893 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 893 total &nbsp;·&nbsp; 66.98 s |
-| 📱 [Mobile](https://github.com/bounswe/bounswe2026group4/wiki/Mobile-Generated-Unit-Test-Reports) | [📄 HTML](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/bounswe/bounswe2026group4/Mobile-Generated-Unit-Test-Reports.html) | **✅ All passed** &nbsp;·&nbsp; 353 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 353 total &nbsp;·&nbsp; 46.92 s |
+| ⚛️ [Frontend](https://github.com/bounswe/bounswe2026group4/wiki/Frontend-Generated-Unit-Test-Reports) | [📄 HTML](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/bounswe/bounswe2026group4/Frontend-Generated-Unit-Test-Reports.html) | **✅ All passed** &nbsp;·&nbsp; 893 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 893 total &nbsp;·&nbsp; 73.60 s |
+| 📱 [Mobile](https://github.com/bounswe/bounswe2026group4/wiki/Mobile-Generated-Unit-Test-Reports) | [📄 HTML](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/bounswe/bounswe2026group4/Mobile-Generated-Unit-Test-Reports.html) | **✅ All passed** &nbsp;·&nbsp; 353 passed &nbsp;·&nbsp; 0 failed &nbsp;·&nbsp; 0 skipped &nbsp;·&nbsp; 353 total &nbsp;·&nbsp; 49.33 s |
 
