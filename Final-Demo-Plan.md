@@ -481,7 +481,3 @@ The final demo should show that Local History Story Map is a coherent product, n
  
 The strongest message is that the platform turns locations into living memory spaces. Istanbul Airport is not shown only as a modern place on a map; it becomes a layered memory space where childhood, village life, urban transformation, and today's airport can be explored together.
  
-## 12. Lab 10 Report Summary
- 
-During Lab 10, we finalized the structure of the final demo, selected the Istanbul Airport transformation narrative, identified the mobile and web user scenarios, planned the required demo data, assigned presentation responsibilities, and listed rehearsal and backup actions for story creation, notifications, map discovery, timeline filtering, liking, and saved stories.
- 
