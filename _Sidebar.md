@@ -28,7 +28,7 @@
 - [API Documentation](https://github.com/bounswe/bounswe2026group4/wiki/API-Documentation)
 - [Communication Plan](https://github.com/bounswe/bounswe2026group4/wiki/Communication-Plan)
 - [Responsibility Assginment Matrix](https://github.com/bounswe/bounswe2026group4/wiki/Responsibility-Assignment-Matrix)
-
+- [Test Data Strategy](https://github.com/bounswe/bounswe2026group4/wiki/Test-Data-Strategy)
 ---
 
 ### Team Conventions
