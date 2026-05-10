@@ -50,11 +50,11 @@ indicators, from the perspective of an end user using the deployed web app.
 
 | # | Instruction | Expectation | Result | Note |
 |---|-------------|-------------|--------|------|
-| 1 | Navigate to the `/map` route with no filters applied. | Map view loads with markers for S1, S2, S3, S4 visible. |  | Pass  |
+| 1 | Navigate to the `/map` route with no filters applied. | Map view loads with markers for S1, S2, S3, S4 visible. | Pass |  |
 | 2 | Click the `Filters` button. | Filter panel opens. | Pass |  |
 | 3 | Enter `1980` in `From year` and `1999` in `To year`. | Both values appear in their inputs. | Pass |  |
 | 4 | Enter `Beyoğlu` in the `Location` input. | The text `Beyoğlu` appears in the location input. | Pass |  |
-| 5 | Click `Apply`. | The filter panel closes. Only the marker for S4 (1985, Beyoğlu) remains visible. S1, S2, S3 markers are removed. |  |  |
+| 5 | Click `Apply`. | The filter panel closes. Only the marker for S4 (1985, Beyoğlu) remains visible. S1, S2, S3 markers are removed. | Pass |  |
 | 6 | Inspect the `Filters` button. | The button shows an active count badge of `2`. | Pass  | The number is 3 as From Year and To Year are considered 2 filters. Acceptable. |
 | 7 | Inspect the browser URL. | The URL query string contains `yearFrom=1980`, `yearTo=1999`, and `location=Beyo%C4%9Flu` (URL-encoded). | Pass  | |
 
