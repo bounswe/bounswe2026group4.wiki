@@ -62,22 +62,21 @@
 
 | # | Instruction | Expectation | Result | Note |
 |---|---|---|---|---|
-| 1 |User enters "https://www.storymap.page"|The feed page of story map website shows up| | |
-| 2 |User clicks the button named "register"|A page asking username , e-mail and password is opened| | |
-| 3 |User enters username , e-mail and password.|Nothing| | |
-| 4 |User enters the pssword twice for confirmation.|Nothing| | |
-| 5 |User clicks the "create account" button.|A page asking for various info is opened| | |
-| 6 |[whatever is written in "Actions"/"Register"/6]|Nothing| | 
-| 7 |User clicks "complete profile" button.|The user is re-directed to feed page while being logged in| | |
+| 1 |User enters "https://www.storymap.page"|The feed page of story map website shows up| Pass | |
+| 2 |User clicks the button named "register"|A page asking username , e-mail and password is opened| Pass | |
+| 3 |User enters username , e-mail and password.|Nothing| Pass | |
+| 4 |User enters the pssword twice for confirmation.|Nothing| Pass | |
+| 5 |User clicks the "create account" button.|A page asking for various info is opened| Pass | |
+| 6 |User enters e-mail confirmation code|Nothing|Pass| | 
+| 7 |User clicks "complete profile" button.|The user is re-directed to feed page while being logged in| Pass | User is first directed to profile completion page. They may fill it out or skip. Then they are successfully directed to feed, logged in. |
 
 
 ---
 
-## Scenario Group B — Filter by Tag
-
+## Scenario Group B — Log In
 | # | Instruction | Expectation | Result | Note |
 |---|---|---|---|---|
-| 1 |User enters "https://www.storymap.page"|The feed page of story map website shows up| | |
-| 2 | User clicks the button named "login"|A page asking for e-mail and passwoord is opened| | |
-| 3 |[whatever is written in "Actions"/"Login"/3]|Nothing| | |
-| 4 | User clicks the button named "sign in"|The user is re-directed to feed page while being logged in| |
+| 1 |User enters "https://www.storymap.page"|The feed page of story map website shows up| Pass | |
+| 2 | User clicks the button named "login"|A page asking for e-mail and passwoord is opened| Pass | |
+| 3 |User enters e-mail and password. |Nothing| Pass | |
+| 4 | User clicks the button named "sign in"|The user is re-directed to feed page while being logged in| Pass |
