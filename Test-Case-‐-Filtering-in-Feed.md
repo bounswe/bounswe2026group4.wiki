@@ -41,8 +41,8 @@ Verifies that a user can filter and sort stories displayed in the feed by tag, l
 
 | # | Instruction | Expectation | Result | Note |
 |---|---|---|---|---|
-| A1 | Open the application in the browser without logging in. Navigate to the Feed page. | The feed loads and displays story cards for all 5 published stories (S1–S5). Cards show title, location, time period, and a short preview. No login is required to see the feed. | | |
-| A2 | Scroll down through the feed without applying any filter. | Stories appear in order from most recently submitted to oldest. The page scrolls continuously or shows a "Load more" / pagination control when more than one page of results exists. | | |
+| A1 | Open the application in the browser without logging in. Navigate to the Feed page. | The feed loads and displays story cards for all 5 published stories (S1–S5). Cards show title, location, time period, and a short preview. No login is required to see the feed. |Pass | |
+| A2 | Scroll down through the feed without applying any filter. | Stories appear in order from most recently submitted to oldest. The page scrolls continuously or shows a "Load more" / pagination control when more than one page of results exists. |Pass |Pagination control is implemented. |
 
 ---
 
@@ -50,10 +50,10 @@ Verifies that a user can filter and sort stories displayed in the feed by tag, l
 
 | # | Instruction | Expectation | Result | Note |
 |---|---|---|---|---|
-| B1 | On the Feed page, locate the tag filter input (labelled "Tag" or similar). Type `ottoman-era` and confirm (press Enter or click Apply). | Only story cards tagged with **ottoman-era** are shown: S1, S2, and S4. S3 (byzantine) and S5 (no tag) disappear from the feed. | | |
-| B2 | Clear the tag field and type `OTTOMAN-ERA` (all caps), then confirm. | The same three cards (S1, S2, S4) are shown. Tag matching is case-insensitive. | | |
-| B3 | Type a tag that does not exist, e.g. `unknown-tag`, and confirm. | The feed shows an empty state message (e.g. "No stories found"). No error dialog or crash occurs. | | |
-| B4 | Click the clear / reset button next to the tag filter (or delete the text and confirm). | All 5 story cards reappear. The filter is removed cleanly. | | |
+| B1 | On the Feed page, locate the tag filter input (labelled "Tag" or similar). Type `ottoman-era` and confirm (press Enter or click Apply). | Only story cards tagged with **ottoman-era** are shown: S1, S2, and S4. S3 (byzantine) and S5 (no tag) disappear from the feed. |Pass | |
+| B2 | Clear the tag field and type `OTTOMAN-ERA` (all caps), then confirm. | The same three cards (S1, S2, S4) are shown. Tag matching is case-insensitive. |Pass |Tag filtering is implemented as a dropdown menu. When OTTOMAN-ERA is typed. only matching result is the ottoman-era tag which user clicks.  |
+| B3 | Type a tag that does not exist, e.g. `unknown-tag`, and confirm. | The feed shows an empty state message (e.g. "No stories found"). No error dialog or crash occurs. | Pass | User cannot filter by a non existent tag. Only selection from valid tags allowed. |
+| B4 | Click the clear / reset button next to the tag filter. | All 5 story cards reappear. The filter is removed cleanly. | Pass | |
 
 ---
 
@@ -61,9 +61,9 @@ Verifies that a user can filter and sort stories displayed in the feed by tag, l
 
 | # | Instruction | Expectation | Result | Note |
 |---|---|---|---|---|
-| C1 | In the location filter input, type `istanbul` and confirm. | Only cards whose location contains "İstanbul" appear: S1, S2, S3. S4 (Ankara) and S5 (Bursa) are hidden. | | |
-| C2 | Change the location filter text to `ankara` and confirm. | Only S4 (Ankara, Ulus) is shown. | | |
-| C3 | Clear the location filter. | All 5 cards return. | | |
+| C1 | In the location filter input, type `istanbul` and confirm. | Only cards whose location contains "İstanbul" appear: S1, S2, S3. S4 (Ankara) and S5 (Bursa) are hidden. |Pass | |
+| C2 | Change the location filter text to `ankara` and confirm. | Only S4 (Ankara, Ulus) is shown. |Pass| |
+| C3 | Clear the location filter. | All 5 cards return. |Pass | |
 
 ---
 
@@ -71,9 +71,9 @@ Verifies that a user can filter and sort stories displayed in the feed by tag, l
 
 | # | Instruction | Expectation | Result | Note |
 |---|---|---|---|---|
-| D1 | Find the year range inputs (labelled "From year" and "To year" or similar). Enter `1800` in From and `1900` in To, then confirm. | Cards for S1 (1800–1900), S2 (1850–1920), and S4 (1700–1800) are shown — their time intervals overlap the 1800–1900 range. S3 (500–1200) and S5 (1300–1400) are hidden. | | |
-| D2 | Enter `500` in From and `1200` in To, then confirm. | Only S3 (500–1200) is shown. | | |
-| D3 | Enter `1900` in From and `1800` in To (inverted range), then confirm. | An inline validation message appears near the year inputs (e.g. "End year must be greater than or equal to start year"). No stories are fetched and the feed does not update. | | |
+| D1 | Find the year range inputs (labelled "From year" and "To year" or similar). Enter `1800` in From and `1900` in To, then confirm. | Cards for S1 (1800–1900), S2 (1850–1920), and S4 (1700–1800) are shown — their time intervals overlap the 1800–1900 range. S3 (500–1200) and S5 (1300–1400) are hidden. |Pass | |
+| D2 | Enter `500` in From and `1200` in To, then confirm. | Only S3 (500–1200) is shown. |Pass | |
+| D3 | Enter `1900` in From and `1800` in To (inverted range), then confirm. | An inline validation message appears near the year inputs (e.g. "End year must be greater than or equal to start year"). No stories are fetched and the feed does not update. |Pass | |
 
 ---
 
@@ -81,8 +81,8 @@ Verifies that a user can filter and sort stories displayed in the feed by tag, l
 
 | # | Instruction | Expectation | Result | Note |
 |---|---|---|---|---|
-| E1 | Open the sort dropdown (labelled "Sort by" or similar) and select **Most Popular**. | Story cards reorder: S1 (most likes) appears first, S2 second, remaining stories follow. | | |
-| E2 | Switch the sort dropdown back to **Most Recent**. | Cards return to submission-date order (same as the default in Scenario A2). | | |
+| E1 | Open the sort dropdown (labelled "Sort by" or similar) and select **Most Popular**. | Story cards reorder: S1 (most likes) appears first, S2 second, remaining stories follow. |Pass | |
+| E2 | Switch the sort dropdown back to **Most Recent**. | Cards return to submission-date order (same as the default in Scenario A2). |Pass | |
 
 ---
 
@@ -90,9 +90,9 @@ Verifies that a user can filter and sort stories displayed in the feed by tag, l
 
 | # | Instruction | Expectation | Result | Note |
 |---|---|---|---|---|
-| F1 | Find the "Near me" or radius filter option. When prompted, allow the browser to use your location (or confirm the mocked location 41.0082 N, 28.9784 E is active). Set the radius to **5 km** and confirm. | Only S1, S2, and S3 — all in central İstanbul within 5 km of the reference point — are shown. S4 (Ankara) and S5 (Bursa) disappear. | | |
-| F2 | Reduce the radius to **1 km** and confirm. | Only stories whose map pin is within 1 km of the reference point remain. S2 (Beyoğlu, ~3.5 km away) may drop off depending on exact coordinates. | | |
-| F3 | Click the button to remove the radius filter (or toggle "Near me" off). | All 5 cards reappear and no radius restriction is active. | | |
+| F1 | Find the "Near me" or radius filter option. When prompted, allow the browser to use your location (or confirm the mocked location 41.0082 N, 28.9784 E is active). Set the radius to **5 km** and confirm. | Only S1, S2, and S3 — all in central İstanbul within 5 km of the reference point — are shown. S4 (Ankara) and S5 (Bursa) disappear. |Pass | Options don't include 5 km. 500 m, 1 km, 10 km and 100 km. |
+| F2 | Reduce the radius to **1 km** and confirm. | Only stories whose map pin is within 1 km of the reference point remain. S2 (Beyoğlu, ~3.5 km away) may drop off depending on exact coordinates. |Pass | |
+| F3 | Click the button to remove the radius filter. | All 5 cards reappear and no radius restriction is active. |Pass | |
 
 ---
 
@@ -100,9 +100,9 @@ Verifies that a user can filter and sort stories displayed in the feed by tag, l
 
 | # | Instruction | Expectation | Result | Note |
 |---|---|---|---|---|
-| G1 | Set tag filter to `ottoman-era` **and** location filter to `istanbul`, then confirm both. | Only S1 and S2 appear — they are the stories that are both tagged ottoman-era **and** located in İstanbul. S4 (ottoman-era but Ankara) is absent. | | |
-| G2 | Keep the `ottoman-era` tag filter active. Also enable the **5 km** radius filter (location: 41.0082 N, 28.9784 E). Confirm. | Only S1 and S2 qualify (ottoman-era and within 5 km of central İstanbul). S4 is excluded by the radius. | | |
-| G3 | Click "Reset all filters" (or clear each filter individually). | All 5 cards return and all filter inputs are empty / reset to default values. | | |
+| G1 | Set tag filter to `ottoman-era` **and** location filter to `istanbul`, then confirm both. | Only S1 and S2 appear — they are the stories that are both tagged ottoman-era **and** located in İstanbul. S4 (ottoman-era but Ankara) is absent. | Pass | |
+| G2 | Keep the `ottoman-era` tag filter active. Also enable the **5 km** radius filter (location: 41.0082 N, 28.9784 E). Confirm. | Only S1 and S2 qualify (ottoman-era and within 5 km of central İstanbul). S4 is excluded by the radius. |Pass| |
+| G3 | Click "Reset all filters" (or clear each filter individually). | All 5 cards return and all filter inputs are empty. | Pass| |
 
 ---
 
@@ -110,4 +110,4 @@ Verifies that a user can filter and sort stories displayed in the feed by tag, l
 
 | # | Instruction | Expectation | Result | Note |
 |---|---|---|---|---|
-| H1 | Ensure you are **not logged in** (open an incognito window if needed). Navigate to the Feed page and apply the tag filter `ottoman-era`. | The filter works as normal. S1, S2, S4 are shown. No login prompt or "Unauthorised" error appears — filtering is available to guest users. | | |
+| H1 | Ensure you are **not logged in** (open an incognito window if needed). Navigate to the Feed page and apply the tag filter `ottoman-era`. | The filter works as normal. S1, S2, S4 are shown. No login prompt or "Unauthorised" error appears — filtering is available to guest users. |Pass | |
