@@ -285,10 +285,12 @@ By offering these features, the platform aims to preserve local memory, connect 
 ### 1.3.6 Tags
 
 - 1.3.6.1 The system shall allow the user to select from predefined tags or to create new tags
-- 1.3.6.2 The system shall allow maximum 3 tags per story.
+- 1.3.6.2 The system shall allow a of maximum 3 tags per story.
 - 1.3.6.3 The system shall prevent duplicate tags on a single story.
 - 1.3.6.4 The system shall enforce tag formatting to be lower case and dashes between words (example-tag).
 - 1.3.6.5 The system should allow users to click on a tag to view related stories in feed view.
+
+**Note:** The constraint in 1.3.6.2 applies to story creation and update operations. Some pre-existing seeded stories may contain more than 3 tags for demonstration purposes.
 
 ---
 
