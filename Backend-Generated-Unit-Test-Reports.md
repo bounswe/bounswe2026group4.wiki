@@ -1,6 +1,6 @@
 # Backend Generated Unit Test Reports
 
-_Auto-generated: 2026-05-11 19:02 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/25690898324)_
+_Auto-generated: 2026-05-12 08:43 UTC — [CI run](https://github.com/bounswe/bounswe2026group4/actions/runs/25723338771)_
 
 **[📄 View full HTML report](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/bounswe/bounswe2026group4/Backend-Generated-Unit-Test-Reports.html)**
 
