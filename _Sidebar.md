@@ -92,8 +92,8 @@
 - [Weekly Meeting (07.04.2026)](https://github.com/bounswe/bounswe2026group4/wiki/Weekly-Meeting-9)
 - [Weekly Meeting (16.04.2026)](https://github.com/bounswe/bounswe2026group4/wiki/Weekly-Meeting-10)
 - [Weekly Meeting (28.04.2026)](https://github.com/bounswe/bounswe2026group4/wiki/Weekly-Meeting-11)
-- [Weekly meeting (06.05.2026)](https://github.com/bounswe/bounswe2026group4/wiki/Weekly-Meeting-12)
-- [Weekly meeting (10.05.2026)](https://github.com/bounswe/bounswe2026group4/wiki/Weekly-Meeting-13)
+- [Weekly Meeting (06.05.2026)](https://github.com/bounswe/bounswe2026group4/wiki/Weekly-Meeting-12)
+- [Weekly Meeting (10.05.2026)](https://github.com/bounswe/bounswe2026group4/wiki/Weekly-Meeting-13)
 
 ---
 
