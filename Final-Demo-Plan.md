@@ -281,8 +281,8 @@ The final demo will highlight the following final milestone features through the
 | 5:05-5:25 | Ayça | Open Aylin Hanım's story | "The story detail connects the personal memory, media, time, and place." |
 | 5:25-5:40 | Ayça | Like the story | "Ayça reacts to the memory, which triggers feedback to the contributor." |
 | 5:40-6:00 | Aylin Hanım | Switch back to Aylin Hanım on mobile | "Aylin Hanım now sees that someone engaged with her memory." |
-| 6:00-6:20 | Aylin Hanım | Show like notification | "This turns the platform from a static archive into a community memory space." |
-| 6:20-6:50 | Aylin Hanım | Open feed and apply location/time/tag filters | "She now explores more stories connected to the same area and theme." |
+| 6:00-6:20 | Aylin Hanım | Show like notification and go to story by clicking | "This turns the platform from a static archive into a community memory space." |
+| 6:20-6:50 | Aylin Hanım | Open feed and apply current location radius filtering and then tag filtering | "She now explores more stories connected to the area and theme." |
 | 6:50-7:10 | Aylin Hanım | Open or preview another related story and save it | "Saving lets users return to meaningful memories later." |
 | 7:10-7:20 | Aylin Hanım | Open profile and show Saved Stories | "The saved story is now visible from her profile." |
 | 7:20-8:00 | Narrator | End on profile, saved story, or map/timeline | "Overall, the final version connects contribution, discovery, interaction, gamification, and return visits around local memory." |
