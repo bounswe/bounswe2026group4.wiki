@@ -1,6 +1,6 @@
 # Final Demo Plan
 
-## 1. Demo Overview
+## Demo Overview
 
 * **Project Name:** Local History Story Map
 * **Team:** Group 4
@@ -74,7 +74,7 @@ The live environment will be prepared with realistic seed data before the demo. 
 
 ---
 
-## 2. Demo Setup
+## Demo Setup
 
 Before the demo starts:
 
@@ -94,7 +94,7 @@ Before the demo starts:
 
 ---
 
-## 3. Main Demo Story
+## Main Demo Story
 
 | Field           | Value                                                            |
 | --------------- | ---------------------------------------------------------------- |
@@ -111,7 +111,7 @@ Before the demo starts:
 
 ---
 
-## 4. Detailed Demo Flow
+## Detailed Demo Flow
 
 | Time      | Speaker     | Platform | Live Action                                                    | Talking Points / Purpose                                                                                                                    |
 | --------- | ----------- | -------- | -------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -141,7 +141,7 @@ Before the demo starts:
 
 ---
 
-## 5. Features Demonstrated
+## Features Demonstrated
 
 | Feature                  | Where It Is Demonstrated                                       |
 | ------------------------ | -------------------------------------------------------------- |
@@ -161,7 +161,7 @@ Before the demo starts:
 
 ---
 
-## 6. Role Assignments
+## Role Assignments
 
 | Responsibility             | Team Member          | Description                                                   |
 | -------------------------- | -------------------- | ------------------------------------------------------------- |
@@ -176,7 +176,7 @@ Before the demo starts:
 
 ---
 
-## 7. Rehearsal Checklist
+## Rehearsal Checklist
 
 Before the final demo, we should verify that:
 
@@ -200,7 +200,7 @@ Before the final demo, we should verify that:
 
 ---
 
-## 8. Backup Plan
+## Backup Plan
 
 If a live action fails, we will continue with prepared backup material instead of interrupting the demo.
 
@@ -220,7 +220,7 @@ If a live action fails, we will continue with prepared backup material instead o
 
 ---
 
-## 9. Key Message
+## Key Message
 
 This demo presents Local History Story Map as a realistic memory-sharing platform populated with users, profiles, media, tags, and stories from different parts of Turkey. Aylin Hanım contributes a personal childhood memory from mobile, while Ayça discovers and interacts with that memory through the web platform.
 
