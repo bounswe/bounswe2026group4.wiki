@@ -24,22 +24,22 @@ She looks pleased.
 
 ### Questions and answers part
 
-Question: Can we search by time?
+Question: Can we search by time?<br>
 Answer: Yes , we can search by time or location (with a radius).
 
-Question: Can we see who liked our story?
+Question: Can we see who liked our story?<br>
 Answer: Only in notification.
 
-Question: Can we follow the liker of our story?
+Question: Can we follow the liker of our story?<br>
 Answer: We can use the notification to find the liker and follow it.
 
-Question: Can we find the stories of an account?
+Question: Can we find the stories of an account?<br>
 Answer: Yes, we can do that.
 
-Question: Can we click on tags to filter?
+Question: Can we click on tags to filter?<br>
 Answer: Yes, clicking on a tag in feed page filters the stories and only shows the ones with the tag you have chosen.
 
-Question: DO you like what you did?
+Question: DO you like what you did?<br>
 Answer: Yes, we are proud of what we did.
 
 ---
