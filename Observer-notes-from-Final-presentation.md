@@ -1,0 +1,48 @@
+## AHMET ÇAĞDAŞ GİRİT
+
+## Teacher reaction record
+
+### Introduction
+
+She is listening. Looks natural. She took notes as "Aylin" introduced itself.
+
+### Mobile 1 (the part where story is submitted)
+
+She took notes and looks interested. She took notes when our actor talked about badges.
+
+### Webpage 1 (the part where timeline and a stroy from map is viewed) 
+
+Looks neutral. She liked the story. She looked interested and took notes. She liked the sheeps and story part.
+
+### Webpage 2 (the part where a story is is search by filters)
+
+She took long notes.
+
+### Webpage 3 (the part where the profiles are shown)
+
+She looks pleased.
+
+### Questions and answers part
+
+Question: Can we search by time?
+Answer: Yes , we can search by time or location (with a radius).
+
+Question: Can we see who liked our story?
+Answer: Only in notification.
+
+Question: Can we follow the liker of our story?
+Answer: We can use the notification to find the liker and follow it.
+
+Question: Can we find the stories of an account?
+Answer: Yes, we can do that.
+
+Question: Can we click on tags to filter?
+Answer: Yes, clicking on a tag in feed page filters the stories and only shows the ones with the tag you have chosen.
+
+Question: DO you like what you did?
+Answer: Yes, we are proud of what we did.
+
+---
+
+## OĞUZ SEMİH ARIK – Additional Observations
+
