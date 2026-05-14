@@ -103,6 +103,7 @@
 - [Customer Meeting 2](https://github.com/bounswe/bounswe2026group4/wiki/Customer-Meeting-2)
 - [Customer Meeting 3](https://github.com/bounswe/bounswe2026group4/wiki/Customer-Meeting-3)
 - [MVP customer meeting obverver notes](https://github.com/bounswe/bounswe2026group4/wiki/Observer-notes-from-MVP-presentation)
+- [Final customer meeting obverver notes](https://github.com/bounswe/bounswe2026group4/wiki/Observer-notes-from-Final-presentation)
 
 ---
 <details>
