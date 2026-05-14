@@ -1,10 +1,13 @@
 ## AHMET ÇAĞDAŞ GİRİT
+## OĞUZ SEMİH ARIK 
+
 
 ## Teacher reaction record
 
 ### Introduction
 
 She is listening. Looks natural. She took notes as "Aylin" introduced itself.
+She also smiled while Ayça tell a story about lounge cats at Boğaziçi University.
 
 ### Mobile 1 (the part where story is submitted)
 
@@ -43,6 +46,4 @@ Question: DO you like what you did?<br>
 Answer: Yes, we are proud of what we did.
 
 ---
-
-## OĞUZ SEMİH ARIK – Additional Observations
 
