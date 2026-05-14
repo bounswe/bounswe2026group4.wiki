@@ -1,49 +1,96 @@
-## AHMET ÇAĞDAŞ GİRİT
-## OĞUZ SEMİH ARIK 
-
-
-## Teacher reaction record
-
-### Introduction
-
-She is listening. Looks natural. She took notes as "Aylin" introduced itself.
-She also smiled while Ayça tell a story about lounge cats at Boğaziçi University.
-
-### Mobile 1 (the part where story is submitted)
-
-She took notes and looks interested. She took notes when our actor talked about badges.
-
-### Webpage 1 (the part where timeline and a stroy from map is viewed) 
-
-Looks neutral. She liked the story. She looked interested and took notes. She liked the sheeps and story part.
-
-### Webpage 2 (the part where a story is is search by filters)
-
-She took long notes.
-
-### Webpage 3 (the part where the profiles are shown)
-
-She looks pleased.
-
-### Questions and answers part
-
-Question: Can we search by time?<br>
-Answer: Yes , we can search by time or location (with a radius).
-
-Question: Can we see who liked our story?<br>
-Answer: Only in notification.
-
-Question: Can we follow the liker of our story?<br>
-Answer: We can use the notification to find the liker and follow it.
-
-Question: Can we find the stories of an account?<br>
-Answer: Yes, we can do that.
-
-Question: Can we click on tags to filter?<br>
-Answer: Yes, clicking on a tag in feed page filters the stories and only shows the ones with the tag you have chosen.
-
-Question: DO you like what you did?<br>
-Answer: Yes, we are proud of what we did.
+## AHMET ÇAĞDAŞ GİRİT  
+## OĞUZ SEMİH ARIK  
 
 ---
 
+# Teacher Reaction Record
+
+## Introduction
+
+The instructor appeared attentive and engaged throughout the introduction phase.  
+The presentation flow felt natural, and notes were taken while “Aylin” introduced the platform.  
+Additionally, the instructor smiled during Ayça’s story about the lounge cats at Boğaziçi University, indicating positive engagement with the narrative aspect of the demonstration.
+
+---
+
+## Mobile Demonstration  
+### Story Submission Flow
+
+During the mobile story submission demonstration, the instructor appeared interested and attentive.  
+Particular attention was given to the gamification features, as evidenced by note-taking when the presenter explained the badge system.
+
+---
+
+## Web Demonstration I  
+### Timeline and Map-Based Story Viewing
+
+The instructor initially maintained a neutral expression while observing the timeline and map-view functionalities.  
+However, visible interest developed during the storytelling segments, particularly regarding the sheep-related story presented on the map interface.  
+The instructor also took notes during this section.
+
+---
+
+## Web Demonstration II  
+### Story Search and Filtering
+
+The instructor took extensive notes while the filtering and search functionalities were demonstrated.  
+This suggested a strong interest in the usability and exploration capabilities of the platform.
+
+---
+
+## Web Demonstration III  
+### User Profiles
+
+The instructor appeared satisfied and pleased during the user profile presentation segment.
+
+---
+
+# Questions and Answers
+
+### Question:
+Can we search by time?
+
+### Answer:
+Yes. Stories can be searched by both temporal information and location-based radius filtering.
+
+---
+
+### Question:
+Can we see who liked our story?
+
+### Answer:
+Yes, but only through the notification system.
+
+---
+
+### Question:
+Can we follow the user who liked our story?
+
+### Answer:
+Yes. Users can navigate through notifications to access the liker’s profile and follow them.
+
+---
+
+### Question:
+Can we view all stories belonging to a specific account?
+
+### Answer:
+Yes, users can access and view stories shared by a particular account.
+
+---
+
+### Question:
+Can we click on tags to filter stories?
+
+### Answer:
+Yes. Selecting a tag on the feed page filters the content and displays only the stories associated with the chosen tag.
+
+---
+
+### Question:
+Do you like what you developed?
+
+### Answer:
+Yes. We are proud of the final outcome and the work we accomplished as a team.
+
+---
