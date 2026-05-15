@@ -8,37 +8,25 @@ Beyond feature implementation, I actively contributed to quality assurance by co
 
 ### 2. Main Contributions:
 
-During this milestone I drove the frontend from MVP-level functionality to a complete, release-ready web application. My contributions spanned feature delivery, UX polish, accessibility, and production readiness.
+### 2. Main Contributions:
 
-- **Authentication and onboarding flow:** I improved the post-registration experience by implementing automatic login immediately after sign-up and adding a dedicated profile-completion page that collects name, photo, location, birth date, bio, and privacy preferences — removing friction from the onboarding funnel and aligning the web flow with the expected product behavior.
+During this milestone I drove the frontend from MVP-level functionality to a complete, release-ready web application. My contributions spanned feature delivery, UX polish, and production readiness.
 
-- **Profile management:** I built the inline profile edit page, giving users full control over their personal information, profile photo (with upload/delete and MIME/size validation), per-field privacy toggles, and username visibility. I restructured account management UX by moving Delete Profile and Reset Password to the profile page (consistent with the mobile experience), fixing a critical bug where a wrong-password error during account deletion produced a misleading success toast, and adding the correct error handling throughout.
+- **Authentication and onboarding:** Auto-login after registration and a post-registration profile completion page with privacy controls.
+- **Profile management:** Inline profile edit with photo upload, per-field privacy toggles, username visibility, and restructured account management UX (Delete Profile, Reset Password on profile page) with correct error handling.
+- **Full tag system:** Tag input in story submission, colored tag chips on cards and detail pages, a `/tags/:slug` browse page, and multi-tag filtering across feed, map, and timeline.
+- **Advanced search and filter system:** Filter state persistence across views via URL params, Nominatim geocoding for location filter, "Most Popular" sort, proximity/radius filtering with browser Geolocation API, and result count indicators.
+- **Story features:** Audio/video upload and playback, full bookmark system, content reporting with backend error handling, EDTF exact-date support, and profile anonymization.
+- **Published stories on public profile:** Replaced the placeholder with a paginated story listing fetching from the user stories endpoint.
+- **Admin moderation panel:** Role-gated `/admin` panel with Reports, Stories, Users, and Tags sections, each with pagination and confirmation modals on destructive actions.
+- **Map and timeline UX:** Fixed blank exact-date popup rendering, redesigned pin popup, added zoom controls, cleaned up timeline card layout, and fixed bidirectional filter persistence.
+- **Production build pipeline:** Wired `VITE_SITE_URL` through the Docker build chain and updated all related documentation.
+- **UX bug fixes and issue reporting:** Fixed layout regressions throughout the milestone and created a large number of UX improvement and backend bug issues based on manual testing to ensure the product met the highest standards before the final release.
 
-- **Full tag system:** I implemented the complete tag feature end-to-end: a searchable, inline tag selector in the story submission form (max 3 tags, auto-slug creation, no duplicates), colored tag chips on story cards and detail pages with deterministic per-name coloring, and a dedicated `/tags/:slug` browse page with paginated story listings. I also added tag-based multi-select filtering across feed, map, and timeline views, wired through URL params for state persistence.
-
-- **Advanced search and filter system:** I significantly expanded the search and filter capabilities. Improvements included: persisting filter state (year range, location, tags, sort order, proximity) in URL params so state survives navigation between feed, map, and timeline; fixing year-range UX (empty start state, spinner anchoring, auto-correction); adding clear visual result counts in both feed and map views; integrating Nominatim geocoding into the location filter so typing a place name resolves to a bounding box instead of a plain text string; adding a "Most Popular" sort option; and implementing proximity/radius filtering using the browser's Geolocation API with predefined distances matching mobile parity.
-
-- **Audio/video media support:** I extended the story submission form to accept up to 3 videos and 3 audio files per story (in addition to images), and the story detail page to render native HTML5 video and audio players with graceful fallback text. Format/size hints are displayed per file type.
-
-- **Bookmark feature:** I implemented the full bookmark system: save/unsave from story cards and the detail page, a Saved Stories tab on the user's own profile with paginated listing and immediate UI removal on un-bookmark, and auth-gated redirect to login for unauthenticated users.
-
-- **Reporting feature:** I added a report button on stories and comments that opens a modal where users select a reason (spam, false content, harassment, privacy, explicit media, other). The implementation surfaces specific backend error envelopes for duplicate and self-report cases rather than a generic failure message.
-
-- **EDTF temporal resolution:** I added a "Specific Date" option to the story submission time-type dropdown, backed by `toEDTF`/`toISO8601` utility helpers mirroring the backend's `temporal.py`, and updated structured-data output to derive ISO 8601 temporal coverage from the EDTF representation for Google Rich Results compatibility.
-
-- **Profile anonymization:** I implemented the frontend username-privacy flow: a toggle in the edit profile form that saves `is_username_public` and immediately refreshes the auth context, an anonymous-default contributor visibility toggle in story submission, and Anonymous fallbacks throughout story cards and comment sections.
-
-- **Published stories on public profile:** I replaced the placeholder on profile pages with a fully functional `PublishedStoriesTab` that fetches from the `GET /users/<id>/stories/` endpoint, renders stories via the shared `StoryCard` component, and supports pagination and error states.
-
-- **Admin moderation panel:** I built the full admin panel at `/admin` — gated by user role — with four sections: Reports (with status filter and resolve/ban/remove-content workflow), Stories (search and remove with reason), Users (lookup and ban with confirmation), and Tags (list and delete). All destructive actions require confirmation modals. I also wrote comprehensive tests covering all service wrappers, route guards, and page behaviors.
-
-- **Map and timeline UX improvements:** I fixed exact-date stories rendering blank dates in map pin popups by mapping `date_value`/`time_value` through `featureToStory`, redesigned the popup to match the story card layout (icons, preview text), added `+`/`−` zoom controls, and improved timeline card layout by removing duplicate temporal chips and the search bar that broke chronological ordering. I added a back-to-map button on the timeline when navigating from a map pin, and fixed bidirectional filter persistence between the timeline and other views.
-
-- **Production build pipeline (VITE_SITE_URL):** I wired `VITE_SITE_URL` through the Docker build chain (Dockerfile ARG/ENV, docker-compose build args, `.env.example` files) so that Schema.org JSON-LD structured data embeds the correct deployment domain instead of always falling back to the hardcoded constant. I also updated `frontend/README.md` with the correct env vars, full route table, folder structure, services table, and E2E testing commands.
-
-- **UX improvements and bug fixes:** I filed and fixed numerous UX and layout issues throughout the milestone, including navigation bar alignment, profile action row overflow, feed sort toggle clipping, and other layout regressions discovered during manual testing.
-
-- **Manual testing and issue reporting:** As a frontend team member I conducted manual testing across all major user flows throughout the milestone and opened a significant number of issues covering UX improvements, missing backend fields, incorrect API behavior, and edge-case bugs — ensuring the product met the highest standards before the final release.
+I also took part in non-code related aspects of our process:
+- **Meetings and planning:** Attended all weekly team meetings actively and contributed to UI design decisions. Participated in customer meetings to collect comprehensive feedback following the MVP milestone, and took on significant issues raised during lab sessions.
+- **Final demo:** Presented the web interface in the Final Milestone demo, playing the role of 'Ayça' — the story discovery user persona — to demonstrate the end-to-end browsing and interaction flow.
+- **Manual testing:** Carried out consistent manual testing throughout the milestone across all major user flows, filing actionable issues for every bug, UX friction point, or missing backend field discovered.
 
 ### 3. Significant Issues (Top 3 per category):
 
