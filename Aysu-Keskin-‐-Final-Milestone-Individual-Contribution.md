@@ -2,11 +2,11 @@
 
 ### 1. Responsibilities
 
-I served as a **Backend Developer** during the Final Milestone, while also contributing to **DevOps, production readiness, QA documentation, deployment support, and demo data preparation**. My backend responsibilities covered story discovery, user/profile features, comment privacy, tags, notifications, gamification, moderation, API documentation, account deletion, and token-related cleanup behavior.
+I served as a **Backend Developer** during the Final Milestone, with additional responsibilities in **DevOps, production readiness, and QA/demo preparation**. I was expected to work on backend API development, service-layer logic, validation, permissions, tests, and integration support for features such as story discovery, profiles, comments, tags, notifications, gamification, moderation, account management, and API documentation.
 
-I also supported final-release readiness by handling production seeding and live data maintenance. I ran server-side Docker/Django commands on the deployed environment to seed and refresh demo data, fix duplicated or inconsistent seeded records, and verify that the live dataset supported the planned demo flow without resetting the entire production database.
+On the DevOps side, I was expected to support deployment-related readiness, environment/configuration alignment, production seeding, live demo data maintenance, and production-specific fixes such as Swagger/ReDoc routing behind nginx.
 
-In addition, I contributed to planning and QA work by preparing/revising final milestone documentation, documenting MVP feedback, contributing to the realistic test/demo data strategy, preparing the Story Creation manual test case, executing and documenting the Story Deletion manual test, and preparing the final demo script.
+I also contributed to planning and QA-related work, including final milestone planning, realistic test/demo data strategy, manual test documentation, and final demo preparation.
 
 ### 2. Main Contributions
 
