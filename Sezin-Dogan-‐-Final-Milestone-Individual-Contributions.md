@@ -8,8 +8,6 @@ Beyond feature implementation, I actively contributed to quality assurance by co
 
 ### 2. Main Contributions:
 
-### 2. Main Contributions:
-
 During this milestone I drove the frontend from MVP-level functionality to a complete, release-ready web application. My contributions spanned feature delivery, UX polish, and production readiness.
 
 - **Authentication and onboarding:** Auto-login after registration and a post-registration profile completion page with privacy controls.
