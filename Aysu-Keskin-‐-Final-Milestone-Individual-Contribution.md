@@ -183,11 +183,11 @@ I also reviewed, merged, or supported integration of the following pull requests
 
 #### Tool summary
 
-1. **Claude Code (Anthropic):** I used Claude Code as my primary agentic coding assistant during backend development. It supported me in backend design discussions, service-layer architecture, serializer/service/view structuring, boilerplate generation, unit test drafting, debugging stack traces, and applying multi-file changes more efficiently. I also used it during pull request reviews as an additional review assistant to reduce the chance of missing important issues, especially around backend consistency, edge cases, permissions, privacy behavior, and test coverage.
+1. **Claude Code (Anthropic):** I mainly used Claude Code while working on backend implementation. It helped me think through service-layer structure, serializers, views, tests, and debugging when I was dealing with larger backend changes. I also used it as a second pair of eyes during PR reviews, especially to make sure I was not missing edge cases, permission problems, privacy issues, or missing test cases.
 
-3. **Claude Web:** I used Claude Web mainly for documentation-related work, such as drafting and refining project documentation, report sections, planning text, demo-related explanations, and clearer descriptions of implementation decisions.
+2. **Claude Web:** I used Claude Web mostly while writing and improving documentation. For example, I used it when drafting project documentation, planning notes, report sections, demo explanations, and descriptions of implementation decisions.
 
-4. **ChatGPT Web:** I used ChatGPT Web mainly for documentation polishing, wording improvements, report organization, QA/manual test documentation, demo planning text, and reviewing whether written sections were clear, complete, and aligned with the expected deliverable format.
+3. **ChatGPT Web:** I used ChatGPT Web mostly for polishing written parts and making them clearer. I used it for report wording, organizing sections, improving QA/manual test documentation, refining demo-related text, and checking whether my explanations were understandable and complete.
 
 #### AI usage approach
 
