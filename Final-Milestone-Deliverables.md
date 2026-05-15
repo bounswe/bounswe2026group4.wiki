@@ -4,14 +4,17 @@
  
 ## 1. Meeting Notes
  
-- **Meeting Notes:** [Link to meeting notes]
+- [Meeting Notes](https://github.com/bounswe/bounswe2026group4/wiki/Meetings)
 ---
  
 ## 2. Project Documentation
  
-- **Final SRS:** [Link to SRS]
-- **Final Design:** [Link to UML Diagrams]
-- **Deployed Web App:** [Link]
+- [SRS](https://github.com/bounswe/bounswe2026group4/wiki/Requirements)
+- **Final Design:** 
+   - [Use Case Diagram](https://github.com/bounswe/bounswe2026group4/wiki/Use-Case-Diagram)
+   - [Class Diagram](https://github.com/bounswe/bounswe2026group4/wiki/Class-Diagram)
+   - [Sequence Diagrams](https://github.com/bounswe/bounswe2026group4/wiki/Sequence-Diagrams)
+- [Deployed Web App](https://storymap.page)
 - **Mobile Release:** [Link to GitHub Release with .apk]
 ---
  
