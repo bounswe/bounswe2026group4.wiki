@@ -38,9 +38,7 @@ My main contributions include:
 
 - **Final milestone planning and documentation:** I contributed to final milestone planning by helping prepare and revise the final milestone plan, aligning remaining work with the project’s post-MVP needs, documenting goals, risks, testing strategy, sprint-level expectations, and completion criteria, and keeping the project planning structure consistent with the actual GitHub issue/milestone structure.
 
-- **QA and manual testing documentation:** I contributed to the project’s structured QA documentation by preparing reusable manual test case formats and feature test cases. In particular, I prepared the Story Creation manual test case document with clear prerequisites, step-by-step instructions, expected results, and empty result/note fields for execution-time documentation.
-
-- **Manual test execution and result documentation:** I executed and documented manual testing for the Story Deletion flow. This included checking owner/admin permission behavior, expected deletion responses, visibility of deleted stories in discovery flows, and whether the observed result matched the documented expected behavior.
+- **QA and manual testing documentation:** I contributed to the project’s structured QA work by preparing reusable manual test case documentation and executing manual tests. In particular, I prepared the Story Creation manual test case with prerequisites, step-by-step instructions, expected results, and empty result/note fields, and I executed and documented the Story Deletion manual test by checking permission behavior, deletion responses, and whether deleted stories disappeared from the expected discovery flows.
 
 - **Realistic test/demo data strategy:** I contributed to defining the project’s data strategy for realistic test data generation and validation. This included planning how users, stories, tags, comments, interactions, locations, time ranges, and edge cases should be represented so that the final demo and testing environment would reflect realistic usage rather than only idealized sample data.
 
