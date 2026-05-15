@@ -110,7 +110,6 @@ My main contributions include:
 
 * [PR #440](https://github.com/bounswe/bounswe2026group4/pull/440): Added tag filtering to feed, map, and search endpoints. I updated serializers, views, and services so stories can be filtered by tag together with existing year, location, and search parameters, and added service/view tests for combined filtering behavior.
 
-* [PR #448](https://github.com/bounswe/bounswe2026group4/pull/448): Reverted an accidentally merged bookmark endpoint branch to restore the intended `main` state. This was a corrective integration PR to undo an unintended merge before bookmark functionality was reintroduced properly.
 
 * [PR #510](https://github.com/bounswe/bounswe2026group4/pull/510): Added multiple tag filtering with AND logic across feed, map, and search. I replaced the single-tag style with repeated `tags` query parameters, ensured returned stories contain all selected tags, rejected empty tag lists, preserved case-insensitive matching, avoided duplicate stories, and added serializer/service/view tests.
 
