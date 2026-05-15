@@ -14,7 +14,7 @@ During this milestone, I delivered backend, DevOps, documentation, QA, and produ
 
 My main contributions include:
 
-- **Story discovery, filtering, and timeline improvements:** I improved the discovery experience by fixing search-filter compatibility, refactoring the map endpoint into RFC 7946-compliant GeoJSON, adding current-location radius filtering, supporting exact-date story time representation, adding timeline response fixes such as `location_name`, and fixing BC / negative-year timeline filtering behavior.
+- **Story discovery, filtering, and timeline improvements:** I improved the discovery experience by fixing search-filter compatibility, refactoring the map endpoint into RFC 7946-compliant GeoJSON, adding current-location radius filtering, supporting exact-date story time representation, adding timeline response fixes such as including `location_name`, and fixing BC / negative-year timeline filtering behavior.
 
 - **Tag-based discovery and tags subsystem:** I implemented tag listing, idempotent tag creation, tag filtering, and admin deletion. I also added story-tag assignment during story create/update, enforced the max-3-tag constraint, handled duplicate and nonexistent tag validation, synchronized `story_count` through signals, added tag filtering to discovery endpoints, supported multiple-tag filtering with AND logic, and included tags in feed/search responses efficiently. I also contributed to the broader tag-based discovery planning, including the related tag-page/story-discovery scope.
 
@@ -62,15 +62,15 @@ My main contributions include:
 
 #### Non-Code-Related
 
-- [[Issue #639](https://github.com/bounswe/bounswe2026group4/issues/639)](https://github.com/bounswe/bounswe2026group4/issues/639): Prepared the final milestone API documentation deliverable — link to the live Swagger UI / OpenAPI documentation, full coverage of final-release endpoints, alignment with the Final SRS, deprecated-endpoint cleanup, and four sample usage scenarios demonstrating non-trivial API workflows with multi-line cURL requests and actual JSON responses.
-- [[Issue #653](https://github.com/bounswe/bounswe2026group4/issues/653)](https://github.com/bounswe/bounswe2026group4/issues/653): Authored the Final Demo Plan wiki page defining the single end-to-end user journey across mobile and web (Aylin Hanım contribution flow + Ayça discovery flow), the data population strategy, demo setup checklist, minute-by-minute flow, feature coverage matrix, role assignments, rehearsal checklist, and backup plan. Also assigned as Timekeeper / Main Narrator for the demo.
-- [[Issue #XXX](https://github.com/bounswe/bounswe2026group4/issues/XXX)](https://github.com/bounswe/bounswe2026group4/issues/XXX): Authored the Test Data Strategy wiki page documenting how the team would populate, generate, and validate test data — choice between synthetic and existing datasets, methodologies for generating realistic users/stories/interactions/tags/comments and location–time combinations, edge-case representation, data scale/variety, and validation of realism before relying on the dataset for feature testing, integration testing, and demo preparation.
+- [Issue #639](https://github.com/bounswe/bounswe2026group4/issues/639): Prepared the final milestone API documentation deliverable — link to the live Swagger UI / OpenAPI documentation, full coverage of final-release endpoints, alignment with the Final SRS, and four sample usage scenarios demonstrating non-trivial API workflows with multi-line cURL requests and actual JSON responses.
+- [Issue #653](https://github.com/bounswe/bounswe2026group4/issues/653): Authored the Final Demo Plan wiki page defining the single end-to-end user journey across mobile and web (Aylin Hanım contribution flow + Ayça discovery flow), the data population strategy, demo setup checklist, minute-by-minute flow, feature coverage matrix, role assignments, rehearsal checklist, and backup plan. Also assigned as Timekeeper / Main Narrator for the demo.
+- [Issue #483](https://github.com/bounswe/bounswe2026group4/issues/483): Authored the Test Data Strategy wiki page documenting how the team would populate, generate, and validate test data — choice between synthetic and existing datasets, methodologies for generating realistic users/stories/interactions/tags/comments and location–time combinations, edge-case representation, data scale/variety, and validation of realism before relying on the dataset for feature testing, integration testing, and demo preparation.
 
 
 
 ## 4. Pull Requests
 
-### Backend feature and bug-fix PRs I created
+### Feature and bug-fix PRs I created
 
 #### Discovery, search, map, timeline, and filtering
 
@@ -183,13 +183,19 @@ I also reviewed, merged, or supported integration of the following pull requests
 
 #### Tool summary
 
-1. **Claude (Anthropic):** Primary assistant for backend design discussions, service-layer architecture, generating boilerplate for serializers/services/views, drafting unit tests, debugging stack traces, and producing documentation drafts (this report, wiki pages, milestone plans, demo plan).
-2. **Cursor:** Used as the in-editor coding assistant for in-context code completion, refactoring, and applying multi-file edits suggested during pair-programming sessions with Claude.
-3. **GitHub Copilot Chat:** Occasional second-opinion tool for short code generation and explaining unfamiliar Django/DRF idioms during integration work.
+1. **Claude Code (Anthropic):** I used Claude Code as my primary agentic coding assistant during backend development. It supported me in backend design discussions, service-layer architecture, serializer/service/view structuring, boilerplate generation, unit test drafting, debugging stack traces, and applying multi-file changes more efficiently. I also used it during pull request reviews as an additional review assistant to reduce the chance of missing important issues, especially around backend consistency, edge cases, permissions, privacy behavior, and test coverage.
+
+3. **Claude Web:** I used Claude Web mainly for documentation-related work, such as drafting and refining project documentation, report sections, planning text, demo-related explanations, and clearer descriptions of implementation decisions.
+
+4. **ChatGPT Web:** I used ChatGPT Web mainly for documentation polishing, wording improvements, report organization, QA/manual test documentation, demo planning text, and reviewing whether written sections were clear, complete, and aligned with the expected deliverable format.
+
+#### AI usage approach
+
+AI tools were used as support tools rather than as a replacement for my own implementation and review responsibility. I used them to speed up drafting, identify possible edge cases, improve wording, and double-check implementation or review concerns. Final decisions, code integration, testing, pull request preparation, and project-specific corrections were still reviewed and handled by me.
 
 #### Prompts
 
-A full log of the prompts used during the Final Milestone is maintained in the GitHub Wiki: [[Aysu Keskin — Prompt Log](https://github.com/bounswe/bounswe2026group4/wiki/Aysu-Keskin-%E2%80%90-Prompt-Log)](https://github.com/bounswe/bounswe2026group4/wiki/Aysu-Keskin-%E2%80%90-Prompt-Log).
+A full log of the prompts used during the Final Milestone is maintained in the GitHub Wiki: [Aysu Keskin — Prompt Log](https://github.com/bounswe/bounswe2026group4/wiki/Aysu-Keskin-%E2%80%90-Prompt-Log).
 
 ### 6. Individual Testing Efforts
 
