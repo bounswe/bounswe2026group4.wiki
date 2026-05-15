@@ -223,30 +223,17 @@ curl -X POST "https://api.example.com/path" \
  
 ## 5. Individual Contributions
  
-### [Member Name] ([Subgroup])
- 
-1. **Responsibilities:**
-2. **Main Contributions:**
-3. **Significant Issues (Top 3 per category):**
-   - Code-Related:
-     - [Issue #ID]: [Brief explanation]
-     - [Issue #ID]: [Brief explanation]
-   - Non-Code-Related:
-     - [Issue #ID]: [Brief explanation]
-4. **Pull Requests:**
-   - [PR #ID]: [Description] - [Conflict Resolution if applicable]
-5. **AI Transparency & Documentation:**
-   1. **Tool summary:**
-      1. [Tool 1]: [Explanation]
-      2. ...
-      3. [Tool n]: [Explanation]
-   2. **Prompts:** [Link to prompts (stored in GitHub Wiki of your repository)]
-6. **Individual Testing Efforts:**
-   1. [Test 1 Name, Commit #ID]: [Brief explanation]
-   2. [Test 2 Name, Commit #ID]: [Brief explanation]
-   3. ...
-   4. [Test n Name, Commit #ID]: [Brief explanation]
-7. **Additional Information:**
+| # | Name | Subgroup | Contribution Link |
+|---|------|----------|-------------------|
+| 1 | Oguz Semih Arik | Mobile |  |
+| 2 | Omer Faruk Celik | Frontend |  |
+| 3 | Sezin Doğan | Frontend | [Individual Contribution Final](https://github.com/bounswe/bounswe2026group4/wiki/Sezin-Dogan-%E2%80%90-Final-Milestone-Individual-Contributions) |
+| 4 | Ahmet Cagdas Girit | Backend |  |
+| 5 | Mert Eren Kaplan | Mobile |  |
+| 6 | Aysu Keskin | Backend, Dev-Ops | |
+| 7 | Kemal Mahmutogullari | Dev-Ops, Backend |  |
+| 8 | Osman Yusuf Tosun |  Mobile | |
+
 ---
  
 ## 6. Final Software Release & Setup
