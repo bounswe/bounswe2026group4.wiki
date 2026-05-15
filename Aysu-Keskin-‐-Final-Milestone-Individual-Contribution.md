@@ -241,8 +241,10 @@ In addition to automated tests, I contributed to manual testing and documentatio
 4. **Final demo flow verification**  
    I manually checked backend-supported flows used in the final demo, including story discovery, map/timeline-related story visibility, tag filtering, current-radius filtering, story saving/interaction states, profile story listing, and API documentation availability. These checks helped ensure that the backend behavior aligned with frontend expectations during the final release preparation.
 
-### 7. Additional Information
+### 8. Additional Information
 
-In addition to feature implementation, I contributed to integration and final-release readiness by aligning backend responses with frontend needs, fixing production-only API documentation problems, preparing realistic demo data, and improving the consistency of backend API contracts. Several of my changes were driven by frontend integration feedback — for example, missing fields on story feed/timeline/comment responses, multiple-tag filtering, location-radius filtering, and exposing profile/story metadata in a frontend-friendly way.
+- I attended all team meetings during the Final Milestone and actively participated in planning, implementation, review, and demo-preparation discussions.
 
-I also handled production-oriented work near the final release that did not always surface as standalone feature PRs: server-side seeding and reseeding on the deployed environment, repairing duplicate or inconsistent seeded records in place, fixing Swagger/ReDoc routing behind nginx, updating environment example files, and documenting the seed-data refresh procedure for the demo server.
+- In addition to my own pull requests, I reviewed all backend-related pull requests and regularly checked implemented frontend features as well, even though my main role was on the backend side.
+
+- I was involved in several important product and implementation decisions, especially around core features such as the timeline, story discovery, and filtering behavior.
