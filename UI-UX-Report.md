@@ -7,7 +7,7 @@ This report enumerates every user interface in the Local History Story Map proje
 
 ## 1. Login
 
-**Milestone:** MVP (minor Final-Release tweaks for error handling).
+**Milestone:** MVP 
 
 **Short description:** Email + password login screen with link to register / forgot-password flows.
 
@@ -97,9 +97,9 @@ This report enumerates every user interface in the Local History Story Map proje
 - [frontend/src/pages/ProfileCompletionPage.jsx](frontend/src/pages/ProfileCompletionPage.jsx)
 - [frontend/src/components/Profile](frontend/src/components/Profile)
 
-**Frontend screenshot:** _[insert image]_
+**Frontend screenshot:** 
+<img width="1440" height="900" alt="edit_profile" src="https://github.com/user-attachments/assets/b4b900a9-f06d-4217-9d24-f98f476d3ada" />
 
-**Screenshot title:** Profile completion / edit profile page (web)
 
 **Mobile code:**
 - [mobile/src/features/profile/presentation/screens/ProfileCompletionScreen.tsx](mobile/src/features/profile/presentation/screens/ProfileCompletionScreen.tsx)
@@ -123,9 +123,9 @@ This report enumerates every user interface in the Local History Story Map proje
 - [frontend/src/components/Profile](frontend/src/components/Profile)
 - [frontend/src/components/Follow](frontend/src/components/Follow)
 
-**Frontend screenshot:** _[insert image]_
+**Frontend screenshot:** 
+<img width="1440" height="900" alt="profile_page" src="https://github.com/user-attachments/assets/03ac88c6-0705-436c-8e89-e4fc438658e5" />
 
-**Screenshot title:** Profile page (web) — published stories, bookmarks, badges, account actions
 
 **Mobile code:**
 - [mobile/src/features/profile/presentation/screens/ProfileScreen.tsx](mobile/src/features/profile/presentation/screens/ProfileScreen.tsx)
@@ -151,9 +151,8 @@ This report enumerates every user interface in the Local History Story Map proje
 - [frontend/src/components/MapView](frontend/src/components/MapView)
 - [frontend/src/components/MapPicker](frontend/src/components/MapPicker)
 
-**Frontend screenshot:** _[insert image]_
-
-**Screenshot title:** Map page (web) — pin tooltip + zoom controls
+**Frontend screenshot:** 
+<img width="1440" height="900" alt="map" src="https://github.com/user-attachments/assets/e0d6c63c-49b4-46dc-ae2f-0aa54cfe4b22" />
 
 **Mobile code:**
 - [mobile/src/features/map/presentation/screens/MapScreen.tsx](mobile/src/features/map/presentation/screens/MapScreen.tsx)
@@ -176,9 +175,8 @@ This report enumerates every user interface in the Local History Story Map proje
 - [frontend/src/pages/FeedPage.jsx](frontend/src/pages/FeedPage.jsx)
 - [frontend/src/components/StoryCard](frontend/src/components/StoryCard)
 
-**Frontend screenshot:** _[insert image]_
-
-**Screenshot title:** Feed page (web) — sort toggle + story cards
+**Frontend screenshot:**
+<img width="1440" height="900" alt="feed" src="https://github.com/user-attachments/assets/68e3a9fa-a749-4d76-8843-054245b209da" />
 
 **Mobile code:**
 - [mobile/src/features/feed/presentation/screens/FeedScreen.tsx](mobile/src/features/feed/presentation/screens/FeedScreen.tsx)
@@ -201,9 +199,8 @@ This report enumerates every user interface in the Local History Story Map proje
 - [frontend/src/pages/TimelinePage.jsx](frontend/src/pages/TimelinePage.jsx)
 - [frontend/src/components/Timeline](frontend/src/components/Timeline)
 
-**Frontend screenshot:** _[insert image]_
-
-**Screenshot title:** Timeline page (web) — period selector + BC support
+**Frontend screenshot:** 
+<img width="1440" height="900" alt="timeline" src="https://github.com/user-attachments/assets/249711ea-b659-462d-b8a2-a21e556ae596" />
 
 **Mobile code:**
 - [mobile/src/features/timeline/presentation/screens/TimelineScreen.tsx](mobile/src/features/timeline/presentation/screens/TimelineScreen.tsx)
