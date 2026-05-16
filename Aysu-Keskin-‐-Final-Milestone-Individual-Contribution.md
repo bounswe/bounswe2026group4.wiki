@@ -234,7 +234,7 @@ In addition to automated tests, I contributed to manual testing, production veri
 
 - Created the majority of the stories currently available in the app, mostly through seeding and partly through manual posting.
 
-- Played a leading role in distributing the tasks between team members.
+- Played a leading role in distributing tasks among team members.
 
 - I attended all team meetings during the Final Milestone and actively participated in planning, implementation, review, and demo-preparation discussions.
 
