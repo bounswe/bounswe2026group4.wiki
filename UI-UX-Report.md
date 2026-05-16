@@ -158,7 +158,13 @@ This report enumerates every user interface in the Local History Story Map proje
 - [mobile/src/features/bookmarks/presentation/screens/BookmarkScreen.tsx](mobile/src/features/bookmarks/presentation/screens/BookmarkScreen.tsx)
 - [mobile/src/features/gamification/presentation/screens/GamificationScreen.tsx](mobile/src/features/gamification/presentation/screens/GamificationScreen.tsx)
 
-**Mobile screenshot:** _[insert image]_
+**Mobile screenshot:**
+<br>
+<kbd>
+<img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/9dfbc2ed-aea7-4cf7-ae80-ab6b37788b75">
+<img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/59eb22c6-ba4a-4664-a854-638c0b09a349">
+<img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/01e66064-d9f5-47b3-a553-55296be0905d">
+</kbd>
 
 **Screenshot title:** Profile screen (mobile) — including bookmarks and badges sections
 
@@ -341,6 +347,8 @@ This report enumerates every user interface in the Local History Story Map proje
 **Mobile screenshot:**
 <br>
 <kbd>
+<img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/c0f77f45-87b2-40a0-91f4-39b9638c6feb">
+</kbd>
 
 
 **Screenshot title:** Search screen (mobile)
