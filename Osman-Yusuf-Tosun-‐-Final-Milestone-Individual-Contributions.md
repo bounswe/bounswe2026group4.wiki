@@ -196,43 +196,40 @@ A sample of prompts from Codex sessions, illustrating the range of tasks it was 
 
 > "Please implement this plan: build the mobile Timeline as the third main discovery surface beside Map and Feed, based on issue #190 and the wiki Timeline, Search and Filtering, and Usability requirements. Replace the existing Timeline placeholders with real domain, mapper, service, repository, UI, and tests. Use the existing backend `GET /stories/timeline/` endpoint; no backend or frontend changes."
 
-**3. Mixed Media Story Submission — 2026-05-01** *(Feature Implementation)*
 
-> "Do issue 197 for mobile, keep a consistent UI and good UX. Also when visibility is picked as off, it is different from when the username is private. If visibility is off, users should not be able to go to that user's profile. Story detail should be able to show audio or video as well."
-
-**4. Mixed Media UX Refinement — 2026-05-01** *(UX Iteration / Bug Fix)*
+**3. Mixed Media UX Refinement — 2026-05-01** *(UX Iteration / Bug Fix)*
 
 > "The audio and video player is very small; it should be more visible during submission and story detail. If you need it, use a free external API. I need the UX to be similar to modern apps. Video seems fine now, but I cannot go to any point I want on audio. It should be movable like video."
 
-**5. Mobile Tag System and Filtering — 2026-04-30** *(Feature Implementation)*
+**4. Mobile Tag System and Filtering — 2026-04-30** *(Feature Implementation)*
 
 > "I need you to do issue 205. UI should be consistent with the current app and also consider UX. At the end, explain to me how you did the search for narrative. Do not change the backend; look at backend issues if it is possible right now. Continue the tag system by looking at the `feat/frontend-tag-system` branch to see how they implemented it."
 
-**6. Mobile Feed View — 2026-04-02** *(Feature Implementation)*
+**5. Mobile Feed View — 2026-04-02** *(Feature Implementation)*
 
 > "I need to implement the feed view. First scan through backend and frontend to understand how the feed view should look, since the mobile UI should be similar to frontend. Then complete this issue. Do not change backend or frontend code. The feed should support story cards, pagination or infinite scroll, sorting, loading state, empty state, API service, responsive layout, and unit tests."
 
-**7. Mobile Story Submission — 2026-04-02** *(Feature Implementation)*
+**6. Mobile Story Submission — 2026-04-02** *(Feature Implementation)*
 
 > "Now I need to implement story creation. The feature is implemented in the frontend first, so look through the frontend and backend code to understand the feature since it needs to be the same flow and similar visuals. Build the story creation screen for mobile with protected access, form fields, map-based location picker, time information, tags, image upload, client-side validation, and API submission."
 
-**8. Like and Comment Features — 2026-04-03** *(Feature Implementation)*
+**7. Like and Comment Features — 2026-04-03** *(Feature Implementation)*
 
 > "Now I need to add the like and comment features to mobile. First check backend, frontend, and mobile code to understand the whole repo. The mobile part should work the same as frontend. Only change files in the mobile folder and complete the issue: like/unlike stories, view/post/delete comments, unauthenticated behavior, mobile-friendly layout, and unit tests."
 
-**9. Forgot / Reset Password — 2026-05-08** *(Feature Implementation)*
+**8. Forgot / Reset Password — 2026-05-08** *(Feature Implementation)*
 
 > "Do issue 191. It works fine, but there should be a way to reset from profile as well. Create a PR using the template."
 
-**10. Reporting Flow — 2026-05-08** *(Feature Implementation / UX Validation)*
+**9. Reporting Flow — 2026-05-08** *(Feature Implementation / UX Validation)*
 
 > "Now do issue 214. Should there be an explanation part for the report? You should not be able to report your own comments or stories, right? Create a PR using the template."
 
-**11. Map-to-Timeline UX Debugging — 2026-05-04** *(Bug Fix / UX Stabilization)*
+**10. Map-to-Timeline UX Debugging — 2026-05-04** *(Bug Fix / UX Stabilization)*
 
 > "When I click `View Timeline` on a story preview on the map, its pin should turn red until a new `View Timeline` is picked or the filter is removed. Also clicking `View Timeline` is bugging and does not move to the timeline page. Sometimes when I try to move up in the map it reloads; if I drag on the map it should not reload."
 
-**12. APK Build and Deployment Support — 2026-04-05** *(Release Infrastructure)*
+**11. APK Build and Deployment Support — 2026-04-05** *(Release Infrastructure)*
 
 > "This `EXPO_PUBLIC_API_BASE_URL=https://164.90.177.21.sslip.io/api` allows mobile to connect to the deployed backend. What should be done to create the APK needed for the MVP? I want to test the APK before merging this to main. Can you check the action and help set up the Android SDK step by step, then rerun the build?"
 
