@@ -1,0 +1,252 @@
+# UI Report — Local History Story Map
+
+This report enumerates every user interface in the Local History Story Map project across both the **web frontend** (React + Vite) and the **mobile** app (React Native / Expo). For each UI it lists a short description, the UX contribution, and direct links to the source code in this repository.
+
+Per the milestone guidelines, UIs that were **newly created or significantly modified after 7 April 2026** (Final Release Milestone) include a screenshot placeholder. Screenshots are to be inserted by the project team — the corresponding title lines are provided.
+
+> Source-of-truth for "significantly modified after 7 April": `git log --since="2026-04-07"` (PRs #608, #611, #613, #615, #616, #619, #621, #624–#625, #628, #630, #633–#636, #638, #647, #649, #651).
+
+---
+
+## 1. Login
+
+**Milestone:** MVP (minor Final-Release tweaks for error handling).
+**Short description:** Email + password login screen with link to register / forgot-password flows.
+**UX contribution:** Single-purpose entry point that minimizes cognitive load on returning users; inline validation surfaces wrong-password feedback (improved in `5309360`) before the user retries.
+**Frontend code:**
+- [frontend/src/pages/LoginPage.jsx](frontend/src/pages/LoginPage.jsx)
+**Mobile code:**
+- [mobile/src/features/auth/presentation/screens/AuthScreen.tsx](mobile/src/features/auth/presentation/screens/AuthScreen.tsx)
+
+---
+
+## 2. Register
+
+**Milestone:** MVP.
+**Short description:** New-account form (email, password, username) with verification email follow-up.
+**UX contribution:** Two-step pattern — create account, then verify via email — prevents bot signups and educates users on the upcoming verify step.
+**Frontend code:**
+- [frontend/src/pages/RegisterPage.jsx](frontend/src/pages/RegisterPage.jsx)
+**Mobile code:**
+- [mobile/src/features/auth/presentation/screens/AuthScreen.tsx](mobile/src/features/auth/presentation/screens/AuthScreen.tsx)
+
+---
+
+## 3. Verify Email
+
+**Milestone:** Final Release.
+**Short description:** Confirms the email address linked to the account via a one-time token.
+**UX contribution:** Auto-detects the token from the URL / deep link and posts to the backend with no manual user action beyond opening the link.
+**Frontend code:**
+- [frontend/src/pages/VerifyEmailPage.jsx](frontend/src/pages/VerifyEmailPage.jsx)
+**Frontend screenshot:** _[insert image]_
+**Screenshot title:** Verify email page (web)
+**Mobile code:**
+- [mobile/src/features/auth/presentation/screens/VerifyEmailScreen.tsx](mobile/src/features/auth/presentation/screens/VerifyEmailScreen.tsx)
+**Mobile screenshot:** _[insert image]_
+**Screenshot title:** Verify email screen (mobile)
+
+---
+
+## 4. Forgot Password
+
+**Milestone:** Final Release.
+**Short description:** Lets a logged-out user request a password-reset email.
+**UX contribution:** Always succeeds visually (does not leak account existence) and explains the next step ("check your inbox") to set expectations.
+**Frontend code:**
+- [frontend/src/pages/ForgotPasswordPage.jsx](frontend/src/pages/ForgotPasswordPage.jsx)
+**Frontend screenshot:** _[insert image]_
+**Screenshot title:** Forgot password page (web)
+**Mobile code:**
+- [mobile/src/features/auth/presentation/screens/ForgotPasswordScreen.tsx](mobile/src/features/auth/presentation/screens/ForgotPasswordScreen.tsx)
+**Mobile screenshot:** _[insert image]_
+**Screenshot title:** Forgot password screen (mobile)
+
+---
+
+## 5. Profile Completion / Edit Profile
+
+**Milestone:** Final Release.
+**Short description:** Asks newly registered users (or any user editing their profile) to fill display name, bio, avatar, and preferences.
+**UX contribution:** Progressive disclosure — required basics first, optional fields later — and reuses the same form for completion and edit to keep mental model consistent.
+**Frontend code:**
+- [frontend/src/pages/ProfileCompletionPage.jsx](frontend/src/pages/ProfileCompletionPage.jsx)
+- [frontend/src/components/Profile](frontend/src/components/Profile)
+**Frontend screenshot:** _[insert image]_
+**Screenshot title:** Profile completion / edit profile page (web)
+**Mobile code:**
+- [mobile/src/features/profile/presentation/screens/ProfileCompletionScreen.tsx](mobile/src/features/profile/presentation/screens/ProfileCompletionScreen.tsx)
+**Mobile screenshot:** _[insert image]_
+**Screenshot title:** Profile completion / edit profile screen (mobile)
+
+---
+
+## 6. Profile
+
+**Milestone:** Final Release (significantly modified — PR #650 action-row overflow fix, delete-account/reset-password relocated here in `5309360`, mobile badges UI PR #621).
+**Short description:** User's profile page hosting published stories, bookmarked stories, earned badges, follow stats, and account actions (edit profile, change/reset password, delete account).
+**UX contribution:** Single home for everything "mine" — content, saved items, achievements, social graph, and security actions — with the action row now overflow-safe on small viewports. Bookmarks ("read later") sit alongside published stories so users manage all their content in one place; badges surface gamification progress without a separate destination.
+**Frontend code:**
+- [frontend/src/pages/ProfilePage.jsx](frontend/src/pages/ProfilePage.jsx)
+- [frontend/src/components/Profile](frontend/src/components/Profile)
+- [frontend/src/components/Follow](frontend/src/components/Follow)
+**Frontend screenshot:** _[insert image]_
+**Screenshot title:** Profile page (web) — published stories, bookmarks, badges, account actions
+**Mobile code:**
+- [mobile/src/features/profile/presentation/screens/ProfileScreen.tsx](mobile/src/features/profile/presentation/screens/ProfileScreen.tsx)
+- [mobile/src/features/bookmarks/presentation/screens/BookmarkScreen.tsx](mobile/src/features/bookmarks/presentation/screens/BookmarkScreen.tsx)
+- [mobile/src/features/gamification/presentation/screens/GamificationScreen.tsx](mobile/src/features/gamification/presentation/screens/GamificationScreen.tsx)
+**Mobile screenshot:** _[insert image]_
+**Screenshot title:** Profile screen (mobile) — including bookmarks and badges sections
+
+---
+
+## 7. Map
+
+**Milestone:** Final Release (significantly modified — PR #616 pin UX, zoom controls, exact-date pin labels, return-to-map button, BC date support PR #611).
+**Short description:** Interactive world map showing pins for every story, with filter chips and clustering.
+**UX contribution:** Spatial discovery: users explore history geographically; pin UI matches the Story Card so visual language is consistent across views; zoom controls and "return to map" link improve navigation between Map ↔ Timeline.
+**Frontend code:**
+- [frontend/src/pages/MapPage.jsx](frontend/src/pages/MapPage.jsx)
+- [frontend/src/components/MapView](frontend/src/components/MapView)
+- [frontend/src/components/MapPicker](frontend/src/components/MapPicker)
+**Frontend screenshot:** _[insert image]_
+**Screenshot title:** Map page (web) — pin tooltip + zoom controls
+**Mobile code:**
+- [mobile/src/features/map/presentation/screens/MapScreen.tsx](mobile/src/features/map/presentation/screens/MapScreen.tsx)
+**Mobile screenshot:** _[insert image]_
+**Screenshot title:** Map screen (mobile)
+
+---
+
+## 8. Feed
+
+**Milestone:** Final Release (significantly modified — PR #650 sort-toggle clipping fix; mobile story-preview UI fix PR #630).
+**Short description:** Reverse-chronological list of recent stories with sort/filter controls and story cards.
+**UX contribution:** Default landing for casual browsing; sort toggle now fully visible on narrow screens; mobile story preview shows a clean summary card without layout overflow.
+**Frontend code:**
+- [frontend/src/pages/FeedPage.jsx](frontend/src/pages/FeedPage.jsx)
+- [frontend/src/components/StoryCard](frontend/src/components/StoryCard)
+**Frontend screenshot:** _[insert image]_
+**Screenshot title:** Feed page (web) — sort toggle + story cards
+**Mobile code:**
+- [mobile/src/features/feed/presentation/screens/FeedScreen.tsx](mobile/src/features/feed/presentation/screens/FeedScreen.tsx)
+**Mobile screenshot:** _[insert image]_
+**Screenshot title:** Feed screen (mobile) — story preview card
+
+---
+
+## 9. Timeline
+
+**Milestone:** Final Release (significantly modified — PR #610 BC date support, PR #613 UX improvements, PR #619 BC year-boundary fix, PR #624 redundant Back button removal, PR #625 view update).
+**Short description:** Chronological view of stories filtered by period, location proximity, or tag, with BC-era support.
+**UX contribution:** Adds a time axis to discovery (Map handles place, Timeline handles era); filters added on Timeline now persist into Map and Feed views; removed redundant search bar and Back button so the view stays focused on the period selector.
+**Frontend code:**
+- [frontend/src/pages/TimelinePage.jsx](frontend/src/pages/TimelinePage.jsx)
+- [frontend/src/components/Timeline](frontend/src/components/Timeline)
+**Frontend screenshot:** _[insert image]_
+**Screenshot title:** Timeline page (web) — period selector + BC support
+**Mobile code:**
+- [mobile/src/features/timeline/presentation/screens/TimelineScreen.tsx](mobile/src/features/timeline/presentation/screens/TimelineScreen.tsx)
+- [mobile/src/features/timeline/presentation/components/TimelinePeriodSelector.tsx](mobile/src/features/timeline/presentation/components/TimelinePeriodSelector.tsx)
+- [mobile/src/features/timeline/presentation/components/TimelineCard.tsx](mobile/src/features/timeline/presentation/components/TimelineCard.tsx)
+**Mobile screenshot:** _[insert image]_
+**Screenshot title:** Timeline screen (mobile)
+
+---
+
+## 10. Story Detail
+
+**Milestone:** Final Release (significantly modified — BC date display, exact-date pin labels, embedded interactions and report flows).
+**Short description:** Full view of a single story: text, photos, location mini-map, date, tags, plus inline interactions (like, comment, bookmark) and a "report" sheet for flagging content.
+**UX contribution:** Combines content, conversation, and moderation tools on one screen so readers can react, save, or report without context-switching; embedded mini-map and exact-date label anchor the story in time and place; the report sheet uses predefined reasons so flagging is a two-tap action.
+**Frontend code:**
+- [frontend/src/pages/StoryDetailPage.jsx](frontend/src/pages/StoryDetailPage.jsx)
+- [frontend/src/components/StoryDetailMap](frontend/src/components/StoryDetailMap)
+- [frontend/src/components/Interactions](frontend/src/components/Interactions)
+- [frontend/src/components/Report](frontend/src/components/Report)
+**Frontend screenshot:** _[insert image]_
+**Screenshot title:** Story detail page (web) — content, interactions, and report flow
+**Mobile code:**
+- [mobile/src/features/stories/presentation/screens/StoryScreen.tsx](mobile/src/features/stories/presentation/screens/StoryScreen.tsx)
+- [mobile/src/features/interactions/presentation/screens/InteractionScreen.tsx](mobile/src/features/interactions/presentation/screens/InteractionScreen.tsx)
+- [mobile/src/features/reports/presentation/screens/ReportScreen.tsx](mobile/src/features/reports/presentation/screens/ReportScreen.tsx)
+- [mobile/src/features/reports/presentation/components/ReportSheet.tsx](mobile/src/features/reports/presentation/components/ReportSheet.tsx)
+**Mobile screenshot:** _[insert image]_
+**Screenshot title:** Story detail screen (mobile) — interactions and report sheet
+
+---
+
+## 11. Story Submission
+
+**Milestone:** Final Release (significantly modified — PR #610 BC dates in submit, mobile preview fix PR #630).
+**Short description:** Multi-step form for creating a story: title, body, location picker, date (incl. BC), tags, media.
+**UX contribution:** Map picker reuses the same map component users browse with; BC date input is identical in shape to AD input so the field doesn't gain visual weight; mobile preview card mirrors what readers will see in the Feed.
+**Frontend code:**
+- [frontend/src/pages/SubmitStoryPage.jsx](frontend/src/pages/SubmitStoryPage.jsx)
+- [frontend/src/components/MapPicker](frontend/src/components/MapPicker)
+**Frontend screenshot:** _[insert image]_
+**Screenshot title:** Submit story page (web) — BC date + map picker
+**Mobile code:**
+- [mobile/src/features/submissions/presentation/screens/SubmissionScreen.tsx](mobile/src/features/submissions/presentation/screens/SubmissionScreen.tsx)
+**Mobile screenshot:** _[insert image]_
+**Screenshot title:** Submission screen (mobile)
+
+---
+
+## 12. Search & Filter
+
+**Milestone:** Final Release (significantly modified — PR #628 mobile filter-page fix; redundant search bar removed from Timeline).
+**Short description:** Global search across stories, tags, and users; advanced filter panel with year range, location proximity, and tags.
+**UX contribution:** One filter model shared across Map / Feed / Timeline so users learn it once; the mobile filter page now scrolls and submits reliably on small screens.
+**Frontend code:**
+- [frontend/src/components/SearchFilter](frontend/src/components/SearchFilter)
+**Frontend screenshot:** _[insert image]_
+**Screenshot title:** Search & filter panel (web)
+**Mobile code:**
+- [mobile/src/features/search/presentation/screens/SearchScreen.tsx](mobile/src/features/search/presentation/screens/SearchScreen.tsx)
+**Mobile screenshot:** _[insert image]_
+**Screenshot title:** Search screen (mobile)
+
+---
+
+## 13. Tag Page
+
+**Milestone:** Final Release.
+**Short description:** Lists every story tagged with a given keyword and exposes follow-tag actions.
+**UX contribution:** Turns tags into first-class browsing entities, letting users subscribe to a topic the same way they follow a user.
+**Frontend code:**
+- [frontend/src/pages/TagPage.jsx](frontend/src/pages/TagPage.jsx)
+- [frontend/src/components/Tags](frontend/src/components/Tags)
+**Mobile code:**
+- Tag browsing is surfaced through [mobile/src/features/search/presentation/screens/SearchScreen.tsx](mobile/src/features/search/presentation/screens/SearchScreen.tsx) and [mobile/src/features/stories/presentation/screens/StoryScreen.tsx](mobile/src/features/stories/presentation/screens/StoryScreen.tsx).
+
+---
+
+## 14. Notifications & Preferences
+
+**Milestone:** Final Release.
+**Short description:** In-app notification center plus a preferences screen to opt in/out of email and push categories.
+**UX contribution:** Centralized control over how loud the app gets; per-category toggles instead of an all-or-nothing switch.
+**Frontend code:**
+- [frontend/src/pages/NotificationPreferencesPage.jsx](frontend/src/pages/NotificationPreferencesPage.jsx)
+- [frontend/src/components/Notifications](frontend/src/components/Notifications)
+**Mobile code:**
+- [mobile/src/features/notifications/presentation/screens/NotificationScreen.tsx](mobile/src/features/notifications/presentation/screens/NotificationScreen.tsx)
+- [mobile/src/features/notifications/presentation/components/NotificationPreferencesSection.tsx](mobile/src/features/notifications/presentation/components/NotificationPreferencesSection.tsx)
+
+---
+
+## 15. Admin Panel
+
+**Milestone:** Final Release.
+**Short description:** Moderator/admin area covering the reports queue, story management, tag hygiene (merge/rename/remove), and user management (role assignment, ban, reset). On mobile, these flows are unified under a single Moderation screen.
+**UX contribution:** Centralizes every privileged action behind one route group with consistent layout and double-confirm on destructive operations; reuses the public story card so admins see exactly what users see, plus admin-only buttons; tag hygiene prevents fragmentation ("WWII" vs "ww2") from polluting search and filter.
+**Frontend code:**
+- [frontend/src/pages/admin/AdminReportsPage.jsx](frontend/src/pages/admin/AdminReportsPage.jsx)
+- [frontend/src/pages/admin/AdminStoriesPage.jsx](frontend/src/pages/admin/AdminStoriesPage.jsx)
+- [frontend/src/pages/admin/AdminTagsPage.jsx](frontend/src/pages/admin/AdminTagsPage.jsx)
+- [frontend/src/pages/admin/AdminUsersPage.jsx](frontend/src/pages/admin/AdminUsersPage.jsx)
+- [frontend/src/components/AdminPanel](frontend/src/components/AdminPanel)
+**Mobile code:**
+- [mobile/src/features/moderation/presentation/screens/ModerationScreen.tsx](mobile/src/features/moderation/presentation/screens/ModerationScreen.tsx)
