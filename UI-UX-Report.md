@@ -227,9 +227,10 @@ This report enumerates every user interface in the Local History Story Map proje
 - [frontend/src/components/Interactions](frontend/src/components/Interactions)
 - [frontend/src/components/Report](frontend/src/components/Report)
 
-**Frontend screenshot:** _[insert image]_
 
-**Screenshot title:** Story detail page (web) — content, interactions, and report flow
+**Frontend screenshot:** 
+<img width="1440" height="900" alt="Screenshot 2026-05-16 at 16 17 15" src="https://github.com/user-attachments/assets/7bee6a75-46ff-42ba-8375-8a158f55909b" />
+<img width="1440" height="900" alt="Screenshot 2026-05-16 at 16 17 22" src="https://github.com/user-attachments/assets/2593c4a5-5647-4a7b-af95-f2ceee708be7" />
 
 **Mobile code:**
 - [mobile/src/features/stories/presentation/screens/StoryScreen.tsx](mobile/src/features/stories/presentation/screens/StoryScreen.tsx)
@@ -255,9 +256,8 @@ This report enumerates every user interface in the Local History Story Map proje
 - [frontend/src/pages/SubmitStoryPage.jsx](frontend/src/pages/SubmitStoryPage.jsx)
 - [frontend/src/components/MapPicker](frontend/src/components/MapPicker)
 
-**Frontend screenshot:** _[insert image]_
-
-**Screenshot title:** Submit story page (web) — BC date + map picker
+**Frontend screenshot:** 
+<img width="1440" height="900" alt="Screenshot 2026-05-16 at 16 14 00" src="https://github.com/user-attachments/assets/0fe6a57a-ba21-4317-89b6-50dfec3d52a2" />
 
 **Mobile code:**
 - [mobile/src/features/submissions/presentation/screens/SubmissionScreen.tsx](mobile/src/features/submissions/presentation/screens/SubmissionScreen.tsx)
@@ -279,9 +279,7 @@ This report enumerates every user interface in the Local History Story Map proje
 **Frontend code:**
 - [frontend/src/components/SearchFilter](frontend/src/components/SearchFilter)
 
-**Frontend screenshot:** _[insert image]_
-
-**Screenshot title:** Search & filter panel (web)
+**Frontend screenshot:** Search and Filter tab visible on Map screenshot
 
 **Mobile code:**
 - [mobile/src/features/search/presentation/screens/SearchScreen.tsx](mobile/src/features/search/presentation/screens/SearchScreen.tsx)
@@ -304,9 +302,8 @@ This report enumerates every user interface in the Local History Story Map proje
 - [frontend/src/pages/TagPage.jsx](frontend/src/pages/TagPage.jsx)
 - [frontend/src/components/Tags](frontend/src/components/Tags)
 
-**Frontend screenshot:** _[insert image]_
-
-**Screenshot title:** Tag page (web)
+**Frontend screenshot:** 
+<img width="1440" height="900" alt="tag-page" src="https://github.com/user-attachments/assets/b7ee6bc4-ec47-4285-8c8f-3ff96804e816" />
 
 **Mobile code:**
 - Tag browsing is surfaced through [mobile/src/features/search/presentation/screens/SearchScreen.tsx](mobile/src/features/search/presentation/screens/SearchScreen.tsx) and [mobile/src/features/stories/presentation/screens/StoryScreen.tsx](mobile/src/features/stories/presentation/screens/StoryScreen.tsx).
@@ -329,9 +326,8 @@ This report enumerates every user interface in the Local History Story Map proje
 - [frontend/src/pages/NotificationPreferencesPage.jsx](frontend/src/pages/NotificationPreferencesPage.jsx)
 - [frontend/src/components/Notifications](frontend/src/components/Notifications)
 
-**Frontend screenshot:** _[insert image]_
-
-**Screenshot title:** Notification preferences page (web)
+**Frontend screenshot:** 
+<img width="1440" height="900" alt="notification_settings" src="https://github.com/user-attachments/assets/992ca842-4424-4ca7-ab5d-8a12ac784fc0" />
 
 **Mobile code:**
 - [mobile/src/features/notifications/presentation/screens/NotificationScreen.tsx](mobile/src/features/notifications/presentation/screens/NotificationScreen.tsx)
@@ -358,9 +354,9 @@ This report enumerates every user interface in the Local History Story Map proje
 - [frontend/src/pages/admin/AdminUsersPage.jsx](frontend/src/pages/admin/AdminUsersPage.jsx)
 - [frontend/src/components/AdminPanel](frontend/src/components/AdminPanel)
 
-**Frontend screenshot:** _[insert image]_
-
-**Screenshot title:** Admin panel (web) — reports, stories, tags, users
+**Frontend screenshot:** 
+<img width="1440" height="900" alt="admin" src="https://github.com/user-attachments/assets/62570943-1651-4738-bdab-fabee1164ce5" />
+<img width="1440" height="900" alt="admin2" src="https://github.com/user-attachments/assets/ef355d98-bd41-42f1-9b25-329ba42905db" />
 
 **Mobile code:**
 - [mobile/src/features/moderation/presentation/screens/ModerationScreen.tsx](mobile/src/features/moderation/presentation/screens/ModerationScreen.tsx)
