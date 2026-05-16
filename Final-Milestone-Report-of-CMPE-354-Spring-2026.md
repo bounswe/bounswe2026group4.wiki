@@ -49,7 +49,6 @@ One important process improvement was identifying feature inconsistencies throug
 We also improved our issue discovery process by testing user journeys after navigation transitions. The distance/proximity filter issue on web, where the selected distance filter was not previewed after navigating to the timeline and returning, showed the importance of checking not only isolated features but also complete user flows.
 
 Another improvement was better alignment between frontend, mobile, and backend capabilities. The mobile team identified that location search should use the backend geocoding API instead of direct Nominatim requests, since the backend already provides cached geocoding endpoints. Similarly, the `With image` filter was planned for the mobile filter flow because the backend timeline endpoint already supported the `has_image=true` query parameter.
-
 Finally, the team became more deliberate about regression testing. The final discussions emphasized adding or updating tests for timeline filters, BC year ranges, distance filter previews, badge icons, profile UI, and backend-based mobile location search. This reflects a shift from only implementing visible features toward preserving behavior across future changes.
 
 ## 3.5 Final Milestone Demo Reflections
@@ -81,6 +80,8 @@ Fourth, backend service reuse could have been enforced more consistently. Mobile
 Fifth, visual consistency between platforms could have received more attention before the final milestone. Badge icons, profile layout, mobile story previews, and timeline labels all benefited from final polish, but these details could have been reviewed earlier using shared design references from the frontend.
 
 Finally, regression tests could have been added earlier for cross-platform features such as timeline filtering, image filtering, proximity filtering, tag filtering, BC year ranges, profile badges, and geocoding. Adding these tests throughout implementation would have reduced the amount of final-stage manual verification needed before the demo.
+
+
 ---
  
 ## 4. Progress Based on Teamwork
