@@ -52,7 +52,9 @@ This report enumerates every user interface in the Local History Story Map proje
 **Mobile code:**
 - [mobile/src/features/auth/presentation/screens/VerifyEmailScreen.tsx](mobile/src/features/auth/presentation/screens/VerifyEmailScreen.tsx)
 
-**Mobile screenshot:** _[insert image]_
+**Mobile screenshot:** 
+<img width="739" height="1600" alt="WhatsApp Image 2026-05-16 at 17 21 13" src="https://github.com/user-attachments/assets/96407cbb-693e-49d0-ab1f-853027b135cc" />
+
 
 **Screenshot title:** Verify email screen (mobile)
 
