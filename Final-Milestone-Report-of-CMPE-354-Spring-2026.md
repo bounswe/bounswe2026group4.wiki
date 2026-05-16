@@ -134,13 +134,7 @@ Compared with earlier milestones, the final release focuses on product completio
  
 ### 4.4 User Interface / User Experience
  
-**Artifacts**
- 
-- **Link to Frontend Code:** [Link]
-- **Screenshots:**
-  - [Link] & [Description]
-  - [Link] & [Description]
-Aşağıdaki metni koy. GeoJSON’ı W3C diye göstermedim; “additional interoperability standard” olarak yazdım.
+[User Interface/User Experience Report](https://github.com/bounswe/bounswe2026group4/wiki/UI-UX-Report)
 
 ### 4.5 Utilized Standards
 
