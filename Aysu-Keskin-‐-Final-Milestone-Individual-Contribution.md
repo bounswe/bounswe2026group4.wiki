@@ -40,7 +40,7 @@ My main contributions include:
 
 - **Realistic test/demo data strategy:** I contributed to defining the project’s data strategy for realistic test data generation and validation. This included planning how users, stories, tags, comments, interactions, locations, time ranges, and edge cases should be represented so that the final demo and testing environment would reflect realistic usage rather than only idealized sample data.
 
-- **Final demo preparation and scripting:** I contributed to final demo preparation by defining and documenting the demo flow, scenario structure, realistic demo data needs, speaker/operator responsibilities, and step-by-step presentation script expectations for the final milestone demo.
+- **Final demo preparation and scripting:** I contributed to final demo preparation by defining and documenting the demo flow, scenario structure, realistic demo data needs, speaker/operator responsibilities, and step-by-step presentation script expectations for the final milestone demo. Also assigned as Timekeeper / Main Narrator for the demo.
 
 - **Final milestone planning:** I prepared and documented the Final Milestone Plan page, including the milestone overview, goals, weekly sprint breakdown, deferred MVP features brought back into scope, requirement-to-feature mapping, testing strategy, risk register, and definition of done. I also helped revise the plan later based on the team’s post-MVP status and feedback, so that the GitHub issue structure, milestone scope, and project documentation stayed aligned.
 
