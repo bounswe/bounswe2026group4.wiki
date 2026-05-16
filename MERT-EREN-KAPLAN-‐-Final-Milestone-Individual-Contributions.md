@@ -104,7 +104,7 @@ Mert added and maintained mobile testing and CI-related work, including mobile C
 
 ---
 
-## Code Review Participation
+## 5. Code Review Participation
 
 Mert reviewed **26 pull requests**, mostly around mobile story detail, layout shell, map/search behavior, refresh token handling, GeoJSON map integration, post-registration profile, feed/map layout, profile fixes, tag filtering, proximity/location features, timeline, reporting, badges, and toast UX.
 
@@ -138,7 +138,7 @@ Reviewed PRs include:
 
 ---
 
-## Testing Efforts
+## 6. Testing Efforts
 
 ### Automated Testing
 
@@ -157,7 +157,7 @@ Manually tested key mobile flows on Expo Go, including:
 
 ---
 
-## 5. AI Tool Usage
+## 7. AI Tool Usage
 
 AI coding assistants were used as support tools for planning, implementation guidance, test-case brainstorming, debugging, and documentation writing. AI-generated suggestions were reviewed manually and adjusted to match the project’s React Native architecture, backend API contracts, and mobile UX expectations before being committed.
 
@@ -180,7 +180,7 @@ AI coding assistants were used as support tools for planning, implementation gui
 
 ---
 
-## 6.Additional Contributions
+## 8. Additional Contributions
 
 - Created and maintained mobile feature and bug issues with clear scopes and acceptance criteria.
 - Participated in mobile team alignment work and uploaded mobile team meeting notes.
