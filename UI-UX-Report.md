@@ -15,7 +15,7 @@ This report enumerates every user interface in the Local History Story Map proje
 - [frontend/src/pages/LoginPage.jsx](https://github.com/bounswe/bounswe2026group4/blob/main/frontend/src/pages/LoginPage.jsx)
 
 **Mobile code:**
-- [mobile/src/features/auth/presentation/screens/AuthScreen.tsx](mobile/src/features/auth/presentation/screens/AuthScreen.tsx)
+- [mobile/src/features/auth/presentation/screens/AuthScreen.tsx](https://github.com/bounswe/bounswe2026group4/blob/main/mobile/src/features/auth/presentation/screens/AuthScreen.tsx)
 
 ---
 
@@ -28,10 +28,10 @@ This report enumerates every user interface in the Local History Story Map proje
 **UX contribution:** Two-step pattern — create account, then verify via email — prevents bot signups and educates users on the upcoming verify step.
 
 **Frontend code:**
-- [frontend/src/pages/RegisterPage.jsx](frontend/src/pages/RegisterPage.jsx)
+- [frontend/src/pages/RegisterPage.jsx](https://github.com/bounswe/bounswe2026group4/blob/main/frontend/src/pages/RegisterPage.jsx)
 
 **Mobile code:**
-- [mobile/src/features/auth/presentation/screens/AuthScreen.tsx](mobile/src/features/auth/presentation/screens/AuthScreen.tsx)
+- [mobile/src/features/auth/presentation/screens/AuthScreen.tsx](https://github.com/bounswe/bounswe2026group4/blob/main/mobile/src/features/auth/presentation/screens/AuthScreen.tsx)
 
 ---
 
@@ -44,13 +44,13 @@ This report enumerates every user interface in the Local History Story Map proje
 **UX contribution:** Auto-detects the token from the URL / deep link and posts to the backend with no manual user action beyond opening the link.
 
 **Frontend code:**
-- [frontend/src/pages/VerifyEmailPage.jsx](frontend/src/pages/VerifyEmailPage.jsx)
+- [frontend/src/pages/VerifyEmailPage.jsx](https://github.com/bounswe/bounswe2026group4/blob/main/frontend/src/pages/VerifyEmailPage.jsx)
 
 **Frontend screenshot:** 
 <img width="1440" height="900" alt="verify-email" src="https://github.com/user-attachments/assets/51b8052b-c505-4221-a339-8e78737979b8" />
 
 **Mobile code:**
-- [mobile/src/features/auth/presentation/screens/VerifyEmailScreen.tsx](mobile/src/features/auth/presentation/screens/VerifyEmailScreen.tsx)
+- [mobile/src/features/auth/presentation/screens/VerifyEmailScreen.tsx](https://github.com/bounswe/bounswe2026group4/blob/main/mobile/src/features/auth/presentation/screens/VerifyEmailScreen.tsx)
 
 **Mobile screenshot:**
 <br>
@@ -69,14 +69,14 @@ This report enumerates every user interface in the Local History Story Map proje
 **UX contribution:** Always succeeds visually (does not leak account existence) and explains the next step ("check your inbox") to set expectations.
 
 **Frontend code:**
-- [frontend/src/pages/ForgotPasswordPage.jsx](frontend/src/pages/ForgotPasswordPage.jsx)
+- [frontend/src/pages/ForgotPasswordPage.jsx](https://github.com/bounswe/bounswe2026group4/blob/main/frontend/src/pages/ForgotPasswordPage.jsx)
 
 **Frontend screenshot:** 
 <img width="1440" height="900" alt="reset-password" src="https://github.com/user-attachments/assets/801e0678-fa9e-4fff-a1be-d42b3e1b85c4" />
 
 
 **Mobile code:**
-- [mobile/src/features/auth/presentation/screens/ForgotPasswordScreen.tsx](mobile/src/features/auth/presentation/screens/ForgotPasswordScreen.tsx)
+- [mobile/src/features/auth/presentation/screens/ForgotPasswordScreen.tsx](https://github.com/bounswe/bounswe2026group4/blob/main/mobile/src/features/auth/presentation/screens/ForgotPasswordScreen.tsx)
 
 **Mobile screenshot:**
 <br>
@@ -96,8 +96,8 @@ This report enumerates every user interface in the Local History Story Map proje
 **UX contribution:** Progressive disclosure — required basics first, optional fields later — and reuses the same form for completion and edit to keep mental model consistent.
 
 **Frontend code:**
-- [frontend/src/pages/ProfileCompletionPage.jsx](frontend/src/pages/ProfileCompletionPage.jsx)
-- [frontend/src/components/Profile](frontend/src/components/Profile)
+- [frontend/src/pages/ProfileCompletionPage.jsx](https://github.com/bounswe/bounswe2026group4/blob/main/frontend/src/pages/ProfileCompletionPage.jsx)
+- [frontend/src/components/Profile](https://github.com/bounswe/bounswe2026group4/blob/main/frontend/src/components/Profile)
 
 
 **Frontend screenshot:** 
@@ -106,7 +106,7 @@ This report enumerates every user interface in the Local History Story Map proje
 
 
 **Mobile code:**
-- [mobile/src/features/profile/presentation/screens/ProfileCompletionScreen.tsx](mobile/src/features/profile/presentation/screens/ProfileCompletionScreen.tsx)
+- [mobile/src/features/profile/presentation/screens/ProfileCompletionScreen.tsx](https://github.com/bounswe/bounswe2026group4/blob/main/mobile/src/features/profile/presentation/screens/ProfileCompletionScreen.tsx)
 
 **Mobile screenshot:**
 <table>
@@ -138,18 +138,18 @@ This report enumerates every user interface in the Local History Story Map proje
 **UX contribution:** Single home for everything "mine" — content, saved items, achievements, social graph, and security actions — with the action row now overflow-safe on small viewports. Bookmarks ("read later") sit alongside published stories so users manage all their content in one place; badges surface gamification progress without a separate destination.
 
 **Frontend code:**
-- [frontend/src/pages/ProfilePage.jsx](frontend/src/pages/ProfilePage.jsx)
-- [frontend/src/components/Profile](frontend/src/components/Profile)
-- [frontend/src/components/Follow](frontend/src/components/Follow)
+- [frontend/src/pages/ProfilePage.jsx](https://github.com/bounswe/bounswe2026group4/blob/main/frontend/src/pages/ProfilePage.jsx)
+- [frontend/src/components/Profile](https://github.com/bounswe/bounswe2026group4/blob/main/frontend/src/components/Profile)
+- [frontend/src/components/Follow](https://github.com/bounswe/bounswe2026group4/blob/main/frontend/src/components/Follow)
 
 **Frontend screenshot:** 
 <img width="1440" height="900" alt="profile_page" src="https://github.com/user-attachments/assets/03ac88c6-0705-436c-8e89-e4fc438658e5" />
 
 
 **Mobile code:**
-- [mobile/src/features/profile/presentation/screens/ProfileScreen.tsx](mobile/src/features/profile/presentation/screens/ProfileScreen.tsx)
-- [mobile/src/features/bookmarks/presentation/screens/BookmarkScreen.tsx](mobile/src/features/bookmarks/presentation/screens/BookmarkScreen.tsx)
-- [mobile/src/features/gamification/presentation/screens/GamificationScreen.tsx](mobile/src/features/gamification/presentation/screens/GamificationScreen.tsx)
+- [mobile/src/features/profile/presentation/screens/ProfileScreen.tsx](https://github.com/bounswe/bounswe2026group4/blob/main/mobile/src/features/profile/presentation/screens/ProfileScreen.tsx)
+- [mobile/src/features/bookmarks/presentation/screens/BookmarkScreen.tsx](https://github.com/bounswe/bounswe2026group4/blob/main/mobile/src/features/bookmarks/presentation/screens/BookmarkScreen.tsx)
+- [mobile/src/features/gamification/presentation/screens/GamificationScreen.tsx](https://github.com/bounswe/bounswe2026group4/blob/main/mobile/src/features/gamification/presentation/screens/GamificationScreen.tsx)
 
 **Mobile screenshot:**
 <br>
@@ -172,15 +172,15 @@ This report enumerates every user interface in the Local History Story Map proje
 **UX contribution:** Spatial discovery: users explore history geographically; pin UI matches the Story Card so visual language is consistent across views; zoom controls and "return to map" link improve navigation between Map ↔ Timeline.
 
 **Frontend code:**
-- [frontend/src/pages/MapPage.jsx](frontend/src/pages/MapPage.jsx)
-- [frontend/src/components/MapView](frontend/src/components/MapView)
-- [frontend/src/components/MapPicker](frontend/src/components/MapPicker)
+- [frontend/src/pages/MapPage.jsx](https://github.com/bounswe/bounswe2026group4/blob/main/frontend/src/pages/MapPage.jsx)
+- [frontend/src/components/MapView](https://github.com/bounswe/bounswe2026group4/blob/main/frontend/src/components/MapView)
+- [frontend/src/components/MapPicker](https://github.com/bounswe/bounswe2026group4/blob/main/frontend/src/components/MapPicker)
 
 **Frontend screenshot:** 
 <img width="1440" height="900" alt="map" src="https://github.com/user-attachments/assets/e0d6c63c-49b4-46dc-ae2f-0aa54cfe4b22" />
 
 **Mobile code:**
-- [mobile/src/features/map/presentation/screens/MapScreen.tsx](mobile/src/features/map/presentation/screens/MapScreen.tsx)
+- [mobile/src/features/map/presentation/screens/MapScreen.tsx](https://github.com/bounswe/bounswe2026group4/blob/main/mobile/src/features/map/presentation/screens/MapScreen.tsx)
 
 **Mobile screenshot:**
 <br>
@@ -200,14 +200,14 @@ This report enumerates every user interface in the Local History Story Map proje
 **UX contribution:** Default landing for casual browsing; sort toggle now fully visible on narrow screens; mobile story preview shows a clean summary card without layout overflow.
 
 **Frontend code:**
-- [frontend/src/pages/FeedPage.jsx](frontend/src/pages/FeedPage.jsx)
-- [frontend/src/components/StoryCard](frontend/src/components/StoryCard)
+- [frontend/src/pages/FeedPage.jsx](https://github.com/bounswe/bounswe2026group4/blob/main/frontend/src/pages/FeedPage.jsx)
+- [frontend/src/components/StoryCard](https://github.com/bounswe/bounswe2026group4/blob/main/frontend/src/components/StoryCard)
 
 **Frontend screenshot:**
 <img width="1440" height="900" alt="feed" src="https://github.com/user-attachments/assets/68e3a9fa-a749-4d76-8843-054245b209da" />
 
 **Mobile code:**
-- [mobile/src/features/feed/presentation/screens/FeedScreen.tsx](mobile/src/features/feed/presentation/screens/FeedScreen.tsx)
+- [mobile/src/features/feed/presentation/screens/FeedScreen.tsx](https://github.com/bounswe/bounswe2026group4/blob/main/mobile/src/features/feed/presentation/screens/FeedScreen.tsx)
 
 **Mobile screenshot:**
 <br>
@@ -227,16 +227,16 @@ This report enumerates every user interface in the Local History Story Map proje
 **UX contribution:** Adds a time axis to discovery (Map handles place, Timeline handles era); filters added on Timeline now persist into Map and Feed views; removed redundant search bar and Back button so the view stays focused on the period selector.
 
 **Frontend code:**
-- [frontend/src/pages/TimelinePage.jsx](frontend/src/pages/TimelinePage.jsx)
-- [frontend/src/components/Timeline](frontend/src/components/Timeline)
+- [frontend/src/pages/TimelinePage.jsx](https://github.com/bounswe/bounswe2026group4/blob/main/frontend/src/pages/TimelinePage.jsx)
+- [frontend/src/components/Timeline](https://github.com/bounswe/bounswe2026group4/blob/main/frontend/src/components/Timeline)
 
 **Frontend screenshot:** 
 <img width="1440" height="900" alt="timeline" src="https://github.com/user-attachments/assets/249711ea-b659-462d-b8a2-a21e556ae596" />
 
 **Mobile code:**
-- [mobile/src/features/timeline/presentation/screens/TimelineScreen.tsx](mobile/src/features/timeline/presentation/screens/TimelineScreen.tsx)
-- [mobile/src/features/timeline/presentation/components/TimelinePeriodSelector.tsx](mobile/src/features/timeline/presentation/components/TimelinePeriodSelector.tsx)
-- [mobile/src/features/timeline/presentation/components/TimelineCard.tsx](mobile/src/features/timeline/presentation/components/TimelineCard.tsx)
+- [mobile/src/features/timeline/presentation/screens/TimelineScreen.tsx](https://github.com/bounswe/bounswe2026group4/blob/main/mobile/src/features/timeline/presentation/screens/TimelineScreen.tsx)
+- [mobile/src/features/timeline/presentation/components/TimelinePeriodSelector.tsx](https://github.com/bounswe/bounswe2026group4/blob/main/mobile/src/features/timeline/presentation/components/TimelinePeriodSelector.tsx)
+- [mobile/src/features/timeline/presentation/components/TimelineCard.tsx](https://github.com/bounswe/bounswe2026group4/blob/main/mobile/src/features/timeline/presentation/components/TimelineCard.tsx)
 
 **Mobile screenshot:**
 <br>
@@ -255,10 +255,10 @@ This report enumerates every user interface in the Local History Story Map proje
 **UX contribution:** Combines content, conversation, and moderation tools on one screen so readers can react, save, or report without context-switching; embedded mini-map and exact-date label anchor the story in time and place; the report sheet uses predefined reasons so flagging is a two-tap action.
 
 **Frontend code:**
-- [frontend/src/pages/StoryDetailPage.jsx](frontend/src/pages/StoryDetailPage.jsx)
-- [frontend/src/components/StoryDetailMap](frontend/src/components/StoryDetailMap)
-- [frontend/src/components/Interactions](frontend/src/components/Interactions)
-- [frontend/src/components/Report](frontend/src/components/Report)
+- [frontend/src/pages/StoryDetailPage.jsx](https://github.com/bounswe/bounswe2026group4/blob/main/frontend/src/pages/StoryDetailPage.jsx)
+- [frontend/src/components/StoryDetailMap](https://github.com/bounswe/bounswe2026group4/blob/main/frontend/src/components/StoryDetailMap)
+- [frontend/src/components/Interactions](https://github.com/bounswe/bounswe2026group4/blob/main/frontend/src/components/Interactions)
+- [frontend/src/components/Report](https://github.com/bounswe/bounswe2026group4/blob/main/frontend/src/components/Report)
 
 
 **Frontend screenshot:** 
@@ -266,10 +266,10 @@ This report enumerates every user interface in the Local History Story Map proje
 <img width="1440" height="900" alt="Screenshot 2026-05-16 at 16 17 22" src="https://github.com/user-attachments/assets/2593c4a5-5647-4a7b-af95-f2ceee708be7" />
 
 **Mobile code:**
-- [mobile/src/features/stories/presentation/screens/StoryScreen.tsx](mobile/src/features/stories/presentation/screens/StoryScreen.tsx)
-- [mobile/src/features/interactions/presentation/screens/InteractionScreen.tsx](mobile/src/features/interactions/presentation/screens/InteractionScreen.tsx)
-- [mobile/src/features/reports/presentation/screens/ReportScreen.tsx](mobile/src/features/reports/presentation/screens/ReportScreen.tsx)
-- [mobile/src/features/reports/presentation/components/ReportSheet.tsx](mobile/src/features/reports/presentation/components/ReportSheet.tsx)
+- [mobile/src/features/stories/presentation/screens/StoryScreen.tsx](https://github.com/bounswe/bounswe2026group4/blob/main/mobile/src/features/stories/presentation/screens/StoryScreen.tsx)
+- [mobile/src/features/interactions/presentation/screens/InteractionScreen.tsx](https://github.com/bounswe/bounswe2026group4/blob/main/mobile/src/features/interactions/presentation/screens/InteractionScreen.tsx)
+- [mobile/src/features/reports/presentation/screens/ReportScreen.tsx](https://github.com/bounswe/bounswe2026group4/blob/main/mobile/src/features/reports/presentation/screens/ReportScreen.tsx)
+- [mobile/src/features/reports/presentation/components/ReportSheet.tsx](https://github.com/bounswe/bounswe2026group4/blob/main/mobile/src/features/reports/presentation/components/ReportSheet.tsx)
 
 **Mobile screenshot:**
 <br>
@@ -289,14 +289,14 @@ This report enumerates every user interface in the Local History Story Map proje
 **UX contribution:** Map picker reuses the same map component users browse with; BC date input is identical in shape to AD input so the field doesn't gain visual weight; mobile preview card mirrors what readers will see in the Feed.
 
 **Frontend code:**
-- [frontend/src/pages/SubmitStoryPage.jsx](frontend/src/pages/SubmitStoryPage.jsx)
-- [frontend/src/components/MapPicker](frontend/src/components/MapPicker)
+- [frontend/src/pages/SubmitStoryPage.jsx](https://github.com/bounswe/bounswe2026group4/blob/main/frontend/src/pages/SubmitStoryPage.jsx)
+- [frontend/src/components/MapPicker](https://github.com/bounswe/bounswe2026group4/blob/main/frontend/src/components/MapPicker)
 
 **Frontend screenshot:** 
 <img width="1440" height="900" alt="Screenshot 2026-05-16 at 16 14 00" src="https://github.com/user-attachments/assets/0fe6a57a-ba21-4317-89b6-50dfec3d52a2" />
 
 **Mobile code:**
-- [mobile/src/features/submissions/presentation/screens/SubmissionScreen.tsx](mobile/src/features/submissions/presentation/screens/SubmissionScreen.tsx)
+- [mobile/src/features/submissions/presentation/screens/SubmissionScreen.tsx](https://github.com/bounswe/bounswe2026group4/blob/main/mobile/src/features/submissions/presentation/screens/SubmissionScreen.tsx)
 
 **Mobile screenshot:**
 <br>
@@ -318,12 +318,12 @@ This report enumerates every user interface in the Local History Story Map proje
 **UX contribution:** One filter model shared across Map / Feed / Timeline so users learn it once; the mobile filter page now scrolls and submits reliably on small screens.
 
 **Frontend code:**
-- [frontend/src/components/SearchFilter](frontend/src/components/SearchFilter)
+- [frontend/src/components/SearchFilter](https://github.com/bounswe/bounswe2026group4/blob/main/frontend/src/components/SearchFilter)
 
 **Frontend screenshot:** Search and Filter tab visible on Map screenshot
 
 **Mobile code:**
-- [mobile/src/features/search/presentation/screens/SearchScreen.tsx](mobile/src/features/search/presentation/screens/SearchScreen.tsx)
+- [mobile/src/features/search/presentation/screens/SearchScreen.tsx](https://github.com/bounswe/bounswe2026group4/blob/main/mobile/src/features/search/presentation/screens/SearchScreen.tsx)
 
 **Mobile screenshot:**
 <br>
@@ -344,14 +344,14 @@ This report enumerates every user interface in the Local History Story Map proje
 **UX contribution:** Turns tags into first-class browsing entities, letting users subscribe to a topic the same way they follow a user.
 
 **Frontend code:**
-- [frontend/src/pages/TagPage.jsx](frontend/src/pages/TagPage.jsx)
-- [frontend/src/components/Tags](frontend/src/components/Tags)
+- [frontend/src/pages/TagPage.jsx](https://github.com/bounswe/bounswe2026group4/blob/main/frontend/src/pages/TagPage.jsx)
+- [frontend/src/components/Tags](https://github.com/bounswe/bounswe2026group4/blob/main/frontend/src/components/Tags)
 
 **Frontend screenshot:** 
 <img width="1440" height="900" alt="tag-page" src="https://github.com/user-attachments/assets/b7ee6bc4-ec47-4285-8c8f-3ff96804e816" />
 
 **Mobile code:**
-- Tag browsing is surfaced through [mobile/src/features/search/presentation/screens/SearchScreen.tsx](mobile/src/features/search/presentation/screens/SearchScreen.tsx) and [mobile/src/features/stories/presentation/screens/StoryScreen.tsx](mobile/src/features/stories/presentation/screens/StoryScreen.tsx).
+- Tag browsing is surfaced through [mobile/src/features/search/presentation/screens/SearchScreen.tsx](https://github.com/bounswe/bounswe2026group4/blob/main/mobile/src/features/search/presentation/screens/SearchScreen.tsx) and [mobile/src/features/stories/presentation/screens/StoryScreen.tsx](https://github.com/bounswe/bounswe2026group4/blob/main/mobile/src/features/stories/presentation/screens/StoryScreen.tsx).
 
 **Mobile screenshot:**
 <br>
@@ -371,15 +371,15 @@ This report enumerates every user interface in the Local History Story Map proje
 **UX contribution:** Centralized control over how loud the app gets; per-category toggles instead of an all-or-nothing switch.
 
 **Frontend code:**
-- [frontend/src/pages/NotificationPreferencesPage.jsx](frontend/src/pages/NotificationPreferencesPage.jsx)
-- [frontend/src/components/Notifications](frontend/src/components/Notifications)
+- [frontend/src/pages/NotificationPreferencesPage.jsx](https://github.com/bounswe/bounswe2026group4/blob/main/frontend/src/pages/NotificationPreferencesPage.jsx)
+- [frontend/src/components/Notifications](https://github.com/bounswe/bounswe2026group4/blob/main/frontend/src/components/Notifications)
 
 **Frontend screenshot:** 
 <img width="1440" height="900" alt="notification_settings" src="https://github.com/user-attachments/assets/992ca842-4424-4ca7-ab5d-8a12ac784fc0" />
 
 **Mobile code:**
-- [mobile/src/features/notifications/presentation/screens/NotificationScreen.tsx](mobile/src/features/notifications/presentation/screens/NotificationScreen.tsx)
-- [mobile/src/features/notifications/presentation/components/NotificationPreferencesSection.tsx](mobile/src/features/notifications/presentation/components/NotificationPreferencesSection.tsx)
+- [mobile/src/features/notifications/presentation/screens/NotificationScreen.tsx](https://github.com/bounswe/bounswe2026group4/blob/main/mobile/src/features/notifications/presentation/screens/NotificationScreen.tsx)
+- [mobile/src/features/notifications/presentation/components/NotificationPreferencesSection.tsx](https://github.com/bounswe/bounswe2026group4/blob/main/mobile/src/features/notifications/presentation/components/NotificationPreferencesSection.tsx)
 
 **Mobile screenshot:**
 <br>
@@ -399,18 +399,18 @@ This report enumerates every user interface in the Local History Story Map proje
 **UX contribution:** Centralizes every privileged action behind one route group with consistent layout and double-confirm on destructive operations; reuses the public story card so admins see exactly what users see, plus admin-only buttons; tag hygiene prevents fragmentation ("WWII" vs "ww2") from polluting search and filter.
 
 **Frontend code:**
-- [frontend/src/pages/admin/AdminReportsPage.jsx](frontend/src/pages/admin/AdminReportsPage.jsx)
-- [frontend/src/pages/admin/AdminStoriesPage.jsx](frontend/src/pages/admin/AdminStoriesPage.jsx)
-- [frontend/src/pages/admin/AdminTagsPage.jsx](frontend/src/pages/admin/AdminTagsPage.jsx)
-- [frontend/src/pages/admin/AdminUsersPage.jsx](frontend/src/pages/admin/AdminUsersPage.jsx)
-- [frontend/src/components/AdminPanel](frontend/src/components/AdminPanel)
+- [frontend/src/pages/admin/AdminReportsPage.jsx](https://github.com/bounswe/bounswe2026group4/blob/main/frontend/src/pages/admin/AdminReportsPage.jsx)
+- [frontend/src/pages/admin/AdminStoriesPage.jsx](https://github.com/bounswe/bounswe2026group4/blob/main/frontend/src/pages/admin/AdminStoriesPage.jsx)
+- [frontend/src/pages/admin/AdminTagsPage.jsx](https://github.com/bounswe/bounswe2026group4/blob/main/frontend/src/pages/admin/AdminTagsPage.jsx)
+- [frontend/src/pages/admin/AdminUsersPage.jsx](https://github.com/bounswe/bounswe2026group4/blob/main/frontend/src/pages/admin/AdminUsersPage.jsx)
+- [frontend/src/components/AdminPanel](https://github.com/bounswe/bounswe2026group4/blob/main/frontend/src/components/AdminPanel)
 
 **Frontend screenshot:** 
 <img width="1440" height="900" alt="admin" src="https://github.com/user-attachments/assets/62570943-1651-4738-bdab-fabee1164ce5" />
 <img width="1440" height="900" alt="admin2" src="https://github.com/user-attachments/assets/ef355d98-bd41-42f1-9b25-329ba42905db" />
 
 **Mobile code:**
-- [mobile/src/features/moderation/presentation/screens/ModerationScreen.tsx](mobile/src/features/moderation/presentation/screens/ModerationScreen.tsx)
+- [mobile/src/features/moderation/presentation/screens/ModerationScreen.tsx](https://github.com/bounswe/bounswe2026group4/blob/main/mobile/src/features/moderation/presentation/screens/ModerationScreen.tsx)
 
 **Mobile screenshot:**
 <br>
