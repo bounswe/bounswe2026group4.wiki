@@ -1,4 +1,4 @@
-# Oğuz Semih Arık — Final Milestone Mobile Contributions
+# Oğuz Semih Arık — Final Milestone Individual Contributions
 
 ## Overview
 
