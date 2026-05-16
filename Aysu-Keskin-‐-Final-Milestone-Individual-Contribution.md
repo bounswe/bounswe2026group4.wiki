@@ -14,7 +14,7 @@ During this milestone, I delivered backend, DevOps, documentation, QA, and produ
 
 My main contributions include:
 
-- **Story discovery, filtering, and timeline improvements:** I improved the discovery experience by fixing search-filter compatibility, refactoring the map endpoint into RFC 7946-compliant GeoJSON, adding current-location radius filtering, supporting exact-date story time representation, adding timeline response fixes such as including `location_name`, and fixing BC / negative-year timeline filtering behavior. Also decided the backend behavior of the non-trival timeline feature.
+- **Story discovery, filtering, and timeline improvements:** I improved the discovery experience by fixing search-filter compatibility, refactoring the map endpoint into RFC 7946-compliant GeoJSON, adding current-location radius filtering, supporting exact-date story time representation, adding timeline response fixes such as including `location_name`, and fixing BC / negative-year timeline filtering behavior. Also decided the backend behavior of the non-trivial timeline feature.
 
 - **Tag-based discovery and tags subsystem:** I implemented tag listing, idempotent tag creation, tag filtering, and admin deletion. I also added story-tag assignment during story create/update, enforced the max-3-tag constraint, handled duplicate and nonexistent tag validation, synchronized `story_count` through signals, added tag filtering to discovery endpoints, supported multiple-tag filtering with AND logic, and included tags in feed/search responses efficiently. I also contributed to the broader tag-based discovery planning, including the related tag-page/story-discovery scope.
 
@@ -233,6 +233,8 @@ In addition to automated tests, I contributed to manual testing, production veri
 ### 8. Additional Information
 
 - Created the majority of the stories currently available in the app, mostly through seeding and partly through manual posting.
+
+- Took responsibility for preparing the GitHub final release by writing the release summary and changelog description and ensuring that the release metadata was aligned with the final milestone submission.
 
 - Played a leading role in distributing tasks among team members.
 
