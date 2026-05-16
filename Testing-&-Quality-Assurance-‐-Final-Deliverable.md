@@ -24,16 +24,17 @@ These are the canonical artifacts. Each page contains the full per-test breakdow
 - **Mobile** — [📄 HTML](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/bounswe/bounswe2026group4/Mobile-Generated-Unit-Test-Reports.html) · [Wiki page](https://github.com/bounswe/bounswe2026group4/wiki/Mobile-Generated-Unit-Test-Reports)
 - **Index of all three** — [Generated Unit Test Reports](https://github.com/bounswe/bounswe2026group4/wiki/Generated-Unit-Test-Reports)
 
-### Machine-readable exports (JUnit XML / JSON)
+### Machine-readable exports (JUnit XML)
 
-Machine-readable test exports for the final-milestone commit are committed to the repository under [`reports/`](https://github.com/bounswe/bounswe2026group4/tree/main/reports):
+JUnit XML snapshots of the final-milestone commit are committed to the repository under [`reports/`](https://github.com/bounswe/bounswe2026group4/tree/main/reports):
 
-- [`reports/backend-junit.xml`](https://github.com/bounswe/bounswe2026group4/blob/main/reports/backend-junit.xml) — generated with `pytest --junitxml` (1,689 testcases)
-- [`reports/frontend-junit.xml`](https://github.com/bounswe/bounswe2026group4/blob/main/reports/frontend-junit.xml) — generated with `vitest run --reporter=junit`
+- [`reports/backend-junit.xml`](https://github.com/bounswe/bounswe2026group4/blob/main/reports/backend-junit.xml) — `pytest --junitxml` (1,689 testcases)
+- [`reports/frontend-junit.xml`](https://github.com/bounswe/bounswe2026group4/blob/main/reports/frontend-junit.xml) — `vitest run --reporter=junit`
+- [`reports/mobile-junit.xml`](https://github.com/bounswe/bounswe2026group4/blob/main/reports/mobile-junit.xml) — `jest --reporters=jest-junit`
 
-For mobile, the same `Generate Test Reports` workflow emits a structured JSON report (`jest --json`) which feeds the [Mobile HTML page](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/bounswe/bounswe2026group4/Mobile-Generated-Unit-Test-Reports.html) linked above. That HTML page is the human-readable form and the JSON it is built from is the machine-readable form.
+These are also regenerated on every push to `main` by the [Generate Test Reports](https://github.com/bounswe/bounswe2026group4/actions/workflows/test-reports.yml) workflow and uploaded as a `junit-reports` artifact attached to each run, so the latest XMLs are always one click away from the CI run page.
 
-In CI all three suites also emit JSON via `pytest-json-report`, `vitest --reporter=json`, and `jest --json`; that JSON is what feeds [`generate_test_report.py`](https://github.com/bounswe/bounswe2026group4/blob/main/.github/scripts/generate_test_report.py) to produce the HTML wiki pages above.
+In CI all three suites additionally emit structured JSON (`pytest-json-report`, `vitest --reporter=json`, `jest --json`); that JSON is what feeds [`generate_test_report.py`](https://github.com/bounswe/bounswe2026group4/blob/main/.github/scripts/generate_test_report.py) to render the HTML wiki pages linked above.
 
 ### How the pipeline works
 
