@@ -8,13 +8,13 @@ Across the project, he authored **36 pull requests**, created or managed **53 is
 
 ---
 
-## Key Responsibilities
+## 1. Key Responsibilities
 
 Mert was responsible for building and maintaining core parts of the mobile application: the initial mobile skeleton, Expo Go setup, shared UI state components, registration and email verification, profile viewing/editing/deletion, mobile map pins, location search, geolocation-based filtering, search and filter UX, notifications, admin moderation, badge display, timeline-related filters, story preview UI, and final bug fixes around map, save/like, profile privacy, and backend API integration.
 
 ---
 
-## Main Contributions
+## 2. Main Contributions
 
 ### Feature Implementation
 
@@ -35,7 +35,7 @@ Mert added and maintained mobile testing and CI-related work, including mobile C
 ---
 
 
-## Significant Issues
+## 3.  Significant Issues
 
 ### Code-Related
 
@@ -54,7 +54,7 @@ Mert added and maintained mobile testing and CI-related work, including mobile C
 - [Issue #28](https://github.com/bounswe/bounswe2026group4/issues/28): Contributed to the establishment and documentation of GitHub usage conventions. This non-code contribution helped standardize how the team used issues, branches, pull requests, labels, and documentation workflows throughout the project.
 
 ---
-## Pull Requests Created
+## 4. Pull Requests Created
 
 **Mobile Foundation & Shared UI**
 - [#240](https://github.com/bounswe/bounswe2026group4/pull/240) — Initial mobile skeleton
@@ -157,7 +157,7 @@ Manually tested key mobile flows on Expo Go, including:
 
 ---
 
-## AI Tool Usage
+## 5. AI Tool Usage
 
 AI coding assistants were used as support tools for planning, implementation guidance, test-case brainstorming, debugging, and documentation writing. AI-generated suggestions were reviewed manually and adjusted to match the project’s React Native architecture, backend API contracts, and mobile UX expectations before being committed.
 
@@ -180,7 +180,7 @@ AI coding assistants were used as support tools for planning, implementation gui
 
 ---
 
-## Additional Contributions
+## 6.Additional Contributions
 
 - Created and maintained mobile feature and bug issues with clear scopes and acceptance criteria.
 - Participated in mobile team alignment work and uploaded mobile team meeting notes.
