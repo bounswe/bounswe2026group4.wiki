@@ -82,7 +82,8 @@ This report enumerates every user interface in the Local History Story Map proje
 - [mobile/src/features/auth/presentation/screens/ForgotPasswordScreen.tsx](mobile/src/features/auth/presentation/screens/ForgotPasswordScreen.tsx)
 
 **Mobile screenshot:**
-</kbd>
+<br>
+<kbd>
 <img width="300" height="600" alt="WhatsApp Image 2026-05-16 at 17 21 13 (1)" src="https://github.com/user-attachments/assets/ef5862ad-769c-4a58-b812-c6ce159c8f30">
 </kbd>
 
@@ -183,7 +184,8 @@ This report enumerates every user interface in the Local History Story Map proje
 - [mobile/src/features/map/presentation/screens/MapScreen.tsx](mobile/src/features/map/presentation/screens/MapScreen.tsx)
 
 **Mobile screenshot:**
-</kbd>
+<br>
+<kbd>
 <img width="300" height="600" alt="WhatsApp Image 2026-05-16 at 17 21 14 (10)" src="https://github.com/user-attachments/assets/10a4aa79-e4c4-4b28-a7ef-4f8efe3a22b3">
 </kbd>
 
@@ -211,7 +213,8 @@ This report enumerates every user interface in the Local History Story Map proje
 - [mobile/src/features/feed/presentation/screens/FeedScreen.tsx](mobile/src/features/feed/presentation/screens/FeedScreen.tsx)
 
 **Mobile screenshot:**
-</kbd>
+<br>
+<kbd>
 <img width="300" height="600" alt="WhatsApp Image 2026-05-16 at 17 21 14 (11)" src="https://github.com/user-attachments/assets/cbdd8bd5-639b-40bd-be1b-efb0cd2d8cab">
 </kbd>
 
@@ -241,7 +244,8 @@ This report enumerates every user interface in the Local History Story Map proje
 - [mobile/src/features/timeline/presentation/components/TimelineCard.tsx](mobile/src/features/timeline/presentation/components/TimelineCard.tsx)
 
 **Mobile screenshot:**
-</kbd>
+<br>
+<kbd>
 <img width="300" height="600" alt="WhatsApp Image 2026-05-16 at 17 21 14 (12)" src="https://github.com/user-attachments/assets/b9c812d1-5718-4b8c-b6a7-bda66ebca8c8">
 </kbd>
 
@@ -275,7 +279,8 @@ This report enumerates every user interface in the Local History Story Map proje
 - [mobile/src/features/reports/presentation/components/ReportSheet.tsx](mobile/src/features/reports/presentation/components/ReportSheet.tsx)
 
 **Mobile screenshot:**
-</kbd>
+<br>
+<kbd>
 <img width="300" height="600" alt="WhatsApp Image 2026-05-16 at 17 21 14 (13)" src="https://github.com/user-attachments/assets/0e4f198d-2211-48ec-827d-278ddb918049">
 <img width="300" height="600" alt="WhatsApp Image 2026-05-16 at 17 21 14 (14)" src="https://github.com/user-attachments/assets/a809bf24-5c4d-48e7-ad65-3b8a8b5aacde">
 </kbd>
