@@ -92,7 +92,7 @@ Reviewed and approved every backend PR opened by Aysu Keskin (`AysuKeskin`) befo
 
 | Tool | Functional role |
 |---|---|
-| **Claude Code (CLI)** | Primary implementation assistant — pair-programming on backend features (geocoding proxy, email service, timeline endpoint), debugging failing tests, drafting commit messages and final-milestone deliverable wiki pages. Tied into the local Docker + pytest workflow. |
+| **Claude Code (CLI)** | Primary implementation assistant — pair-programming on backend features (geocoding proxy, email service, timeline endpoint), debugging failing tests, drafting commit messages and wiki pages. Tied into the local Docker + pytest workflow. |
 
 **Example prompt** (representative of how a typical issue was tackled end-to-end):
 
