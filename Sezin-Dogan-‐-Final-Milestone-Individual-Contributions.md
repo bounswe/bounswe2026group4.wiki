@@ -126,13 +126,13 @@ I also took part in non-code related aspects of our process:
 
 #### Tool summary
 
-1. **Claude (Anthropic):** Used as my primary coding assistant throughout the milestone for implementing my frontend features — components, hooks, services, and tests. I always reviewed the generated code against the backend API contract and the existing codebase patterns before committing. Claude was also used during PR reviews: I shared the code changes with Claude to get a thorough code-level analysis, while I focused on manually testing the feature in the browser to verify correctness from a user perspective.
+**Claude (Anthropic):** Used as my primary coding assistant throughout the milestone for implementing my frontend features — components, hooks, services, and tests. I always reviewed the generated code against the backend API contract and the existing codebase patterns before committing. Claude was also used during PR reviews: I shared the code changes with Claude to get a thorough code-level analysis, while I focused on manually testing the feature in the browser to verify correctness from a user perspective.
 
 Example Prompts:
 1. For implementations, I send the related issue as a prompt. Will not include example as they tend to get long.
 2. "Do a code review on this PR. mention overview, strenghts, issues, minor issues and verdict sections."
 
-2. **Gemini (Google):** Used primarily for drafting detailed GitHub issues. When I discovered a bug or UX problem during manual testing, I used Gemini to help me write well-structured, reproducible issue reports with clear acceptance criteria — covering backend gaps (missing fields in API responses, incorrect privacy behavior), UX friction points (filter state loss, wrong-password toast), and layout regressions. Gemini was also occasionally used for git-related questions (rebase, conflict resolution) when I needed a quick reference.
+**Gemini (Google):** Used primarily for drafting detailed GitHub issues. When I discovered a bug or UX problem during manual testing, I used Gemini to help me write well-structured, reproducible issue reports with clear acceptance criteria — covering backend gaps (missing fields in API responses, incorrect privacy behavior), UX friction points (filter state loss, wrong-password toast), and layout regressions. Gemini was also occasionally used for git-related questions (rebase, conflict resolution) when I needed a quick reference.
 
 Example Prompts: 
 1. "write a bug issue that on shrieked viewports, the delete and reset password buttons on the profile page overflow from their box and get cut-off weirdly before they wrap around. On mobile size it wraps around correctly. The most popular/most recent button on the feed page is cutoff weirdly in mobile view. include description, how to replicate, current behaviour, expected behaviour and acceptance criteria."
