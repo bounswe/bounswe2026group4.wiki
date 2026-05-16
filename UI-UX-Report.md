@@ -58,9 +58,6 @@ This report enumerates every user interface in the Local History Story Map proje
 <img width="300" height="600" alt="WhatsApp Image 2026-05-16 at 17 21 13" src="https://github.com/user-attachments/assets/96407cbb-693e-49d0-ab1f-853027b135cc">
 </kbd>
 
-
-**Screenshot title:** Verify email screen (mobile)
-
 ---
 
 ## 4. Forgot Password
@@ -87,8 +84,6 @@ This report enumerates every user interface in the Local History Story Map proje
 <img width="300" height="600" alt="WhatsApp Image 2026-05-16 at 17 21 13 (1)" src="https://github.com/user-attachments/assets/ef5862ad-769c-4a58-b812-c6ce159c8f30">
 </kbd>
 
-
-**Screenshot title:** Forgot password screen (mobile)
 
 ---
 
@@ -132,13 +127,11 @@ This report enumerates every user interface in the Local History Story Map proje
 </tr>
 </table>
 
-**Screenshot title:** Profile completion / edit profile screen (mobile)
-
 ---
 
 ## 6. Profile
 
-**Milestone:** Final Release (significantly modified — PR #650 action-row overflow fix, delete-account/reset-password relocated here in `5309360`, mobile badges UI PR #621).
+**Milestone:** Final Release (significantly modified — edit profile, delete account, reset password added; badges, saved and published stories displayed).
 
 **Short description:** User's profile page hosting published stories, bookmarked stories, earned badges, follow stats, and account actions (edit profile, change/reset password, delete account).
 
@@ -172,7 +165,7 @@ This report enumerates every user interface in the Local History Story Map proje
 
 ## 7. Map
 
-**Milestone:** Final Release (significantly modified — PR #616 pin UX, zoom controls, exact-date pin labels, return-to-map button, BC date support PR #611).
+**Milestone:** Final Release (significantly modified — auto zoom, pin clustering, story pin UX improvements, search result indicators).
 
 **Short description:** Interactive world map showing pins for every story, with filter chips and clustering.
 
@@ -196,13 +189,11 @@ This report enumerates every user interface in the Local History Story Map proje
 </kbd>
 
 
-**Screenshot title:** Map screen (mobile)
-
 ---
 
 ## 8. Feed
 
-**Milestone:** Final Release (significantly modified — PR #650 sort-toggle clipping fix; mobile story-preview UI fix PR #630).
+**Milestone:** Final Release (significantly modified — sort by most popular added, tags indicated on story cards).
 
 **Short description:** Reverse-chronological list of recent stories with sort/filter controls and story cards.
 
@@ -225,13 +216,11 @@ This report enumerates every user interface in the Local History Story Map proje
 </kbd>
 
 
-**Screenshot title:** Feed screen (mobile) — story preview card
-
 ---
 
 ## 9. Timeline
 
-**Milestone:** Final Release (significantly modified — PR #610 BC date support, PR #613 UX improvements, PR #619 BC year-boundary fix, PR #624 redundant Back button removal, PR #625 view update).
+**Milestone:** Final Release .
 
 **Short description:** Chronological view of stories filtered by period, location proximity, or tag, with BC-era support.
 
@@ -255,13 +244,11 @@ This report enumerates every user interface in the Local History Story Map proje
 <img width="300" height="600" alt="WhatsApp Image 2026-05-16 at 17 21 14 (12)" src="https://github.com/user-attachments/assets/b9c812d1-5718-4b8c-b6a7-bda66ebca8c8">
 </kbd>
 
-**Screenshot title:** Timeline screen (mobile)
-
 ---
 
 ## 10. Story Detail
 
-**Milestone:** Final Release (significantly modified — BC date display, exact-date pin labels, embedded interactions and report flows).
+**Milestone:** Final Release (significantly modified — BC date and exact-date support, multiple image-audio-video support, reporting and saving functionality).
 
 **Short description:** Full view of a single story: text, photos, location mini-map, date, tags, plus inline interactions (like, comment, bookmark) and a "report" sheet for flagging content.
 
@@ -291,14 +278,11 @@ This report enumerates every user interface in the Local History Story Map proje
 <img width="300" height="600" alt="WhatsApp Image 2026-05-16 at 17 21 14 (14)" src="https://github.com/user-attachments/assets/a809bf24-5c4d-48e7-ad65-3b8a8b5aacde">
 </kbd>
 
-
-**Screenshot title:** Story detail screen (mobile) — interactions and report sheet
-
 ---
 
 ## 11. Story Submission
 
-**Milestone:** Final Release (significantly modified — PR #610 BC dates in submit, mobile preview fix PR #630).
+**Milestone:** Final Release (multimedia support, geocoded location search for pin selection, tag system).
 
 **Short description:** Multi-step form for creating a story: title, body, location picker, date (incl. BC), tags, media.
 
@@ -323,14 +307,11 @@ This report enumerates every user interface in the Local History Story Map proje
 </kbd>
 
 
-
-**Screenshot title:** Submission screen (mobile)
-
 ---
 
 ## 12. Search & Filter
 
-**Milestone:** Final Release (significantly modified — PR #628 mobile filter-page fix; redundant search bar removed from Timeline).
+**Milestone:** Final Release (tag, geocoded location, proximity filtering added).
 
 **Short description:** Global search across stories, tags, and users; advanced filter panel with year range, location proximity, and tags.
 
@@ -351,7 +332,6 @@ This report enumerates every user interface in the Local History Story Map proje
 </kbd>
 
 
-**Screenshot title:** Search screen (mobile)
 
 ---
 
@@ -379,7 +359,6 @@ This report enumerates every user interface in the Local History Story Map proje
 <img width="300" height="600" alt="WhatsApp Image 2026-05-16 at 17 21 14 (18)" src="https://github.com/user-attachments/assets/770e61fb-0c08-44fe-9f5c-a7d3c6f632ba">
 </kbd>
 
-**Screenshot title:** Tag browsing (mobile)
 
 ---
 
@@ -408,7 +387,6 @@ This report enumerates every user interface in the Local History Story Map proje
 <img width="300" height="600" alt="WhatsApp Image 2026-05-16 at 17 21 14 (22)" src="https://github.com/user-attachments/assets/3cc6062c-5154-4ac4-9110-8197faa8073a">
 </kbd>
 
-**Screenshot title:** Notifications screen (mobile)
 
 ---
 
@@ -441,4 +419,3 @@ This report enumerates every user interface in the Local History Story Map proje
 <img width="300" height="600" alt="WhatsApp Image 2026-05-16 at 17 21 14 (21)" src="https://github.com/user-attachments/assets/2030f8d0-94ff-4ea3-92b2-81b69dcf4548">
 </kbd>
 
-**Screenshot title:** Moderation screen (mobile)
