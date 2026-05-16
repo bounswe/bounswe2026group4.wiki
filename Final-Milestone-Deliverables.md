@@ -195,23 +195,31 @@ curl -X POST "https://api.example.com/path" \
 - Evidence:
 - Reasoning:
 ### 4.6 Testing & Quality Assurance
- 
+
+> Full analysis: [Testing & Quality Assurance — Final Deliverable](https://github.com/bounswe/bounswe2026group4/wiki/Testing-&-Quality-Assurance-%E2%80%90-Final-Deliverable)
+
 **Test Execution Reports**
- 
-- **Backend API:** [Link to HTML Report] | [Link to XML]
-- **Web App:** [Link to HTML Report] | [Link to XML]
-- **Mobile App:** [Link to HTML Report] | [Link to XML]
+
+| Layer | HTML Report | JUnit XML |
+|-------|-------------|-----------|
+| 🐍 Backend API (1,689 passed / 0 failed) | [📄 HTML](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/bounswe/bounswe2026group4/Backend-Generated-Unit-Test-Reports.html) · [Wiki](https://github.com/bounswe/bounswe2026group4/wiki/Backend-Generated-Unit-Test-Reports) | [backend-junit.xml](https://github.com/bounswe/bounswe2026group4/blob/main/reports/backend-junit.xml) |
+| ⚛️ Web Application (1,141 passed / 0 failed) | [📄 HTML](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/bounswe/bounswe2026group4/Frontend-Generated-Unit-Test-Reports.html) · [Wiki](https://github.com/bounswe/bounswe2026group4/wiki/Frontend-Generated-Unit-Test-Reports) | [frontend-junit.xml](https://github.com/bounswe/bounswe2026group4/blob/main/reports/frontend-junit.xml) |
+| 📱 Mobile Application (416 passed / 0 failed) | [📄 HTML](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/bounswe/bounswe2026group4/Mobile-Generated-Unit-Test-Reports.html) · [Wiki](https://github.com/bounswe/bounswe2026group4/wiki/Mobile-Generated-Unit-Test-Reports) | [mobile-junit.xml](https://github.com/bounswe/bounswe2026group4/blob/main/reports/mobile-junit.xml) |
+
 **New Test Evidence**
- 
-- **Integration Tests:** [Link to source code]
-- **End-to-end (E2E) Tests:** [Link to source code]
-- **UI/UX Tests:** [Link to source code]
+
+- **Integration Tests:** [Backend test suites](https://github.com/bounswe/bounswe2026group4/tree/main/backend/apps) — timeline filters, tags, reports, notifications, gamification, geocoding, email flows
+- **End-to-end (E2E) Tests:** [Playwright specs](https://github.com/bounswe/bounswe2026group4/tree/main/frontend/e2e) — auth, map, timeline, story submission, BC date rendering
+- **UI/UX Tests:** [Frontend](https://github.com/bounswe/bounswe2026group4/tree/main/frontend/src) · [Mobile](https://github.com/bounswe/bounswe2026group4/tree/main/mobile/src) — component, screen, and navigation tests
+
 **Impact Analysis**
- 
-- Coverage:
-- Bug Detection: 1.
-  2.
-- Readiness:
+
+- **Coverage:** Tags/filtering, email auth, gamification, moderation, and mobile screen parity are all fully covered. See [detailed coverage section](https://github.com/bounswe/bounswe2026group4/wiki/Testing-&-Quality-Assurance-%E2%80%90-Final-Deliverable#31-coverage).
+- **Bug Detection:**
+  1. [#602 — Timeline rejected tag/proximity filters](https://github.com/bounswe/bounswe2026group4/issues/602) — `TimelineQuerySerializer` missing fields caused silent fallback and missing images.
+  2. [#617 — 500 error on BC year boundary dates](https://github.com/bounswe/bounswe2026group4/issues/617) — MySQL `YEAR()` cannot handle negative years; caught and locked in by regression tests.
+- **Readiness:** 3,246 tests across all layers, all green on CI. Every late-breaking bug has a regression test. Gating CI blocks every merge into `main`.
+
 ### 4.7 Demo Reflections & Notes
  
 **Notes Taken During the Demo**
