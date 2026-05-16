@@ -54,7 +54,7 @@ My main contributions include:
 
 - [Issue #479](https://github.com/bounswe/bounswe2026group4/issues/479): Contributed to the Lab 9 Report, especially the acceptance-testing related documentation and story deletion test case linkage. This helped align the team's QA documentation with the final milestone testing expectations.
 
-### 4. Pull Requests
+### 6. Pull Requests
 
 #### Feature and bug-fix PRs I created
 
@@ -140,7 +140,15 @@ Reviewed PRs include:
 * [PR #630](https://github.com/bounswe/bounswe2026group4/pull/630): Reviewed mobile story preview UI improvements.
 * [PR #633](https://github.com/bounswe/bounswe2026group4/pull/633): Reviewed backend API usage for mobile location search.
 
-### 5. AI Transparency & Documentation
+### 7. Conflict Resolution
+
+During the Final Milestone, most of my work was coordinated through short-lived feature branches and reviewed pull requests, so I did not have a major long-running merge conflict that blocked the team. The conflicts and integration problems I encountered were mostly caused by fast-moving mobile changes around navigation, profile screens, story detail, filters, and map behavior.
+
+The main conflict-resolution effort was keeping my branches up to date with `main` and adapting my implementation to teammate changes instead of overwriting them. For example, while implementing saved stories, profile gamification, public profile stories, and map/navigation fixes, I had to align my changes with existing feed cards, profile follow flows, timeline/map navigation, backend response contracts, and teammate UI changes. I resolved these by rebasing or merging the latest main branch, reviewing the changed files manually, preserving existing behavior, and adding regression tests for the affected flows.
+
+I also helped prevent larger conflicts by keeping PR scopes focused, separating feature work from stabilization work, reviewing related mobile PRs, and coordinating with the mobile team through meeting notes and GitHub issues.
+
+### 8. AI Transparency & Documentation
 
 #### Tool summary
 
@@ -152,7 +160,7 @@ Reviewed PRs include:
 
 AI tools were used as support tools rather than as replacements for implementation responsibility. I used them to accelerate repository exploration, think through edge cases, draft tests, improve written explanations, and check consistency with existing code patterns. Final code, tests, PR descriptions, and wiki text were reviewed and adjusted by me before being committed or published.
 
-#### Representative prompts
+#### Prompt log appendix
 
 1. **Mobile auth state management**
    > "Implement mobile auth state management with AuthContext, persisted session restore, protected route behavior, logout, API interceptor integration, and tests. Keep the mobile architecture consistent with the existing folder structure."
@@ -175,7 +183,7 @@ AI tools were used as support tools rather than as replacements for implementati
 7. **Final mobile stabilization**
    > "Fix mobile map preview scrolling, stabilize bottom tab routing, improve toast/snackbar placement around safe areas and bottom navigation, and add regression tests for the affected navigation and UI states."
 
-### 6. Individual Testing Efforts
+### 9. Individual Testing Efforts
 
 I contributed to testing through both automated mobile/backend tests and manual verification of mobile flows. My testing work focused on authentication, protected navigation, story detail behavior, story deletion, search/filter behavior, saved stories, EDTF temporal payloads, profile gamification, public profile stories, map behavior, navigation regressions, and toast UX.
 
@@ -207,7 +215,7 @@ I contributed to testing through both automated mobile/backend tests and manual 
 4. **Map, navigation, and final polish verification**  
    I manually tested map location search, auto-zoom behavior, map preview scrolling, tab navigation between Map/Timeline/Feed, and bottom toast/snackbar behavior around safe areas and bottom navigation.
 
-### 7. Wiki & Documentation Contributions
+### 10. Additional Information
 
 I made **74 wiki commits** and contributed to documentation throughout the project. My wiki/documentation work included:
 
@@ -222,8 +230,6 @@ I made **74 wiki commits** and contributed to documentation throughout the proje
 - Final demo observer notes.
 - Final milestone report contribution table updates.
 - Sidebar and documentation navigation updates.
-
-### 8. Additional Information
 
 - I helped rebalance the team by moving from backend work to the mobile team when the mobile workload increased.
 
