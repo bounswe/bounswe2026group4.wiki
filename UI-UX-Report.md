@@ -308,7 +308,15 @@ This report enumerates every user interface in the Local History Story Map proje
 **Mobile code:**
 - [mobile/src/features/submissions/presentation/screens/SubmissionScreen.tsx](mobile/src/features/submissions/presentation/screens/SubmissionScreen.tsx)
 
-**Mobile screenshot:** _[insert image]_
+**Mobile screenshot:**
+<br>
+<kbd>
+<img width="300" height="600" alt="WhatsApp Image 2026-05-16 at 17 21 14 (15)" src="https://github.com/user-attachments/assets/d21d1ea6-1ede-489a-aa40-b15916db9dc4">
+<img width="300" height="600" alt="WhatsApp Image 2026-05-16 at 17 21 14 (16)" src="https://github.com/user-attachments/assets/789d9395-b331-4345-9214-0d95fc8bef39">
+<img width="300" height="600" alt="WhatsApp Image 2026-05-16 at 17 21 14 (17)" src="https://github.com/user-attachments/assets/a16557e8-94bd-4601-ad04-7b7c1ebdd1fc">
+</kbd>
+
+
 
 **Screenshot title:** Submission screen (mobile)
 
@@ -330,7 +338,10 @@ This report enumerates every user interface in the Local History Story Map proje
 **Mobile code:**
 - [mobile/src/features/search/presentation/screens/SearchScreen.tsx](mobile/src/features/search/presentation/screens/SearchScreen.tsx)
 
-**Mobile screenshot:** _[insert image]_
+**Mobile screenshot:**
+<br>
+<kbd>
+
 
 **Screenshot title:** Search screen (mobile)
 
@@ -354,7 +365,11 @@ This report enumerates every user interface in the Local History Story Map proje
 **Mobile code:**
 - Tag browsing is surfaced through [mobile/src/features/search/presentation/screens/SearchScreen.tsx](mobile/src/features/search/presentation/screens/SearchScreen.tsx) and [mobile/src/features/stories/presentation/screens/StoryScreen.tsx](mobile/src/features/stories/presentation/screens/StoryScreen.tsx).
 
-**Mobile screenshot:** _[insert image]_
+**Mobile screenshot:**
+<br>
+<kbd>
+<img width="300" height="600" alt="WhatsApp Image 2026-05-16 at 17 21 14 (18)" src="https://github.com/user-attachments/assets/770e61fb-0c08-44fe-9f5c-a7d3c6f632ba">
+</kbd>
 
 **Screenshot title:** Tag browsing (mobile)
 
@@ -379,7 +394,11 @@ This report enumerates every user interface in the Local History Story Map proje
 - [mobile/src/features/notifications/presentation/screens/NotificationScreen.tsx](mobile/src/features/notifications/presentation/screens/NotificationScreen.tsx)
 - [mobile/src/features/notifications/presentation/components/NotificationPreferencesSection.tsx](mobile/src/features/notifications/presentation/components/NotificationPreferencesSection.tsx)
 
-**Mobile screenshot:** _[insert image]_
+**Mobile screenshot:**
+<br>
+<kbd>
+<img width="300" height="600" alt="WhatsApp Image 2026-05-16 at 17 21 14 (22)" src="https://github.com/user-attachments/assets/3cc6062c-5154-4ac4-9110-8197faa8073a">
+</kbd>
 
 **Screenshot title:** Notifications screen (mobile)
 
@@ -407,6 +426,11 @@ This report enumerates every user interface in the Local History Story Map proje
 **Mobile code:**
 - [mobile/src/features/moderation/presentation/screens/ModerationScreen.tsx](mobile/src/features/moderation/presentation/screens/ModerationScreen.tsx)
 
-**Mobile screenshot:** _[insert image]_
+**Mobile screenshot:**
+<br>
+<kbd>
+<img width="300" height="600" alt="WhatsApp Image 2026-05-16 at 17 21 14 (20)" src="https://github.com/user-attachments/assets/a7f5fc3b-0448-4bd8-8c48-cee8552ee7bd">
+<img width="300" height="600" alt="WhatsApp Image 2026-05-16 at 17 21 14 (21)" src="https://github.com/user-attachments/assets/2030f8d0-94ff-4ea3-92b2-81b69dcf4548">
+</kbd>
 
 **Screenshot title:** Moderation screen (mobile)
