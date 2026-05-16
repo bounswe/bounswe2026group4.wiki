@@ -36,8 +36,6 @@ My main contributions include:
 
 - **Production and environment configuration:** I updated `.env.example`, `.env.prod.example`, and README documentation to better separate local and production email configuration, document `FRONTEND_URL`, explain Mailpit usage, avoid real/personal placeholder emails, and align environment examples with the deployed system.
 
-- **Final milestone planning and documentation:** I contributed to final milestone planning by helping prepare and revise the final milestone plan, aligning remaining work with the project’s post-MVP needs, documenting goals, risks, testing strategy, sprint-level expectations, and completion criteria, and keeping the project planning structure consistent with the actual GitHub issue/milestone structure.
-
 - **QA and manual testing documentation:** I contributed to the project’s structured QA work by preparing reusable manual test case documentation and executing manual tests. In particular, I prepared the Story Creation manual test case with prerequisites, step-by-step instructions, expected results, and empty result/note fields, and I executed and documented the Story Deletion manual test by checking permission behavior, deletion responses, and whether deleted stories disappeared from the expected discovery flows.
 
 - **Realistic test/demo data strategy:** I contributed to defining the project’s data strategy for realistic test data generation and validation. This included planning how users, stories, tags, comments, interactions, locations, time ranges, and edge cases should be represented so that the final demo and testing environment would reflect realistic usage rather than only idealized sample data.
@@ -61,7 +59,7 @@ My main contributions include:
 #### Non-Code-Related
 
 - [Issue #639](https://github.com/bounswe/bounswe2026group4/issues/639): Prepared the final milestone API documentation deliverable — link to the live Swagger UI / OpenAPI documentation, full coverage of final-release endpoints, alignment with the Final SRS, and four sample usage scenarios demonstrating non-trivial API workflows with multi-line cURL requests and actual JSON responses.
-- [Issue #550](https://github.com/bounswe/bounswe2026group4/issues/653): Authored the Final Demo Plan wiki page defining the single end-to-end user journey across mobile and web (Aylin Hanım contribution flow + Ayça discovery flow), the data population strategy, demo setup checklist, minute-by-minute flow, feature coverage matrix, role assignments, rehearsal checklist, and backup plan. Also assigned as Timekeeper / Main Narrator for the demo.
+- [Issue #550](https://github.com/bounswe/bounswe2026group4/issues/550): Authored the Final Demo Plan wiki page defining the single end-to-end user journey across mobile and web (Aylin Hanım contribution flow + Ayça discovery flow), the data population strategy, demo setup checklist, minute-by-minute flow, feature coverage matrix, role assignments, rehearsal checklist, and backup plan. Also assigned as Timekeeper / Main Narrator for the demo.
 - [Issue #483](https://github.com/bounswe/bounswe2026group4/issues/483): Authored the Test Data Strategy wiki page documenting how the team would populate, generate, and validate test data — choice between synthetic and existing datasets, methodologies for generating realistic users/stories/interactions/tags/comments and location–time combinations, edge-case representation, data scale/variety, and validation of realism before relying on the dataset for feature testing, integration testing, and demo preparation.
 
 
@@ -157,7 +155,7 @@ I also reviewed, merged, or supported integration of the following pull requests
 * [PR #446](https://github.com/bounswe/bounswe2026group4/pull/446): Reviewed the saved-stories/bookmarks list endpoint and owner-only access behavior.
 * [PR #449](https://github.com/bounswe/bounswe2026group4/pull/449): Reviewed bookmark add/remove endpoints after the accidental merge was reverted.
 * [PR #451](https://github.com/bounswe/bounswe2026group4/pull/451): Reviewed MIME validation hardening and spoofed-extension integration tests.
-* [PR #453](https://github.com/bounswe/bounswe2026group4/pull/453): Reviewed the story timeline endpoint and helped ensure the response stayed timeline-specific instead of feed-specific.
+* [PR #453](https://github.com/bounswe/bounswe2026group4/pull/453): Reviewed the story timeline endpoint in detail and requested several behavioral changes before merge, including replacing `location_name` filtering with coordinate bounding-box filtering, using a timeline-specific minimal serializer instead of feed-card fields, adding representative `photo_url` support, excluding feed-specific fields, sorting decades/year ranges by midpoint logic, supporting interval-overlap filtering, adding `has_image` filtering, and updating tests for the intended timeline behavior.
 * [PR #463](https://github.com/bounswe/bounswe2026group4/pull/463): Reviewed EDTF and ISO 8601 temporal coverage support for story detail responses.
 * [PR #465](https://github.com/bounswe/bounswe2026group4/pull/465): Reviewed transactional email service groundwork, password reset support, and JWT blacklist behavior after password reset.
 * [PR #497](https://github.com/bounswe/bounswe2026group4/pull/497): Reviewed story search sorting by like count.
@@ -171,6 +169,20 @@ I also reviewed, merged, or supported integration of the following pull requests
 * [PR #567](https://github.com/bounswe/bounswe2026group4/pull/567): Reviewed production warning logic for misconfigured `FRONTEND_URL` and Resend API settings.
 * [PR #606](https://github.com/bounswe/bounswe2026group4/pull/606): Reviewed timeline tag and proximity filtering behavior and related frontend service changes.
 * [PR #647](https://github.com/bounswe/bounswe2026group4/pull/647): Reviewed Docker/Vite `VITE_SITE_URL` build-argument handling and related production/frontend documentation updates.
+
+#### Conflict Resolution and Review-Based Improvements
+
+In addition to approving and reviewing pull requests, I also helped resolve several implementation and integration conflicts during the final milestone.
+
+- **Timeline endpoint behavior and API contract:** In [PR #453](https://github.com/bounswe/bounswe2026group4/pull/453), I requested major behavioral changes before merge. I clarified that the timeline endpoint should use coordinate bounding-box filtering instead of `location_name`, return a timeline-specific minimal serializer instead of feed-card fields, include a representative image URL, use midpoint-based historical sorting for decades and year ranges, support interval-overlap filtering, and include tests for these behaviors. After the changes were applied, I reviewed the final implementation and approved it once the endpoint matched the expected timeline behavior.
+
+- **Branch/commit cleanup before review:** Also in [PR #453](https://github.com/bounswe/bounswe2026group4/pull/453), I noticed that commits from another branch had accidentally entered the PR. I asked for the branch to be cleaned before technical review, which helped keep the PR scope clear and reviewable.
+
+- **MIME validation and serializer-state decision:** In [PR #451](https://github.com/bounswe/bounswe2026group4/pull/451), I reviewed the MIME-handling change and confirmed that moving detected MIME information to serializer state was cleaner and more maintainable than mutating the uploaded file object. I also checked that spoofed-extension tests were added to verify the validation behavior end-to-end.
+
+- **Authentication and password reset security:** In [PR #465](https://github.com/bounswe/bounswe2026group4/pull/465), I requested fixes around password-reset atomicity, test email backend configuration, rate limiting, old token invalidation, management command feedback, and JWT refresh-token invalidation after password reset. The JWT refresh-token issue was especially important because old refresh tokens could otherwise remain usable after a password reset. After the fixes were added, including blacklisting outstanding tokens and adding a regression test, I approved the PR.
+
+- **Timeline tag/proximity integration:** In [PR #606](https://github.com/bounswe/bounswe2026group4/pull/606), I reviewed the integration between backend timeline filters and frontend service behavior. I checked that timeline now supported `tags`, `latitude`, `longitude`, and `radius_km`, that tag filtering used AND semantics, that proximity filtering aligned with feed behavior, and that tests covered both backend and frontend service behavior.
 
 ---
 
@@ -197,8 +209,6 @@ A full log of the prompts used during the Final Milestone is maintained in the G
 ### 6. Individual Testing Efforts
 
 I contributed to testing through both automated backend test coverage and manual test-case preparation/execution. My testing work focused on validating API correctness, permission behavior, privacy rules, edge cases, frontend-backend compatibility, demo readiness, and production-facing flows.
-
-#### Automated testing efforts
 
 #### Automated testing efforts
 
