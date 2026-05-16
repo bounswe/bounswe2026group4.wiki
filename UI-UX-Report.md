@@ -108,7 +108,7 @@ This report enumerates every user interface in the Local History Story Map proje
 - [mobile/src/features/profile/presentation/screens/ProfileCompletionScreen.tsx](mobile/src/features/profile/presentation/screens/ProfileCompletionScreen.tsx)
 
 **Mobile screenshot:**
-```html
+html
 <h3>Mobile screenshots</h3>
 
 <div style="display:flex; flex-wrap:wrap; gap:16px; margin-bottom:16px;">
@@ -158,7 +158,7 @@ This report enumerates every user interface in the Local History Story Map proje
        style="border:1px solid #d9d9d9; border-radius:20px; padding:6px; background:#f5f5f5; box-shadow:0 2px 8px rgba(0,0,0,0.08);" />
 
 </div>
-```
+
 
 
 
