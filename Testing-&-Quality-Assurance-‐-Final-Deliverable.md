@@ -47,7 +47,7 @@ The reports cover **all** tests, including every regression added in earlier mil
 
 ## 2. New Test Evidence
 
-The previous milestone (*Core Implementation Complete*, April 2 2026) closed with auth, the map and the basic story flow under test. Since then we added the entire Week-1–5 final-milestone feature set, with three new categories of test coverage.
+The previous milestone (*MVP Milestone*, 2026-04-07) closed with auth, the map and the basic story flow under test. Since then we added the entire Week-1–5 final-milestone feature set, with three new categories of test coverage.
 
 ### 2.1 Integration tests (new API and service interactions)
 
