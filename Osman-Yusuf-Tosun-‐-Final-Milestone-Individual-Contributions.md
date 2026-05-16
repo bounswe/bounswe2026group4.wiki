@@ -180,34 +180,53 @@ Key documentation contributions include:
 
 ---
 
-
 ## AI Tool Usage
 
 **OpenAI Codex:** Primary AI coding assistant throughout the mobile development process. I used Codex for repository exploration, issue analysis, implementation planning, feature scaffolding, debugging, test generation, PR preparation, and documentation drafting. All AI-generated code and text were manually reviewed against backend API contracts, existing frontend behavior, mobile app architecture, project requirements, and acceptance criteria before committing.
 
 ### Representative Prompt Log
 
-A sample of prompts from Codex sessions, rewritten professionally while preserving the original task context:
+A sample of prompts from Codex sessions, lightly edited for clarity while preserving the original intent:
 
-**1. Mobile Timeline and Map-to-Timeline Flow — 2026-05-02 / 2026-05-04** *(Feature Implementation & UX Stabilization)*
+**1. Mobile Timeline Implementation — Issue #190** *(Feature Implementation)*
 
-> "Please implement issue #190 for the mobile application. First review the relevant wiki requirements for the timeline feature, search/filtering behavior, and usability expectations. Then build the mobile Timeline as a third discovery surface alongside Map and Feed, using the existing backend `/stories/timeline/` endpoint and changing only the mobile code. The UI should be consistent with the rest of the app and should follow familiar mobile timeline patterns. Also stabilize the map-to-timeline flow: when a user taps `View Timeline` from a map story preview, the selected pin should remain visually highlighted until a new timeline source is selected or the filter is removed, and map dragging should not trigger pull-to-refresh."
+> "I want you to do issue #190. First check the wiki for the relevant information about the timeline to get an idea about the UI and expected features. Then implement the feature with a consistent UI and strong user experience. Use similar features from existing mobile applications as reference points. Only change the mobile code; the necessary backend code should already exist. Take your time to get a concrete plan that does not disturb the consistency of the whole app."
 
-**2. Story Submission and Mixed Media Support — 2026-04-02 / 2026-05-01** *(Feature Implementation & UX Iteration)*
+**2. Mixed Media Story Submission — Issue #197** *(Feature Implementation)*
 
-> "Please implement the mobile story creation flow by first reviewing the existing frontend and backend implementations so the mobile experience follows the same behavior and visual language. The screen should be protected for authenticated users and include title, narrative, place name, map-based location picking, flexible time input, optional tags, and media upload with validation. Extend this work for issue #197 by supporting image, audio, and video attachments in both story submission and story detail. The media controls should be large enough for mobile use, and audio playback should support seeking similar to video playback."
+> "Do issue #197 for mobile. Keep the UI consistent with the current app and make sure the UX is good. Also, story detail should be able to show audio and video as well. The audio and video players should be more visible during both submission and story detail. The audio player should allow the user to move to any point in the recording, similar to video playback."
 
-**3. Feed, Story Detail, Likes, and Comments — 2026-04-02 / 2026-04-03** *(Feature Implementation)*
+**3. Mobile Tag System and Filtering — Issue #205** *(Feature Implementation)*
 
-> "Please implement the mobile feed view after reviewing the frontend and backend behavior, without changing backend or frontend code. The feed should use mobile-friendly story cards, infinite scrolling or pagination, sorting, loading and empty states, story-detail navigation, and tests. Then implement the mobile story interaction features so story detail supports like/unlike behavior, like counts, comment listing, comment creation, comment deletion for the user's own comments, unauthenticated-user handling, and unit tests. The mobile behavior should match the frontend as closely as possible."
+> "I need you to do issue #205. The UI should be consistent with the current app and the UX should be considered carefully. Do not change the backend. Look at the frontend tag-system branch to understand how they implemented it, then adapt the same idea for mobile if possible. At the end, explain how search by narrative is handled."
 
-**4. Tag Filtering, Search, and Shared Filter UX — 2026-04-30 / 2026-05-02** *(Feature Implementation)*
+**4. Mobile Feed View** *(Feature Implementation)*
 
-> "Please implement issue #205 for mobile with UI and UX consistent with the current app. Do not modify the backend. Review the frontend tag-system branch to understand how tag selection and filtering are handled, then adapt the behavior for mobile. The implementation should support tag chips, tag-aware filtering, story submission tag selection, shared filter integration across discovery surfaces, and tests. At the end, explain how narrative search is handled and what limitations exist without backend changes."
+> "I need to implement the feed view. First scan through the backend and frontend to understand how the feed view should look, since the mobile UI should be similar to the frontend. Then complete the issue. Do not change backend or frontend code. The feed should support story cards, pagination or infinite scroll, sorting, loading state, empty state, API service integration, responsive mobile layout, and unit tests."
 
-**5. Authentication, Reporting, and Release Support — 2026-04-05 / 2026-05-08** *(Feature Implementation & Infrastructure)*
+**5. Mobile Story Creation Flow** *(Feature Implementation)*
 
-> "Please implement issue #191 for mobile by adding forgot-password and reset-password support, including a profile entry point for requesting a password reset. Then implement issue #214 by adding a reporting flow for stories and comments, including moderation reasons, optional explanation text, guest handling, and prevention of reporting the user's own stories or comments. Finally, help prepare the mobile APK release flow using the deployed backend API URL, verify the GitHub Action/build setup, and document how to test the APK before merging."
+> "I need to implement the story creation feature. The feature is already implemented in the frontend, so first look through the frontend and backend code to understand the expected flow and visuals. The mobile version should follow the same flow and similar visuals. Build the story creation screen with protected access, mobile-friendly form fields, map-based location picker, time information, optional tags, image upload, validation, API submission, and tests."
+
+**6. Mobile Like and Comment Features** *(Feature Implementation)*
+
+> "I need to add the like and comment features to mobile. First check the backend, frontend, and mobile code to understand the whole repo. The mobile part should work the same as the frontend. Only change files in the mobile folder. Implement like/unlike, like count display, optimistic updates, comment listing, comment creation, comment deletion for the user's own comments, unauthenticated-user behavior, mobile-friendly layout, and unit tests."
+
+**7. Forgot and Reset Password — Issue #191** *(Feature Implementation)*
+
+> "Do issue #191. The forgot/reset password flow works fine, but there should also be a way to request password reset from the profile. Create a PR using the project PR template."
+
+**8. Reporting Flow — Issue #214** *(Feature Implementation)*
+
+> "Now do issue #214. Users should not be able to report their own comments or stories. Add the mobile reporting flow for stories and comments, and create a PR using the project PR template."
+
+**9. Map-to-Timeline UX Fix** *(Bug Fix / UX Stabilization)*
+
+> "When I click `View Timeline` on a story preview on the map, its pin should turn red until a new `View Timeline` is picked or the filter is removed. Also, clicking `View Timeline` is bugging and does not move to the timeline page. Sometimes when I try to move on the map it reloads; if I drag on the map, it should not reload."
+
+**10. APK Build and Deployment Support** *(Release Infrastructure)*
+
+> "This `EXPO_PUBLIC_API_BASE_URL` allows mobile to connect to the deployed backend. What should be done to create the APK needed for the MVP? I want to test the APK before merging this to main. Can you check the action and help set up the Android SDK step by step, then rerun the build?"
 
 ---
 
