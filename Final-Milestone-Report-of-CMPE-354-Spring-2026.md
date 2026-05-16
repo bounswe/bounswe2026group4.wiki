@@ -22,19 +22,19 @@
  
 ### Executive Summary
 
-## 1. Project Status
+## 3.1 Project Status
 
 Local History Story Map has reached its final milestone as a deployable, full-stack platform for discovering, sharing, and interacting with location-based historical stories. The final product includes a Django REST Framework backend, a React/Vite web client, and an Expo React Native mobile client, all organized around the same core user journey: users can explore stories through a feed, interactive map, timeline, and search; authenticated users can submit stories with temporal and location metadata, add media, interact with stories through likes, comments, and bookmarks, follow other users, manage their profiles, and receive notifications. The platform also includes moderation/reporting flows, predefined and custom tagging, geocoding support, gamification through points and badges, email verification, password reset, and admin-facing moderation capabilities.
 
 The project is in a release-ready state. The final code is merged into `main`, the `final-milestone` tag points to the final release commit, and the production deployment is configured through Docker Compose, nginx, MySQL, Gunicorn, and environment-based settings. Automated quality checks cover the backend test suite, frontend linting, frontend unit tests, frontend end-to-end tests, mobile type checking, and mobile tests. The repository also includes production documentation, local setup instructions, seed data support, API documentation through Swagger UI/ReDoc, and a GitHub Actions workflow for generating the Android APK. Overall, the team completed the core product scope and stabilized the project for final evaluation and demonstration.
 
-## 2. Status of Deliverables
+## 3.2 Status of Deliverables
 
 The final release deliverables are substantially complete and aligned with the final milestone requirements. The software release is available from the `final-milestone` tag on the main branch, and the repository contains the backend, frontend, mobile, infrastructure, CI, deployment, and documentation files needed to build and run the system. The live web application is configured around `https://storymap.page`, while the backend exposes machine-readable and browsable API documentation through the schema, Swagger UI, and ReDoc endpoints.
 
 The finalized project documentation is being consolidated in the wiki as the single entry point for the final milestone. The final SRS and final design documentation should link to the updated requirements, UML class diagrams, use case diagrams, and sequence diagrams. The project review section summarizes the final status, deliverable readiness, release notes, process improvements, demo reflections, and lessons learned. The teamwork and contribution sections should trace each member's merged work to issues, pull requests, documentation, and implementation artifacts, while the requirements status section should mark the implemented, tested, documented, and deployed requirements as completed. API endpoint documentation and sample usage scenarios are supported by the final backend routes and OpenAPI documentation. The individual reports and meeting notes complete the remaining non-code deliverables and should be committed to the wiki/repository rather than linked only from external sources.
 
-## 3. Final Release Notes
+## 3.3 Final Release Notes
 
 The final release is identified by the `final-milestone` Git tag on commit `244a8d8`, dated 12 May 2026. This release brings together the production web application, backend API, mobile client, deployment configuration, and automated test pipelines. It includes the final story lifecycle features, map/feed/timeline discovery flows, story search and filtering, media upload support, authentication and email verification, profile management, follow relationships, comments, likes, bookmarks, notifications, reporting/moderation, tags, gamification, geocoding, and API documentation.
 
