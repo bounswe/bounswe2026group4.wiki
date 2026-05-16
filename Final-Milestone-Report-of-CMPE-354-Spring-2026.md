@@ -114,73 +114,8 @@
 
 ### 4.3 API Endpoints
  
-**API Documentation**
- 
-- [Link to your live API documentation]
-**Sample Usage Scenarios**
- 
-**Scenario 1: [Name of Scenario]**
- 
-- **Endpoint:** `[METHOD] /api/path`
-- **Scenario Description:** [Description]
-- **The Request:**
-```bash
-curl -X POST "https://api.example.com/path" \
-  -H "Authorization: Bearer token" \
-  -H "Content-Type: application/json" \
-  -d '{
-    "field": "value"
-  }'
-```
- 
-- **The Response:**
-```json
-{
-  "field": "value"
-}
-```
- 
-**Scenario 2: [Name of Scenario]**
- 
-- **Endpoint:** `[METHOD] /api/path`
-- **Scenario Description:** [Description]
-- **The Request:**
-```bash
-curl -X POST "https://api.example.com/path" \
-  -H "Authorization: Bearer token" \
-  -H "Content-Type: application/json" \
-  -d '{
-    "field": "value"
-  }'
-```
- 
-- **The Response:**
-```json
-{
-  "field": "value"
-}
-```
- 
-**Scenario 3: [Name of Scenario]**
- 
-- **Endpoint:** `[METHOD] /api/path`
-- **Scenario Description:** [Description]
-- **The Request:**
-```bash
-curl -X POST "https://api.example.com/path" \
-  -H "Authorization: Bearer token" \
-  -H "Content-Type: application/json" \
-  -d '{
-    "field": "value"
-  }'
-```
- 
-- **The Response:**
-```json
-{
-  "field": "value"
-}
-```
+**API endpoints are documented with complex usage scenarios, and the Swagger API documentation can be accessed through the following link:**
+[API Endpoints](https://github.com/bounswe/bounswe2026group4/wiki/API-Endpoints)
  
 ### 4.4 User Interface / User Experience
  
