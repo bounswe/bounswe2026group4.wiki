@@ -200,43 +200,41 @@ I contributed to testing through both automated backend test coverage and manual
 
 #### Automated testing efforts
 
-I added and maintained automated tests across serializer, service, view/API, model, signal, utility, and integration-level flows. The tests covered not only happy-path behavior but also validation failures, permission checks, privacy-sensitive responses, edge cases, and regression scenarios.
+#### Automated testing efforts
+
+I added and maintained automated tests across serializer, service, view/API, model, signal, utility, and integration-level flows. The tests covered happy-path behavior as well as validation failures, permission checks, privacy-sensitive responses, edge cases, and regression scenarios.
 
 Representative automated testing efforts include:
 
-1. **Search, map, timeline, and filtering tests** — [PR #364](https://github.com/bounswe/bounswe2026group4/pull/364), [PR #410](https://github.com/bounswe/bounswe2026group4/pull/410), [PR #452](https://github.com/bounswe/bounswe2026group4/pull/452), [PR #466](https://github.com/bounswe/bounswe2026group4/pull/466), [PR #604](https://github.com/bounswe/bounswe2026group4/pull/604), [PR #619](https://github.com/bounswe/bounswe2026group4/pull/619): tested search/filter combinations, GeoJSON map response shape, coordinate ordering, exact-date support, timeline response fields, BC/negative-year filtering behavior, and invalid query parameter handling.
+1. **Search, map, timeline, and discovery tests** — [PR #364](https://github.com/bounswe/bounswe2026group4/pull/364), [PR #410](https://github.com/bounswe/bounswe2026group4/pull/410), [PR #466](https://github.com/bounswe/bounswe2026group4/pull/466), [PR #604](https://github.com/bounswe/bounswe2026group4/pull/604): tested search/filter combinations, GeoJSON map response shape, coordinate ordering, exact-date support, and timeline response fields.
 
-2. **Profile, privacy, and account-management tests** — [PR #396](https://github.com/bounswe/bounswe2026group4/pull/396), [PR #398](https://github.com/bounswe/bounswe2026group4/pull/398), [PR #409](https://github.com/bounswe/bounswe2026group4/pull/409), [PR #419](https://github.com/bounswe/bounswe2026group4/pull/419), [PR #428](https://github.com/bounswe/bounswe2026group4/pull/428), [PR #542](https://github.com/bounswe/bounswe2026group4/pull/542), [PR #546](https://github.com/bounswe/bounswe2026group4/pull/546): tested private username/name/photo visibility, profile photo upload/delete validation, protected-field behavior, hard/soft account deletion, media/comment cleanup, public user story listing, and comment ownership flags.
+2. **Geo / radius filtering tests** — [PR #452](https://github.com/bounswe/bounswe2026group4/pull/452): tested latitude/longitude/radius validation, all-or-nothing geo parameter rules, bounding-box filtering, haversine distance checks, service-layer behavior, endpoint behavior, and combinations with existing story filters.
 
-3. **Tag and story-tag tests** — [PR #431](https://github.com/bounswe/bounswe2026group4/pull/431), [PR #439](https://github.com/bounswe/bounswe2026group4/pull/439), [PR #440](https://github.com/bounswe/bounswe2026group4/pull/440), [PR #510](https://github.com/bounswe/bounswe2026group4/pull/510), [PR #512](https://github.com/bounswe/bounswe2026group4/pull/512): tested tag normalization, idempotent creation, admin-only deletion, story-tag assignment, max-3-tag validation, duplicate/nonexistent tag rejection, `story_count` synchronization, tag serialization in feed responses, and AND-based multi-tag filtering.
+3. **Profile, privacy, and account-management tests** — [PR #396](https://github.com/bounswe/bounswe2026group4/pull/396), [PR #398](https://github.com/bounswe/bounswe2026group4/pull/398), [PR #409](https://github.com/bounswe/bounswe2026group4/pull/409), [PR #419](https://github.com/bounswe/bounswe2026group4/pull/419), [PR #428](https://github.com/bounswe/bounswe2026group4/pull/428), [PR #542](https://github.com/bounswe/bounswe2026group4/pull/542), [PR #546](https://github.com/bounswe/bounswe2026group4/pull/546): tested private username/name/photo visibility, profile photo upload/delete validation, protected-field behavior, hard/soft account deletion, media/comment cleanup, public user story listing, and comment ownership flags.
 
-4. **Notification tests** — [PR #454](https://github.com/bounswe/bounswe2026group4/pull/454), [PR #472](https://github.com/bounswe/bounswe2026group4/pull/472): tested notification service behavior, signal-based triggers, API endpoints, ownership checks, private-username handling, duplicate prevention, per-type notification preferences, and global mute behavior.
+4. **Tag and story-tag tests** — [PR #431](https://github.com/bounswe/bounswe2026group4/pull/431), [PR #439](https://github.com/bounswe/bounswe2026group4/pull/439), [PR #440](https://github.com/bounswe/bounswe2026group4/pull/440), [PR #510](https://github.com/bounswe/bounswe2026group4/pull/510), [PR #512](https://github.com/bounswe/bounswe2026group4/pull/512): tested tag normalization, idempotent creation, admin-only deletion, story-tag assignment, max-3-tag validation, duplicate/nonexistent tag rejection, `story_count` synchronization, tag serialization in feed/search responses, and AND-based multi-tag filtering.
 
-5. **Gamification tests** — [PR #528](https://github.com/bounswe/bounswe2026group4/pull/528), [PR #529](https://github.com/bounswe/bounswe2026group4/pull/529): tested point awarding/deduction, immutable point transaction logging, badge eligibility, registration badges, story/interaction integration, point history privacy, public badge catalog behavior, and inactive/nonexistent user responses.
+5. **Notification tests** — [PR #454](https://github.com/bounswe/bounswe2026group4/pull/454), [PR #472](https://github.com/bounswe/bounswe2026group4/pull/472): tested notification service behavior, signal-based triggers, API endpoints, ownership checks, private-username handling, duplicate prevention, per-type notification preferences, and global mute behavior.
 
-6. **Moderation tests** — [PR #535](https://github.com/bounswe/bounswe2026group4/pull/535), [PR #537](https://github.com/bounswe/bounswe2026group4/pull/537): tested admin-only report listing/resolution, invalid report-status filters, permission failures, user banning, idempotent ban behavior, tag deletion, and story-tag cleanup behavior.
+6. **Gamification tests** — [PR #528](https://github.com/bounswe/bounswe2026group4/pull/528), [PR #529](https://github.com/bounswe/bounswe2026group4/pull/529): tested point awarding/deduction, immutable point transaction logging, badge eligibility, registration badges, story/interaction integration, point history privacy, public badge catalog behavior, and inactive/nonexistent user responses.
 
-7. **Geo / radius filtering tests** — [PR #452](https://github.com/bounswe/bounswe2026group4/pull/452): tested latitude/longitude/radius validation, all-or-nothing geo parameter rules, bounding-box filtering, haversine distance checks, service-layer behavior, endpoint behavior, and combinations with existing story filters.
+7. **Moderation tests** — [PR #535](https://github.com/bounswe/bounswe2026group4/pull/535), [PR #537](https://github.com/bounswe/bounswe2026group4/pull/537): tested admin-only report listing/resolution, invalid report-status filters, permission failures, user banning, idempotent ban behavior, tag deletion, and story-tag cleanup behavior.
 
-8. **Swagger / API documentation verification** — [PR #640](https://github.com/bounswe/bounswe2026group4/pull/640), [PR #643](https://github.com/bounswe/bounswe2026group4/pull/643), [PR #646](https://github.com/bounswe/bounswe2026group4/pull/646): verified Swagger UI, ReDoc, schema generation, JWT documentation, documented query parameters, multipart upload documentation, and production schema loading behavior behind nginx routing.
+#### Manual testing and verification efforts
 
-9. **Seed data validation** — [PR #588](https://github.com/bounswe/bounswe2026group4/pull/588), [PR #609](https://github.com/bounswe/bounswe2026group4/pull/609), [PR #615](https://github.com/bounswe/bounswe2026group4/pull/615): verified that `seed_data`, `seed_data --clear`, and `seed_data --clear --no-images` generated a usable demo dataset with users, profiles, follows, tags, stories, comments, likes, saves, points, and badges. I also checked that the personal/emotional story seed data produced realistic demo content and that duplicate personal-story comments were avoided after the fix.
+In addition to automated tests, I contributed to manual testing, production verification, and documentation of test results for final-release flows.
 
-#### Manual testing efforts
+1. **Story creation and deletion manual testing**  
+   I prepared the Story Creation manual test case with prerequisites, step-by-step instructions, expected results, and empty result/note fields. I also executed and documented the Story Deletion manual test by checking permission behavior, deletion responses, and whether deleted stories disappeared from the expected discovery flows.
 
-In addition to automated tests, I contributed to manual testing and documentation of test results for story-related user flows.
-
-1. **Story creation manual test-case preparation**  
-   I prepared manual test cases for the story creation flow. These test cases covered successful story creation as well as important input and validation scenarios such as required fields, historical time fields, location fields, tag assignment, media-related expectations, and frontend-backend response compatibility. The purpose was to make sure that the story submission flow could be tested consistently before the final demo.
-
-2. **Story deletion manual test execution and documentation**  
-   I executed the manual test case for story deletion and documented the observed results. This included checking that an authorized user could delete their own story, that the expected API response/status was returned, that the deleted story no longer appeared in story discovery flows, and that the behavior matched the expected owner/admin permission rules.
-
-3. **Production/demo data validation**  
+2. **Production/demo data validation**  
    I manually verified the seeded demo data on the deployed environment after running server-side seed commands. I checked that seeded users, stories, tags, comments, likes, saves, profile data, and gamification outputs appeared correctly and supported the planned demo scenario. I also helped refresh problematic seeded data, such as duplicated comments, without resetting the entire production database.
 
+3. **Swagger / API documentation verification**  
+   I manually verified Swagger UI, ReDoc, OpenAPI schema generation, JWT documentation, documented query parameters, multipart upload documentation, and production schema loading behavior behind nginx routing.
+
 4. **Final demo flow verification**  
-   I manually checked backend-supported flows used in the final demo, including story discovery, map/timeline-related story visibility, tag filtering, current-radius filtering, story saving/interaction states, profile story listing, and API documentation availability. These checks helped ensure that the backend behavior aligned with frontend expectations during the final release preparation.
+   I manually checked backend-supported flows used in the final demo, including story discovery, map/timeline-related story visibility, tag filtering, current-radius filtering, story saving/interaction states, profile story listing, and API documentation availability.
 
 ### 8. Additional Information
 
