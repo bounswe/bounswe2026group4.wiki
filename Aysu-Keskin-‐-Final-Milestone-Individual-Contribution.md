@@ -188,7 +188,7 @@ AI tools were used as support tools rather than as a replacement for my own impl
 
 #### Prompts
 
-A full log of the prompts used during the Final Milestone is maintained in the GitHub Wiki: [Aysu Keskin — Prompt Log](https://github.com/bounswe/bounswe2026group4/wiki/Aysu-Keskin-%E2%80%90-Prompt-Log).
+Representative examples of the prompts used during the Final Milestone is maintained in the GitHub Wiki: [Aysu Keskin — Prompt Log](https://github.com/bounswe/bounswe2026group4/wiki/Aysu-Keskin-%E2%80%90-Prompt-Log).
 
 ### 6. Individual Testing Efforts
 
