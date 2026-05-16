@@ -1,5 +1,3 @@
-# UI Report — Local History Story Map
-
 This report enumerates every user interface in the Local History Story Map project across both the **web frontend** (React + Vite) and the **mobile** app (React Native / Expo). For each UI it lists a short description, the UX contribution, and direct links to the source code in this repository.Per the milestone guidelines, UIs that were newly created or significantly modified after MVP Milestone include a screenshot. 
 
 
@@ -48,9 +46,8 @@ This report enumerates every user interface in the Local History Story Map proje
 **Frontend code:**
 - [frontend/src/pages/VerifyEmailPage.jsx](frontend/src/pages/VerifyEmailPage.jsx)
 
-**Frontend screenshot:** _[insert image]_
-
-**Screenshot title:** Verify email page (web)
+**Frontend screenshot:** 
+<img width="1440" height="900" alt="verify-email" src="https://github.com/user-attachments/assets/51b8052b-c505-4221-a339-8e78737979b8" />
 
 **Mobile code:**
 - [mobile/src/features/auth/presentation/screens/VerifyEmailScreen.tsx](mobile/src/features/auth/presentation/screens/VerifyEmailScreen.tsx)
@@ -72,9 +69,9 @@ This report enumerates every user interface in the Local History Story Map proje
 **Frontend code:**
 - [frontend/src/pages/ForgotPasswordPage.jsx](frontend/src/pages/ForgotPasswordPage.jsx)
 
-**Frontend screenshot:** _[insert image]_
+**Frontend screenshot:** 
+<img width="1440" height="900" alt="reset-password" src="https://github.com/user-attachments/assets/801e0678-fa9e-4fff-a1be-d42b3e1b85c4" />
 
-**Screenshot title:** Forgot password page (web)
 
 **Mobile code:**
 - [mobile/src/features/auth/presentation/screens/ForgotPasswordScreen.tsx](mobile/src/features/auth/presentation/screens/ForgotPasswordScreen.tsx)
@@ -97,7 +94,9 @@ This report enumerates every user interface in the Local History Story Map proje
 - [frontend/src/pages/ProfileCompletionPage.jsx](frontend/src/pages/ProfileCompletionPage.jsx)
 - [frontend/src/components/Profile](frontend/src/components/Profile)
 
+
 **Frontend screenshot:** 
+<img width="1440" height="900" alt="profile-complete" src="https://github.com/user-attachments/assets/3eb2c393-c9fb-4659-ae05-5cf604ba2719" />
 <img width="1440" height="900" alt="edit_profile" src="https://github.com/user-attachments/assets/b4b900a9-f06d-4217-9d24-f98f476d3ada" />
 
 
