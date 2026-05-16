@@ -40,9 +40,47 @@ The final release is identified by the `final-milestone` Git tag on commit `244a
 
 Compared with earlier milestones, the final release focuses on product completion, integration, and stabilization. API documentation was expanded and corrected, production URL/schema behavior was aligned with nginx routing, environment configuration examples were clarified, frontend presentation issues were fixed, and the mobile APK workflow was documented for release artifact generation. Known operational requirements remain environment-dependent: production secrets, database credentials, email settings, domain-specific URLs, SSL certificates, and map/geocoding configuration must be provided through the deployment environment. With those values configured, the release can be deployed using the provided Docker Compose production setup and verified through the existing CI workflows and documented manual flows.
 
-4. Process Improvements:
-5. Final Milestone Demo Reflections:
-6. What Could Have Been Done Differently:
+## 3.4 Process Improvements
+
+During the final milestone, the team improved its workflow by focusing more strongly on integration, consistency, and cross-platform behavior. Instead of treating the web and mobile clients as separate experiences, we began comparing equivalent flows side by side, especially for timeline, filtering, profile, badge, and story preview features.
+
+One important process improvement was identifying feature inconsistencies through focused subgroup meetings. For example, the mobile team reviewed the timeline and filter behavior in detail and decided that timeline-only controls such as `Choose a time window` should be moved into the shared Filters flow. This helped us make the mobile experience more consistent with the web filter page and reduced duplicated UI logic.
+
+We also improved our issue discovery process by testing user journeys after navigation transitions. The distance/proximity filter issue on web, where the selected distance filter was not previewed after navigating to the timeline and returning, showed the importance of checking not only isolated features but also complete user flows.
+
+Another improvement was better alignment between frontend, mobile, and backend capabilities. The mobile team identified that location search should use the backend geocoding API instead of direct Nominatim requests, since the backend already provides cached geocoding endpoints. Similarly, the `With image` filter was planned for the mobile filter flow because the backend timeline endpoint already supported the `has_image=true` query parameter.
+
+Finally, the team became more deliberate about regression testing. The final discussions emphasized adding or updating tests for timeline filters, BC year ranges, distance filter previews, badge icons, profile UI, and backend-based mobile location search. This reflects a shift from only implementing visible features toward preserving behavior across future changes.
+
+## 3.5 Final Milestone Demo Reflections
+
+The final milestone demo showed that the core product idea was understandable and engaging. The instructor appeared attentive during the introduction, especially while the platform flow, following, saving, and tag filtering features were presented. The storytelling aspect of the project also created positive engagement, as seen during the story about the lounge cats at Boğaziçi University.
+
+The mobile story submission flow was received well. The instructor paid particular attention to the gamification features and took notes when the badge system was explained. This indicated that the reward system helped make the platform feel more complete and motivating for users.
+
+During the web demonstration, the timeline and map-based story viewing features initially received neutral observation, but interest increased when concrete stories were shown on the map. The sheep-related story was especially effective because it demonstrated how location-based storytelling can make historical and local narratives more vivid.
+
+The search and filtering section appeared to be one of the most important parts of the demo. The instructor took extensive notes while filtering and search capabilities were shown, suggesting that discoverability and exploration were central strengths of the platform. Questions about time-based search, radius filtering, tag-based filtering, viewing stories by account, likes, notifications, and following users also showed that the demo successfully communicated the interactive nature of the system.
+
+The user profile section was also received positively. The instructor appeared satisfied during this part of the presentation, which supported our view that profile pages, badges, saved stories, and follow relationships helped complete the social layer of the application.
+
+Overall, the demo confirmed that the project had reached a coherent final state. The platform was not only a place to submit stories, but also a system for discovering, filtering, interacting with, and following local historical narratives across web and mobile.
+
+## 3.6 What Could Have Been Done Differently
+
+Although the final product reached a strong state, several areas could have been handled earlier or more systematically.
+
+First, filter behavior across web and mobile could have been aligned sooner. Some mobile timeline controls, such as the standalone time-window section, were implemented separately from the shared filter flow. Moving time filters, image filters, location filters, tags, proximity, and year range controls into a consistent filter model earlier would have reduced later UI and logic adjustments.
+
+Second, BC date and year range support could have been planned more deeply at the requirements and data-modeling stage. Since the project deals with historical stories, negative years and flexible time periods are important. Supporting BC dates across backend queries, web filters, and mobile inputs required careful coordination, and this could have been prioritized earlier.
+
+Third, we could have tested navigation-based filter persistence more thoroughly. The web issue where the distance/proximity filter was not previewed after navigating to the timeline and returning showed that some bugs only appear in full user journeys, not in isolated page testing.
+
+Fourth, backend service reuse could have been enforced more consistently. Mobile location search initially depended on direct Nominatim requests, even though backend geocoding and suggestion endpoints were already available. Routing mobile search through the backend earlier would have improved consistency, caching, and maintainability.
+
+Fifth, visual consistency between platforms could have received more attention before the final milestone. Badge icons, profile layout, mobile story previews, and timeline labels all benefited from final polish, but these details could have been reviewed earlier using shared design references from the frontend.
+
+Finally, regression tests could have been added earlier for cross-platform features such as timeline filtering, image filtering, proximity filtering, tag filtering, BC year ranges, profile badges, and geocoding. Adding these tests throughout implementation would have reduced the amount of final-stage manual verification needed before the demo.
 ---
  
 ## 4. Progress Based on Teamwork
