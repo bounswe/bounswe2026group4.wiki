@@ -170,23 +170,7 @@ I also reviewed, merged, or supported integration of the following pull requests
 * [PR #606](https://github.com/bounswe/bounswe2026group4/pull/606): Reviewed timeline tag and proximity filtering behavior and related frontend service changes.
 * [PR #647](https://github.com/bounswe/bounswe2026group4/pull/647): Reviewed Docker/Vite `VITE_SITE_URL` build-argument handling and related production/frontend documentation updates.
 
-#### Conflict Resolution and Review-Based Improvements
-
-In addition to approving and reviewing pull requests, I also helped resolve several implementation and integration conflicts during the final milestone.
-
-- **Timeline endpoint behavior and API contract:** In [PR #453](https://github.com/bounswe/bounswe2026group4/pull/453), I requested major behavioral changes before merge. I clarified that the timeline endpoint should use coordinate bounding-box filtering instead of `location_name`, return a timeline-specific minimal serializer instead of feed-card fields, include a representative image URL, use midpoint-based historical sorting for decades and year ranges, support interval-overlap filtering, and include tests for these behaviors. After the changes were applied, I reviewed the final implementation and approved it once the endpoint matched the expected timeline behavior.
-
-- **Branch/commit cleanup before review:** Also in [PR #453](https://github.com/bounswe/bounswe2026group4/pull/453), I noticed that commits from another branch had accidentally entered the PR. I asked for the branch to be cleaned before technical review, which helped keep the PR scope clear and reviewable.
-
-- **MIME validation and serializer-state decision:** In [PR #451](https://github.com/bounswe/bounswe2026group4/pull/451), I reviewed the MIME-handling change and confirmed that moving detected MIME information to serializer state was cleaner and more maintainable than mutating the uploaded file object. I also checked that spoofed-extension tests were added to verify the validation behavior end-to-end.
-
-- **Authentication and password reset security:** In [PR #465](https://github.com/bounswe/bounswe2026group4/pull/465), I requested fixes around password-reset atomicity, test email backend configuration, rate limiting, old token invalidation, management command feedback, and JWT refresh-token invalidation after password reset. The JWT refresh-token issue was especially important because old refresh tokens could otherwise remain usable after a password reset. After the fixes were added, including blacklisting outstanding tokens and adding a regression test, I approved the PR.
-
-- **Timeline tag/proximity integration:** In [PR #606](https://github.com/bounswe/bounswe2026group4/pull/606), I reviewed the integration between backend timeline filters and frontend service behavior. I checked that timeline now supported `tags`, `latitude`, `longitude`, and `radius_km`, that tag filtering used AND semantics, that proximity filtering aligned with feed behavior, and that tests covered both backend and frontend service behavior.
-
 ---
-
-
 
 ### 5. AI Transparency & Documentation
 
