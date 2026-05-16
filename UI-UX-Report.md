@@ -161,9 +161,9 @@ This report enumerates every user interface in the Local History Story Map proje
 **Mobile screenshot:**
 <br>
 <kbd>
-<img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/9dfbc2ed-aea7-4cf7-ae80-ab6b37788b75">
-<img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/59eb22c6-ba4a-4664-a854-638c0b09a349">
-<img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/01e66064-d9f5-47b3-a553-55296be0905d">
+<img width="200" height="400" alt="image" src="https://github.com/user-attachments/assets/9dfbc2ed-aea7-4cf7-ae80-ab6b37788b75">
+<img width="200" height="400" alt="image" src="https://github.com/user-attachments/assets/59eb22c6-ba4a-4664-a854-638c0b09a349">
+<img width="200" height="400" alt="image" src="https://github.com/user-attachments/assets/01e66064-d9f5-47b3-a553-55296be0905d">
 </kbd>
 
 **Screenshot title:** Profile screen (mobile) — including bookmarks and badges sections
