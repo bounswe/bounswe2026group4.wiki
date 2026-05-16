@@ -1,6 +1,6 @@
 # Kemal Mahmutoğulları (Backend + DevOps)
 
-> **Scope:** Final-Milestone contributions only (work merged into `main` since *Core Implementation Complete*, 2026-04-02). MVP contributions are in the separate [MVP Individual Contributions wiki](https://github.com/bounswe/bounswe2026group4/wiki/Kemal-Mahmutoğulları-Individual-Contributions-MVP) and are not repeated here.
+> **Scope:** Final-Milestone contributions only (work merged into `main` since the *MVP Milestone*, 2026-04-07). MVP contributions are in the separate [MVP Individual Contributions wiki](https://github.com/bounswe/bounswe2026group4/wiki/Kemal-Mahmutoğulları-Individual-Contributions-MVP) and are not repeated here.
 
 ## 1. Responsibilities
 
@@ -29,10 +29,6 @@ Backend co-lead and DevOps owner. Concretely:
 - **Test-report automation** — added the `Generate Test Reports` workflow, the report generator (`generate_test_report.py`), wiki publishing and the HTML reporter. ([#355](https://github.com/bounswe/bounswe2026group4/pull/355), [#357](https://github.com/bounswe/bounswe2026group4/pull/357), [#358](https://github.com/bounswe/bounswe2026group4/pull/358))
 - **PR-field auto-sync** — workflow that mirrors a linked issue's labels / assignees / project fields onto the PR on open/edit. ([#404](https://github.com/bounswe/bounswe2026group4/pull/404), [#411](https://github.com/bounswe/bounswe2026group4/pull/411), [#423](https://github.com/bounswe/bounswe2026group4/pull/423))
 
-### Documentation
-
-- **README rewrite** — full deployment guide for both web and mobile, environment variable matrix, default credentials. ([#334](https://github.com/bounswe/bounswe2026group4/pull/334))
-
 ## 3. Significant Issues (Top 3 per category)
 
 ### 3a. Code-Related
@@ -47,7 +43,7 @@ Backend co-lead and DevOps owner. Concretely:
 
 | Issue | Title | What I delivered |
 |---|---|---|
-| [#335](https://github.com/bounswe/bounswe2026group4/issues/335) | Update README with full deployment guide | A reproducible web + mobile deployment story so a new contributor (or grader) can stand up the stack without prior context. |
+| [#654](https://github.com/bounswe/bounswe2026group4/issues/654) | Author Final Milestone Testing & Quality Assurance wiki + fix test-reports workflow | Wrote the Testing & QA deliverable page (verbose reports, new-test inventory, impact analysis) and fixed the `Generate Test Reports` workflow so the auto-published Backend report stopped saying "pending". |
 | [#483](https://github.com/bounswe/bounswe2026group4/issues/483) | Define data strategy for realistic test data | Documented the test-data generation strategy that the seed-data management commands later implemented. |
 | [#481](https://github.com/bounswe/bounswe2026group4/issues/481) | Prepare feature test case — Filtering in Feed | Authored the QA test case for the feed filtering acceptance test. |
 
@@ -81,7 +77,6 @@ Backend co-lead and DevOps owner. Concretely:
 | [#358](https://github.com/bounswe/bounswe2026group4/pull/358) | fix: add HTML report generation to test report script | +375 / −101 |
 | [#357](https://github.com/bounswe/bounswe2026group4/pull/357) | feat: add automated test report generation and wiki publishing | +354 / −0 |
 | [#355](https://github.com/bounswe/bounswe2026group4/pull/355) | feat: add frontend test step to CI workflow | +4 / −0 |
-| [#334](https://github.com/bounswe/bounswe2026group4/pull/334) | docs: rewrite README with deployment guide and platform setup | +212 / −37 |
 
 ### Reviews
 
