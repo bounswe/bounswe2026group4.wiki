@@ -108,11 +108,56 @@ This report enumerates every user interface in the Local History Story Map proje
 - [mobile/src/features/profile/presentation/screens/ProfileCompletionScreen.tsx](mobile/src/features/profile/presentation/screens/ProfileCompletionScreen.tsx)
 
 **Mobile screenshot:**
-<img width="300" height="600" alt="WhatsApp Image 2026-05-16 at 17 21 14 (1)" src="https://github.com/user-attachments/assets/b397986f-9acf-4b86-95fb-f03462df3dbb" />
-<img width="300" height="600" alt="WhatsApp Image 2026-05-16 at 17 21 14 (2)" src="https://github.com/user-attachments/assets/a0c847b3-fc33-41b6-9c8b-2de626073579" />
-<img width="300" height="600" alt="WhatsApp Image 2026-05-16 at 17 21 14 (3)" src="https://github.com/user-attachments/assets/0c9ca59a-cbcb-4248-964d-3dc92cda6417" />
-<img width="300" height="600" alt="WhatsApp Image 2026-05-16 at 17 21 14 (4)" src="https://github.com/user-attachments/assets/353590fd-3db6-4813-a269-80b79b90f21b" />
-<img width="300" height="600" alt="WhatsApp Image 2026-05-16 at 17 21 14 (5)" src="https://github.com/user-attachments/assets/100a9aa5-8c2c-4db6-ad8b-a6e59548b11d" />
+
+<div style="display:flex; flex-wrap:wrap; gap:16px; margin-bottom:16px;">
+
+  <!-- First Row -->
+
+  <img src="https://github.com/user-attachments/assets/b397986f-9acf-4b86-95fb-f03462df3dbb"
+       width="180"
+       style="border:1px solid #d9d9d9; border-radius:20px; padding:6px; background:#f5f5f5; box-shadow:0 2px 8px rgba(0,0,0,0.08);" />
+
+  <img src="https://github.com/user-attachments/assets/a0c847b3-fc33-41b6-9c8b-2de626073579"
+       width="180"
+       style="border:1px solid #d9d9d9; border-radius:20px; padding:6px; background:#f5f5f5; box-shadow:0 2px 8px rgba(0,0,0,0.08);" />
+
+  <img src="https://github.com/user-attachments/assets/0c9ca59a-cbcb-4248-964d-3dc92cda6417"
+       width="180"
+       style="border:1px solid #d9d9d9; border-radius:20px; padding:6px; background:#f5f5f5; box-shadow:0 2px 8px rgba(0,0,0,0.08);" />
+
+  <img src="https://github.com/user-attachments/assets/353590fd-3db6-4813-a269-80b79b90f21b"
+       width="180"
+       style="border:1px solid #d9d9d9; border-radius:20px; padding:6px; background:#f5f5f5; box-shadow:0 2px 8px rgba(0,0,0,0.08);" />
+
+  <img src="https://github.com/user-attachments/assets/100a9aa5-8c2c-4db6-ad8b-a6e59548b11d"
+       width="180"
+       style="border:1px solid #d9d9d9; border-radius:20px; padding:6px; background:#f5f5f5; box-shadow:0 2px 8px rgba(0,0,0,0.08);" />
+
+</div>
+
+<div style="display:flex; flex-wrap:wrap; gap:16px;">
+
+  <!-- Second Row -->
+
+  <img src="https://github.com/user-attachments/assets/4d0c2d1a-9825-404c-a88a-58b449dd7a0b"
+       width="180"
+       style="border:1px solid #d9d9d9; border-radius:20px; padding:6px; background:#f5f5f5; box-shadow:0 2px 8px rgba(0,0,0,0.08);" />
+
+  <img src="https://github.com/user-attachments/assets/4c251972-8d90-4d75-98e5-32f2531dee27"
+       width="180"
+       style="border:1px solid #d9d9d9; border-radius:20px; padding:6px; background:#f5f5f5; box-shadow:0 2px 8px rgba(0,0,0,0.08);" />
+
+  <img src="https://github.com/user-attachments/assets/6962adfa-b8f3-4b8c-bff3-5704822f54c4"
+       width="180"
+       style="border:1px solid #d9d9d9; border-radius:20px; padding:6px; background:#f5f5f5; box-shadow:0 2px 8px rgba(0,0,0,0.08);" />
+
+  <img src="https://github.com/user-attachments/assets/3a0bdcb3-bfcc-49fe-b4f3-b844d9af7eea"
+       width="180"
+       style="border:1px solid #d9d9d9; border-radius:20px; padding:6px; background:#f5f5f5; box-shadow:0 2px 8px rgba(0,0,0,0.08);" />
+
+</div>
+```
+
 
 
 **Screenshot title:** Profile completion / edit profile screen (mobile)
