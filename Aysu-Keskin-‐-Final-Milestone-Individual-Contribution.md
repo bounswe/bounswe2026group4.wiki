@@ -240,6 +240,8 @@ In addition to automated tests, I contributed to manual testing and documentatio
 
 ### 8. Additional Information
 
+- Created the majority of the stories currently available in the app, mostly through seeding and partly through manual posting.
+
 - I attended all team meetings during the Final Milestone and actively participated in planning, implementation, review, and demo-preparation discussions.
 
 - In addition to my own pull requests, I reviewed all backend-related pull requests and regularly checked implemented frontend features as well, even though my main role was on the backend side.
