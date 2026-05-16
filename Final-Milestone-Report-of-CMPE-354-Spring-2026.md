@@ -218,7 +218,7 @@ Aşağıdaki metni koy. GeoJSON’ı W3C diye göstermedim; “additional intero
 | 2 | Omer Faruk Celik | Frontend | [Individual Contribution Final](https://github.com/bounswe/bounswe2026group4/wiki/%C3%96mer-Faruk-%C3%87elik-%E2%80%90-Final-Milestone-Individual-Contributions) |
 | 3 | Sezin Doğan | Frontend | [Individual Contribution Final](https://github.com/bounswe/bounswe2026group4/wiki/Sezin-Dogan-%E2%80%90-Final-Milestone-Individual-Contributions) |
 | 4 | Ahmet Cagdas Girit | Backend |  |
-| 5 | Mert Eren Kaplan | Mobile |  |
+| 5 | Mert Eren Kaplan | Mobile | [Individual Contribution Final](https://github.com/bounswe/bounswe2026group4/wiki/MERT-EREN-KAPLAN-%E2%80%90-Final-Milestone-Individual-Contributions) |
 | 6 | Aysu Keskin | Backend, Dev-Ops | [Individual Contribution Final](https://github.com/bounswe/bounswe2026group4/wiki/Aysu-Keskin-%E2%80%90-Final-Milestone-Individual-Contribution) |
 | 7 | Kemal Mahmutogullari | Dev-Ops, Backend | [Indiviudal Contributions Final](https://github.com/bounswe/bounswe2026group4/wiki/Kemal-Mahmuto%C4%9Fullar%C4%B1-%E2%80%90-Final-Milestone-Individual-Contributions) |
 | 8 | Osman Yusuf Tosun |  Mobile | |
