@@ -196,7 +196,7 @@ Compared with earlier milestones, the final release focuses on product completio
  
 **Notes Taken During the Demo**
  
-[link to wiki page containing notes]
+[Final Demo Notes](https://github.com/bounswe/bounswe2026group4/wiki/Observer-notes-from-Final-presentation)
  
 **Reflections**
  
