@@ -239,7 +239,7 @@ Finally, regression tests could have been added earlier for cross-platform featu
  
 **Reflections**
  
-[Final Demo Reflections] (https://github.com/bounswe/bounswe2026group4/wiki/Final-Milestone-Demo-Reflections)
+[Final Demo Reflections](https://github.com/bounswe/bounswe2026group4/wiki/Final-Milestone-Demo-Reflections)
  
 ---
  
