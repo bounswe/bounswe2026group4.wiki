@@ -93,8 +93,10 @@ Reviewed and approved every backend PR opened by Aysu Keskin (`AysuKeskin`) befo
 | Tool | Functional role |
 |---|---|
 | **Claude Code (CLI)** | Primary implementation assistant — pair-programming on backend features (geocoding proxy, email service, timeline endpoint), debugging failing tests, drafting commit messages and final-milestone deliverable wiki pages. Tied into the local Docker + pytest workflow. |
-| **NotebookLM** | Reading and cross-referencing the requirements wiki, customer-meeting notes and W3C standards documents while scoping issues. |
-| **GitHub Copilot (occasional)** | In-editor autocomplete for short Django boilerplate (URL patterns, serializer skeletons). |
+
+**Example prompt** (representative of how a typical issue was tackled end-to-end):
+
+> "Now we will tackle issue #\<num>. First let's brainstorm and plan, then proceed with the implementation using test-driven development. Explain to me the details of the implementation, and then launch the code-review subagent to review the code. Apply fixes if any, then create the PR for it."
 
 **Comprehensive prompt log:** maintaining a verbatim log of *every* prompt used across the term is not feasible after the fact (Claude Code transcripts are local to the session and not all sessions persisted to disk). A best-effort log of the major sessions used during the Final Milestone can be assembled on request from the local Claude Code project memory at `~/.claude/projects/.../memory/`.
 
