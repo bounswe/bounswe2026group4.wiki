@@ -143,7 +143,7 @@ My main contributions include:
 
 ### Pull requests I reviewed / merged / supported
 
-I also reviewed, merged, or supported integration of the following pull requests. My review work focused on backend consistency, API contract correctness, service-layer design, tests, security/privacy behavior, deployment readiness, and frontend-backend compatibility.
+I also reviewed, merged, or supported integration of the following pull requests. My review work focused on backend consistency, API contract correctness, service-layer design, tests, security/privacy behavior, deployment readiness, and frontend-backend compatibility.  For several of these PRs, I also contributed to **resolving merge conflicts or integration conflicts** before they were finalized.
 
 * [PR #402](https://github.com/bounswe/bounswe2026group4/pull/402): Reviewed audio/video media upload support, including MIME detection, supported formats, size limits, serializer behavior, and endpoint tests.
 * [PR #404](https://github.com/bounswe/bounswe2026group4/pull/404): Reviewed the GitHub Actions workflow for syncing PR labels, milestones, and project fields from linked issues.
