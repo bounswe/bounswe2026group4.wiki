@@ -89,6 +89,10 @@ I also took part in non-code related aspects of our process:
 
 - [PR #571](https://github.com/bounswe/bounswe2026group4/pull/571): Added a reporting feature for stories and comments: `ReportModal` with reason radio group, optional description for "Other", loading/submitted/error states, `reportService`, flag buttons on `CommentSection` and `StoryDetailPage`, and a reusable Radix-backed Dialog primitive. Surfaces specific backend errors (duplicate report, self-report) from the error envelope.
 
+**Admin moderation**
+
+- [PR #600](https://github.com/bounswe/bounswe2026group4/pull/600): Implemented the full admin moderation panel at `/admin`, gated by user role. Added four sections — Reports (status filtering with resolve/ban/remove-content workflow), Stories (search and remove with required reason), Users (ID lookup and ban with confirmation), and Tags (list and delete) — each with paginated lists, loading/empty/error states, and confirmation modals on every destructive action. Added 11 `adminService` wrappers and a route guard for unauthenticated/non-admin access.
+
 **UX fixes and layout corrections**
 
 - [PR #613](https://github.com/bounswe/bounswe2026group4/pull/613): Timeline UX improvements: rewrote `getTimelineViaFallback` to always use `/stories/timeline/` (ensuring `photo_url` is present), fixed bidirectional filter persistence (timeline ↔ feed/map), removed duplicate temporal chips and the chronology-breaking search bar and moved `FilterPanel` inline with the page heading.
