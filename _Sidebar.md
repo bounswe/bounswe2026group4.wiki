@@ -58,7 +58,7 @@
 - [Core Implementation Complete - Milestone Review](https://github.com/bounswe/bounswe2026group4/wiki/Milestone-Success-Report-%E2%80%90-Core-Implementation-Milestone) 
 - [MVP- Milestone Review](https://github.com/bounswe/bounswe2026group4/wiki/Milestone-Review)
 - [Final Demo Plan](https://github.com/bounswe/bounswe2026group4/wiki/Final-Demo-Plan)
-- [Final Milestone Deliverables](https://github.com/bounswe/bounswe2026group4/wiki/Final-Milestone-Report-of-CMPE-354-Spring-2026)
+- [Final Milestone Deliverables](https://github.com/bounswe/bounswe2026group4/wiki/Final-Milestone-Deliverables)
 
 ---
 
