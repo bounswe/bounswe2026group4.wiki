@@ -317,9 +317,9 @@ This report enumerates every user interface in the Local History Story Map proje
 **Mobile screenshot:**
 <br>
 <kbd>
-<img width="300" height="600" alt="WhatsApp Image 2026-05-16 at 17 21 14 (15)" src="https://github.com/user-attachments/assets/d21d1ea6-1ede-489a-aa40-b15916db9dc4">
-<img width="300" height="600" alt="WhatsApp Image 2026-05-16 at 17 21 14 (16)" src="https://github.com/user-attachments/assets/789d9395-b331-4345-9214-0d95fc8bef39">
-<img width="300" height="600" alt="WhatsApp Image 2026-05-16 at 17 21 14 (17)" src="https://github.com/user-attachments/assets/a16557e8-94bd-4601-ad04-7b7c1ebdd1fc">
+<img width="200" height="400" alt="WhatsApp Image 2026-05-16 at 17 21 14 (15)" src="https://github.com/user-attachments/assets/d21d1ea6-1ede-489a-aa40-b15916db9dc4">
+<img width="200" height="400" alt="WhatsApp Image 2026-05-16 at 17 21 14 (16)" src="https://github.com/user-attachments/assets/789d9395-b331-4345-9214-0d95fc8bef39">
+<img width="200" height="400" alt="WhatsApp Image 2026-05-16 at 17 21 14 (17)" src="https://github.com/user-attachments/assets/a16557e8-94bd-4601-ad04-7b7c1ebdd1fc">
 </kbd>
 
 
