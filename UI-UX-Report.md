@@ -177,7 +177,11 @@ This report enumerates every user interface in the Local History Story Map proje
 **Mobile code:**
 - [mobile/src/features/map/presentation/screens/MapScreen.tsx](mobile/src/features/map/presentation/screens/MapScreen.tsx)
 
-**Mobile screenshot:** _[insert image]_
+**Mobile screenshot:**
+<kbd>
+<img width="300" height="600" alt="WhatsApp Image 2026-05-16 at 17 21 14 (10)" src="https://github.com/user-attachments/assets/10a4aa79-e4c4-4b28-a7ef-4f8efe3a22b3">
+</kbd>
+
 
 **Screenshot title:** Map screen (mobile)
 
