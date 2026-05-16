@@ -247,7 +247,7 @@ Finally, regression tests could have been added earlier for cross-platform featu
  
 | # | Name | Subgroup | Contribution Link |
 |---|------|----------|-------------------|
-| 1 | Oguz Semih Arik | Mobile |  |
+| 1 | Oguz Semih Arik | Mobile | [Individual Contribution Final](https://github.com/bounswe/bounswe2026group4/wiki/O%C4%9Fuz-Semih-Ar%C4%B1k-%E2%80%90-Final-Milestone-Individual-Contribution) |
 | 2 | Omer Faruk Celik | Frontend | [Individual Contribution Final](https://github.com/bounswe/bounswe2026group4/wiki/%C3%96mer-Faruk-%C3%87elik-%E2%80%90-Final-Milestone-Individual-Contributions) |
 | 3 | Sezin Doğan | Frontend | [Individual Contribution Final](https://github.com/bounswe/bounswe2026group4/wiki/Sezin-Dogan-%E2%80%90-Final-Milestone-Individual-Contributions) |
 | 4 | Ahmet Cagdas Girit | Backend |  |
