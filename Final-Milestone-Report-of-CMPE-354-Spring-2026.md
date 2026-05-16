@@ -15,7 +15,7 @@
    - [Class Diagram](https://github.com/bounswe/bounswe2026group4/wiki/Class-Diagram)
    - [Sequence Diagrams](https://github.com/bounswe/bounswe2026group4/wiki/Sequence-Diagrams)
 - [Deployed Web App](https://storymap.page)
-- **Mobile Release:** [Link to GitHub Release with .apk]
+- **Mobile Release:** [GitHub Release](https://github.com/bounswe/bounswe2026group4/releases/tag/final-milestone)
 ---
  
 ## 3. Project Review
