@@ -32,6 +32,8 @@ He also contributed heavily to project documentation, meeting notes, requirement
 
 ---
 
+
+
 ## Pull Requests Created
 
 ### Authentication & Onboarding
@@ -61,6 +63,26 @@ He also contributed heavily to project documentation, meeting notes, requirement
 ### Profile & Social
 
 - [#473](https://github.com/bounswe/bounswe2026group4/pull/473) — Mobile profile follow/unfollow flows
+
+---
+
+## Significant Issues
+
+### Code-Related Issues
+
+| Issue | Description |
+|---|---|
+| [#190](https://github.com/bounswe/bounswe2026group4/issues/190) | Implemented the mobile Timeline view as a major final-milestone discovery surface alongside Map and Feed. This included timeline data flow, UI components, shared filter integration, navigation, loading/empty/error states, pagination, and regression tests. |
+| [#197](https://github.com/bounswe/bounswe2026group4/issues/197) | Added mixed-media support on mobile, allowing users to submit and view stories with image, audio, and video attachments. This was important for final delivery because it expanded story creation beyond text/image-only content and aligned mobile with the richer media requirements. |
+| [#214](https://github.com/bounswe/bounswe2026group4/issues/214) | Implemented the mobile reporting flow for stories and comments. This connected mobile users to the moderation system, added report reasons and optional explanations, handled guest behavior, and prevented users from reporting their own content. |
+
+### Non-Code-Related Issues
+
+| Issue | Description |
+|---|---|
+| [#558](https://github.com/bounswe/bounswe2026group4/issues/558) | Completed the Lab 10 report documentation, contributing to the final milestone documentation workload and helping keep the project deliverables organized and up to date. |
+| [#487](https://github.com/bounswe/bounswe2026group4/issues/487) | Prepared and published Mobile Team Meeting 4 notes, documenting final milestone mobile responsibilities such as mixed media, tag filtering, location improvements, bookmarks, and regression testing plans. |
+| [#484](https://github.com/bounswe/bounswe2026group4/issues/484) | Authored the Edit Profile acceptance test documentation, defining clear QA steps for profile editing, visibility controls, profile photo validation, save/cancel behavior, and error handling. |
 
 ---
 
