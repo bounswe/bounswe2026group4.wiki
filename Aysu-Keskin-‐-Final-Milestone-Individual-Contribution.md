@@ -14,11 +14,11 @@ During this milestone, I delivered backend, DevOps, documentation, QA, and produ
 
 My main contributions include:
 
-- **Story discovery, filtering, and timeline improvements:** I improved the discovery experience by fixing search-filter compatibility, refactoring the map endpoint into RFC 7946-compliant GeoJSON, adding current-location radius filtering, supporting exact-date story time representation, adding timeline response fixes such as including `location_name`, and fixing BC / negative-year timeline filtering behavior.
+- **Story discovery, filtering, and timeline improvements:** I improved the discovery experience by fixing search-filter compatibility, refactoring the map endpoint into RFC 7946-compliant GeoJSON, adding current-location radius filtering, supporting exact-date story time representation, adding timeline response fixes such as including `location_name`, and fixing BC / negative-year timeline filtering behavior. Also decided the backend behavior of the non-trival timeline feature.
 
 - **Tag-based discovery and tags subsystem:** I implemented tag listing, idempotent tag creation, tag filtering, and admin deletion. I also added story-tag assignment during story create/update, enforced the max-3-tag constraint, handled duplicate and nonexistent tag validation, synchronized `story_count` through signals, added tag filtering to discovery endpoints, supported multiple-tag filtering with AND logic, and included tags in feed/search responses efficiently. I also contributed to the broader tag-based discovery planning, including the related tag-page/story-discovery scope.
 
-- **Profile, privacy, and account-management features:** I added first name, last name, and name visibility fields to user profiles; implemented profile photo upload/deletion with MIME and size validation; added account deletion with soft/hard delete behavior and refresh-token blacklisting; improved hard-delete cleanup for comments and story media files; and implemented public user story listing for profile pages.
+- **Profile, privacy, and account-management features:** I added related fields to user profiles; implemented profile photo upload/deletion with MIME and size validation; added account deletion with soft/hard delete behavior and refresh-token blacklisting; improved hard-delete cleanup for comments and story media files; and implemented public user story listing for profile pages.
 
 - **Comment privacy and frontend-facing interaction fixes:** I improved comment-related API behavior by hiding usernames when the comment author’s username is private and by adding `is_own_comment` so the frontend can reliably determine comment ownership even when usernames are hidden or anonymized.
 
@@ -40,7 +40,7 @@ My main contributions include:
 
 - **Realistic test/demo data strategy:** I contributed to defining the project’s data strategy for realistic test data generation and validation. This included planning how users, stories, tags, comments, interactions, locations, time ranges, and edge cases should be represented so that the final demo and testing environment would reflect realistic usage rather than only idealized sample data.
 
-- **Final demo preparation and scripting:** I contributed to final demo preparation by helping define the demo flow, scenario structure, realistic demo data needs, speaker/operator responsibilities, and step-by-step presentation script expectations for the final milestone demo.
+- **Final demo preparation and scripting:** I contributed to final demo preparation by defining and documenting the demo flow, scenario structure, realistic demo data needs, speaker/operator responsibilities, and step-by-step presentation script expectations for the final milestone demo.
 
 - **Final milestone planning:** I prepared and documented the Final Milestone Plan page, including the milestone overview, goals, weekly sprint breakdown, deferred MVP features brought back into scope, requirement-to-feature mapping, testing strategy, risk register, and definition of done. I also helped revise the plan later based on the team’s post-MVP status and feedback, so that the GitHub issue structure, milestone scope, and project documentation stayed aligned.
 
