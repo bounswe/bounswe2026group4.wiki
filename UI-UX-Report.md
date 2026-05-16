@@ -12,7 +12,7 @@ This report enumerates every user interface in the Local History Story Map proje
 **UX contribution:** Single-purpose entry point that minimizes cognitive load on returning users; inline validation surfaces wrong-password feedback (improved in `5309360`) before the user retries.
 
 **Frontend code:**
-- [frontend/src/pages/LoginPage.jsx](frontend/src/pages/LoginPage.jsx)
+- [frontend/src/pages/LoginPage.jsx](https://github.com/bounswe/bounswe2026group4/blob/main/frontend/src/pages/LoginPage.jsx)
 
 **Mobile code:**
 - [mobile/src/features/auth/presentation/screens/AuthScreen.tsx](mobile/src/features/auth/presentation/screens/AuthScreen.tsx)
