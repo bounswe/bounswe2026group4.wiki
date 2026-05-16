@@ -8,7 +8,7 @@
 ## Introduction
 
 The instructor appeared attentive and engaged throughout the introduction phase.  
-The presentation flow felt natural, and notes were taken while “Aylin” introduced the platform.  
+The presentation flow felt natural, and notes were taken while “Aylin” introduced the platform, and  following and saving feature. Addittionaly, instructor took notes when the tag filters were shown.
 Additionally, the instructor smiled during Ayça’s story about the lounge cats at Boğaziçi University, indicating positive engagement with the narrative aspect of the demonstration.
 
 ---
