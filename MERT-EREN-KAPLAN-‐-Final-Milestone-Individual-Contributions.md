@@ -34,6 +34,26 @@ Mert added and maintained mobile testing and CI-related work, including mobile C
 
 ---
 
+
+## Significant Issues
+
+### Code-Related
+
+- [Issue #112](https://github.com/bounswe/bounswe2026group4/issues/112): Implemented the initial mobile app skeleton. This was one of the most significant mobile contributions because it established the React Native / Expo foundation, folder structure, navigation basis, environment configuration, shared architecture, and feature-module layout that later mobile work depended on.
+
+- [Issue #370](https://github.com/bounswe/bounswe2026group4/issues/370): Implemented location search and autocomplete in the story submission map. This issue improved the story creation flow by allowing users to search for a place, select a location more accurately, and connect map-based location input with story submission in a more usable mobile experience.
+
+- [Issue #391](https://github.com/bounswe/bounswe2026group4/issues/391): Implemented geolocation-based radius filtering in the mobile filter panel. This issue added location-aware discovery to the mobile app by letting users filter stories around a selected/current location with radius options, improving the feed/map/search experience for proximity-based exploration.
+
+### Non-Code-Related
+
+- [Issue #478](https://github.com/bounswe/bounswe2026group4/issues/478): Prepared the manual feature test case document for the delete profile / delete account flow. This contribution documented expected behavior, edge cases, and validation steps for an important account-management feature, supporting QA and milestone evaluation.
+
+- [Issue #548](https://github.com/bounswe/bounswe2026group4/issues/548): Uploaded Mobile Team Meeting 6 notes to the wiki. This issue contributed to project transparency and coordination by documenting mobile team decisions, progress, blockers, and follow-up responsibilities.
+
+- [Issue #28](https://github.com/bounswe/bounswe2026group4/issues/28): Contributed to the establishment and documentation of GitHub usage conventions. This non-code contribution helped standardize how the team used issues, branches, pull requests, labels, and documentation workflows throughout the project.
+
+---
 ## Pull Requests Created
 
 **Mobile Foundation & Shared UI**
