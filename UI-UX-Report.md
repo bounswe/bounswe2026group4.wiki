@@ -78,7 +78,9 @@ This report enumerates every user interface in the Local History Story Map proje
 **Mobile code:**
 - [mobile/src/features/auth/presentation/screens/ForgotPasswordScreen.tsx](mobile/src/features/auth/presentation/screens/ForgotPasswordScreen.tsx)
 
-**Mobile screenshot:** _[insert image]_
+**Mobile screenshot:** 
+<img width="300" height="600" alt="WhatsApp Image 2026-05-16 at 17 21 13 (1)" src="https://github.com/user-attachments/assets/ef5862ad-769c-4a58-b812-c6ce159c8f30" />
+
 
 **Screenshot title:** Forgot password screen (mobile)
 
@@ -105,7 +107,13 @@ This report enumerates every user interface in the Local History Story Map proje
 **Mobile code:**
 - [mobile/src/features/profile/presentation/screens/ProfileCompletionScreen.tsx](mobile/src/features/profile/presentation/screens/ProfileCompletionScreen.tsx)
 
-**Mobile screenshot:** _[insert image]_
+**Mobile screenshot:**
+<img width="300" height="600" alt="WhatsApp Image 2026-05-16 at 17 21 14 (1)" src="https://github.com/user-attachments/assets/b397986f-9acf-4b86-95fb-f03462df3dbb" />
+<img width="300" height="600" alt="WhatsApp Image 2026-05-16 at 17 21 14 (2)" src="https://github.com/user-attachments/assets/a0c847b3-fc33-41b6-9c8b-2de626073579" />
+<img width="300" height="600" alt="WhatsApp Image 2026-05-16 at 17 21 14 (3)" src="https://github.com/user-attachments/assets/0c9ca59a-cbcb-4248-964d-3dc92cda6417" />
+<img width="300" height="600" alt="WhatsApp Image 2026-05-16 at 17 21 14 (4)" src="https://github.com/user-attachments/assets/353590fd-3db6-4813-a269-80b79b90f21b" />
+<img width="300" height="600" alt="WhatsApp Image 2026-05-16 at 17 21 14 (5)" src="https://github.com/user-attachments/assets/100a9aa5-8c2c-4db6-ad8b-a6e59548b11d" />
+
 
 **Screenshot title:** Profile completion / edit profile screen (mobile)
 
