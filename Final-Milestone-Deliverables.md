@@ -229,7 +229,7 @@ curl -X POST "https://api.example.com/path" \
 | # | Name | Subgroup | Contribution Link |
 |---|------|----------|-------------------|
 | 1 | Oguz Semih Arik | Mobile |  |
-| 2 | Omer Faruk Celik | Frontend |  |
+| 2 | Omer Faruk Celik | Frontend | [Individual Contribution Final](https://github.com/bounswe/bounswe2026group4/wiki/%C3%96mer-Faruk-%C3%87elik-%E2%80%90-Final-Milestone-Individual-Contributions) |
 | 3 | Sezin Doğan | Frontend | [Individual Contribution Final](https://github.com/bounswe/bounswe2026group4/wiki/Sezin-Dogan-%E2%80%90-Final-Milestone-Individual-Contributions) |
 | 4 | Ahmet Cagdas Girit | Backend |  |
 | 5 | Mert Eren Kaplan | Mobile |  |
