@@ -125,17 +125,38 @@
 - **Screenshots:**
   - [Link] & [Description]
   - [Link] & [Description]
+Aşağıdaki metni koy. GeoJSON’ı W3C diye göstermedim; “additional interoperability standard” olarak yazdım.
+
 ### 4.5 Utilized Standards
- 
-**Compliance Summary**
- 
--
+
+**Summary**
+
+- **JSON-LD 1.1** was used to provide machine-readable structured data on story detail and public profile pages.
+- **Content Security Policy (CSP) Level 2/3** was applied through the production web server configuration to restrict allowed resource sources.
+- **WAI-ARIA / WCAG-oriented accessibility practices** were applied in interactive frontend controls to improve keyboard accessibility and semantic navigation.
+- **Additional interoperability standard:** **GeoJSON / RFC 7946** was used for standardized map data exchange between backend and frontend. Although GeoJSON is not a W3C standard, it was included because it is directly relevant to the project’s map-based story discovery feature.
+
 **Deep Dive**
- 
-**Standard:**
- 
-- Evidence:
-- Reasoning:
+
+**Standard:** JSON-LD 1.1
+
+- Evidence: [Issue #375](https://github.com/bounswe/bounswe2026group4/issues/375), [PR #386](https://github.com/bounswe/bounswe2026group4/pull/386)
+- Reasoning: The frontend implements a reusable `StructuredData` component that emits `<script type="application/ld+json">` blocks on story detail and public profile pages. Story pages are represented with structured article data, while public profile pages are represented with person data. The implementation maps project fields such as title, narrative, author, location, tags, media, and interaction counts into machine-readable structured data, fulfilling JSON-LD’s purpose of embedding linked data in web pages.
+
+**Standard:** Content Security Policy Level 2/3
+
+- Evidence: [Issue #388](https://github.com/bounswe/bounswe2026group4/issues/388), [PR #434](https://github.com/bounswe/bounswe2026group4/pull/434)
+- Reasoning: The production `nginx/nginx.conf` configuration adds a `Content-Security-Policy-Report-Only` header with directives such as `default-src`, `script-src`, `style-src`, `img-src`, `font-src`, `connect-src`, and `frame-ancestors`. This follows the CSP model by explicitly defining which resource sources are allowed, helping reduce risks such as script injection and clickjacking while keeping the policy observable in report-only mode.
+
+**Standard:** WAI-ARIA / WCAG-oriented Accessibility Practices
+
+- Evidence: [Issue #543](https://github.com/bounswe/bounswe2026group4/issues/543), [PR #591](https://github.com/bounswe/bounswe2026group4/pull/591)
+- Reasoning: The frontend timeline filters implement accessible radio-group behavior with roving tabindex and keyboard navigation. Users can move through the controls with arrow keys, and `Home` / `End` keys jump to the first or last option. This aligns with WAI-ARIA authoring practices and WCAG’s intent that interactive controls should be operable through the keyboard and expose meaningful semantics to assistive technologies.
+
+**Standard:** GeoJSON / RFC 7946 *(additional non-W3C interoperability standard)*
+
+- Evidence: [Issue #379](https://github.com/bounswe/bounswe2026group4/issues/379), [PR #410](https://github.com/bounswe/bounswe2026group4/pull/410), [Issue #376](https://github.com/bounswe/bounswe2026group4/issues/376), [PR #413](https://github.com/bounswe/bounswe2026group4/pull/413)
+- Reasoning: The backend map endpoint returns stories as a GeoJSON `FeatureCollection`, where each story is a `Feature` with `Point` geometry and coordinates in `[longitude, latitude]` order. The frontend consumes this standardized response in the map view instead of relying on a custom pin format. This improves interoperability between backend and frontend map components and makes the map data format compatible with established geospatial tooling.
 ### 4.6 Testing & Quality Assurance
 
 > Full analysis: [Testing & Quality Assurance — Final Deliverable](https://github.com/bounswe/bounswe2026group4/wiki/Testing-&-Quality-Assurance-%E2%80%90-Final-Deliverable)
@@ -183,16 +204,7 @@
 | 3 | Sezin Doğan | Frontend | [Individual Contribution Final](https://github.com/bounswe/bounswe2026group4/wiki/Sezin-Dogan-%E2%80%90-Final-Milestone-Individual-Contributions) |
 | 4 | Ahmet Cagdas Girit | Backend |  |
 | 5 | Mert Eren Kaplan | Mobile |  |
-| 6 | Aysu Keskin | Backend, Dev-Ops | |
+| 6 | Aysu Keskin | Backend, Dev-Ops | [Individual Contribution Final](https://github.com/bounswe/bounswe2026group4/wiki/Aysu-Keskin-%E2%80%90-Final-Milestone-Individual-Contributions) |
 | 7 | Kemal Mahmutogullari | Dev-Ops, Backend | [Indiviudal Contributions Final](https://github.com/bounswe/bounswe2026group4/wiki/Kemal-Mahmuto%C4%9Fullar%C4%B1-%E2%80%90-Final-Milestone-Individual-Contributions) |
 | 8 | Osman Yusuf Tosun |  Mobile | |
 
----
- 
-## 6. Final Software Release & Setup
- 
-- **Release Tag:** `final-milestone`
-- **Live Deployment:** [URL]
-- **README Instructions:** [Link to README.md]
-- **Docker Setup:** [Link to docker-compose.yml]
-- **Mobile APK:** [Link to release asset]
