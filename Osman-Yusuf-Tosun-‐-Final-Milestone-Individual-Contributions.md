@@ -212,22 +212,6 @@ A sample of prompts from Codex sessions, lightly edited for clarity while preser
 
 > "I need to add the like and comment features to mobile. First check the backend, frontend, and mobile code to understand the whole repo. The mobile part should work the same as the frontend. Only change files in the mobile folder. Implement like/unlike, like count display, optimistic updates, comment listing, comment creation, comment deletion for the user's own comments, unauthenticated-user behavior, mobile-friendly layout, and unit tests."
 
-**7. Forgot and Reset Password — Issue #191** *(Feature Implementation)*
-
-> "Do issue #191. The forgot/reset password flow works fine, but there should also be a way to request password reset from the profile. Create a PR using the project PR template."
-
-**8. Reporting Flow — Issue #214** *(Feature Implementation)*
-
-> "Now do issue #214. Users should not be able to report their own comments or stories. Add the mobile reporting flow for stories and comments, and create a PR using the project PR template."
-
-**9. Map-to-Timeline UX Fix** *(Bug Fix / UX Stabilization)*
-
-> "When I click `View Timeline` on a story preview on the map, its pin should turn red until a new `View Timeline` is picked or the filter is removed. Also, clicking `View Timeline` is bugging and does not move to the timeline page. Sometimes when I try to move on the map it reloads; if I drag on the map, it should not reload."
-
-**10. APK Build and Deployment Support** *(Release Infrastructure)*
-
-> "This `EXPO_PUBLIC_API_BASE_URL` allows mobile to connect to the deployed backend. What should be done to create the APK needed for the MVP? I want to test the APK before merging this to main. Can you check the action and help set up the Android SDK step by step, then rerun the build?"
-
 ---
 
 ## Additional Contributions
